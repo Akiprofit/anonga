@@ -10,6 +10,10 @@ const POOL_LOADERS = {
   deep: () => import('../data/pool/deep.json'),
   dislikes: () => import('../data/pool/dislikes.json'),
   'getting-to-know': () => import('../data/pool/getting-to-know.json'),
+  relationship: () => import('../data/pool/relationship.json'),
+  friends: () => import('../data/pool/friends.json'),
+  'faith-life': () => import('../data/pool/faith-life.json'),
+  'fun-games': () => import('../data/pool/fun-games.json'),
 };
 
 const RECENT_PREFIX = 'anonga_pool_recent_';

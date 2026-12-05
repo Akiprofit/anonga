@@ -1,0 +1,202 @@
+{
+  "theme": "relationship",
+  "label": "Relationship",
+  "slots": {
+    "moment": {
+      "en": ["the first time you met", "your first fight", "a quiet Sunday", "a long drive", "a hard week", "a good morning"],
+      "tl": ["unang pagkikita ninyo", "unang away ninyo", "tahimik na Linggo", "mahabang byahe", "mahirap na linggo", "magandang umaga"]
+    },
+    "loveLang": {
+      "en": ["quality time", "words of affirmation", "acts of service", "physical touch", "gifts"],
+      "tl": ["quality time", "words of affirmation", "acts of service", "physical touch", "regalo"]
+    },
+    "futureItem": {
+      "en": ["home", "pet", "trip abroad", "family", "small business", "garden"],
+      "tl": ["bahay", "alaga", "trip abroad", "pamilya", "maliit na negosyo", "hardin"]
+    },
+    "quality": {
+      "en": ["patience", "honesty", "affection", "humor", "steadiness", "adventure", "generosity", "curiosity"],
+      "tl": ["pasensya", "katapatan", "lambing", "humor", "katatagan", "adventure", "kabaitan", "pagkamausisa"]
+    },
+    "need": {
+      "en": ["more reassurance", "more space", "more honesty", "more fun", "more rest", "more attention"],
+      "tl": ["mas maraming reassurance", "mas maraming space", "mas maraming honesty", "mas maraming saya", "mas maraming pahinga", "mas maraming atensyon"]
+    },
+    "value": {
+      "en": ["trust", "respect", "laughter", "honesty", "freedom", "family", "faith", "effort"],
+      "tl": ["tiwala", "respeto", "tawanan", "katapatan", "kalayaan", "pamilya", "pananampalataya", "pagsisikap"]
+    },
+    "gesture": {
+      "en": ["surprise meal", "long hug", "thoughtful text", "small gift", "chore done for you", "planned date"],
+      "tl": ["surprise na pagkain", "mahabang yakap", "maalalahaning text", "maliit na regalo", "gawaing bahay na ginawa para sa iyo", "planadong date"]
+    },
+    "issue": {
+      "en": ["money", "time", "family", "chores", "phone use", "jealousy", "the future", "religion"],
+      "tl": ["pera", "oras", "pamilya", "gawaing bahay", "paggamit ng phone", "selos", "future", "relihiyon"]
+    },
+    "stage": {
+      "en": ["talking stage", "first month", "first year", "long distance", "living together", "first fight"],
+      "tl": ["talking stage", "unang buwan", "unang taon", "long distance", "nagsasama na", "unang away"]
+    },
+    "place": {
+      "en": ["a quiet cafe", "the beach", "a long drive", "the kitchen", "a park bench", "the airport"],
+      "tl": ["tahimik na cafe", "beach", "mahabang byahe", "kusina", "upuan sa park", "airport"]
+    },
+    "daypart": {
+      "en": ["morning", "afternoon", "evening", "late night"],
+      "tl": ["umaga", "hapon", "gabi", "hatinggabi"]
+    }
+  },
+  "templates": [
+    {
+      "tag": "love",
+      "en": "What is one small thing that makes you feel loved?",
+      "tl": "Anong maliit na bagay ang nagpaparamdam sa iyong mahal ka?"
+    },
+    {
+      "tag": "trust",
+      "en": "What makes you trust someone quickly?",
+      "tl": "Ano ang nagpapabilis ng tiwala mo sa isang tao?"
+    },
+    {
+      "tag": "communication",
+      "en": "What is something you wish you could say more easily?",
+      "tl": "Anong bagay ang wish mong mas madali mong masabi?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What is your first move after a fight?",
+      "tl": "Ano ang una mong ginagawa pagkatapos ng away?"
+    },
+    {
+      "tag": "future",
+      "en": "What is one thing you want to build in the next five years?",
+      "tl": "Anong bagay ang gusto mong itayo sa susunod na limang taon?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "What makes {place} feel romantic to you?",
+      "tl": "Ano ang nagpaparamdam ng romantiko sa iyo sa {place}?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "When do you need {need}?",
+      "tl": "Kailan mo kailangan ng {need}?"
+    },
+    {
+      "tag": "fun",
+      "en": "What is a {stage} memory that still makes you smile?",
+      "tl": "Anong alaala noong {stage} ang nagpapangiti pa rin sa iyo?"
+    },
+    {
+      "tag": "love",
+      "en": "How do you like to receive {loveLang}?",
+      "tl": "Paano mo gustong matanggap ang {loveLang}?"
+    },
+    {
+      "tag": "trust",
+      "en": "What is the fastest way to rebuild trust after it breaks?",
+      "tl": "Ano ang pinakamabilis na paraan para buuin muli ang tiwala pagkatapos masira?"
+    },
+    {
+      "tag": "communication",
+      "en": "What do you wish people understood about your silence?",
+      "tl": "Anong bagay ang wish mong maintindihan ng mga tao tungkol sa katahimikan mo?"
+    },
+    {
+      "tag": "conflict",
+      "en": "How do you handle disagreements about {issue}?",
+      "tl": "Paano mo inaayos ang hindi pagkakasundo tungkol sa {issue}?"
+    },
+    {
+      "tag": "future",
+      "en": "What does {value} look like in a relationship?",
+      "tl": "Ano ang itsura ng {value} sa isang relasyon?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "How do you show {quality} without saying it?",
+      "tl": "Paano mo ipinapakita ang {quality} nang hindi sinasabi?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "How do you protect your peace?",
+      "tl": "Paano mo pinoprotektahan ang peace of mind mo?"
+    },
+    {
+      "tag": "fun",
+      "en": "What is a date idea you have never tried?",
+      "tl": "Anong date idea ang hindi mo pa nasubukan?"
+    },
+    {
+      "tag": "love",
+      "en": "What is a {gesture} that always works on you?",
+      "tl": "Anong {gesture} ang laging epektibo sa iyo?"
+    },
+    {
+      "tag": "trust",
+      "en": "What is a small lie you cannot forgive?",
+      "tl": "Anong maliit na kasinungalingan ang hindi mo kayang patawarin?"
+    },
+    {
+      "tag": "communication",
+      "en": "When do you feel heard?",
+      "tl": "Kailan mo nararamdamang pinakikinggan ka?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What is a topic you avoid with your partner?",
+      "tl": "Anong topic ang iniiwasan mo sa partner mo?"
+    },
+    {
+      "tag": "future",
+      "en": "What does a perfect {daypart} together look like?",
+      "tl": "Ano ang itsura ng perpektong {daypart} ninyong dalawa?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "What memory from {moment} still stays with you?",
+      "tl": "Anong alaala mula sa {moment} ang tumatagal sa iyo?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "What is one thing you will not sacrifice for love?",
+      "tl": "Anong bagay ang hindi mo isasakripisyo para sa pag-ibig?"
+    },
+    {
+      "tag": "fun",
+      "en": "What is the funniest thing that happened on a date?",
+      "tl": "Ano ang pinakamakatawang nangyari sa isang date?"
+    },
+    {
+      "tag": "conflict",
+      "en": "How do you cool down after an argument?",
+      "tl": "Paano ka kumakalma pagkatapos ng argumento?"
+    },
+    {
+      "tag": "love",
+      "en": "What is something small you do to show you care?",
+      "tl": "Anong maliit na bagay ang ginagawa mo para ipakita na may pakialam ka?"
+    },
+    {
+      "tag": "trust",
+      "en": "Who do you trust with your honest thoughts?",
+      "tl": "Kanino mo ipinagkakatiwala ang totoong iniisip mo?"
+    },
+    {
+      "tag": "communication",
+      "en": "What is a conversation you keep postponing?",
+      "tl": "Anong usapan ang lagi mong ipinagpapaliban?"
+    },
+    {
+      "tag": "future",
+      "en": "What is a {futureItem} you would build together?",
+      "tl": "Anong {futureItem} ang gusto mong itayo ninyong dalawa?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "What makes a place feel like home?",
+      "tl": "Ano ang nagpaparamdam na parang bahay ang isang lugar?"
+    }
+  ]
+}

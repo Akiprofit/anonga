@@ -14,6 +14,26 @@
       "id": "getting-to-know",
       "label": "Getting to know",
       "description": "Easy openings for new people and old friends."
+    },
+    {
+      "id": "relationship",
+      "label": "Relationship",
+      "description": "For couples, almost-couples, and the people figuring it out."
+    },
+    {
+      "id": "friends",
+      "label": "Friends",
+      "description": "Barkada stories, loyalty, and the people who stick around."
+    },
+    {
+      "id": "faith-life",
+      "label": "Faith & life",
+      "description": "Belief, purpose, and the questions that stay with you."
+    },
+    {
+      "id": "fun-games",
+      "label": "Fun & games",
+      "description": "Silly dares, games, and things that make no sense."
     }
   ]
 }

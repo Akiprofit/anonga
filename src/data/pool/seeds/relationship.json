@@ -1,0 +1,206 @@
+{
+  "theme": "relationship",
+  "label": "Relationship",
+  "seeds": [
+    {
+      "tag": "love",
+      "en": "What is the smallest thing your partner does that makes you feel loved?",
+      "tl": "Anong pinakamaliit na bagay ang ginagawa ng partner mo na nagpaparamdam sa iyong mahal ka?"
+    },
+    {
+      "tag": "trust",
+      "en": "What does trust look like on a normal day?",
+      "tl": "Ano ang itsura ng tiwala sa isang ordinaryong araw?"
+    },
+    {
+      "tag": "communication",
+      "en": "What is something you find hard to say out loud?",
+      "tl": "Anong bagay ang nahihirapan kang sabihin nang malakas?"
+    },
+    {
+      "tag": "conflict",
+      "en": "How do you know a fight is really over?",
+      "tl": "Paano mo nalalaman na tapos na talaga ang isang away?"
+    },
+    {
+      "tag": "future",
+      "en": "What does a good life look like in ten years?",
+      "tl": "Ano ang itsura ng magandang buhay pagkalipas ng sampung taon?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "When do you feel closest to someone?",
+      "tl": "Kailan ka pinakamalapit sa isang tao?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "What is a boundary you learned the hard way?",
+      "tl": "Anong boundary ang natutunan mo sa mahirap na paraan?"
+    },
+    {
+      "tag": "fun",
+      "en": "What is a date you would plan with no budget limit?",
+      "tl": "Anong date ang plano mo kung walang limit sa budget?"
+    },
+    {
+      "tag": "love",
+      "en": "What is a small apology that actually works for you?",
+      "tl": "Anong maliit na paghingi ng tawad ang talagang epektibo sa iyo?"
+    },
+    {
+      "tag": "trust",
+      "en": "What makes you feel safe with someone?",
+      "tl": "Ano ang nagpaparamdam sa iyong safe sa isang tao?"
+    },
+    {
+      "tag": "communication",
+      "en": "What is the best advice you have received about relationships?",
+      "tl": "Ano ang pinakamagandang payo na natanggap mo tungkol sa relasyon?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What is your role in a fight?",
+      "tl": "Ano ang role mo kapag may away?"
+    },
+    {
+      "tag": "future",
+      "en": "What is one thing you want to build with someone?",
+      "tl": "Anong bagay ang gusto mong itayo kasama ng isang tao?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "What is a quiet moment you never want to lose?",
+      "tl": "Anong tahimik na sandali ang ayaw mong mawala?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "What do you need time alone for?",
+      "tl": "Para saan ang kailangan mong oras mag-isa?"
+    },
+    {
+      "tag": "fun",
+      "en": "What is the silliest thing you and someone laugh about?",
+      "tl": "Ano ang pinaka-kalokohang bagay na pinagtatawanan ninyo ng isang tao?"
+    },
+    {
+      "tag": "love",
+      "en": "What is a compliment you want to hear more often?",
+      "tl": "Anong compliment ang gusto mong marinig nang mas madalas?"
+    },
+    {
+      "tag": "trust",
+      "en": "What would make you lose trust fast?",
+      "tl": "Ano ang mabilis magpawala ng tiwala mo?"
+    },
+    {
+      "tag": "communication",
+      "en": "When do you need someone to just listen?",
+      "tl": "Kailan kailangan mo ng taong makikinig lang?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What is a fight you are glad you had?",
+      "tl": "Anong away ang natutuwa kang nangyari?"
+    },
+    {
+      "tag": "future",
+      "en": "What is a dream you are scared to say out loud?",
+      "tl": "Anong pangarap ang natatakot kang sabihin nang malakas?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "What makes you feel seen?",
+      "tl": "Ano ang nagpaparamdam sa iyong nakikita ka?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "What is something you will not give up for a relationship?",
+      "tl": "Anong bagay ang hindi mo isusuko para sa isang relasyon?"
+    },
+    {
+      "tag": "fun",
+      "en": "What is a tiny tradition you want to start?",
+      "tl": "Anong maliit na tradisyon ang gusto mong simulan?"
+    },
+    {
+      "tag": "love",
+      "en": "How do you like to be cared for when you are sick?",
+      "tl": "Paano mo gusto alagaan ka kapag may sakit ka?"
+    },
+    {
+      "tag": "trust",
+      "en": "What is a promise that matters most to you?",
+      "tl": "Anong pangako ang pinakamahalaga sa iyo?"
+    },
+    {
+      "tag": "communication",
+      "en": "What is something you wish people asked you more?",
+      "tl": "Anong bagay ang wish mong mas madalas itanong sa iyo?"
+    },
+    {
+      "tag": "conflict",
+      "en": "How do you cool down after an argument?",
+      "tl": "Paano ka kumakalma pagkatapos ng argumento?"
+    },
+    {
+      "tag": "future",
+      "en": "Where do you want to wake up on a normal morning?",
+      "tl": "Saan mo gustong gumising sa isang ordinaryong umaga?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "What is a memory of someone that still warms you?",
+      "tl": "Anong alaala ng isang tao ang nagpapainit pa rin sa iyo?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "What does respect look like to you?",
+      "tl": "Ano ang itsura ng respeto para sa iyo?"
+    },
+    {
+      "tag": "fun",
+      "en": "What is the best spontaneous thing you have done?",
+      "tl": "Ano ang pinakamagandang spontaneous na ginawa mo?"
+    },
+    {
+      "tag": "love",
+      "en": "What is something small you do to show you care?",
+      "tl": "Anong maliit na bagay ang ginagawa mo para ipakita na may pakialam ka?"
+    },
+    {
+      "tag": "trust",
+      "en": "Who do you trust with your honest thoughts?",
+      "tl": "Kanino mo ipinagkakatiwala ang totoong iniisip mo?"
+    },
+    {
+      "tag": "communication",
+      "en": "What is a conversation you keep postponing?",
+      "tl": "Anong usapan ang lagi mong ipinagpapaliban?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What is the kindest way someone has disagreed with you?",
+      "tl": "Ano ang pinakamabait na paraan ng pagsalungat sa iyo ng isang tao?"
+    },
+    {
+      "tag": "future",
+      "en": "What is one habit you want to leave behind?",
+      "tl": "Anong ugali ang gusto mong iwanan?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "What makes a place feel like home?",
+      "tl": "Ano ang nagpaparamdam na parang bahay ang isang lugar?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "How do you say no without guilt?",
+      "tl": "Paano ka nagsasabi ng hindi nang walang guilt?"
+    },
+    {
+      "tag": "fun",
+      "en": "What is a game you would play on a long trip?",
+      "tl": "Anong laro ang gusto mong laruin sa mahabang byahe?"
+    }
+  ]
+}

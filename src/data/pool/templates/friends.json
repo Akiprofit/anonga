@@ -1,0 +1,207 @@
+{
+  "theme": "friends",
+  "label": "Friends",
+  "slots": {
+    "trait": {
+      "en": ["loyal", "funny", "honest", "chill", "generous", "curious", "steady", "loud"],
+      "tl": ["loyal", "nakakatawa", "tapat", "chill", "mapagbigay", "curious", "matatag", "maingay"]
+    },
+    "memoryAdj": {
+      "en": ["funny", "wild", "quiet", "embarrassing", "unforgettable", "simple"],
+      "tl": ["nakakatawa", "wild", "tahimik", "nakakahiya", "hindi malilimutan", "simple"]
+    },
+    "place": {
+      "en": ["a coffee shop", "a friend's house", "a videocall", "a long drive", "a concert"],
+      "tl": ["coffee shop", "bahay ng kaibigan", "videocall", "mahabang byahe", "concert"]
+    },
+    "problem": {
+      "en": ["a breakup", "a bad week", "a family problem", "a work problem", "a money problem"],
+      "tl": ["breakup", "mahirap na linggo", "problema sa pamilya", "problema sa trabaho", "problema sa pera"]
+    },
+    "value": {
+      "en": ["trust", "honesty", "loyalty", "laughter", "effort", "respect"],
+      "tl": ["tiwala", "katapatan", "loyalty", "tawanan", "pagsisikap", "respeto"]
+    },
+    "friendshipStage": {
+      "en": ["new friendship", "high school friendship", "college friendship", "work friendship", "long-distance friendship"],
+      "tl": ["bagong pagkakaibigan", "pagkakaibigan noong high school", "pagkakaibigan noong college", "pagkakaibigan sa trabaho", "long-distance na pagkakaibigan"]
+    }
+  },
+  "templates": [
+    {
+      "tag": "friendship",
+      "en": "What makes a friend feel like family?",
+      "tl": "Ano ang nagpaparamdam na pamilya ang isang kaibigan?"
+    },
+    {
+      "tag": "loyalty",
+      "en": "What is the most {trait} thing a friend can do?",
+      "tl": "Ano ang pinaka-{trait} na bagay na pwedeng gawin ng kaibigan?"
+    },
+    {
+      "tag": "history",
+      "en": "What is one {memoryAdj} memory you have with your friends?",
+      "tl": "Anong {memoryAdj} na alaala ang naaalala mo kasama ng mga kaibigan mo?"
+    },
+    {
+      "tag": "distance",
+      "en": "How do you stay close to a friend in {place}?",
+      "tl": "Paano ka nananatiling malapit sa kaibigan mo sa {place}?"
+    },
+    {
+      "tag": "support",
+      "en": "What is the best way to help a friend through {problem}?",
+      "tl": "Ano ang pinakamagandang paraan para tulungan ang kaibigan mo sa {problem}?"
+    },
+    {
+      "tag": "honesty",
+      "en": "How honest should a friend be about {problem}?",
+      "tl": "Gaano katapat dapat ang kaibigan mo tungkol sa {problem}?"
+    },
+    {
+      "tag": "fun",
+      "en": "What is your favorite thing to do with friends?",
+      "tl": "Ano ang paborito mong gawin kasama ng mga kaibigan mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "How do you show {value} to a friend?",
+      "tl": "Paano mo ipinapakita ang {value} sa kaibigan mo?"
+    },
+    {
+      "tag": "friendship",
+      "en": "What is the hardest part of a {friendshipStage}?",
+      "tl": "Ano ang pinakamahirap na parte ng {friendshipStage}?"
+    },
+    {
+      "tag": "loyalty",
+      "en": "What would make you end a friendship?",
+      "tl": "Ano ang dahilan para tapusin mo ang isang pagkakaibigan?"
+    },
+    {
+      "tag": "history",
+      "en": "What is a tradition you want to start with your friends?",
+      "tl": "Anong tradisyon ang gusto mong simulan kasama ng mga kaibigan mo?"
+    },
+    {
+      "tag": "distance",
+      "en": "Who is a friend you want to see soon?",
+      "tl": "Sino ang kaibigang gusto mong makita agad?"
+    },
+    {
+      "tag": "support",
+      "en": "How do you know a friend is okay?",
+      "tl": "Paano mo nalalaman na okay ang kaibigan mo?"
+    },
+    {
+      "tag": "honesty",
+      "en": "What is a truth you needed to hear from a friend?",
+      "tl": "Anong katotohanan ang kailangan mong marinig mula sa kaibigan mo?"
+    },
+    {
+      "tag": "fun",
+      "en": "What is a small thing your friends do that makes you laugh?",
+      "tl": "Anong maliit na bagay ang ginagawa ng mga kaibigan mo na nagpapatawa sa iyo?"
+    },
+    {
+      "tag": "growth",
+      "en": "What did a friend teach you about {value}?",
+      "tl": "Ano ang itinuro ng kaibigan mo tungkol sa {value}?"
+    },
+    {
+      "tag": "friendship",
+      "en": "What is something you can only say to a close friend?",
+      "tl": "Anong bagay ang masasabi mo lang sa malapit na kaibigan?"
+    },
+    {
+      "tag": "loyalty",
+      "en": "What is a secret you would keep forever?",
+      "tl": "Anong sikreto ang itatago mo habang buhay?"
+    },
+    {
+      "tag": "history",
+      "en": "What is the earliest memory you have of your best friend?",
+      "tl": "Ano ang pinakaunang alaala mo sa best friend mo?"
+    },
+    {
+      "tag": "distance",
+      "en": "What is the best way to keep in touch?",
+      "tl": "Ano ang pinakamagandang paraan para manatiling magkausap?"
+    },
+    {
+      "tag": "support",
+      "en": "What do you say to a friend who is crying?",
+      "tl": "Ano ang sinasabi mo sa kaibigang umiiyak?"
+    },
+    {
+      "tag": "honesty",
+      "en": "How do you apologize to a friend?",
+      "tl": "Paano ka nagso-sorry sa kaibigan mo?"
+    },
+    {
+      "tag": "fun",
+      "en": "What is the best group chat you are in?",
+      "tl": "Ano ang pinakamagandang group chat na kasama ka?"
+    },
+    {
+      "tag": "growth",
+      "en": "What kind of friend makes you better?",
+      "tl": "Anong klaseng kaibigan ang nagpapabuti sa iyo?"
+    },
+    {
+      "tag": "friendship",
+      "en": "What is a small thing that makes you feel included?",
+      "tl": "Anong maliit na bagay ang nagpaparamdam na kasama ka?"
+    },
+    {
+      "tag": "loyalty",
+      "en": "How do you show up for a friend in {problem}?",
+      "tl": "Paano ka dumadating para sa kaibigan mo sa {problem}?"
+    },
+    {
+      "tag": "history",
+      "en": "What is one {memoryAdj} story you always tell?",
+      "tl": "Anong {memoryAdj} na kwento ang lagi mong ikinukwento?"
+    },
+    {
+      "tag": "distance",
+      "en": "How has a friendship survived a big change?",
+      "tl": "Paano nakaligtas ang isang pagkakaibigan sa malaking pagbabago?"
+    },
+    {
+      "tag": "support",
+      "en": "What is the kindest thing you can do for a friend?",
+      "tl": "Ano ang pinakamabait na bagay na kaya mong gawin para sa kaibigan mo?"
+    },
+    {
+      "tag": "honesty",
+      "en": "When should a friend stay quiet?",
+      "tl": "Kailan dapat manahimik ang isang kaibigan?"
+    },
+    {
+      "tag": "fun",
+      "en": "What is a joke that never gets old with your friends?",
+      "tl": "Anong joke ang hindi tumatanda sa mga kaibigan mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is a friendship you are proud of?",
+      "tl": "Anong pagkakaibigan ang ipinagmamalaki mo?"
+    },
+    {
+      "tag": "friendship",
+      "en": "Who is a friend you can be quiet with?",
+      "tl": "Sino ang kaibigang kaya mong samahan nang tahimik?"
+    },
+    {
+      "tag": "loyalty",
+      "en": "What is a line a friend should never cross?",
+      "tl": "Anong linya ang hindi dapat tawirin ng isang kaibigan?"
+    },
+    {
+      "tag": "history",
+      "en": "What is a place that reminds you of your friends?",
+      "tl": "Anong lugar ang nagpapaalala sa iyo ng mga kaibigan mo?"
+    }
+  ]
+}

@@ -125,7 +125,7 @@ const SESSION_PROGRESS_KEY = 'anonga_session_progress';
 const APPEARANCE_KEY = 'anonga_appearance';
 const SHUFFLE_ON_OPEN_KEY = 'anonga_shuffle_on_open';
 const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
-const APP_VERSION = '1.11.0';
+const APP_VERSION = '1.12.0';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -685,14 +685,6 @@ function setupEventListeners() {
     appearanceGroup.addEventListener('click', (event) => {
       const button = event.target.closest('[data-appearance]');
       if (button) chooseAppearance(button.dataset.appearance);
-    });
-  }
-
-  const languageGroup = document.getElementById('languageGroup');
-  if (languageGroup) {
-    languageGroup.addEventListener('click', (event) => {
-      const button = event.target.closest('[data-language]');
-      if (button) chooseLanguage(button.dataset.language);
     });
   }
 
@@ -2021,7 +2013,7 @@ function renderCollectionsTab() {
   `;
   }).join('');
 
-  customDecksList.innerHTML = html || '<p style="grid-column: 1/-1; text-align: center; color: #999; padding: 40px;">No custom collections yet. Create one to get started!</p>';
+  customDecksList.innerHTML = html || '<p class="collections-empty">No custom collections yet. Create one to get started!</p>';
   renderAllIcons();
 
   customDecksList.querySelectorAll('.collection-delete-btn').forEach((btn) => {
@@ -2131,12 +2123,6 @@ function updateSettingsControls() {
     button.setAttribute('aria-checked', String(active));
   });
 
-  document.querySelectorAll('#languageGroup [data-language]').forEach((button) => {
-    const active = button.dataset.language === currentLanguage;
-    button.classList.toggle('is-active', active);
-    button.setAttribute('aria-checked', String(active));
-  });
-
   const shuffleToggle = document.getElementById('shuffleOnOpenToggle');
   if (shuffleToggle) shuffleToggle.checked = readSettingFlag(SHUFFLE_ON_OPEN_KEY, false);
 
@@ -2161,17 +2147,6 @@ function chooseAppearance(appearance) {
   }
   applyAppearance();
   updateSettingsControls();
-}
-
-function chooseLanguage(language) {
-  if (language !== 'en' && language !== 'tl') return;
-  currentLanguage = language;
-  setLanguage(currentLanguage);
-  updateLanguageButtons();
-  updateSettingsControls();
-  if (document.getElementById('playScreen')?.classList.contains('active')) {
-    renderCardContent();
-  }
 }
 
 function renderHomeScreen() {

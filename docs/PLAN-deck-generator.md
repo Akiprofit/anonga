@@ -1,7 +1,8 @@
 # Plan: In-app deck generator
 
-Status: built end to end. Phase 1 (pool), 2 (loader/sampler) and 3 (UI) are
-done. Device verification is pending; the headless browser flow passes.
+Status: built end to end. Phases 1-5 are done: pool, loader/sampler, UI, seven
+themes, and the chrome polish. Device verification is pending; the headless
+browser flow passes.
 
 ## Goal
 
@@ -13,10 +14,9 @@ collection inside AnoNga. No CSV file, no export/import round trip.
 1. **Every question asks why.** Each card carries a follow-up prompt, "Why?" /
    "Bakit?", so the answer needs an explanation. The prompt is UI, not data, so
    it is not stored per card.
-2. **Questions have a theme.** Every card carries a `tag` inside its theme:
-   `trait`, `feeling`, `situation`, `behavior` for Pinaka-ayaw; `self`, `love`,
-   `growth`, `family`, `past`, `future`, `fear`, `loss`, `gratitude`, `values`
-   for Deep talk. A deck can be generated from one tag or from the whole theme.
+2. **Questions have a theme.** Every card carries a `tag` inside its theme, and
+   every theme has its own tag set (see the table below). A deck can be
+   generated from one tag or from the whole theme.
 3. **No duplicate deck.** Two decks may never hold the same card set. Saving a
    generated deck compares a signature (sorted normalized EN + TL pairs,
    hashed) against every existing deck and refuses a collision. Deck names must
@@ -78,18 +78,22 @@ src/features/deckGenerator.js          modal form, preview, save
 - Deterministic seed, so a rebuild gives the same pool.
 - Dedupes exact normalized EN + TL pairs inside a theme.
 - Compact output, one file per theme, loaded on first use only.
-- The main bundle stays at ~152 KB; pools ship as separate chunks (deep
-  146 KB, dislikes 18 KB).
+- The main bundle stays at ~152 KB; pools ship as separate chunks, largest 92 KB
+  gzipped to 11 KB.
 
-Current output:
+Current output (2,192 cards):
 
-| Theme | Cards | Size | Tags |
-| --- | --- | --- | --- |
-| Deep talk | 854 | 129 KB | self, love, growth, family, past, future, fear, loss, gratitude, values |
-| Pinaka-ayaw | 142 | 19 KB | trait, feeling, situation, behavior |
-| Getting to know | 706 | 94 KB | self, story, taste, values, dreams, quirks |
+| Theme | Cards | Tags |
+| --- | --- | --- |
+| Deep talk | 854 | self, love, growth, family, past, future, fear, loss, gratitude, values |
+| Pinaka-ayaw | 142 | trait, feeling, situation, behavior |
+| Getting to know | 706 | self, story, taste, values, dreams, quirks |
+| Relationship | 123 | love, trust, communication, conflict, future, intimacy, boundaries, fun |
+| Friends | 122 | friendship, loyalty, history, distance, support, honesty, fun, growth |
+| Faith & life | 116 | faith, purpose, gratitude, doubt, hope, meaning, practice, values |
+| Fun & games | 129 | playful, games, challenge, silly, imagination, competition, nostalgia |
 
-All three themes cover a 50-card deck with no repeats. Each new template frame
+Every theme covers a 50-card deck with no repeats. Each new template frame
 multiplies against the existing slot pools.
 
 ## Sampling
@@ -142,8 +146,8 @@ multiplies against the existing slot pools.
 | 1 | Pool pipeline, themes, seeds, templates, builder, tests | done for 3 themes |
 | 2 | Loader + sampler + recent history + deck signature | done |
 | 3 | Generator modal + preview + save + play-card "Why?" | done |
-| 4 | Remaining 6 themes, more templates | next |
-| 5 | Unslop polish pass on existing chrome (labels, gradients, duplicate language control) | next |
+| 4 | Remaining themes, more templates | done for 7 themes (2,192 cards) |
+| 5 | Unslop polish pass on existing chrome (labels, gradients, duplicate language control) | done |
 
 ## Testing
 
@@ -166,5 +170,6 @@ multiplies against the existing slot pools.
    `generated: true` is kept for a future filter.
 3. ~~English-only: mirror to Taglish or hide the flip?~~ Mirror, so the flip
    always shows something.
-4. Remaining polish: one language control instead of header + settings, sentence
-   case for section labels, flat chrome instead of hue gradients.
+4. ~~Remaining polish: one language control instead of header + settings, sentence
+   case for section labels, flat chrome instead of hue gradients.~~ Done in
+   v1.12.0.

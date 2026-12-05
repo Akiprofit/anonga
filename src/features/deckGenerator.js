@@ -45,10 +45,50 @@ const TAG_LABELS = {
   taste: 'Taste',
   dreams: 'Dreams',
   quirks: 'Quirks',
+  trust: 'Trust',
+  communication: 'Communication',
+  conflict: 'Conflict',
+  intimacy: 'Intimacy',
+  boundaries: 'Boundaries',
+  fun: 'Fun',
+  friendship: 'Friendship',
+  loyalty: 'Loyalty',
+  history: 'History',
+  distance: 'Distance',
+  support: 'Support',
+  honesty: 'Honesty',
+  purpose: 'Purpose',
+  doubt: 'Doubt',
+  hope: 'Hope',
+  meaning: 'Meaning',
+  practice: 'Practice',
+  playful: 'Playful',
+  games: 'Games',
+  challenge: 'Challenges',
+  silly: 'Silly',
+  imagination: 'Imagination',
+  competition: 'Competition',
+  nostalgia: 'Nostalgia',
 };
 
-const THEME_COLLECTION = { deep: 'solo', dislikes: 'together', 'getting-to-know': 'friends' };
-const THEME_COLOR = { deep: '#3d2f5c', dislikes: '#7b2d3f', 'getting-to-know': '#2f5d7c' };
+const THEME_COLLECTION = {
+  deep: 'solo',
+  dislikes: 'together',
+  'getting-to-know': 'friends',
+  relationship: 'together',
+  friends: 'friends',
+  'faith-life': 'solo',
+  'fun-games': 'friends',
+};
+const THEME_COLOR = {
+  deep: '#3d2f5c',
+  dislikes: '#7b2d3f',
+  'getting-to-know': '#2f5d7c',
+  relationship: '#a13d5a',
+  friends: '#3f6f5a',
+  'faith-life': '#5b5f8a',
+  'fun-games': '#b9772f',
+};
 const DEFAULT_COLOR = '#c9846f';
 
 let deps = null;

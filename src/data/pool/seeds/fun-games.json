@@ -1,0 +1,181 @@
+{
+  "theme": "fun-games",
+  "label": "Fun & games",
+  "seeds": [
+    {
+      "tag": "playful",
+      "en": "What is the silliest thing you laughed at recently?",
+      "tl": "Ano ang pinaka-kalokohang bagay na pinagtawanan mo recently?"
+    },
+    {
+      "tag": "games",
+      "en": "What game do you always win?",
+      "tl": "Anong laro ang lagi mong panalo?"
+    },
+    {
+      "tag": "challenge",
+      "en": "What is a challenge you would accept for money?",
+      "tl": "Anong challenge ang tatanggapin mo kapalit ng pera?"
+    },
+    {
+      "tag": "silly",
+      "en": "What is a silly fear you have?",
+      "tl": "Anong kalokohang takot ang meron ka?"
+    },
+    {
+      "tag": "imagination",
+      "en": "If you could have any superpower, what would it be?",
+      "tl": "Kung pwede kang magkaroon ng kahit anong superpower, ano ito?"
+    },
+    {
+      "tag": "competition",
+      "en": "What are you secretly competitive about?",
+      "tl": "Ano ang tahimik mong pinagkukumpetensyahan?"
+    },
+    {
+      "tag": "nostalgia",
+      "en": "What is a game from your childhood you miss?",
+      "tl": "Anong laro noong bata ka ang namimiss mo?"
+    },
+    {
+      "tag": "playful",
+      "en": "What is the best prank you have seen?",
+      "tl": "Ano ang pinakamagandang prank na nakita mo?"
+    },
+    {
+      "tag": "games",
+      "en": "What is a game that ruins friendships?",
+      "tl": "Anong laro ang nakakasira ng pagkakaibigan?"
+    },
+    {
+      "tag": "challenge",
+      "en": "What is the weirdest thing you have eaten?",
+      "tl": "Ano ang pinaka-kakaibang bagay na nakain mo?"
+    },
+    {
+      "tag": "silly",
+      "en": "What is your most useless skill?",
+      "tl": "Ano ang pinaka-walang silbing skill mo?"
+    },
+    {
+      "tag": "imagination",
+      "en": "What would you do with a free day and no rules?",
+      "tl": "Ano ang gagawin mo sa libreng araw na walang rules?"
+    },
+    {
+      "tag": "competition",
+      "en": "What is a bet you would never back down from?",
+      "tl": "Anong pustahan ang hindi mo uurungan?"
+    },
+    {
+      "tag": "nostalgia",
+      "en": "What is a toy you wish you still had?",
+      "tl": "Anong laruan ang wish mong meron ka pa rin?"
+    },
+    {
+      "tag": "playful",
+      "en": "What is the funniest sound you can make?",
+      "tl": "Ano ang pinakamakatawang tunog na kaya mong gawin?"
+    },
+    {
+      "tag": "games",
+      "en": "What is a board game you refuse to play?",
+      "tl": "Anong board game ang ayaw mong laruin?"
+    },
+    {
+      "tag": "challenge",
+      "en": "What is the longest you have stayed awake?",
+      "tl": "Ano ang pinakamatagal na panahon na gising ka?"
+    },
+    {
+      "tag": "silly",
+      "en": "What is a nickname you have had?",
+      "tl": "Anong palayaw ang naging tawag sa iyo?"
+    },
+    {
+      "tag": "imagination",
+      "en": "If your life were a movie, what genre would it be?",
+      "tl": "Kung movie ang buhay mo, anong genre ito?"
+    },
+    {
+      "tag": "competition",
+      "en": "What is a sport you are bad at but love?",
+      "tl": "Anong sport ang hindi ka magaling pero mahal mo?"
+    },
+    {
+      "tag": "nostalgia",
+      "en": "What is a song that takes you back to being a kid?",
+      "tl": "Anong kanta ang nagbabalik sa iyo sa pagkabata?"
+    },
+    {
+      "tag": "playful",
+      "en": "What is the best joke you know?",
+      "tl": "Ano ang pinakamagandang joke na alam mo?"
+    },
+    {
+      "tag": "games",
+      "en": "What is a game you would invent?",
+      "tl": "Anong laro ang imbento mo?"
+    },
+    {
+      "tag": "challenge",
+      "en": "What is a dare you regret accepting?",
+      "tl": "Anong dare ang pinagsisisihan mong tinanggap?"
+    },
+    {
+      "tag": "silly",
+      "en": "What is something you do when no one is watching?",
+      "tl": "Anong bagay ang ginagawa mo kapag walang nakatingin?"
+    },
+    {
+      "tag": "imagination",
+      "en": "What would you do if you woke up invisible?",
+      "tl": "Ano ang gagawin mo kung nagising kang invisible?"
+    },
+    {
+      "tag": "competition",
+      "en": "What is a competition you would enter tomorrow?",
+      "tl": "Anong kompetisyon ang sasalihan mo bukas?"
+    },
+    {
+      "tag": "nostalgia",
+      "en": "What is a show you watched on repeat as a kid?",
+      "tl": "Anong show ang paulit-ulit mong pinanood noong bata ka?"
+    },
+    {
+      "tag": "playful",
+      "en": "What is the weirdest talent in your family?",
+      "tl": "Ano ang pinaka-kakaibang talent sa pamilya mo?"
+    },
+    {
+      "tag": "games",
+      "en": "What is a video game you could play forever?",
+      "tl": "Anong video game ang kaya mong laruin habang buhay?"
+    },
+    {
+      "tag": "challenge",
+      "en": "What is the most reckless thing you have done?",
+      "tl": "Ano ang pinaka-reckless na ginawa mo?"
+    },
+    {
+      "tag": "silly",
+      "en": "What is a word you cannot say without laughing?",
+      "tl": "Anong salita ang hindi mo masabi nang hindi tumatawa?"
+    },
+    {
+      "tag": "imagination",
+      "en": "What would your dream house have?",
+      "tl": "Anong meron ang dream house mo?"
+    },
+    {
+      "tag": "competition",
+      "en": "What is a game you take too seriously?",
+      "tl": "Anong laro ang seryoso ka masyado?"
+    },
+    {
+      "tag": "nostalgia",
+      "en": "What is a snack that reminds you of school?",
+      "tl": "Anong meryenda ang nagpapaalala sa iyo ng school?"
+    }
+  ]
+}
