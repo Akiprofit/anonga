@@ -9,6 +9,7 @@ import themeRegistry from '../data/pool/themes.json';
 const POOL_LOADERS = {
   deep: () => import('../data/pool/deep.json'),
   dislikes: () => import('../data/pool/dislikes.json'),
+  'getting-to-know': () => import('../data/pool/getting-to-know.json'),
 };
 
 const RECENT_PREFIX = 'anonga_pool_recent_';

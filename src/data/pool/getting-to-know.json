@@ -1,0 +1,3545 @@
+{
+  "theme": "getting-to-know",
+  "label": "Getting to know",
+  "count": 706,
+  "tags": [
+    "dreams",
+    "quirks",
+    "self",
+    "story",
+    "taste",
+    "values"
+  ],
+  "cards": [
+    {
+      "en": "What weather do you think of when you imagine Paris?",
+      "tl": "Anong panahon ang naiisip mo kapag iniimagine mo ang Paris?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a calm trait you inherited from your grandfather?",
+      "tl": "Anong kalmado na trait ang namana mo sa lolo mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a texture that instantly reminds you of a favorite cafe?",
+      "tl": "Anong texture ang agad nagpapaalala sa iyo ng paboritong cafe?",
+      "tag": "story"
+    },
+    {
+      "en": "What music do you and your best friend disagree on?",
+      "tl": "Anong musika ang hindi kayo magkasundo ng best friend mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What sound do you think of when you imagine a quiet province?",
+      "tl": "Anong tunog ang naiisip mo kapag iniimagine mo ang tahimik na probinsya?",
+      "tag": "dreams"
+    },
+    {
+      "en": "Who is someone who is really creative in your class?",
+      "tl": "Sino ang isang taong talagang creative sa klase mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What movies do you and your father disagree on?",
+      "tl": "Anong movies ang hindi kayo magkasundo ng tatay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memory from the beach that still feels funny?",
+      "tl": "Ano ang isang alaala mo sa beach na nakakatawa?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something crowded about a favorite cafe?",
+      "tl": "Anong masikip na bagay tungkol sa paboritong cafe?",
+      "tag": "taste"
+    },
+    {
+      "en": "What sight do you think of when you imagine the mountains?",
+      "tl": "Anong tanawin ang naiisip mo kapag iniimagine mo ang bundok?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What books does your neighborhood always talk about?",
+      "tl": "Anong libro ang laging pinag-uusapan ng kapitbahayan mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a truthful trait you inherited from your aunt?",
+      "tl": "Anong tapat na trait ang namana mo sa tita mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memory from your old school that still feels happy?",
+      "tl": "Ano ang isang alaala mo sa dating school mo na masaya?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a curious trait you inherited from your sibling?",
+      "tl": "Anong curious na trait ang namana mo sa kapatid mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What books do you and your teacher disagree on?",
+      "tl": "Anong libro ang hindi kayo magkasundo ng teacher mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a smell you would miss the most?",
+      "tl": "Anong amoy ang pinakamamimiss mo?",
+      "tag": "self"
+    },
+    {
+      "en": "What is something painful you learned about games?",
+      "tl": "Anong masakit na bagay ang natutunan mo tungkol sa laro?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a truthful trait your partner has?",
+      "tl": "Anong tapat na trait ang meron ang partner mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a gentle lesson your neighborhood taught you?",
+      "tl": "Ano ang isang mahinahon na aral na itinuro ng kapitbahayan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What smell do you think of when you imagine the mountains?",
+      "tl": "Anong amoy ang naiisip mo kapag iniimagine mo ang bundok?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a funny lesson your workplace taught you?",
+      "tl": "Ano ang isang nakakatawa na aral na itinuro ng trabaho mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What did the past year teach you about food?",
+      "tl": "Ano ang itinuro ng nakaraang taon sa iyo tungkol sa pagkain?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a loyal trait you inherited from your mother?",
+      "tl": "Anong loyal na trait ang namana mo sa nanay mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a loyal trait your best friend has?",
+      "tl": "Anong loyal na trait ang meron ang best friend mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a surprising lesson you learned in your first job?",
+      "tl": "Ano ang isang nakakagulat na aral na natutunan mo noong first job?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memory from the beach that still feels painful?",
+      "tl": "Ano ang isang alaala mo sa beach na masakit?",
+      "tag": "story"
+    },
+    {
+      "en": "What sports do you and your best friend disagree on?",
+      "tl": "Anong sports ang hindi kayo magkasundo ng best friend mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memory from your hometown that still feels vivid?",
+      "tl": "Ano ang isang alaala mo sa probinsya mo na vivid?",
+      "tag": "story"
+    },
+    {
+      "en": "What is one step you are taking toward a quieter life?",
+      "tl": "Anong hakbang ang ginagawa mo para sa mas tahimik na buhay?",
+      "tag": "dreams"
+    },
+    {
+      "en": "Who is someone who is really calm in your workplace?",
+      "tl": "Sino ang isang taong talagang kalmado sa trabaho mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really loyal in your class?",
+      "tl": "Sino ang isang taong talagang loyal sa klase mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memory from your hometown that still feels happy?",
+      "tl": "Ano ang isang alaala mo sa probinsya mo na masaya?",
+      "tag": "story"
+    },
+    {
+      "en": "Who is someone you know who is really curious?",
+      "tl": "Sino ang isang taong kilala mo na talagang curious?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a calm trait you inherited from your father?",
+      "tl": "Anong kalmado na trait ang namana mo sa tatay mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What taste do you think of when you imagine a quiet province?",
+      "tl": "Anong lasa ang naiisip mo kapag iniimagine mo ang tahimik na probinsya?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a calm trait your best friend has?",
+      "tl": "Anong kalmado na trait ang meron ang best friend mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What smell reminds you of college?",
+      "tl": "Anong amoy ang nagpapaalala sa iyo ng college?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something familiar about the beach?",
+      "tl": "Anong pamilyar na bagay tungkol sa beach?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from your first job that always makes you smile?",
+      "tl": "Anong alaala noong first job ang laging nagpapangiti sa iyo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a sight that instantly reminds you of your old school?",
+      "tl": "Anong tanawin ang agad nagpapaalala sa iyo ng dating school mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a freeing lesson your family taught you?",
+      "tl": "Ano ang isang nakakalaya na aral na itinuro ng pamilya mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really curious in your class?",
+      "tl": "Sino ang isang taong talagang curious sa klase mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a funny trait you inherited from your grandmother?",
+      "tl": "Anong nakakatawa na trait ang namana mo sa lola mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a creative trait you inherited from your aunt?",
+      "tl": "Anong creative na trait ang namana mo sa tita mo?",
+      "tag": "story"
+    },
+    {
+      "en": "Who is someone who is really creative in your barkada?",
+      "tl": "Sino ang isang taong talagang creative sa barkada mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a big lesson you learned in your first job?",
+      "tl": "Ano ang isang malaki na aral na natutunan mo noong first job?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a calm trait your mother has?",
+      "tl": "Anong kalmado na trait ang meron ang nanay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is the first thing you would do if you spent a week in Paris?",
+      "tl": "Ano ang una mong gagawin kung isang linggo kang nasa Paris?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a brave trait your father has?",
+      "tl": "Anong matapang na trait ang meron ang tatay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What taste reminds you of the past year?",
+      "tl": "Anong lasa ang nagpapaalala sa iyo ng nakaraang taon?",
+      "tag": "story"
+    },
+    {
+      "en": "What is one small joy you never skip?",
+      "tl": "Anong maliit na saya ang hindi mo nilalaktawan?",
+      "tag": "self"
+    },
+    {
+      "en": "What is a loyal trait you inherited from your father?",
+      "tl": "Anong loyal na trait ang namana mo sa tatay mo?",
+      "tag": "story"
+    },
+    {
+      "en": "Who is someone who is really brave in your workplace?",
+      "tl": "Sino ang isang taong talagang matapang sa trabaho mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a freeing lesson your class taught you?",
+      "tl": "Ano ang isang nakakalaya na aral na itinuro ng klase mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is one step you are taking toward more travel?",
+      "tl": "Anong hakbang ang ginagawa mo para sa mas madalas na travel?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a funny trait you inherited from your sibling?",
+      "tl": "Anong nakakatawa na trait ang namana mo sa kapatid mo?",
+      "tag": "story"
+    },
+    {
+      "en": "Who is someone who is really loyal in your neighborhood?",
+      "tl": "Sino ang isang taong talagang loyal sa kapitbahayan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really kind in your class?",
+      "tl": "Sino ang isang taong talagang mabait sa klase mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a weird food combination you enjoy?",
+      "tl": "Anong kakaibang kombinasyon ng pagkain ang gusto mo?",
+      "tag": "quirks"
+    },
+    {
+      "en": "What is the first thing you would do if you spent a week in Japan?",
+      "tl": "Ano ang una mong gagawin kung isang linggo kang nasa Japan?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a memorable lesson you learned in college?",
+      "tl": "Ano ang isang hindi malilimutan na aral na natutunan mo noong college?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a simple lesson you learned in college?",
+      "tl": "Ano ang isang simple na aral na natutunan mo noong college?",
+      "tag": "story"
+    },
+    {
+      "en": "What weather do you think of when you imagine New York?",
+      "tl": "Anong panahon ang naiisip mo kapag iniimagine mo ang New York?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a memory from a busy market that still feels quiet?",
+      "tl": "Ano ang isang alaala mo sa palengke na tahimik?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a taste that instantly reminds you of your old school?",
+      "tl": "Anong lasa ang agad nagpapaalala sa iyo ng dating school mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What books could you talk about for hours?",
+      "tl": "Anong libro ang kaya mong pag-usapan nang ilang oras?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a funny lesson you learned in childhood?",
+      "tl": "Ano ang isang nakakatawa na aral na natutunan mo noong pagkabata?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something memorable you learned about sports?",
+      "tl": "Anong hindi malilimutan na bagay ang natutunan mo tungkol sa sports?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a gentle lesson your church taught you?",
+      "tl": "Ano ang isang mahinahon na aral na itinuro ng simbahan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really brave in your class?",
+      "tl": "Sino ang isang taong talagang matapang sa klase mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is the best way to eat fried chicken?",
+      "tl": "Ano ang pinakamasarap na paraan para kainin ang fried chicken?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a funny lesson you learned in college?",
+      "tl": "Ano ang isang nakakatawa na aral na natutunan mo noong college?",
+      "tag": "story"
+    },
+    {
+      "en": "What sports could you talk about for hours?",
+      "tl": "Anong sports ang kaya mong pag-usapan nang ilang oras?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something funny you learned about games?",
+      "tl": "Anong nakakatawa na bagay ang natutunan mo tungkol sa laro?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a texture that instantly reminds you of your old school?",
+      "tl": "Anong texture ang agad nagpapaalala sa iyo ng dating school mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What did childhood teach you about books?",
+      "tl": "Ano ang itinuro ng pagkabata sa iyo tungkol sa libro?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a loyal trait you inherited from your grandmother?",
+      "tl": "Anong loyal na trait ang namana mo sa lola mo?",
+      "tag": "story"
+    },
+    {
+      "en": "Who is someone who is really truthful in your family?",
+      "tl": "Sino ang isang taong talagang tapat sa pamilya mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a big lesson you learned in college?",
+      "tl": "Ano ang isang malaki na aral na natutunan mo noong college?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a kind trait you inherited from your aunt?",
+      "tl": "Anong mabait na trait ang namana mo sa tita mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a gentle lesson you learned in childhood?",
+      "tl": "Ano ang isang mahinahon na aral na natutunan mo noong pagkabata?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a simple lesson you learned in the past year?",
+      "tl": "Ano ang isang simple na aral na natutunan mo noong nakaraang taon?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something memorable you learned about music?",
+      "tl": "Anong hindi malilimutan na bagay ang natutunan mo tungkol sa musika?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from a busy market that still feels funny?",
+      "tl": "Ano ang isang alaala mo sa palengke na nakakatawa?",
+      "tag": "story"
+    },
+    {
+      "en": "Who is someone who is really calm in your neighborhood?",
+      "tl": "Sino ang isang taong talagang kalmado sa kapitbahayan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What color do you think of when you imagine the mountains?",
+      "tl": "Anong kulay ang naiisip mo kapag iniimagine mo ang bundok?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What taste reminds you of high school?",
+      "tl": "Anong lasa ang nagpapaalala sa iyo ng high school?",
+      "tag": "story"
+    },
+    {
+      "en": "What sports do you and your mother disagree on?",
+      "tl": "Anong sports ang hindi kayo magkasundo ng nanay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memory from the past year that always makes you smile?",
+      "tl": "Anong alaala noong nakaraang taon ang laging nagpapangiti sa iyo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something peaceful about a favorite cafe?",
+      "tl": "Anong payapa na bagay tungkol sa paboritong cafe?",
+      "tag": "taste"
+    },
+    {
+      "en": "What books do you and your father disagree on?",
+      "tl": "Anong libro ang hindi kayo magkasundo ng tatay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something you believed as a kid that makes you laugh now?",
+      "tl": "Anong pinaniniwalaan mo noong bata ka na nakakatawa na ngayon?",
+      "tag": "story"
+    },
+    {
+      "en": "Who is someone you know who is really kind?",
+      "tl": "Sino ang isang taong kilala mo na talagang mabait?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a simple lesson your barkada taught you?",
+      "tl": "Ano ang isang simple na aral na itinuro ng barkada mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a brave trait you inherited from your grandfather?",
+      "tl": "Anong matapang na trait ang namana mo sa lolo mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What sports do you and your father disagree on?",
+      "tl": "Anong sports ang hindi kayo magkasundo ng tatay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something important you learned about music?",
+      "tl": "Anong importante na bagay ang natutunan mo tungkol sa musika?",
+      "tag": "taste"
+    },
+    {
+      "en": "What does your ideal morning look like?",
+      "tl": "Ano ang itsura ng ideal mong umaga?",
+      "tag": "self"
+    },
+    {
+      "en": "What is a texture that instantly reminds you of the beach?",
+      "tl": "Anong texture ang agad nagpapaalala sa iyo ng beach?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a brave trait your mother has?",
+      "tl": "Anong matapang na trait ang meron ang nanay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really curious in your neighborhood?",
+      "tl": "Sino ang isang taong talagang curious sa kapitbahayan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a truthful trait you inherited from your grandfather?",
+      "tl": "Anong tapat na trait ang namana mo sa lolo mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is your most useless talent?",
+      "tl": "Ano ang pinaka-useless na talent mo?",
+      "tag": "quirks"
+    },
+    {
+      "en": "When do you feel most at peace?",
+      "tl": "Kailan ka pinakapayapa?",
+      "tag": "self"
+    },
+    {
+      "en": "What is a sound that instantly reminds you of your grandmother's house?",
+      "tl": "Anong tunog ang agad nagpapaalala sa iyo ng bahay ng lola mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memory from a favorite cafe that still feels simple?",
+      "tl": "Ano ang isang alaala mo sa paboritong cafe na simple?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a freeing lesson your workplace taught you?",
+      "tl": "Ano ang isang nakakalaya na aral na itinuro ng trabaho mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a painful lesson your workplace taught you?",
+      "tl": "Ano ang isang masakit na aral na itinuro ng trabaho mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a simple lesson your church taught you?",
+      "tl": "Ano ang isang simple na aral na itinuro ng simbahan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memory from a favorite cafe that still feels painful?",
+      "tl": "Ano ang isang alaala mo sa paboritong cafe na masakit?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something ordinary you learned about books?",
+      "tl": "Anong ordinaryo na bagay ang natutunan mo tungkol sa libro?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a small thing that instantly improves your day?",
+      "tl": "Anong maliit na bagay ang agad nagpapaganda ng araw mo?",
+      "tag": "self"
+    },
+    {
+      "en": "What is a memorable lesson your barkada taught you?",
+      "tl": "Ano ang isang hindi malilimutan na aral na itinuro ng barkada mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something funny you learned about music?",
+      "tl": "Anong nakakatawa na bagay ang natutunan mo tungkol sa musika?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from a favorite cafe that still feels vivid?",
+      "tl": "Ano ang isang alaala mo sa paboritong cafe na vivid?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memory from your old school that still feels strange?",
+      "tl": "Ano ang isang alaala mo sa dating school mo na kakaiba?",
+      "tag": "story"
+    },
+    {
+      "en": "What is your strongest opinion about music?",
+      "tl": "Ano ang pinakamatibay na opinyon mo tungkol sa musika?",
+      "tag": "values"
+    },
+    {
+      "en": "What would you miss most about home if you moved to Boracay?",
+      "tl": "Ano ang pinakamamiss mo sa bahay kung lilipat ka sa Boracay?",
+      "tag": "self"
+    },
+    {
+      "en": "What is something you do just for yourself?",
+      "tl": "Anong bagay ang ginagawa mo para sa sarili mo lang?",
+      "tag": "self"
+    },
+    {
+      "en": "What games does your neighborhood always talk about?",
+      "tl": "Anong laro ang laging pinag-uusapan ng kapitbahayan mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "Who is someone who is really truthful in your neighborhood?",
+      "tl": "Sino ang isang taong talagang tapat sa kapitbahayan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What music do you wish you knew more about?",
+      "tl": "Anong musika ang wish mong mas alam mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What taste reminds you of college?",
+      "tl": "Anong lasa ang nagpapaalala sa iyo ng college?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a big lesson your workplace taught you?",
+      "tl": "Ano ang isang malaki na aral na itinuro ng trabaho mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memory from your hometown that still feels funny?",
+      "tl": "Ano ang isang alaala mo sa probinsya mo na nakakatawa?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something quiet about your hometown?",
+      "tl": "Anong tahimik na bagay tungkol sa probinsya mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from a favorite cafe that still feels warm?",
+      "tl": "Ano ang isang alaala mo sa paboritong cafe na warm?",
+      "tag": "story"
+    },
+    {
+      "en": "What color do you think of when you imagine Japan?",
+      "tl": "Anong kulay ang naiisip mo kapag iniimagine mo ang Japan?",
+      "tag": "dreams"
+    },
+    {
+      "en": "Who is someone who is really kind in your neighborhood?",
+      "tl": "Sino ang isang taong talagang mabait sa kapitbahayan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a funny trait your best friend has?",
+      "tl": "Anong nakakatawa na trait ang meron ang best friend mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a simple lesson you learned in your first job?",
+      "tl": "Ano ang isang simple na aral na natutunan mo noong first job?",
+      "tag": "story"
+    },
+    {
+      "en": "What would you miss most about home if you moved to Japan?",
+      "tl": "Ano ang pinakamamiss mo sa bahay kung lilipat ka sa Japan?",
+      "tag": "self"
+    },
+    {
+      "en": "What is a loyal trait your teacher has?",
+      "tl": "Anong loyal na trait ang meron ang teacher mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a sound that instantly reminds you of your hometown?",
+      "tl": "Anong tunog ang agad nagpapaalala sa iyo ng probinsya mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a brave trait you inherited from your grandmother?",
+      "tl": "Anong matapang na trait ang namana mo sa lola mo?",
+      "tag": "story"
+    },
+    {
+      "en": "Who is someone you know who is really funny?",
+      "tl": "Sino ang isang taong kilala mo na talagang nakakatawa?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a texture you would miss the most?",
+      "tl": "Anong texture ang pinakamamimiss mo?",
+      "tag": "self"
+    },
+    {
+      "en": "What color do you think of when you imagine New York?",
+      "tl": "Anong kulay ang naiisip mo kapag iniimagine mo ang New York?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a sight that instantly reminds you of the beach?",
+      "tl": "Anong tanawin ang agad nagpapaalala sa iyo ng beach?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a painful lesson your barkada taught you?",
+      "tl": "Ano ang isang masakit na aral na itinuro ng barkada mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something you are quietly proud of?",
+      "tl": "Ano ang isang bagay na tahimik mong ipinagmamalaki?",
+      "tag": "self"
+    },
+    {
+      "en": "What is something you are good at that surprises people?",
+      "tl": "Anong bagay ang magaling ka na nakakagulat sa iba?",
+      "tag": "self"
+    },
+    {
+      "en": "What is a calm trait your partner has?",
+      "tl": "Anong kalmado na trait ang meron ang partner mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something useful you learned about sports?",
+      "tl": "Anong kapaki-pakinabang na bagay ang natutunan mo tungkol sa sports?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memorable lesson your class taught you?",
+      "tl": "Ano ang isang hindi malilimutan na aral na itinuro ng klase mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memory from your old school that still feels funny?",
+      "tl": "Ano ang isang alaala mo sa dating school mo na nakakatawa?",
+      "tag": "story"
+    },
+    {
+      "en": "What did your first job teach you about books?",
+      "tl": "Ano ang itinuro ng first job sa iyo tungkol sa libro?",
+      "tag": "story"
+    },
+    {
+      "en": "What is your strongest opinion about movies?",
+      "tl": "Ano ang pinakamatibay na opinyon mo tungkol sa movies?",
+      "tag": "values"
+    },
+    {
+      "en": "What music could you talk about for hours?",
+      "tl": "Anong musika ang kaya mong pag-usapan nang ilang oras?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a freeing lesson you learned in high school?",
+      "tl": "Ano ang isang nakakalaya na aral na natutunan mo noong high school?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a smell that instantly reminds you of a busy market?",
+      "tl": "Anong amoy ang agad nagpapaalala sa iyo ng palengke?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something surprising you learned about games?",
+      "tl": "Anong nakakagulat na bagay ang natutunan mo tungkol sa laro?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is the best way to eat coffee?",
+      "tl": "Ano ang pinakamasarap na paraan para kainin ang kape?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a surprising lesson your workplace taught you?",
+      "tl": "Ano ang isang nakakagulat na aral na itinuro ng trabaho mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a gentle lesson you learned in the past year?",
+      "tl": "Ano ang isang mahinahon na aral na natutunan mo noong nakaraang taon?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a funny trait you inherited from your mother?",
+      "tl": "Anong nakakatawa na trait ang namana mo sa nanay mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something strange about your hometown?",
+      "tl": "Anong kakaiba na bagay tungkol sa probinsya mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a funny trait you inherited from your grandfather?",
+      "tl": "Anong nakakatawa na trait ang namana mo sa lolo mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is the last thing that made you laugh out loud?",
+      "tl": "Ano ang huling bagay na nagpatawa sa iyo nang malakas?",
+      "tag": "quirks"
+    },
+    {
+      "en": "What is the best way to eat bread?",
+      "tl": "Ano ang pinakamasarap na paraan para kainin ang tinapay?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something you would never do, even for money?",
+      "tl": "Anong bagay ang hindi mo gagawin kahit may bayad?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something lively about your old school?",
+      "tl": "Anong masigla na bagay tungkol sa dating school mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a promise you always keep?",
+      "tl": "Anong pangako ang lagi mong tinutupad?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something quiet about a busy market?",
+      "tl": "Anong tahimik na bagay tungkol sa palengke?",
+      "tag": "taste"
+    },
+    {
+      "en": "What sight reminds you of your first job?",
+      "tl": "Anong tanawin ang nagpapaalala sa iyo ng first job?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a sweet thing someone did for you recently?",
+      "tl": "Anong sweet na bagay ang ginawa sa iyo ng isang tao recently?",
+      "tag": "values"
+    },
+    {
+      "en": "What sight reminds you of the past year?",
+      "tl": "Anong tanawin ang nagpapaalala sa iyo ng nakaraang taon?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a surprising lesson you learned in college?",
+      "tl": "Ano ang isang nakakagulat na aral na natutunan mo noong college?",
+      "tag": "story"
+    },
+    {
+      "en": "What did your first job teach you about sports?",
+      "tl": "Ano ang itinuro ng first job sa iyo tungkol sa sports?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a curious trait your best friend has?",
+      "tl": "Anong curious na trait ang meron ang best friend mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a creative trait you inherited from your mother?",
+      "tl": "Anong creative na trait ang namana mo sa nanay mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What does your ideal afternoon look like?",
+      "tl": "Ano ang itsura ng ideal mong hapon?",
+      "tag": "self"
+    },
+    {
+      "en": "What is something strange about your grandmother's house?",
+      "tl": "Anong kakaiba na bagay tungkol sa bahay ng lola mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What books does your workplace always talk about?",
+      "tl": "Anong libro ang laging pinag-uusapan ng trabaho mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What smell do you think of when you imagine New York?",
+      "tl": "Anong amoy ang naiisip mo kapag iniimagine mo ang New York?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a kind trait you inherited from your mother?",
+      "tl": "Anong mabait na trait ang namana mo sa nanay mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a smell that instantly reminds you of your grandmother's house?",
+      "tl": "Anong amoy ang agad nagpapaalala sa iyo ng bahay ng lola mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memorable lesson your family taught you?",
+      "tl": "Ano ang isang hindi malilimutan na aral na itinuro ng pamilya mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a brave trait your teacher has?",
+      "tl": "Anong matapang na trait ang meron ang teacher mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really kind in your family?",
+      "tl": "Sino ang isang taong talagang mabait sa pamilya mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What music does your barkada always talk about?",
+      "tl": "Anong musika ang laging pinag-uusapan ng barkada mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something your family does that you love?",
+      "tl": "Anong bagay ang ginagawa ng pamilya mo na gusto mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something beautiful about a favorite cafe?",
+      "tl": "Anong maganda na bagay tungkol sa paboritong cafe?",
+      "tag": "taste"
+    },
+    {
+      "en": "What sound do you think of when you imagine Boracay?",
+      "tl": "Anong tunog ang naiisip mo kapag iniimagine mo ang Boracay?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is something nostalgic about a busy market?",
+      "tl": "Anong nostalgic na bagay tungkol sa palengke?",
+      "tag": "taste"
+    },
+    {
+      "en": "Who is the kindest person you know, and what do they do?",
+      "tl": "Sino ang pinakamabait na taong kilala mo, at ano ang ginagawa nila?",
+      "tag": "values"
+    },
+    {
+      "en": "What is the best way to eat adobo?",
+      "tl": "Ano ang pinakamasarap na paraan para kainin ang adobo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something strange you learned about sports?",
+      "tl": "Anong kakaiba na bagay ang natutunan mo tungkol sa sports?",
+      "tag": "taste"
+    },
+    {
+      "en": "Who is someone who is really loyal in your barkada?",
+      "tl": "Sino ang isang taong talagang loyal sa barkada mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a surprising lesson you learned in high school?",
+      "tl": "Ano ang isang nakakagulat na aral na natutunan mo noong high school?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a funny trait your teacher has?",
+      "tl": "Anong nakakatawa na trait ang meron ang teacher mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What did the past year teach you about games?",
+      "tl": "Ano ang itinuro ng nakaraang taon sa iyo tungkol sa laro?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a simple lesson your family taught you?",
+      "tl": "Ano ang isang simple na aral na itinuro ng pamilya mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really creative in your family?",
+      "tl": "Sino ang isang taong talagang creative sa pamilya mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a funny lesson your family taught you?",
+      "tl": "Ano ang isang nakakatawa na aral na itinuro ng pamilya mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really funny in your family?",
+      "tl": "Sino ang isang taong talagang nakakatawa sa pamilya mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is one step you are taking toward your own business?",
+      "tl": "Anong hakbang ang ginagawa mo para sa sariling negosyo?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is something peaceful about your grandmother's house?",
+      "tl": "Anong payapa na bagay tungkol sa bahay ng lola mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is your favorite way to spend a weekend?",
+      "tl": "Ano ang paborito mong gawin sa isang weekend?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a kind thing someone did for you recently?",
+      "tl": "Anong mabait na bagay ang ginawa sa iyo ng isang tao recently?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a calm trait you inherited from your grandmother?",
+      "tl": "Anong kalmado na trait ang namana mo sa lola mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a surprising lesson your barkada taught you?",
+      "tl": "Ano ang isang nakakagulat na aral na itinuro ng barkada mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What color do you think of when you imagine a quiet province?",
+      "tl": "Anong kulay ang naiisip mo kapag iniimagine mo ang tahimik na probinsya?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is something you wish people knew about you?",
+      "tl": "Anong bagay ang gusto mong malaman ng mga tao tungkol sa iyo?",
+      "tag": "self"
+    },
+    {
+      "en": "What is a funny trait your father has?",
+      "tl": "Anong nakakatawa na trait ang meron ang tatay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What sports does your family always talk about?",
+      "tl": "Anong sports ang laging pinag-uusapan ng pamilya mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a creative trait you inherited from your father?",
+      "tl": "Anong creative na trait ang namana mo sa tatay mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memory from a busy market that still feels happy?",
+      "tl": "Ano ang isang alaala mo sa palengke na masaya?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something familiar about your grandmother's house?",
+      "tl": "Anong pamilyar na bagay tungkol sa bahay ng lola mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a truthful trait your mother has?",
+      "tl": "Anong tapat na trait ang meron ang nanay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a freeing lesson you learned in the past year?",
+      "tl": "Ano ang isang nakakalaya na aral na natutunan mo noong nakaraang taon?",
+      "tag": "story"
+    },
+    {
+      "en": "What texture reminds you of high school?",
+      "tl": "Anong texture ang nagpapaalala sa iyo ng high school?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a brave trait you inherited from your mother?",
+      "tl": "Anong matapang na trait ang namana mo sa nanay mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a taste that instantly reminds you of your grandmother's house?",
+      "tl": "Anong lasa ang agad nagpapaalala sa iyo ng bahay ng lola mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something painful you learned about movies?",
+      "tl": "Anong masakit na bagay ang natutunan mo tungkol sa movies?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from your hometown that still feels simple?",
+      "tl": "Ano ang isang alaala mo sa probinsya mo na simple?",
+      "tag": "story"
+    },
+    {
+      "en": "What games do you and your best friend disagree on?",
+      "tl": "Anong laro ang hindi kayo magkasundo ng best friend mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What sound reminds you of childhood?",
+      "tl": "Anong tunog ang nagpapaalala sa iyo ng pagkabata?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something familiar about your old school?",
+      "tl": "Anong pamilyar na bagay tungkol sa dating school mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What taste do you think of when you imagine Japan?",
+      "tl": "Anong lasa ang naiisip mo kapag iniimagine mo ang Japan?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What taste do you think of when you imagine the mountains?",
+      "tl": "Anong lasa ang naiisip mo kapag iniimagine mo ang bundok?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What did the past year teach you about sports?",
+      "tl": "Ano ang itinuro ng nakaraang taon sa iyo tungkol sa sports?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a skill you wish you had?",
+      "tl": "Anong skill ang wish mong meron ka?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is your favorite way to spend a Sunday?",
+      "tl": "Ano ang paborito mong gawin sa isang Linggo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What food does your barkada always talk about?",
+      "tl": "Anong pagkain ang laging pinag-uusapan ng barkada mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "Which food reminds you of college?",
+      "tl": "Anong pagkain ang nagpapaalala sa iyo ng college?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a sight you would miss the most?",
+      "tl": "Anong tanawin ang pinakamamimiss mo?",
+      "tag": "self"
+    },
+    {
+      "en": "What is a surprising lesson your neighborhood taught you?",
+      "tl": "Ano ang isang nakakagulat na aral na itinuro ng kapitbahayan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a creative trait your best friend has?",
+      "tl": "Anong creative na trait ang meron ang best friend mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something memorable you learned about food?",
+      "tl": "Anong hindi malilimutan na bagay ang natutunan mo tungkol sa pagkain?",
+      "tag": "taste"
+    },
+    {
+      "en": "What did your first job teach you about games?",
+      "tl": "Ano ang itinuro ng first job sa iyo tungkol sa laro?",
+      "tag": "story"
+    },
+    {
+      "en": "What does your ideal weekend look like?",
+      "tl": "Ano ang itsura ng ideal mong weekend?",
+      "tag": "self"
+    },
+    {
+      "en": "What is a funny lesson your church taught you?",
+      "tl": "Ano ang isang nakakatawa na aral na itinuro ng simbahan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a sound that instantly reminds you of the beach?",
+      "tl": "Anong tunog ang agad nagpapaalala sa iyo ng beach?",
+      "tag": "story"
+    },
+    {
+      "en": "What books does your barkada always talk about?",
+      "tl": "Anong libro ang laging pinag-uusapan ng barkada mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a song that always puts you in a good mood?",
+      "tl": "Anong kanta ang laging nagpapaganda ng mood mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What music do you and your partner disagree on?",
+      "tl": "Anong musika ang hindi kayo magkasundo ng partner mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What did high school teach you about movies?",
+      "tl": "Ano ang itinuro ng high school sa iyo tungkol sa movies?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memory from a busy market that still feels painful?",
+      "tl": "Ano ang isang alaala mo sa palengke na masakit?",
+      "tag": "story"
+    },
+    {
+      "en": "What food does your neighborhood always talk about?",
+      "tl": "Anong pagkain ang laging pinag-uusapan ng kapitbahayan mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a curious trait your teacher has?",
+      "tl": "Anong curious na trait ang meron ang teacher mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something crowded about your old school?",
+      "tl": "Anong masikip na bagay tungkol sa dating school mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "Who is someone who is really curious in your church?",
+      "tl": "Sino ang isang taong talagang curious sa simbahan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something peaceful about your old school?",
+      "tl": "Anong payapa na bagay tungkol sa dating school mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something beautiful about the beach?",
+      "tl": "Anong maganda na bagay tungkol sa beach?",
+      "tag": "taste"
+    },
+    {
+      "en": "Which quality do you wish you had more of?",
+      "tl": "Anong quality ang wish mong mas meron ka?",
+      "tag": "self"
+    },
+    {
+      "en": "What sports does your workplace always talk about?",
+      "tl": "Anong sports ang laging pinag-uusapan ng trabaho mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memorable lesson your church taught you?",
+      "tl": "Ano ang isang hindi malilimutan na aral na itinuro ng simbahan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a taste you would miss the most?",
+      "tl": "Anong lasa ang pinakamamimiss mo?",
+      "tag": "self"
+    },
+    {
+      "en": "What is a brave trait your partner has?",
+      "tl": "Anong matapang na trait ang meron ang partner mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really brave in your neighborhood?",
+      "tl": "Sino ang isang taong talagang matapang sa kapitbahayan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really funny in your class?",
+      "tl": "Sino ang isang taong talagang nakakatawa sa klase mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really calm in your barkada?",
+      "tl": "Sino ang isang taong talagang kalmado sa barkada mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something lively about your grandmother's house?",
+      "tl": "Anong masigla na bagay tungkol sa bahay ng lola mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What movies could you talk about for hours?",
+      "tl": "Anong movies ang kaya mong pag-usapan nang ilang oras?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from your grandmother's house that still feels painful?",
+      "tl": "Ano ang isang alaala mo sa bahay ng lola mo na masakit?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a curious trait you inherited from your aunt?",
+      "tl": "Anong curious na trait ang namana mo sa tita mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What smell reminds you of your first job?",
+      "tl": "Anong amoy ang nagpapaalala sa iyo ng first job?",
+      "tag": "story"
+    },
+    {
+      "en": "What music does your workplace always talk about?",
+      "tl": "Anong musika ang laging pinag-uusapan ng trabaho mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a compliment you still remember?",
+      "tl": "Anong compliment ang naaalala mo pa rin?",
+      "tag": "self"
+    },
+    {
+      "en": "Who is someone who is really calm in your family?",
+      "tl": "Sino ang isang taong talagang kalmado sa pamilya mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is the best trip you have ever taken?",
+      "tl": "Ano ang pinakamagandang trip na nagawa mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a painful lesson your class taught you?",
+      "tl": "Ano ang isang masakit na aral na itinuro ng klase mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is the best way to eat pancit?",
+      "tl": "Ano ang pinakamasarap na paraan para kainin ang pancit?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a funny lesson your barkada taught you?",
+      "tl": "Ano ang isang nakakatawa na aral na itinuro ng barkada mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something painful you learned about food?",
+      "tl": "Anong masakit na bagay ang natutunan mo tungkol sa pagkain?",
+      "tag": "taste"
+    },
+    {
+      "en": "What did high school teach you about books?",
+      "tl": "Ano ang itinuro ng high school sa iyo tungkol sa libro?",
+      "tag": "story"
+    },
+    {
+      "en": "What did high school teach you about sports?",
+      "tl": "Ano ang itinuro ng high school sa iyo tungkol sa sports?",
+      "tag": "story"
+    },
+    {
+      "en": "What books do you and your sibling disagree on?",
+      "tl": "Anong libro ang hindi kayo magkasundo ng kapatid mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something strange about a favorite cafe?",
+      "tl": "Anong kakaiba na bagay tungkol sa paboritong cafe?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something strange about a busy market?",
+      "tl": "Anong kakaiba na bagay tungkol sa palengke?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a funny lesson you learned in high school?",
+      "tl": "Ano ang isang nakakatawa na aral na natutunan mo noong high school?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a calm trait you inherited from your mother?",
+      "tl": "Anong kalmado na trait ang namana mo sa nanay mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a brave thing someone did for you recently?",
+      "tl": "Anong matapang na bagay ang ginawa sa iyo ng isang tao recently?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memory from high school that always makes you smile?",
+      "tl": "Anong alaala noong high school ang laging nagpapangiti sa iyo?",
+      "tag": "story"
+    },
+    {
+      "en": "What sight reminds you of high school?",
+      "tl": "Anong tanawin ang nagpapaalala sa iyo ng high school?",
+      "tag": "story"
+    },
+    {
+      "en": "What did you want to be when you were a kid?",
+      "tl": "Ano ang gusto mong maging noong bata ka?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a funny thing someone did for you recently?",
+      "tl": "Anong nakakatawa na bagay ang ginawa sa iyo ng isang tao recently?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a rule you live by that others find strange?",
+      "tl": "Anong rule ang sinusunod mo na kakaiba para sa iba?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something familiar about a busy market?",
+      "tl": "Anong pamilyar na bagay tungkol sa palengke?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a big lesson you learned in high school?",
+      "tl": "Ano ang isang malaki na aral na natutunan mo noong high school?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something strange you learned about games?",
+      "tl": "Anong kakaiba na bagay ang natutunan mo tungkol sa laro?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from your hometown that still feels warm?",
+      "tl": "Ano ang isang alaala mo sa probinsya mo na warm?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memory from the beach that still feels happy?",
+      "tl": "Ano ang isang alaala mo sa beach na masaya?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a sound that instantly reminds you of a favorite cafe?",
+      "tl": "Anong tunog ang agad nagpapaalala sa iyo ng paboritong cafe?",
+      "tag": "story"
+    },
+    {
+      "en": "What did childhood teach you about food?",
+      "tl": "Ano ang itinuro ng pagkabata sa iyo tungkol sa pagkain?",
+      "tag": "story"
+    },
+    {
+      "en": "What smell do you think of when you imagine Boracay?",
+      "tl": "Anong amoy ang naiisip mo kapag iniimagine mo ang Boracay?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is something memorable you learned about books?",
+      "tl": "Anong hindi malilimutan na bagay ang natutunan mo tungkol sa libro?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something your class does that you love?",
+      "tl": "Anong bagay ang ginagawa ng klase mo na gusto mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What did your first job teach you about music?",
+      "tl": "Ano ang itinuro ng first job sa iyo tungkol sa musika?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a truthful thing someone did for you recently?",
+      "tl": "Anong tapat na bagay ang ginawa sa iyo ng isang tao recently?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memory from a favorite cafe that still feels happy?",
+      "tl": "Ano ang isang alaala mo sa paboritong cafe na masaya?",
+      "tag": "story"
+    },
+    {
+      "en": "What is the best way to eat chocolate?",
+      "tl": "Ano ang pinakamasarap na paraan para kainin ang tsokolate?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from your old school that still feels painful?",
+      "tl": "Ano ang isang alaala mo sa dating school mo na masakit?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a hobby you want to get into?",
+      "tl": "Anong hobby ang gusto mong subukan?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a smell that instantly reminds you of the beach?",
+      "tl": "Anong amoy ang agad nagpapaalala sa iyo ng beach?",
+      "tag": "story"
+    },
+    {
+      "en": "What sight do you think of when you imagine Boracay?",
+      "tl": "Anong tanawin ang naiisip mo kapag iniimagine mo ang Boracay?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What would you miss most about home if you moved to a quiet province?",
+      "tl": "Ano ang pinakamamiss mo sa bahay kung lilipat ka sa tahimik na probinsya?",
+      "tag": "self"
+    },
+    {
+      "en": "What is something ordinary you learned about games?",
+      "tl": "Anong ordinaryo na bagay ang natutunan mo tungkol sa laro?",
+      "tag": "taste"
+    },
+    {
+      "en": "What did childhood teach you about games?",
+      "tl": "Ano ang itinuro ng pagkabata sa iyo tungkol sa laro?",
+      "tag": "story"
+    },
+    {
+      "en": "What sports does your neighborhood always talk about?",
+      "tl": "Anong sports ang laging pinag-uusapan ng kapitbahayan mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a surprising lesson your church taught you?",
+      "tl": "Ano ang isang nakakagulat na aral na itinuro ng simbahan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What sound reminds you of the past year?",
+      "tl": "Anong tunog ang nagpapaalala sa iyo ng nakaraang taon?",
+      "tag": "story"
+    },
+    {
+      "en": "What music do you and your mother disagree on?",
+      "tl": "Anong musika ang hindi kayo magkasundo ng nanay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Which food reminds you of high school?",
+      "tl": "Anong pagkain ang nagpapaalala sa iyo ng high school?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a calm trait your teacher has?",
+      "tl": "Anong kalmado na trait ang meron ang teacher mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What did high school teach you about food?",
+      "tl": "Ano ang itinuro ng high school sa iyo tungkol sa pagkain?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a kind trait you inherited from your grandmother?",
+      "tl": "Anong mabait na trait ang namana mo sa lola mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What taste reminds you of your first job?",
+      "tl": "Anong lasa ang nagpapaalala sa iyo ng first job?",
+      "tag": "story"
+    },
+    {
+      "en": "Who is someone who is really curious in your family?",
+      "tl": "Sino ang isang taong talagang curious sa pamilya mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What did high school teach you about games?",
+      "tl": "Ano ang itinuro ng high school sa iyo tungkol sa laro?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a painful lesson you learned in college?",
+      "tl": "Ano ang isang masakit na aral na natutunan mo noong college?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a loyal trait your partner has?",
+      "tl": "Anong loyal na trait ang meron ang partner mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What food do you and your father disagree on?",
+      "tl": "Anong pagkain ang hindi kayo magkasundo ng tatay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What did college teach you about food?",
+      "tl": "Ano ang itinuro ng college sa iyo tungkol sa pagkain?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a funny trait your partner has?",
+      "tl": "Anong nakakatawa na trait ang meron ang partner mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memorable lesson you learned in the past year?",
+      "tl": "Ano ang isang hindi malilimutan na aral na natutunan mo noong nakaraang taon?",
+      "tag": "story"
+    },
+    {
+      "en": "What sight reminds you of college?",
+      "tl": "Anong tanawin ang nagpapaalala sa iyo ng college?",
+      "tag": "story"
+    },
+    {
+      "en": "What small thing made your week better?",
+      "tl": "Anong maliit na bagay ang nagpaganda ng week mo?",
+      "tag": "self"
+    },
+    {
+      "en": "What is a sound you would miss the most?",
+      "tl": "Anong tunog ang pinakamamimiss mo?",
+      "tag": "self"
+    },
+    {
+      "en": "What is something crowded about a busy market?",
+      "tl": "Anong masikip na bagay tungkol sa palengke?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something painful you learned about books?",
+      "tl": "Anong masakit na bagay ang natutunan mo tungkol sa libro?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a curious trait your father has?",
+      "tl": "Anong curious na trait ang meron ang tatay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something memorable you learned about movies?",
+      "tl": "Anong hindi malilimutan na bagay ang natutunan mo tungkol sa movies?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something painful you learned about music?",
+      "tl": "Anong masakit na bagay ang natutunan mo tungkol sa musika?",
+      "tag": "taste"
+    },
+    {
+      "en": "What sports do you and your teacher disagree on?",
+      "tl": "Anong sports ang hindi kayo magkasundo ng teacher mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What books does your class always talk about?",
+      "tl": "Anong libro ang laging pinag-uusapan ng klase mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What food does your church always talk about?",
+      "tl": "Anong pagkain ang laging pinag-uusapan ng simbahan mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a curious trait your partner has?",
+      "tl": "Anong curious na trait ang meron ang partner mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What food do you and your mother disagree on?",
+      "tl": "Anong pagkain ang hindi kayo magkasundo ng nanay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a brave trait your best friend has?",
+      "tl": "Anong matapang na trait ang meron ang best friend mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What color do you think of when you imagine Paris?",
+      "tl": "Anong kulay ang naiisip mo kapag iniimagine mo ang Paris?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is the story behind your name?",
+      "tl": "Ano ang kwento sa likod ng pangalan mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memory from a busy market that still feels strange?",
+      "tl": "Ano ang isang alaala mo sa palengke na kakaiba?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a loyal trait you inherited from your grandfather?",
+      "tl": "Anong loyal na trait ang namana mo sa lolo mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something familiar about a favorite cafe?",
+      "tl": "Anong pamilyar na bagay tungkol sa paboritong cafe?",
+      "tag": "taste"
+    },
+    {
+      "en": "What movies do you and your partner disagree on?",
+      "tl": "Anong movies ang hindi kayo magkasundo ng partner mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a surprising lesson you learned in childhood?",
+      "tl": "Ano ang isang nakakagulat na aral na natutunan mo noong pagkabata?",
+      "tag": "story"
+    },
+    {
+      "en": "What food does your class always talk about?",
+      "tl": "Anong pagkain ang laging pinag-uusapan ng klase mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a painful lesson your church taught you?",
+      "tl": "Ano ang isang masakit na aral na itinuro ng simbahan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What taste reminds you of childhood?",
+      "tl": "Anong lasa ang nagpapaalala sa iyo ng pagkabata?",
+      "tag": "story"
+    },
+    {
+      "en": "What sight reminds you of childhood?",
+      "tl": "Anong tanawin ang nagpapaalala sa iyo ng pagkabata?",
+      "tag": "story"
+    },
+    {
+      "en": "What taste do you think of when you imagine New York?",
+      "tl": "Anong lasa ang naiisip mo kapag iniimagine mo ang New York?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a freeing lesson you learned in childhood?",
+      "tl": "Ano ang isang nakakalaya na aral na natutunan mo noong pagkabata?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something strange about your old school?",
+      "tl": "Anong kakaiba na bagay tungkol sa dating school mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a texture that instantly reminds you of your hometown?",
+      "tl": "Anong texture ang agad nagpapaalala sa iyo ng probinsya mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something funny you learned about books?",
+      "tl": "Anong nakakatawa na bagay ang natutunan mo tungkol sa libro?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something surprising you learned about sports?",
+      "tl": "Anong nakakagulat na bagay ang natutunan mo tungkol sa sports?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something crowded about the beach?",
+      "tl": "Anong masikip na bagay tungkol sa beach?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something beautiful about a busy market?",
+      "tl": "Anong maganda na bagay tungkol sa palengke?",
+      "tag": "taste"
+    },
+    {
+      "en": "What color do you think of when you imagine Boracay?",
+      "tl": "Anong kulay ang naiisip mo kapag iniimagine mo ang Boracay?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a texture that instantly reminds you of your grandmother's house?",
+      "tl": "Anong texture ang agad nagpapaalala sa iyo ng bahay ng lola mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is one step you are taking toward a creative career?",
+      "tl": "Anong hakbang ang ginagawa mo para sa creative career?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a sound that instantly reminds you of your old school?",
+      "tl": "Anong tunog ang agad nagpapaalala sa iyo ng dating school mo?",
+      "tag": "story"
+    },
+    {
+      "en": "Who is someone who is really funny in your workplace?",
+      "tl": "Sino ang isang taong talagang nakakatawa sa trabaho mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something useful you learned about food?",
+      "tl": "Anong kapaki-pakinabang na bagay ang natutunan mo tungkol sa pagkain?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a gentle lesson your barkada taught you?",
+      "tl": "Ano ang isang mahinahon na aral na itinuro ng barkada mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something nostalgic about your old school?",
+      "tl": "Anong nostalgic na bagay tungkol sa dating school mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a generous thing someone did for you recently?",
+      "tl": "Anong mapagbigay na bagay ang ginawa sa iyo ng isang tao recently?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memory from a busy market that still feels simple?",
+      "tl": "Ano ang isang alaala mo sa palengke na simple?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a calm trait your sibling has?",
+      "tl": "Anong kalmado na trait ang meron ang kapatid mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What games could you talk about for hours?",
+      "tl": "Anong laro ang kaya mong pag-usapan nang ilang oras?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a gentle lesson your workplace taught you?",
+      "tl": "Ano ang isang mahinahon na aral na itinuro ng trabaho mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What books do you and your best friend disagree on?",
+      "tl": "Anong libro ang hindi kayo magkasundo ng best friend mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a big lesson your family taught you?",
+      "tl": "Ano ang isang malaki na aral na itinuro ng pamilya mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is your strongest opinion about books?",
+      "tl": "Ano ang pinakamatibay na opinyon mo tungkol sa libro?",
+      "tag": "values"
+    },
+    {
+      "en": "What is your go-to order at a cafe?",
+      "tl": "Ano ang go-to order mo sa cafe?",
+      "tag": "taste"
+    },
+    {
+      "en": "Who is someone who is really truthful in your barkada?",
+      "tl": "Sino ang isang taong talagang tapat sa barkada mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something beautiful about your hometown?",
+      "tl": "Anong maganda na bagay tungkol sa probinsya mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What books do you and your mother disagree on?",
+      "tl": "Anong libro ang hindi kayo magkasundo ng nanay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a simple lesson your class taught you?",
+      "tl": "Ano ang isang simple na aral na itinuro ng klase mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a truthful trait you inherited from your father?",
+      "tl": "Anong tapat na trait ang namana mo sa tatay mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something important you learned about food?",
+      "tl": "Anong importante na bagay ang natutunan mo tungkol sa pagkain?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something your church does that you love?",
+      "tl": "Anong bagay ang ginagawa ng simbahan mo na gusto mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a sight that instantly reminds you of a favorite cafe?",
+      "tl": "Anong tanawin ang agad nagpapaalala sa iyo ng paboritong cafe?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something peaceful about your hometown?",
+      "tl": "Anong payapa na bagay tungkol sa probinsya mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from your old school that still feels simple?",
+      "tl": "Ano ang isang alaala mo sa dating school mo na simple?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a creative trait your sibling has?",
+      "tl": "Anong creative na trait ang meron ang kapatid mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memory from childhood that always makes you smile?",
+      "tl": "Anong alaala noong pagkabata ang laging nagpapangiti sa iyo?",
+      "tag": "story"
+    },
+    {
+      "en": "What did college teach you about sports?",
+      "tl": "Ano ang itinuro ng college sa iyo tungkol sa sports?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something quiet about your grandmother's house?",
+      "tl": "Anong tahimik na bagay tungkol sa bahay ng lola mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something strange about the beach?",
+      "tl": "Anong kakaiba na bagay tungkol sa beach?",
+      "tag": "taste"
+    },
+    {
+      "en": "What music does your church always talk about?",
+      "tl": "Anong musika ang laging pinag-uusapan ng simbahan mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "Who is someone who is really loyal in your church?",
+      "tl": "Sino ang isang taong talagang loyal sa simbahan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a big lesson your church taught you?",
+      "tl": "Ano ang isang malaki na aral na itinuro ng simbahan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a big lesson you learned in childhood?",
+      "tl": "Ano ang isang malaki na aral na natutunan mo noong pagkabata?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a surprising thing someone did for you recently?",
+      "tl": "Anong nakakagulat na bagay ang ginawa sa iyo ng isang tao recently?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a creative trait your partner has?",
+      "tl": "Anong creative na trait ang meron ang partner mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone you know who is really truthful?",
+      "tl": "Sino ang isang taong kilala mo na talagang tapat?",
+      "tag": "values"
+    },
+    {
+      "en": "What books do you and your partner disagree on?",
+      "tl": "Anong libro ang hindi kayo magkasundo ng partner mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What sports does your church always talk about?",
+      "tl": "Anong sports ang laging pinag-uusapan ng simbahan mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a tradition from your family that you want to keep?",
+      "tl": "Anong tradisyon ng pamilya mo ang gusto mong ituloy?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something important you learned about sports?",
+      "tl": "Anong importante na bagay ang natutunan mo tungkol sa sports?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a funny trait your mother has?",
+      "tl": "Anong nakakatawa na trait ang meron ang nanay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memory from your hometown that still feels quiet?",
+      "tl": "Ano ang isang alaala mo sa probinsya mo na tahimik?",
+      "tag": "story"
+    },
+    {
+      "en": "What music do you and your sibling disagree on?",
+      "tl": "Anong musika ang hindi kayo magkasundo ng kapatid mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What games does your church always talk about?",
+      "tl": "Anong laro ang laging pinag-uusapan ng simbahan mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something your workplace does that you love?",
+      "tl": "Anong bagay ang ginagawa ng trabaho mo na gusto mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something ordinary you learned about food?",
+      "tl": "Anong ordinaryo na bagay ang natutunan mo tungkol sa pagkain?",
+      "tag": "taste"
+    },
+    {
+      "en": "Who is someone you know who is really loyal?",
+      "tl": "Sino ang isang taong kilala mo na talagang loyal?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a funny trait your sibling has?",
+      "tl": "Anong nakakatawa na trait ang meron ang kapatid mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Which food reminds you of the past year?",
+      "tl": "Anong pagkain ang nagpapaalala sa iyo ng nakaraang taon?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something quiet about a favorite cafe?",
+      "tl": "Anong tahimik na bagay tungkol sa paboritong cafe?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a truthful trait your best friend has?",
+      "tl": "Anong tapat na trait ang meron ang best friend mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a big lesson your neighborhood taught you?",
+      "tl": "Ano ang isang malaki na aral na itinuro ng kapitbahayan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a curious trait your mother has?",
+      "tl": "Anong curious na trait ang meron ang nanay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memory from college that always makes you smile?",
+      "tl": "Anong alaala noong college ang laging nagpapangiti sa iyo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something surprising you learned about food?",
+      "tl": "Anong nakakagulat na bagay ang natutunan mo tungkol sa pagkain?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something funny you learned about sports?",
+      "tl": "Anong nakakatawa na bagay ang natutunan mo tungkol sa sports?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is the first thing you would do if you spent a week in Boracay?",
+      "tl": "Ano ang una mong gagawin kung isang linggo kang nasa Boracay?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a painful lesson you learned in childhood?",
+      "tl": "Ano ang isang masakit na aral na natutunan mo noong pagkabata?",
+      "tag": "story"
+    },
+    {
+      "en": "If money were not a problem, what would you do first?",
+      "tl": "Kung hindi problema ang pera, ano ang una mong gagawin?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is something lively about a favorite cafe?",
+      "tl": "Anong masigla na bagay tungkol sa paboritong cafe?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a brave trait you inherited from your father?",
+      "tl": "Anong matapang na trait ang namana mo sa tatay mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a calm trait your father has?",
+      "tl": "Anong kalmado na trait ang meron ang tatay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a creative trait your teacher has?",
+      "tl": "Anong creative na trait ang meron ang teacher mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a loyal trait your sibling has?",
+      "tl": "Anong loyal na trait ang meron ang kapatid mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really kind in your church?",
+      "tl": "Sino ang isang taong talagang mabait sa simbahan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What games do you and your sibling disagree on?",
+      "tl": "Anong laro ang hindi kayo magkasundo ng kapatid mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something useful you learned about books?",
+      "tl": "Anong kapaki-pakinabang na bagay ang natutunan mo tungkol sa libro?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a creative trait your father has?",
+      "tl": "Anong creative na trait ang meron ang tatay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memory from the beach that still feels simple?",
+      "tl": "Ano ang isang alaala mo sa beach na simple?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something funny you learned about movies?",
+      "tl": "Anong nakakatawa na bagay ang natutunan mo tungkol sa movies?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a gentle lesson you learned in college?",
+      "tl": "Ano ang isang mahinahon na aral na natutunan mo noong college?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a kind trait your partner has?",
+      "tl": "Anong mabait na trait ang meron ang partner mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What movies does your barkada always talk about?",
+      "tl": "Anong movies ang laging pinag-uusapan ng barkada mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "Who is someone who is really kind in your workplace?",
+      "tl": "Sino ang isang taong talagang mabait sa trabaho mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something lively about your hometown?",
+      "tl": "Anong masigla na bagay tungkol sa probinsya mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "Who is someone who is really calm in your class?",
+      "tl": "Sino ang isang taong talagang kalmado sa klase mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What smell reminds you of the past year?",
+      "tl": "Anong amoy ang nagpapaalala sa iyo ng nakaraang taon?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a creative trait you inherited from your sibling?",
+      "tl": "Anong creative na trait ang namana mo sa kapatid mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a sight that instantly reminds you of your grandmother's house?",
+      "tl": "Anong tanawin ang agad nagpapaalala sa iyo ng bahay ng lola mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What movies do you and your mother disagree on?",
+      "tl": "Anong movies ang hindi kayo magkasundo ng nanay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is your strongest opinion about sports?",
+      "tl": "Ano ang pinakamatibay na opinyon mo tungkol sa sports?",
+      "tag": "values"
+    },
+    {
+      "en": "What did the past year teach you about music?",
+      "tl": "Ano ang itinuro ng nakaraang taon sa iyo tungkol sa musika?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a curious trait you inherited from your grandfather?",
+      "tl": "Anong curious na trait ang namana mo sa lolo mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is the first thing you would do if you spent a week in a quiet province?",
+      "tl": "Ano ang una mong gagawin kung isang linggo kang nasa tahimik na probinsya?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What music does your family always talk about?",
+      "tl": "Anong musika ang laging pinag-uusapan ng pamilya mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a painful lesson your family taught you?",
+      "tl": "Ano ang isang masakit na aral na itinuro ng pamilya mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What games does your barkada always talk about?",
+      "tl": "Anong laro ang laging pinag-uusapan ng barkada mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a dream you have not told many people about?",
+      "tl": "Anong pangarap ang hindi mo pa masyadong sinasabi sa iba?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a creative trait you inherited from your grandmother?",
+      "tl": "Anong creative na trait ang namana mo sa lola mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something you would try if you knew you could not fail?",
+      "tl": "Anong bagay ang susubukan mo kung alam mong hindi ka mabibigo?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a memory from your grandmother's house that still feels happy?",
+      "tl": "Ano ang isang alaala mo sa bahay ng lola mo na masaya?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a funny lesson your class taught you?",
+      "tl": "Ano ang isang nakakatawa na aral na itinuro ng klase mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something memorable you learned about games?",
+      "tl": "Anong hindi malilimutan na bagay ang natutunan mo tungkol sa laro?",
+      "tag": "taste"
+    },
+    {
+      "en": "Who is someone who is really curious in your barkada?",
+      "tl": "Sino ang isang taong talagang curious sa barkada mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something important you learned about movies?",
+      "tl": "Anong importante na bagay ang natutunan mo tungkol sa movies?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something your neighborhood does that you love?",
+      "tl": "Anong bagay ang ginagawa ng kapitbahayan mo na gusto mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What smell do you think of when you imagine Paris?",
+      "tl": "Anong amoy ang naiisip mo kapag iniimagine mo ang Paris?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What music do you and your father disagree on?",
+      "tl": "Anong musika ang hindi kayo magkasundo ng tatay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a curious trait your sibling has?",
+      "tl": "Anong curious na trait ang meron ang kapatid mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something beautiful about your grandmother's house?",
+      "tl": "Anong maganda na bagay tungkol sa bahay ng lola mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is your favorite way to spend a morning?",
+      "tl": "Ano ang paborito mong gawin sa isang umaga?",
+      "tag": "taste"
+    },
+    {
+      "en": "What sound reminds you of high school?",
+      "tl": "Anong tunog ang nagpapaalala sa iyo ng high school?",
+      "tag": "story"
+    },
+    {
+      "en": "What texture reminds you of the past year?",
+      "tl": "Anong texture ang nagpapaalala sa iyo ng nakaraang taon?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a gentle lesson your class taught you?",
+      "tl": "Ano ang isang mahinahon na aral na itinuro ng klase mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is your comfort food?",
+      "tl": "Ano ang comfort food mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a big lesson your class taught you?",
+      "tl": "Ano ang isang malaki na aral na itinuro ng klase mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What books do you wish you knew more about?",
+      "tl": "Anong libro ang wish mong mas alam mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What would you miss most about home if you moved to the mountains?",
+      "tl": "Ano ang pinakamamiss mo sa bahay kung lilipat ka sa bundok?",
+      "tag": "self"
+    },
+    {
+      "en": "Who is someone who is really brave in your family?",
+      "tl": "Sino ang isang taong talagang matapang sa pamilya mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really calm in your church?",
+      "tl": "Sino ang isang taong talagang kalmado sa simbahan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something useful you learned about music?",
+      "tl": "Anong kapaki-pakinabang na bagay ang natutunan mo tungkol sa musika?",
+      "tag": "taste"
+    },
+    {
+      "en": "What weather do you think of when you imagine Japan?",
+      "tl": "Anong panahon ang naiisip mo kapag iniimagine mo ang Japan?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is something quiet about your old school?",
+      "tl": "Anong tahimik na bagay tungkol sa dating school mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What did childhood teach you about movies?",
+      "tl": "Ano ang itinuro ng pagkabata sa iyo tungkol sa movies?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a kind trait you inherited from your father?",
+      "tl": "Anong mabait na trait ang namana mo sa tatay mo?",
+      "tag": "story"
+    },
+    {
+      "en": "Who is someone who is really curious in your workplace?",
+      "tl": "Sino ang isang taong talagang curious sa trabaho mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What weather do you think of when you imagine Boracay?",
+      "tl": "Anong panahon ang naiisip mo kapag iniimagine mo ang Boracay?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What food do you and your teacher disagree on?",
+      "tl": "Anong pagkain ang hindi kayo magkasundo ng teacher mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a painful lesson you learned in high school?",
+      "tl": "Ano ang isang masakit na aral na natutunan mo noong high school?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a food you will never get tired of?",
+      "tl": "Anong pagkain ang hindi ka magsasawa?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a quality you look for in a friend?",
+      "tl": "Anong quality ang hinahanap mo sa isang kaibigan?",
+      "tag": "values"
+    },
+    {
+      "en": "What weather do you think of when you imagine the mountains?",
+      "tl": "Anong panahon ang naiisip mo kapag iniimagine mo ang bundok?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What games do you and your father disagree on?",
+      "tl": "Anong laro ang hindi kayo magkasundo ng tatay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something nostalgic about your grandmother's house?",
+      "tl": "Anong nostalgic na bagay tungkol sa bahay ng lola mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from the beach that still feels vivid?",
+      "tl": "Ano ang isang alaala mo sa beach na vivid?",
+      "tag": "story"
+    },
+    {
+      "en": "What movies do you wish you knew more about?",
+      "tl": "Anong movies ang wish mong mas alam mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something strange you learned about food?",
+      "tl": "Anong kakaiba na bagay ang natutunan mo tungkol sa pagkain?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a small habit you have that others might find strange?",
+      "tl": "Anong maliit na ugali mo ang baka kakaiba para sa iba?",
+      "tag": "quirks"
+    },
+    {
+      "en": "What sight do you think of when you imagine New York?",
+      "tl": "Anong tanawin ang naiisip mo kapag iniimagine mo ang New York?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a memory from a favorite cafe that still feels quiet?",
+      "tl": "Ano ang isang alaala mo sa paboritong cafe na tahimik?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something useful you learned about movies?",
+      "tl": "Anong kapaki-pakinabang na bagay ang natutunan mo tungkol sa movies?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a funny trait you inherited from your father?",
+      "tl": "Anong nakakatawa na trait ang namana mo sa tatay mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What smell reminds you of high school?",
+      "tl": "Anong amoy ang nagpapaalala sa iyo ng high school?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memory from a favorite cafe that still feels funny?",
+      "tl": "Ano ang isang alaala mo sa paboritong cafe na nakakatawa?",
+      "tag": "story"
+    },
+    {
+      "en": "What games do you and your mother disagree on?",
+      "tl": "Anong laro ang hindi kayo magkasundo ng nanay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What movies do you and your teacher disagree on?",
+      "tl": "Anong movies ang hindi kayo magkasundo ng teacher mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something funny you learned about food?",
+      "tl": "Anong nakakatawa na bagay ang natutunan mo tungkol sa pagkain?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something strange you learned about music?",
+      "tl": "Anong kakaiba na bagay ang natutunan mo tungkol sa musika?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a sight that instantly reminds you of a busy market?",
+      "tl": "Anong tanawin ang agad nagpapaalala sa iyo ng palengke?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a taste that instantly reminds you of your hometown?",
+      "tl": "Anong lasa ang agad nagpapaalala sa iyo ng probinsya mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What did the past year teach you about movies?",
+      "tl": "Ano ang itinuro ng nakaraang taon sa iyo tungkol sa movies?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a taste that instantly reminds you of a busy market?",
+      "tl": "Anong lasa ang agad nagpapaalala sa iyo ng palengke?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a kind trait your sibling has?",
+      "tl": "Anong mabait na trait ang meron ang kapatid mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What would you miss most about home if you moved to Paris?",
+      "tl": "Ano ang pinakamamiss mo sa bahay kung lilipat ka sa Paris?",
+      "tag": "self"
+    },
+    {
+      "en": "Who is someone you know who is really creative?",
+      "tl": "Sino ang isang taong kilala mo na talagang creative?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something you want to learn this year?",
+      "tl": "Anong bagay ang gusto mong matutunan this year?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is something beautiful about your old school?",
+      "tl": "Anong maganda na bagay tungkol sa dating school mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something surprising you learned about music?",
+      "tl": "Anong nakakagulat na bagay ang natutunan mo tungkol sa musika?",
+      "tag": "taste"
+    },
+    {
+      "en": "What did college teach you about movies?",
+      "tl": "Ano ang itinuro ng college sa iyo tungkol sa movies?",
+      "tag": "story"
+    },
+    {
+      "en": "What sports does your barkada always talk about?",
+      "tl": "Anong sports ang laging pinag-uusapan ng barkada mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from your old school that still feels warm?",
+      "tl": "Ano ang isang alaala mo sa dating school mo na warm?",
+      "tag": "story"
+    },
+    {
+      "en": "What movies does your family always talk about?",
+      "tl": "Anong movies ang laging pinag-uusapan ng pamilya mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a freeing lesson you learned in college?",
+      "tl": "Ano ang isang nakakalaya na aral na natutunan mo noong college?",
+      "tag": "story"
+    },
+    {
+      "en": "What movies do you and your best friend disagree on?",
+      "tl": "Anong movies ang hindi kayo magkasundo ng best friend mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a truthful trait you inherited from your mother?",
+      "tl": "Anong tapat na trait ang namana mo sa nanay mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is your favorite way to spend an evening?",
+      "tl": "Ano ang paborito mong gawin sa isang gabi?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a gentle lesson you learned in high school?",
+      "tl": "Ano ang isang mahinahon na aral na natutunan mo noong high school?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a taste that instantly reminds you of the beach?",
+      "tl": "Anong lasa ang agad nagpapaalala sa iyo ng beach?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a curious trait you inherited from your father?",
+      "tl": "Anong curious na trait ang namana mo sa tatay mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a surprising lesson you learned in the past year?",
+      "tl": "Ano ang isang nakakagulat na aral na natutunan mo noong nakaraang taon?",
+      "tag": "story"
+    },
+    {
+      "en": "What does loyalty look like to you?",
+      "tl": "Ano ang itsura ng loyalty para sa iyo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a kind trait you inherited from your grandfather?",
+      "tl": "Anong mabait na trait ang namana mo sa lolo mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What movies does your neighborhood always talk about?",
+      "tl": "Anong movies ang laging pinag-uusapan ng kapitbahayan mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from a favorite cafe that still feels strange?",
+      "tl": "Ano ang isang alaala mo sa paboritong cafe na kakaiba?",
+      "tag": "story"
+    },
+    {
+      "en": "Who is someone who is really truthful in your class?",
+      "tl": "Sino ang isang taong talagang tapat sa klase mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What taste do you think of when you imagine Paris?",
+      "tl": "Anong lasa ang naiisip mo kapag iniimagine mo ang Paris?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a memorable lesson you learned in childhood?",
+      "tl": "Ano ang isang hindi malilimutan na aral na natutunan mo noong pagkabata?",
+      "tag": "story"
+    },
+    {
+      "en": "What food could you talk about for hours?",
+      "tl": "Anong pagkain ang kaya mong pag-usapan nang ilang oras?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something crowded about your grandmother's house?",
+      "tl": "Anong masikip na bagay tungkol sa bahay ng lola mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a kind trait your mother has?",
+      "tl": "Anong mabait na trait ang meron ang nanay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really loyal in your family?",
+      "tl": "Sino ang isang taong talagang loyal sa pamilya mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really truthful in your church?",
+      "tl": "Sino ang isang taong talagang tapat sa simbahan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What did childhood teach you about music?",
+      "tl": "Ano ang itinuro ng pagkabata sa iyo tungkol sa musika?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memory from your grandmother's house that still feels warm?",
+      "tl": "Ano ang isang alaala mo sa bahay ng lola mo na warm?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memory from the beach that still feels quiet?",
+      "tl": "Ano ang isang alaala mo sa beach na tahimik?",
+      "tag": "story"
+    },
+    {
+      "en": "What smell do you think of when you imagine Japan?",
+      "tl": "Anong amoy ang naiisip mo kapag iniimagine mo ang Japan?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What smell do you think of when you imagine a quiet province?",
+      "tl": "Anong amoy ang naiisip mo kapag iniimagine mo ang tahimik na probinsya?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What books does your church always talk about?",
+      "tl": "Anong libro ang laging pinag-uusapan ng simbahan mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What movies does your class always talk about?",
+      "tl": "Anong movies ang laging pinag-uusapan ng klase mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from a busy market that still feels vivid?",
+      "tl": "Ano ang isang alaala mo sa palengke na vivid?",
+      "tag": "story"
+    },
+    {
+      "en": "What did college teach you about music?",
+      "tl": "Ano ang itinuro ng college sa iyo tungkol sa musika?",
+      "tag": "story"
+    },
+    {
+      "en": "What books does your family always talk about?",
+      "tl": "Anong libro ang laging pinag-uusapan ng pamilya mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from the beach that still feels warm?",
+      "tl": "Ano ang isang alaala mo sa beach na warm?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a freeing lesson your church taught you?",
+      "tl": "Ano ang isang nakakalaya na aral na itinuro ng simbahan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a funny lesson you learned in the past year?",
+      "tl": "Ano ang isang nakakatawa na aral na natutunan mo noong nakaraang taon?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memory from your old school that still feels quiet?",
+      "tl": "Ano ang isang alaala mo sa dating school mo na tahimik?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memory from the beach that still feels strange?",
+      "tl": "Ano ang isang alaala mo sa beach na kakaiba?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a taste that instantly reminds you of a favorite cafe?",
+      "tl": "Anong lasa ang agad nagpapaalala sa iyo ng paboritong cafe?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memory from your grandmother's house that still feels funny?",
+      "tl": "Ano ang isang alaala mo sa bahay ng lola mo na nakakatawa?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a childhood memory you still think about?",
+      "tl": "Anong alaala noong bata ka ang iniisip mo pa rin?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a kind trait you inherited from your sibling?",
+      "tl": "Anong mabait na trait ang namana mo sa kapatid mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What texture reminds you of childhood?",
+      "tl": "Anong texture ang nagpapaalala sa iyo ng pagkabata?",
+      "tag": "story"
+    },
+    {
+      "en": "What sight do you think of when you imagine a quiet province?",
+      "tl": "Anong tanawin ang naiisip mo kapag iniimagine mo ang tahimik na probinsya?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a simple lesson you learned in high school?",
+      "tl": "Ano ang isang simple na aral na natutunan mo noong high school?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something strange you learned about books?",
+      "tl": "Anong kakaiba na bagay ang natutunan mo tungkol sa libro?",
+      "tag": "taste"
+    },
+    {
+      "en": "What food do you and your sibling disagree on?",
+      "tl": "Anong pagkain ang hindi kayo magkasundo ng kapatid mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What sight do you think of when you imagine Japan?",
+      "tl": "Anong tanawin ang naiisip mo kapag iniimagine mo ang Japan?",
+      "tag": "dreams"
+    },
+    {
+      "en": "Who is someone who is really truthful in your workplace?",
+      "tl": "Sino ang isang taong talagang tapat sa trabaho mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something ordinary you learned about music?",
+      "tl": "Anong ordinaryo na bagay ang natutunan mo tungkol sa musika?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something nostalgic about a favorite cafe?",
+      "tl": "Anong nostalgic na bagay tungkol sa paboritong cafe?",
+      "tag": "taste"
+    },
+    {
+      "en": "What did college teach you about games?",
+      "tl": "Ano ang itinuro ng college sa iyo tungkol sa laro?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a thoughtful thing someone did for you recently?",
+      "tl": "Anong maalalahanin na bagay ang ginawa sa iyo ng isang tao recently?",
+      "tag": "values"
+    },
+    {
+      "en": "What sports do you and your partner disagree on?",
+      "tl": "Anong sports ang hindi kayo magkasundo ng partner mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What music does your class always talk about?",
+      "tl": "Anong musika ang laging pinag-uusapan ng klase mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something you could talk about for hours?",
+      "tl": "Anong bagay ang kaya mong pag-usapan nang ilang oras?",
+      "tag": "taste"
+    },
+    {
+      "en": "What sound do you think of when you imagine the mountains?",
+      "tl": "Anong tunog ang naiisip mo kapag iniimagine mo ang bundok?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is something crowded about your hometown?",
+      "tl": "Anong masikip na bagay tungkol sa probinsya mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What sports do you and your sibling disagree on?",
+      "tl": "Anong sports ang hindi kayo magkasundo ng kapatid mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is your strongest opinion about games?",
+      "tl": "Ano ang pinakamatibay na opinyon mo tungkol sa laro?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something painful you learned about sports?",
+      "tl": "Anong masakit na bagay ang natutunan mo tungkol sa sports?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a loyal trait you inherited from your aunt?",
+      "tl": "Anong loyal na trait ang namana mo sa tita mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a funny lesson your neighborhood taught you?",
+      "tl": "Ano ang isang nakakatawa na aral na itinuro ng kapitbahayan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What food do you and your best friend disagree on?",
+      "tl": "Anong pagkain ang hindi kayo magkasundo ng best friend mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What would you miss most about home if you moved to New York?",
+      "tl": "Ano ang pinakamamiss mo sa bahay kung lilipat ka sa New York?",
+      "tag": "self"
+    },
+    {
+      "en": "What is one step you are taking toward a home of your own?",
+      "tl": "Anong hakbang ang ginagawa mo para sa sariling bahay?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a memorable lesson your neighborhood taught you?",
+      "tl": "Ano ang isang hindi malilimutan na aral na itinuro ng kapitbahayan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What food do you and your partner disagree on?",
+      "tl": "Anong pagkain ang hindi kayo magkasundo ng partner mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What did college teach you about books?",
+      "tl": "Ano ang itinuro ng college sa iyo tungkol sa libro?",
+      "tag": "story"
+    },
+    {
+      "en": "What did your first job teach you about movies?",
+      "tl": "Ano ang itinuro ng first job sa iyo tungkol sa movies?",
+      "tag": "story"
+    },
+    {
+      "en": "Who is someone you know who is really calm?",
+      "tl": "Sino ang isang taong kilala mo na talagang kalmado?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really brave in your church?",
+      "tl": "Sino ang isang taong talagang matapang sa simbahan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a loyal trait your father has?",
+      "tl": "Anong loyal na trait ang meron ang tatay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a curious trait you inherited from your mother?",
+      "tl": "Anong curious na trait ang namana mo sa nanay mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a truthful trait you inherited from your grandmother?",
+      "tl": "Anong tapat na trait ang namana mo sa lola mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memory from your hometown that still feels painful?",
+      "tl": "Ano ang isang alaala mo sa probinsya mo na masakit?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something nostalgic about the beach?",
+      "tl": "Anong nostalgic na bagay tungkol sa beach?",
+      "tag": "taste"
+    },
+    {
+      "en": "What does your ideal Sunday look like?",
+      "tl": "Ano ang itsura ng ideal mong Linggo?",
+      "tag": "self"
+    },
+    {
+      "en": "What movies do you and your sibling disagree on?",
+      "tl": "Anong movies ang hindi kayo magkasundo ng kapatid mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is your favorite way to spend an afternoon?",
+      "tl": "Ano ang paborito mong gawin sa isang hapon?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a surprising lesson your family taught you?",
+      "tl": "Ano ang isang nakakagulat na aral na itinuro ng pamilya mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a truthful trait your father has?",
+      "tl": "Anong tapat na trait ang meron ang tatay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What texture reminds you of college?",
+      "tl": "Anong texture ang nagpapaalala sa iyo ng college?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a freeing lesson you learned in your first job?",
+      "tl": "Ano ang isang nakakalaya na aral na natutunan mo noong first job?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memorable lesson you learned in high school?",
+      "tl": "Ano ang isang hindi malilimutan na aral na natutunan mo noong high school?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a loyal trait you inherited from your sibling?",
+      "tl": "Anong loyal na trait ang namana mo sa kapatid mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a kind trait your father has?",
+      "tl": "Anong mabait na trait ang meron ang tatay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a creative trait your mother has?",
+      "tl": "Anong creative na trait ang meron ang nanay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memory from your hometown that still feels strange?",
+      "tl": "Ano ang isang alaala mo sa probinsya mo na kakaiba?",
+      "tag": "story"
+    },
+    {
+      "en": "What did high school teach you about music?",
+      "tl": "Ano ang itinuro ng high school sa iyo tungkol sa musika?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something ordinary you learned about sports?",
+      "tl": "Anong ordinaryo na bagay ang natutunan mo tungkol sa sports?",
+      "tag": "taste"
+    },
+    {
+      "en": "What food do you wish you knew more about?",
+      "tl": "Anong pagkain ang wish mong mas alam mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from your old school that still feels vivid?",
+      "tl": "Ano ang isang alaala mo sa dating school mo na vivid?",
+      "tag": "story"
+    },
+    {
+      "en": "What games does your family always talk about?",
+      "tl": "Anong laro ang laging pinag-uusapan ng pamilya mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What sound do you think of when you imagine Japan?",
+      "tl": "Anong tunog ang naiisip mo kapag iniimagine mo ang Japan?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is something quiet about the beach?",
+      "tl": "Anong tahimik na bagay tungkol sa beach?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something lively about the beach?",
+      "tl": "Anong masigla na bagay tungkol sa beach?",
+      "tag": "taste"
+    },
+    {
+      "en": "What sports do you wish you knew more about?",
+      "tl": "Anong sports ang wish mong mas alam mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from your grandmother's house that still feels strange?",
+      "tl": "Ano ang isang alaala mo sa bahay ng lola mo na kakaiba?",
+      "tag": "story"
+    },
+    {
+      "en": "What sports does your class always talk about?",
+      "tl": "Anong sports ang laging pinag-uusapan ng klase mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from your grandmother's house that still feels vivid?",
+      "tl": "Ano ang isang alaala mo sa bahay ng lola mo na vivid?",
+      "tag": "story"
+    },
+    {
+      "en": "What did your first job teach you about food?",
+      "tl": "Ano ang itinuro ng first job sa iyo tungkol sa pagkain?",
+      "tag": "story"
+    },
+    {
+      "en": "What is the first thing you would do if you spent a week in New York?",
+      "tl": "Ano ang una mong gagawin kung isang linggo kang nasa New York?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is the first thing you would do if you spent a week in the mountains?",
+      "tl": "Ano ang una mong gagawin kung isang linggo kang nasa bundok?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is something familiar about your hometown?",
+      "tl": "Anong pamilyar na bagay tungkol sa probinsya mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something important you learned about books?",
+      "tl": "Anong importante na bagay ang natutunan mo tungkol sa libro?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a freeing lesson your barkada taught you?",
+      "tl": "Ano ang isang nakakalaya na aral na itinuro ng barkada mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a change you want but have not started?",
+      "tl": "Anong pagbabago ang gusto mo pero hindi mo pa nasisimulan?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What sound do you think of when you imagine Paris?",
+      "tl": "Anong tunog ang naiisip mo kapag iniimagine mo ang Paris?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a smell that instantly reminds you of your hometown?",
+      "tl": "Anong amoy ang agad nagpapaalala sa iyo ng probinsya mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a simple lesson your neighborhood taught you?",
+      "tl": "Ano ang isang simple na aral na itinuro ng kapitbahayan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What movies does your church always talk about?",
+      "tl": "Anong movies ang laging pinag-uusapan ng simbahan mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something ordinary you learned about movies?",
+      "tl": "Anong ordinaryo na bagay ang natutunan mo tungkol sa movies?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a freeing lesson your neighborhood taught you?",
+      "tl": "Ano ang isang nakakalaya na aral na itinuro ng kapitbahayan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a gentle lesson your family taught you?",
+      "tl": "Ano ang isang mahinahon na aral na itinuro ng pamilya mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a texture that instantly reminds you of a busy market?",
+      "tl": "Anong texture ang agad nagpapaalala sa iyo ng palengke?",
+      "tag": "story"
+    },
+    {
+      "en": "What sound reminds you of your first job?",
+      "tl": "Anong tunog ang nagpapaalala sa iyo ng first job?",
+      "tag": "story"
+    },
+    {
+      "en": "Who is someone you know who is really brave?",
+      "tl": "Sino ang isang taong kilala mo na talagang matapang?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a funny lesson you learned in your first job?",
+      "tl": "Ano ang isang nakakatawa na aral na natutunan mo noong first job?",
+      "tag": "story"
+    },
+    {
+      "en": "What is your strongest opinion about food?",
+      "tl": "Ano ang pinakamatibay na opinyon mo tungkol sa pagkain?",
+      "tag": "values"
+    },
+    {
+      "en": "What music does your neighborhood always talk about?",
+      "tl": "Anong musika ang laging pinag-uusapan ng kapitbahayan mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something you will not compromise on?",
+      "tl": "Anong bagay ang hindi mo ikokompromiso?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a place you want to see before you get older?",
+      "tl": "Anong lugar ang gusto mong makita bago ka tumanda?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What sound do you think of when you imagine New York?",
+      "tl": "Anong tunog ang naiisip mo kapag iniimagine mo ang New York?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is something strange you learned about movies?",
+      "tl": "Anong kakaiba na bagay ang natutunan mo tungkol sa movies?",
+      "tag": "taste"
+    },
+    {
+      "en": "Who is someone who is really funny in your church?",
+      "tl": "Sino ang isang taong talagang nakakatawa sa simbahan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is one step you are taking toward a family?",
+      "tl": "Anong hakbang ang ginagawa mo para sa pamilya?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a memorable lesson your workplace taught you?",
+      "tl": "Ano ang isang hindi malilimutan na aral na itinuro ng trabaho mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a painful lesson you learned in your first job?",
+      "tl": "Ano ang isang masakit na aral na natutunan mo noong first job?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memory from your grandmother's house that still feels quiet?",
+      "tl": "Ano ang isang alaala mo sa bahay ng lola mo na tahimik?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something surprising you learned about movies?",
+      "tl": "Anong nakakagulat na bagay ang natutunan mo tungkol sa movies?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a small thing that instantly annoys you?",
+      "tl": "Anong maliit na bagay ang agad naiinis ka?",
+      "tag": "quirks"
+    },
+    {
+      "en": "What is a simple lesson your workplace taught you?",
+      "tl": "Ano ang isang simple na aral na itinuro ng trabaho mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something peaceful about the beach?",
+      "tl": "Anong payapa na bagay tungkol sa beach?",
+      "tag": "taste"
+    },
+    {
+      "en": "What weather do you think of when you imagine a quiet province?",
+      "tl": "Anong panahon ang naiisip mo kapag iniimagine mo ang tahimik na probinsya?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a loyal trait your mother has?",
+      "tl": "Anong loyal na trait ang meron ang nanay mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a kind trait your teacher has?",
+      "tl": "Anong mabait na trait ang meron ang teacher mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a big lesson your barkada taught you?",
+      "tl": "Ano ang isang malaki na aral na itinuro ng barkada mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really funny in your neighborhood?",
+      "tl": "Sino ang isang taong talagang nakakatawa sa kapitbahayan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is your favorite way to spend a free afternoon?",
+      "tl": "Ano ang paborito mong gawin kapag may free afternoon ka?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a movie or show you can rewatch anytime?",
+      "tl": "Anong movie o show ang kaya mong ulit-ulitin?",
+      "tag": "taste"
+    },
+    {
+      "en": "Which food reminds you of your first job?",
+      "tl": "Anong pagkain ang nagpapaalala sa iyo ng first job?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a smell that instantly reminds you of your old school?",
+      "tl": "Anong amoy ang agad nagpapaalala sa iyo ng dating school mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a memorable lesson you learned in your first job?",
+      "tl": "Ano ang isang hindi malilimutan na aral na natutunan mo noong first job?",
+      "tag": "story"
+    },
+    {
+      "en": "What games do you and your teacher disagree on?",
+      "tl": "Anong laro ang hindi kayo magkasundo ng teacher mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a brave trait your sibling has?",
+      "tl": "Anong matapang na trait ang meron ang kapatid mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something surprising you learned about books?",
+      "tl": "Anong nakakagulat na bagay ang natutunan mo tungkol sa libro?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is something lively about a busy market?",
+      "tl": "Anong masigla na bagay tungkol sa palengke?",
+      "tag": "taste"
+    },
+    {
+      "en": "Who is someone who is really kind in your barkada?",
+      "tl": "Sino ang isang taong talagang mabait sa barkada mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a big lesson you learned in the past year?",
+      "tl": "Ano ang isang malaki na aral na natutunan mo noong nakaraang taon?",
+      "tag": "story"
+    },
+    {
+      "en": "What is the best way to eat sinigang?",
+      "tl": "Ano ang pinakamasarap na paraan para kainin ang sinigang?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a kind trait your best friend has?",
+      "tl": "Anong mabait na trait ang meron ang best friend mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a creative trait you inherited from your grandfather?",
+      "tl": "Anong creative na trait ang namana mo sa lolo mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What does your ideal evening look like?",
+      "tl": "Ano ang itsura ng ideal mong gabi?",
+      "tag": "self"
+    },
+    {
+      "en": "What is a brave trait you inherited from your aunt?",
+      "tl": "Anong matapang na trait ang namana mo sa tita mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a brave trait you inherited from your sibling?",
+      "tl": "Anong matapang na trait ang namana mo sa kapatid mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What sight do you think of when you imagine Paris?",
+      "tl": "Anong tanawin ang naiisip mo kapag iniimagine mo ang Paris?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is a truthful trait your sibling has?",
+      "tl": "Anong tapat na trait ang meron ang kapatid mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something your barkada does that you love?",
+      "tl": "Anong bagay ang ginagawa ng barkada mo na gusto mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a memory from your grandmother's house that still feels simple?",
+      "tl": "Ano ang isang alaala mo sa bahay ng lola mo na simple?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a simple lesson you learned in childhood?",
+      "tl": "Ano ang isang simple na aral na natutunan mo noong pagkabata?",
+      "tag": "story"
+    },
+    {
+      "en": "What games does your class always talk about?",
+      "tl": "Anong laro ang laging pinag-uusapan ng klase mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What did childhood teach you about sports?",
+      "tl": "Ano ang itinuro ng pagkabata sa iyo tungkol sa sports?",
+      "tag": "story"
+    },
+    {
+      "en": "Who is someone who is really creative in your church?",
+      "tl": "Sino ang isang taong talagang creative sa simbahan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What music do you and your teacher disagree on?",
+      "tl": "Anong musika ang hindi kayo magkasundo ng teacher mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something nostalgic about your hometown?",
+      "tl": "Anong nostalgic na bagay tungkol sa probinsya mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What sound reminds you of college?",
+      "tl": "Anong tunog ang nagpapaalala sa iyo ng college?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a calm trait you inherited from your aunt?",
+      "tl": "Anong kalmado na trait ang namana mo sa tita mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something you do that you know is a little silly?",
+      "tl": "Anong bagay ang ginagawa mo na alam mong medyo kalokohan?",
+      "tag": "quirks"
+    },
+    {
+      "en": "Who is someone who is really creative in your workplace?",
+      "tl": "Sino ang isang taong talagang creative sa trabaho mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a painful lesson your neighborhood taught you?",
+      "tl": "Ano ang isang masakit na aral na itinuro ng kapitbahayan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really funny in your barkada?",
+      "tl": "Sino ang isang taong talagang nakakatawa sa barkada mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is the first concert or event you remember?",
+      "tl": "Ano ang unang concert o event na naaalala mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a funny trait you inherited from your aunt?",
+      "tl": "Anong nakakatawa na trait ang namana mo sa tita mo?",
+      "tag": "story"
+    },
+    {
+      "en": "Which food reminds you of childhood?",
+      "tl": "Anong pagkain ang nagpapaalala sa iyo ng pagkabata?",
+      "tag": "story"
+    },
+    {
+      "en": "What taste do you think of when you imagine Boracay?",
+      "tl": "Anong lasa ang naiisip mo kapag iniimagine mo ang Boracay?",
+      "tag": "dreams"
+    },
+    {
+      "en": "What is the best way to eat mango?",
+      "tl": "Ano ang pinakamasarap na paraan para kainin ang mangga?",
+      "tag": "taste"
+    },
+    {
+      "en": "What smell reminds you of childhood?",
+      "tl": "Anong amoy ang nagpapaalala sa iyo ng pagkabata?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a sound that instantly reminds you of a busy market?",
+      "tl": "Anong tunog ang agad nagpapaalala sa iyo ng palengke?",
+      "tag": "story"
+    },
+    {
+      "en": "What did the past year teach you about books?",
+      "tl": "Ano ang itinuro ng nakaraang taon sa iyo tungkol sa libro?",
+      "tag": "story"
+    },
+    {
+      "en": "What food does your workplace always talk about?",
+      "tl": "Anong pagkain ang laging pinag-uusapan ng trabaho mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What games do you wish you knew more about?",
+      "tl": "Anong laro ang wish mong mas alam mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a smell that instantly reminds you of a favorite cafe?",
+      "tl": "Anong amoy ang agad nagpapaalala sa iyo ng paboritong cafe?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something peaceful about a busy market?",
+      "tl": "Anong payapa na bagay tungkol sa palengke?",
+      "tag": "taste"
+    },
+    {
+      "en": "Who is someone who is really creative in your neighborhood?",
+      "tl": "Sino ang isang taong talagang creative sa kapitbahayan mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What games does your workplace always talk about?",
+      "tl": "Anong laro ang laging pinag-uusapan ng trabaho mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a surprising lesson your class taught you?",
+      "tl": "Ano ang isang nakakagulat na aral na itinuro ng klase mo?",
+      "tag": "values"
+    },
+    {
+      "en": "Who is someone who is really loyal in your workplace?",
+      "tl": "Sino ang isang taong talagang loyal sa trabaho mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What texture reminds you of your first job?",
+      "tl": "Anong texture ang nagpapaalala sa iyo ng first job?",
+      "tag": "story"
+    },
+    {
+      "en": "Who is someone who is really brave in your barkada?",
+      "tl": "Sino ang isang taong talagang matapang sa barkada mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a gentle lesson you learned in your first job?",
+      "tl": "Ano ang isang mahinahon na aral na natutunan mo noong first job?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a curious trait you inherited from your grandmother?",
+      "tl": "Anong curious na trait ang namana mo sa lola mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What movies does your workplace always talk about?",
+      "tl": "Anong movies ang laging pinag-uusapan ng trabaho mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What games do you and your partner disagree on?",
+      "tl": "Anong laro ang hindi kayo magkasundo ng partner mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What food does your family always talk about?",
+      "tl": "Anong pagkain ang laging pinag-uusapan ng pamilya mo?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a memory from a busy market that still feels warm?",
+      "tl": "Ano ang isang alaala mo sa palengke na warm?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a place where you feel most like yourself?",
+      "tl": "Anong lugar ang pinaka-ikaw ka?",
+      "tag": "self"
+    },
+    {
+      "en": "What is a painful lesson you learned in the past year?",
+      "tl": "Ano ang isang masakit na aral na natutunan mo noong nakaraang taon?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something useful you learned about games?",
+      "tl": "Anong kapaki-pakinabang na bagay ang natutunan mo tungkol sa laro?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a sight that instantly reminds you of your hometown?",
+      "tl": "Anong tanawin ang agad nagpapaalala sa iyo ng probinsya mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is something important you learned about games?",
+      "tl": "Anong importante na bagay ang natutunan mo tungkol sa laro?",
+      "tag": "taste"
+    },
+    {
+      "en": "What is a truthful trait you inherited from your sibling?",
+      "tl": "Anong tapat na trait ang namana mo sa kapatid mo?",
+      "tag": "story"
+    },
+    {
+      "en": "What is a truthful trait your teacher has?",
+      "tl": "Anong tapat na trait ang meron ang teacher mo?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a calm trait you inherited from your sibling?",
+      "tl": "Anong kalmado na trait ang namana mo sa kapatid mo?",
+      "tag": "story"
+    }
+  ]
+}

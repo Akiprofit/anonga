@@ -20,7 +20,7 @@
 moments with yourself. It comes with **300 built-in questions** in **English and
 Taglish**, arranged into five decks and three conversation moods: **Solo**,
 **Together**, and **Friends**. You can also generate a new deck from an offline
-pool of **996 original questions**.
+pool of **1,702 original questions**.
 
 No account. No ads. No tracking. Your decks, favorites, and custom questions stay
 on your device.
@@ -74,8 +74,8 @@ time with the **EN / TL** button.
 Open **Collections** and choose **Generate deck**. Pick a theme, an optional
 focus, a size (20, 50, 100, or 200), a language, and a category.
 
-- **Deep talk** and **Pinaka-ayaw** themes, with 996 original questions between
-  them
+- **Deep talk**, **Pinaka-ayaw**, and **Getting to know** themes, with 1,702
+  original questions between them
 - **Why?** / **Bakit?** under every card, so the answer needs a reason
 - Preview the whole deck before saving and remove any card you don't want
 - **Regenerate** draws a fresh set and avoids cards you just used
@@ -325,8 +325,9 @@ android/app/build/outputs/apk/release/app-release.apk
 ## Status
 
 **v1.11.0** — Generate a deck. **Collections → Generate deck** builds a 20–200
-question deck from an offline pool of **996 original questions** in **Deep talk**
-and **Pinaka-ayaw**, with a **Why? / Bakit?** follow-up on every card. Preview
+question deck from an offline pool of **1,702 original questions** in **Deep
+talk**, **Pinaka-ayaw**, and **Getting to know**, with a **Why? / Bakit?**
+follow-up on every card. Preview
 the deck and remove cards, regenerate for a fresh set, then save it like any
 other collection. Identical decks are refused, while the same question may still
 appear in different decks. Everything runs on the device: no account, API key,

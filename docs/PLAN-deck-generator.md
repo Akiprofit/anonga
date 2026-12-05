@@ -85,10 +85,11 @@ Current output:
 
 | Theme | Cards | Size | Tags |
 | --- | --- | --- | --- |
-| Deep talk | 974 | 148 KB | self, love, growth, family, past, future, fear, loss, gratitude, values |
-| Pinaka-ayaw | 143 | 19 KB | trait, feeling, situation, behavior |
+| Deep talk | 854 | 129 KB | self, love, growth, family, past, future, fear, loss, gratitude, values |
+| Pinaka-ayaw | 142 | 19 KB | trait, feeling, situation, behavior |
+| Getting to know | 706 | 94 KB | self, story, taste, values, dreams, quirks |
 
-Both themes cover a 50-card deck with no repeats. Each new template frame
+All three themes cover a 50-card deck with no repeats. Each new template frame
 multiplies against the existing slot pools.
 
 ## Sampling
@@ -138,7 +139,7 @@ multiplies against the existing slot pools.
 
 | Phase | Work | State |
 | --- | --- | --- |
-| 1 | Pool pipeline, themes, seeds, templates, builder, tests | done for 2 themes |
+| 1 | Pool pipeline, themes, seeds, templates, builder, tests | done for 3 themes |
 | 2 | Loader + sampler + recent history + deck signature | done |
 | 3 | Generator modal + preview + save + play-card "Why?" | done |
 | 4 | Remaining 6 themes, more templates | next |

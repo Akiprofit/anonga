@@ -41,10 +41,14 @@ const TAG_LABELS = {
   loss: 'Loss',
   gratitude: 'Gratitude',
   values: 'Values',
+  story: 'Stories',
+  taste: 'Taste',
+  dreams: 'Dreams',
+  quirks: 'Quirks',
 };
 
-const THEME_COLLECTION = { deep: 'solo', dislikes: 'together' };
-const THEME_COLOR = { deep: '#3d2f5c', dislikes: '#7b2d3f' };
+const THEME_COLLECTION = { deep: 'solo', dislikes: 'together', 'getting-to-know': 'friends' };
+const THEME_COLOR = { deep: '#3d2f5c', dislikes: '#7b2d3f', 'getting-to-know': '#2f5d7c' };
 const DEFAULT_COLOR = '#c9846f';
 
 let deps = null;

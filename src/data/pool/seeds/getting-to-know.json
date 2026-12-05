@@ -1,0 +1,206 @@
+{
+  "theme": "getting-to-know",
+  "label": "Getting to know",
+  "seeds": [
+    {
+      "tag": "self",
+      "en": "What is a small thing that instantly improves your day?",
+      "tl": "Anong maliit na bagay ang agad nagpapaganda ng araw mo?"
+    },
+    {
+      "tag": "story",
+      "en": "What did you want to be when you were a kid?",
+      "tl": "Ano ang gusto mong maging noong bata ka?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is your comfort food?",
+      "tl": "Ano ang comfort food mo?"
+    },
+    {
+      "tag": "self",
+      "en": "What is something you are quietly proud of?",
+      "tl": "Ano ang isang bagay na tahimik mong ipinagmamalaki?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What is a dream you have not told many people about?",
+      "tl": "Anong pangarap ang hindi mo pa masyadong sinasabi sa iba?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What is a small habit you have that others might find strange?",
+      "tl": "Anong maliit na ugali mo ang baka kakaiba para sa iba?"
+    },
+    {
+      "tag": "values",
+      "en": "What is a rule you live by that others find strange?",
+      "tl": "Anong rule ang sinusunod mo na kakaiba para sa iba?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is a song that always puts you in a good mood?",
+      "tl": "Anong kanta ang laging nagpapaganda ng mood mo?"
+    },
+    {
+      "tag": "story",
+      "en": "What is the story behind your name?",
+      "tl": "Ano ang kwento sa likod ng pangalan mo?"
+    },
+    {
+      "tag": "self",
+      "en": "What is a place where you feel most like yourself?",
+      "tl": "Anong lugar ang pinaka-ikaw ka?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is something you could talk about for hours?",
+      "tl": "Anong bagay ang kaya mong pag-usapan nang ilang oras?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What is something you want to learn this year?",
+      "tl": "Anong bagay ang gusto mong matutunan this year?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What is the last thing that made you laugh out loud?",
+      "tl": "Ano ang huling bagay na nagpatawa sa iyo nang malakas?"
+    },
+    {
+      "tag": "values",
+      "en": "Who is the kindest person you know, and what do they do?",
+      "tl": "Sino ang pinakamabait na taong kilala mo, at ano ang ginagawa nila?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a childhood memory you still think about?",
+      "tl": "Anong alaala noong bata ka ang iniisip mo pa rin?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is a food you will never get tired of?",
+      "tl": "Anong pagkain ang hindi ka magsasawa?"
+    },
+    {
+      "tag": "self",
+      "en": "When do you feel most at peace?",
+      "tl": "Kailan ka pinakapayapa?"
+    },
+    {
+      "tag": "dreams",
+      "en": "If money were not a problem, what would you do first?",
+      "tl": "Kung hindi problema ang pera, ano ang una mong gagawin?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What is something you do that you know is a little silly?",
+      "tl": "Anong bagay ang ginagawa mo na alam mong medyo kalokohan?"
+    },
+    {
+      "tag": "values",
+      "en": "What is a quality you look for in a friend?",
+      "tl": "Anong quality ang hinahanap mo sa isang kaibigan?"
+    },
+    {
+      "tag": "story",
+      "en": "What is the best trip you have ever taken?",
+      "tl": "Ano ang pinakamagandang trip na nagawa mo?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is your favorite way to spend a free afternoon?",
+      "tl": "Ano ang paborito mong gawin kapag may free afternoon ka?"
+    },
+    {
+      "tag": "self",
+      "en": "What is something you are good at that surprises people?",
+      "tl": "Anong bagay ang magaling ka na nakakagulat sa iba?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What is a place you want to see before you get older?",
+      "tl": "Anong lugar ang gusto mong makita bago ka tumanda?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What is a small thing that instantly annoys you?",
+      "tl": "Anong maliit na bagay ang agad naiinis ka?"
+    },
+    {
+      "tag": "values",
+      "en": "What does loyalty look like to you?",
+      "tl": "Ano ang itsura ng loyalty para sa iyo?"
+    },
+    {
+      "tag": "story",
+      "en": "What is something you believed as a kid that makes you laugh now?",
+      "tl": "Anong pinaniniwalaan mo noong bata ka na nakakatawa na ngayon?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is a movie or show you can rewatch anytime?",
+      "tl": "Anong movie o show ang kaya mong ulit-ulitin?"
+    },
+    {
+      "tag": "self",
+      "en": "What is something you wish people knew about you?",
+      "tl": "Anong bagay ang gusto mong malaman ng mga tao tungkol sa iyo?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What is a skill you wish you had?",
+      "tl": "Anong skill ang wish mong meron ka?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What is your most useless talent?",
+      "tl": "Ano ang pinaka-useless na talent mo?"
+    },
+    {
+      "tag": "values",
+      "en": "What is a promise you always keep?",
+      "tl": "Anong pangako ang lagi mong tinutupad?"
+    },
+    {
+      "tag": "story",
+      "en": "What is the first concert or event you remember?",
+      "tl": "Ano ang unang concert o event na naaalala mo?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is your go-to order at a cafe?",
+      "tl": "Ano ang go-to order mo sa cafe?"
+    },
+    {
+      "tag": "self",
+      "en": "What is a compliment you still remember?",
+      "tl": "Anong compliment ang naaalala mo pa rin?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What is something you would try if you knew you could not fail?",
+      "tl": "Anong bagay ang susubukan mo kung alam mong hindi ka mabibigo?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What is a weird food combination you enjoy?",
+      "tl": "Anong kakaibang kombinasyon ng pagkain ang gusto mo?"
+    },
+    {
+      "tag": "values",
+      "en": "What is something you will not compromise on?",
+      "tl": "Anong bagay ang hindi mo ikokompromiso?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a tradition from your family that you want to keep?",
+      "tl": "Anong tradisyon ng pamilya mo ang gusto mong ituloy?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is a hobby you want to get into?",
+      "tl": "Anong hobby ang gusto mong subukan?"
+    }
+  ]
+}

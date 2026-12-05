@@ -9,6 +9,11 @@
       "id": "dislikes",
       "label": "Pinaka-ayaw",
       "description": "Things you would rather never feel, see, or deal with."
+    },
+    {
+      "id": "getting-to-know",
+      "label": "Getting to know",
+      "description": "Easy openings for new people and old friends."
     }
   ]
 }

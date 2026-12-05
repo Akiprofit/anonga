@@ -34,6 +34,13 @@ describe('questionPool', () => {
     expect(first.cards.length).toBeGreaterThan(50);
   });
 
+  it('has a loadable pool for every registered theme', async () => {
+    for (const theme of listThemes()) {
+      const pool = await loadTheme(theme.id);
+      expect(pool.cards.length, theme.id).toBeGreaterThan(50);
+    }
+  });
+
   it('rejects an unknown theme', async () => {
     await expect(loadTheme('nope')).rejects.toThrow('Unknown question theme');
   });

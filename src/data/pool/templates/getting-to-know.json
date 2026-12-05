@@ -1,0 +1,259 @@
+{
+  "theme": "getting-to-know",
+  "label": "Getting to know",
+  "slots": {
+    "sense": {
+      "en": ["smell", "sound", "taste", "texture", "sight"],
+      "tl": ["amoy", "tunog", "lasa", "texture", "tanawin"]
+    },
+    "place": {
+      "en": ["your hometown", "your grandmother's house", "the beach", "a busy market", "your old school", "a favorite cafe"],
+      "tl": ["probinsya mo", "bahay ng lola mo", "beach", "palengke", "dating school mo", "paboritong cafe"]
+    },
+    "daypart": {
+      "en": ["morning", "afternoon", "evening", "Sunday", "weekend"],
+      "tl": ["umaga", "hapon", "gabi", "Linggo", "weekend"]
+    },
+    "daypartPhrase": {
+      "en": ["a morning", "an afternoon", "an evening", "a Sunday", "a weekend"],
+      "tl": ["isang umaga", "isang hapon", "isang gabi", "isang Linggo", "isang weekend"]
+    },
+    "quality": {
+      "en": ["kind", "funny", "curious", "calm", "brave", "truthful", "creative", "loyal"],
+      "tl": ["mabait", "nakakatawa", "curious", "kalmado", "matapang", "tapat", "creative", "loyal"]
+    },
+    "kindness": {
+      "en": ["kind", "thoughtful", "generous", "funny", "brave", "truthful", "sweet", "surprising"],
+      "tl": ["mabait", "maalalahanin", "mapagbigay", "nakakatawa", "matapang", "tapat", "sweet", "nakakagulat"]
+    },
+    "topic": {
+      "en": ["music", "food", "movies", "books", "games", "sports"],
+      "tl": ["musika", "pagkain", "movies", "libro", "laro", "sports"]
+    },
+    "goal": {
+      "en": ["a home of your own", "your own business", "a quieter life", "more travel", "a family", "a creative career"],
+      "tl": ["sariling bahay", "sariling negosyo", "mas tahimik na buhay", "mas madalas na travel", "pamilya", "creative career"]
+    },
+    "era": {
+      "en": ["childhood", "high school", "college", "your first job", "the past year"],
+      "tl": ["pagkabata", "high school", "college", "first job", "nakaraang taon"]
+    },
+    "dreamPlace": {
+      "en": ["Japan", "Boracay", "the mountains", "Paris", "a quiet province", "New York"],
+      "tl": ["Japan", "Boracay", "bundok", "Paris", "tahimik na probinsya", "New York"]
+    },
+    "dreamSense": {
+      "en": ["smell", "sound", "taste", "sight", "weather", "color"],
+      "tl": ["amoy", "tunog", "lasa", "tanawin", "panahon", "kulay"]
+    },
+    "group": {
+      "en": ["family", "barkada", "workplace", "class", "neighborhood", "church"],
+      "tl": ["pamilya", "barkada", "trabaho", "klase", "kapitbahayan", "simbahan"]
+    },
+    "relative": {
+      "en": ["mother", "father", "sibling", "grandmother", "grandfather", "aunt"],
+      "tl": ["nanay", "tatay", "kapatid", "lola", "lolo", "tita"]
+    },
+    "person": {
+      "en": ["mother", "father", "best friend", "partner", "sibling", "teacher"],
+      "tl": ["nanay", "tatay", "best friend", "partner", "kapatid", "teacher"]
+    },
+    "food": {
+      "en": ["adobo", "sinigang", "fried chicken", "pancit", "mango", "chocolate", "coffee", "bread"],
+      "tl": ["adobo", "sinigang", "fried chicken", "pancit", "mangga", "tsokolate", "kape", "tinapay"]
+    },
+    "placeAdj": {
+      "en": ["beautiful", "peaceful", "crowded", "nostalgic", "quiet", "lively", "familiar", "strange"],
+      "tl": ["maganda", "payapa", "masikip", "nostalgic", "tahimik", "masigla", "pamilyar", "kakaiba"]
+    },
+    "memoryAdj": {
+      "en": ["happy", "funny", "strange", "quiet", "painful", "simple", "warm", "vivid"],
+      "tl": ["masaya", "nakakatawa", "kakaiba", "tahimik", "masakit", "simple", "warm", "vivid"]
+    },
+    "lessonAdj": {
+      "en": ["memorable", "surprising", "funny", "painful", "freeing", "simple", "big", "gentle"],
+      "tl": ["hindi malilimutan", "nakakagulat", "nakakatawa", "masakit", "nakakalaya", "simple", "malaki", "mahinahon"]
+    },
+    "thingAdj": {
+      "en": ["surprising", "memorable", "funny", "painful", "useful", "ordinary", "important", "strange"],
+      "tl": ["nakakagulat", "hindi malilimutan", "nakakatawa", "masakit", "kapaki-pakinabang", "ordinaryo", "importante", "kakaiba"]
+    }
+  },
+  "templates": [
+    {
+      "tag": "self",
+      "en": "What is one small joy you never skip?",
+      "tl": "Anong maliit na saya ang hindi mo nilalaktawan?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a {sense} that instantly reminds you of {place}?",
+      "tl": "Anong {sense} ang agad nagpapaalala sa iyo ng {place}?"
+    },
+    {
+      "tag": "self",
+      "en": "What does your ideal {daypart} look like?",
+      "tl": "Ano ang itsura ng ideal mong {daypart}?"
+    },
+    {
+      "tag": "values",
+      "en": "Who is someone you know who is really {quality}?",
+      "tl": "Sino ang isang taong kilala mo na talagang {quality}?"
+    },
+    {
+      "tag": "taste",
+      "en": "What {topic} could you talk about for hours?",
+      "tl": "Anong {topic} ang kaya mong pag-usapan nang ilang oras?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What is one step you are taking toward {goal}?",
+      "tl": "Anong hakbang ang ginagawa mo para sa {goal}?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a memory from {era} that always makes you smile?",
+      "tl": "Anong alaala noong {era} ang laging nagpapangiti sa iyo?"
+    },
+    {
+      "tag": "values",
+      "en": "What is something you would never do, even for money?",
+      "tl": "Anong bagay ang hindi mo gagawin kahit may bayad?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is your favorite way to spend {daypartPhrase}?",
+      "tl": "Ano ang paborito mong gawin sa {daypartPhrase}?"
+    },
+    {
+      "tag": "self",
+      "en": "What is something you do just for yourself?",
+      "tl": "Anong bagay ang ginagawa mo para sa sarili mo lang?"
+    },
+    {
+      "tag": "self",
+      "en": "What would you miss most about home if you moved to {dreamPlace}?",
+      "tl": "Ano ang pinakamamiss mo sa bahay kung lilipat ka sa {dreamPlace}?"
+    },
+    {
+      "tag": "values",
+      "en": "What is your strongest opinion about {topic}?",
+      "tl": "Ano ang pinakamatibay na opinyon mo tungkol sa {topic}?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What is a change you want but have not started?",
+      "tl": "Anong pagbabago ang gusto mo pero hindi mo pa nasisimulan?"
+    },
+    {
+      "tag": "values",
+      "en": "What is a {kindness} thing someone did for you recently?",
+      "tl": "Anong {kindness} na bagay ang ginawa sa iyo ng isang tao recently?"
+    },
+    {
+      "tag": "self",
+      "en": "What is a {sense} you would miss the most?",
+      "tl": "Anong {sense} ang pinakamamimiss mo?"
+    },
+    {
+      "tag": "values",
+      "en": "Who is someone who is really {quality} in your {group}?",
+      "tl": "Sino ang isang taong talagang {quality} sa {group} mo?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a {quality} trait you inherited from your {relative}?",
+      "tl": "Anong {quality} na trait ang namana mo sa {relative} mo?"
+    },
+    {
+      "tag": "taste",
+      "en": "What {topic} do you wish you knew more about?",
+      "tl": "Anong {topic} ang wish mong mas alam mo?"
+    },
+    {
+      "tag": "values",
+      "en": "What is a {quality} trait your {person} has?",
+      "tl": "Anong {quality} na trait ang meron ang {person} mo?"
+    },
+    {
+      "tag": "story",
+      "en": "What did {era} teach you about {topic}?",
+      "tl": "Ano ang itinuro ng {era} sa iyo tungkol sa {topic}?"
+    },
+    {
+      "tag": "self",
+      "en": "What small thing made your week better?",
+      "tl": "Anong maliit na bagay ang nagpaganda ng week mo?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What is the first thing you would do if you spent a week in {dreamPlace}?",
+      "tl": "Ano ang una mong gagawin kung isang linggo kang nasa {dreamPlace}?"
+    },
+    {
+      "tag": "values",
+      "en": "What is something your {group} does that you love?",
+      "tl": "Anong bagay ang ginagawa ng {group} mo na gusto mo?"
+    },
+    {
+      "tag": "self",
+      "en": "Which quality do you wish you had more of?",
+      "tl": "Anong quality ang wish mong mas meron ka?"
+    },
+    {
+      "tag": "values",
+      "en": "What {topic} do you and your {person} disagree on?",
+      "tl": "Anong {topic} ang hindi kayo magkasundo ng {person} mo?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is the best way to eat {food}?",
+      "tl": "Ano ang pinakamasarap na paraan para kainin ang {food}?"
+    },
+    {
+      "tag": "story",
+      "en": "Which food reminds you of {era}?",
+      "tl": "Anong pagkain ang nagpapaalala sa iyo ng {era}?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is something {placeAdj} about {place}?",
+      "tl": "Anong {placeAdj} na bagay tungkol sa {place}?"
+    },
+    {
+      "tag": "taste",
+      "en": "What {topic} does your {group} always talk about?",
+      "tl": "Anong {topic} ang laging pinag-uusapan ng {group} mo?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What {dreamSense} do you think of when you imagine {dreamPlace}?",
+      "tl": "Anong {dreamSense} ang naiisip mo kapag iniimagine mo ang {dreamPlace}?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a {lessonAdj} lesson you learned in {era}?",
+      "tl": "Ano ang isang {lessonAdj} na aral na natutunan mo noong {era}?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is something {thingAdj} you learned about {topic}?",
+      "tl": "Anong {thingAdj} na bagay ang natutunan mo tungkol sa {topic}?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a memory from {place} that still feels {memoryAdj}?",
+      "tl": "Ano ang isang alaala mo sa {place} na {memoryAdj}?"
+    },
+    {
+      "tag": "story",
+      "en": "What {sense} reminds you of {era}?",
+      "tl": "Anong {sense} ang nagpapaalala sa iyo ng {era}?"
+    },
+    {
+      "tag": "values",
+      "en": "What is a {lessonAdj} lesson your {group} taught you?",
+      "tl": "Ano ang isang {lessonAdj} na aral na itinuro ng {group} mo?"
+    }
+  ]
+}

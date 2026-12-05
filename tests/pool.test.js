@@ -3,7 +3,8 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const POOL_DIR = join(process.cwd(), 'src', 'data', 'pool');
-const THEMES = ['deep', 'dislikes'];
+const THEMES = JSON.parse(readFileSync(join(POOL_DIR, 'themes.json'), 'utf8'))
+  .themes.map((theme) => theme.id);
 
 function normalize(text) {
   return String(text)
