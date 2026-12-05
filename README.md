@@ -12,14 +12,15 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.10.1" src="https://img.shields.io/badge/version-1.10.1-C9846F?style=for-the-badge" />
+  <img alt="Version 1.11.0" src="https://img.shields.io/badge/version-1.11.0-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
 **AnoNga?** is an offline conversation-card app for couples, friends, and quiet
 moments with yourself. It comes with **300 built-in questions** in **English and
 Taglish**, arranged into five decks and three conversation moods: **Solo**,
-**Together**, and **Friends**.
+**Together**, and **Friends**. You can also generate a new deck from an offline
+pool of **996 original questions**.
 
 No account. No ads. No tracking. Your decks, favorites, and custom questions stay
 on your device.
@@ -37,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.10.1.apk` from the latest release.
+1. Download `AnoNga-1.11.0.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -67,6 +68,22 @@ The latest signed Android APK is on the
 
 Every question is available in **English** and **Taglish**, switchable at any
 time with the **EN / TL** button.
+
+### Generate a deck
+
+Open **Collections** and choose **Generate deck**. Pick a theme, an optional
+focus, a size (20, 50, 100, or 200), a language, and a category.
+
+- **Deep talk** and **Pinaka-ayaw** themes, with 996 original questions between
+  them
+- **Why?** / **Bakit?** under every card, so the answer needs a reason
+- Preview the whole deck before saving and remove any card you don't want
+- **Regenerate** draws a fresh set and avoids cards you just used
+- The same question may appear in different decks, but two decks can never hold
+  the same set
+- Generated decks appear in Decks and Collections and are included in backups
+
+Everything runs on the device: no account, no API key, no network call.
 
 ### Conversation-card play
 
@@ -98,6 +115,7 @@ to open that collection at the matching card.
 
 ### Collections
 
+- Generate a new collection from the offline question pool
 - Create your own collection with a name, description, and category
 - Categories: **Solo**, **Together**, or **Friends**
 - Edit a collection's name, description, category, and color after creating it
@@ -289,10 +307,14 @@ android/app/build/outputs/apk/release/app-release.apk
 │   │   ├── app.js              # Sessions, collections, import, themes, dialogs
 │   │   ├── cardThemes.js       # Card theme definitions and persistence
 │   │   ├── dataTransfer.js     # Backup, restore, and CSV export helpers
+│   │   ├── deckGenerator.js    # Generate-deck form, preview, and save
+│   │   ├── questionPool.js     # Lazy pool loader, sampler, duplicate checks
 │   │   └── storage.js          # Local storage helpers
 │   ├── data/questions.js       # 300 built-in English/Taglish questions
+│   ├── data/pool/              # Generated pools, seeds, and templates
 │   ├── style.css               # Layout, themes, modals, responsive styles
 │   └── main.js                 # App entry point
+├── scripts/build-pool.mjs      # Rebuilds the offline question pools
 ├── samples/                    # Example CSV files
 ├── android/                    # Capacitor Android project
 └── docs/icon.png               # App icon used by this README
@@ -301,6 +323,14 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.11.0** — Generate a deck. **Collections → Generate deck** builds a 20–200
+question deck from an offline pool of **996 original questions** in **Deep talk**
+and **Pinaka-ayaw**, with a **Why? / Bakit?** follow-up on every card. Preview
+the deck and remove cards, regenerate for a fresh set, then save it like any
+other collection. Identical decks are refused, while the same question may still
+appear in different decks. Everything runs on the device: no account, API key,
+or network call.
 
 **v1.10.1** — Layout fixes. The **Restore Backup** button in the Your Data
 section no longer overflows the screen edge on narrow phones; backup and restore
