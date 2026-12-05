@@ -1,0 +1,169 @@
+# Plan: In-app deck generator
+
+Status: built end to end. Phase 1 (pool), 2 (loader/sampler) and 3 (UI) are
+done. Device verification is pending; the headless browser flow passes.
+
+## Goal
+
+Let a user describe a deck (theme, size, language, notes) and get a ready-to-play
+collection inside AnoNga. No CSV file, no export/import round trip.
+
+## Rules
+
+1. **Every question asks why.** Each card carries a follow-up prompt, "Why?" /
+   "Bakit?", so the answer needs an explanation. The prompt is UI, not data, so
+   it is not stored per card.
+2. **Questions have a theme.** Every card carries a `tag` inside its theme:
+   `trait`, `feeling`, `situation`, `behavior` for Pinaka-ayaw; `self`, `love`,
+   `growth`, `family`, `past`, `future`, `fear`, `loss`, `gratitude`, `values`
+   for Deep talk. A deck can be generated from one tag or from the whole theme.
+3. **No duplicate deck.** Two decks may never hold the same card set. Saving a
+   generated deck compares a signature (sorted normalized EN + TL pairs,
+   hashed) against every existing deck and refuses a collision. Deck names must
+   also be unique.
+4. **Duplicate question across decks is allowed.** A question is blocked only
+   inside one deck, using the same normalized EN + TL rule as CSV append.
+5. **Nothing is saved until Save Deck.** Cancel and Back discard.
+
+## User flow
+
+1. Collections → **Generate deck**.
+2. Form: theme, optional focus tag, question count (20 / 50 / 100 / 200),
+   language (Both / English / Taglish), category (Solo / Together / Friends).
+3. **Generate** → preview with the question list, each item removable.
+4. **Save deck** → written to `anonga_custom_decks`, appears in Decks and
+   Collections immediately, auto-backup runs as usual.
+
+## Data model
+
+Card inside the pool:
+
+```json
+{ "en": "What is the most annoying trait a person can have?", "tl": "Ano ang pinaka-nakakainis na trait na pwedeng meron ang isang tao?", "tag": "trait" }
+```
+
+Deck written to storage keeps the existing shape, plus the tag:
+
+```json
+{
+  "id": "custom_<timestamp>",
+  "name": "Pinaka-ayaw · Traits",
+  "description": "Generated from Pinaka-ayaw · Traits",
+  "collection": "together",
+  "count": 50,
+  "questions": [{ "id": "custom_..._q0", "en": "...", "tl": "...", "tag": "trait" }],
+  "color": "#7b2d3f",
+  "theme": "warm",
+  "isCustom": true,
+  "generated": true
+}
+```
+
+English-only mirrors `en` into `tl`; Taglish-only mirrors `tl` into `en`.
+
+## Files
+
+```
+src/data/pool/themes.json              theme registry
+src/data/pool/seeds/<theme>.json       hand-written originals, tagged
+src/data/pool/templates/<theme>.json   slot pools + sentence frames
+src/data/pool/<theme>.json             generated, loaded lazily by the app
+scripts/build-pool.mjs                 builder
+src/features/questionPool.js           lazy loader, sampler, recent history,
+                                       duplicate keys, deck signature
+src/features/deckGenerator.js          modal form, preview, save
+```
+
+- `npm run build:pool` rebuilds every theme.
+- Deterministic seed, so a rebuild gives the same pool.
+- Dedupes exact normalized EN + TL pairs inside a theme.
+- Compact output, one file per theme, loaded on first use only.
+- The main bundle stays at ~152 KB; pools ship as separate chunks (deep
+  146 KB, dislikes 18 KB).
+
+Current output:
+
+| Theme | Cards | Size | Tags |
+| --- | --- | --- | --- |
+| Deep talk | 974 | 148 KB | self, love, growth, family, past, future, fear, loss, gratitude, values |
+| Pinaka-ayaw | 143 | 19 KB | trait, feeling, situation, behavior |
+
+Both themes cover a 50-card deck with no repeats. Each new template frame
+multiplies against the existing slot pools.
+
+## Sampling
+
+- Seeded partial shuffle over the theme's card indices, take N.
+- Drop exact duplicates against the deck being built.
+- Prefer cards not in the theme's recent-history list (last 400 keys), so
+  regenerating gives fresh cards instead of the same draw.
+- Top up from recent cards when the fresh pool runs out, so a small theme still
+  fills the requested size.
+- Back clears the current draw; Regenerate excludes the current preview cards.
+- Deck signature check runs after sampling, before save.
+
+## Duplicate rules
+
+- Normalize: trim, collapse spaces, lowercase, strip punctuation, treat
+  hyphens/slashes as spaces.
+- Block an exact normalized EN + TL pair inside the deck being built.
+- Skip a pair already in the target deck (same rule as CSV append).
+- Same question may exist in a different deck.
+- Deck signature = sorted normalized `en|tl` keys hashed to 8 hex chars.
+
+## UI
+
+- `generateDeckModal`: form and preview in one bottom sheet, same modal styling
+  as the rest of the app.
+- Form controls are real radio groups (`role="radiogroup"` + `aria-checked`).
+- Preview lists every card with its translation, an italic "Why?" line and a
+  small remove control (44 px touch target).
+- Sticky action bar with a fade so content scrolls under it instead of being
+  sliced; Save stays reachable at 200 cards.
+- The play card shows the "Why?" line under the question, in the deck's
+  language, on both faces.
+- Loading, empty and error states use in-app toasts, never native dialogs.
+- Buttons keep the v1.10.1 rule: wrap-safe, 12 px gaps, never touch the edge.
+
+## Edge cases
+
+- 200 cards on a low-end phone: the preview list scrolls inside the modal.
+- User edits a question into an exact duplicate: not possible in the current
+  read-only preview; removing is the only edit.
+- App closed mid-generation: nothing persisted.
+- Custom notes: not in v1; theme + tag + category cover the request.
+- Backup size: 200 bilingual cards is small (~60 KB).
+
+## Phases
+
+| Phase | Work | State |
+| --- | --- | --- |
+| 1 | Pool pipeline, themes, seeds, templates, builder, tests | done for 2 themes |
+| 2 | Loader + sampler + recent history + deck signature | done |
+| 3 | Generator modal + preview + save + play-card "Why?" | done |
+| 4 | Remaining 6 themes, more templates | next |
+| 5 | Unslop polish pass on existing chrome (labels, gradients, duplicate language control) | next |
+
+## Testing
+
+- `tests/pool.test.js`: card shape, count, duplicates, unfilled slots, tags.
+- `tests/questionPool.test.js`: loader cache, sampling, tag filter, exclusions,
+  determinism, top-up, signatures, recent history.
+- `tests/deckGenerator.test.js`: language mapping, names, deck shape.
+- `tests/deckGeneratorFlow.test.js`: real `index.html` markup, open → generate →
+  remove → save, language mirroring, name collision guard.
+- Headless Chrome (390×844): form fits without scrolling, no horizontal
+  overflow, action bar visible, 50-card preview, light and dark.
+- Device: generate 50, play, favorite, back up, restore, confirm counts.
+- Never clear storage during tests; use a throwaway deck.
+
+## Open decisions
+
+1. ~~"Why?" on every card app-wide, or only generated decks?~~ Every card,
+   app-wide.
+2. ~~Generated decks in the normal list, or a "Generated" filter?~~ Normal list;
+   `generated: true` is kept for a future filter.
+3. ~~English-only: mirror to Taglish or hide the flip?~~ Mirror, so the flip
+   always shows something.
+4. Remaining polish: one language control instead of header + settings, sentence
+   case for section labels, flat chrome instead of hue gradients.

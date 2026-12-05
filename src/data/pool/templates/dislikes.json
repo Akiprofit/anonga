@@ -1,0 +1,120 @@
+{
+  "theme": "dislikes",
+  "label": "Pinaka-ayaw",
+  "slots": {
+    "adj": {
+      "en": ["annoying", "disrespectful", "fake", "selfish", "dismissive", "entitled", "careless", "two-faced"],
+      "tl": ["nakakainis", "bastos", "fake", "selfish", "dismissive", "entitled", "careless", "two-faced"]
+    },
+    "behavior": {
+      "en": ["lying", "gossiping", "being late", "canceling plans", "bragging", "talking over people", "playing the victim", "giving unsolicited advice"],
+      "tl": ["pagsisinungaling", "tsismis", "pagiging late", "pag-cancel ng plano", "pagyayabang", "pagsingit sa usapan", "pagpapavictim", "pagbibigay ng advice na hindi hinihingi"]
+    },
+    "feeling": {
+      "en": ["being ignored", "being taken for granted", "being lied to", "being left out", "being misunderstood", "being rushed", "being judged", "being forgotten"],
+      "tl": ["pagiging ignored", "pagiging taken for granted", "pagsisinungaling sa iyo", "pagiging left out", "hindi pagkaintindi", "pagmamadali", "paghusga", "pagkakalimutan"]
+    },
+    "situation": {
+      "en": ["a first date", "a family reunion", "a group project", "a job interview", "a long commute", "a party where you know no one"],
+      "tl": ["first date", "family reunion", "group project", "job interview", "mahabang byahe", "party na wala kang kilala"]
+    },
+    "trait": {
+      "en": ["being fake", "being late", "being a know-it-all", "being too negative", "being indecisive", "being rude to staff", "being glued to the phone", "being a gossip"],
+      "tl": ["pagiging fake", "pagiging late", "pagiging know-it-all", "sobrang negativity", "pagiging indecisive", "pagiging bastos sa staff", "laging nakatutok sa phone", "pagiging tsismoso"]
+    },
+    "traitNoun": {
+      "en": ["habit of being late", "need to be right", "negative outlook", "habit of indecision", "rudeness to staff", "phone habit", "gossip habit", "fake persona"],
+      "tl": ["ugali ng pagiging late", "pangangailangang laging tama", "negatibong pananaw", "ugali ng pagiging indecisive", "pagiging bastos sa staff", "ugali sa phone", "ugali ng tsismis", "pagiging fake"]
+    },
+    "remarkAdj": {
+      "en": ["condescending", "dismissive", "hurtful", "passive-aggressive", "disrespectful", "fake", "entitled", "careless"],
+      "tl": ["mapangmata", "mapanghamak", "nakakasakit", "passive-aggressive", "bastos", "fake", "entitled", "careless"]
+    },
+    "dateAdj": {
+      "en": ["awkward", "thoughtless", "disrespectful", "fake", "selfish", "dismissive", "careless"],
+      "tl": ["awkward", "walang pakialam", "bastos", "fake", "selfish", "dismissive", "careless"]
+    }
+  },
+  "templates": [
+    {
+      "tag": "trait",
+      "en": "What is the most {adj} trait a person can have?",
+      "tl": "Ano ang pinaka-{adj} na trait na pwedeng meron ang isang tao?"
+    },
+    {
+      "tag": "behavior",
+      "en": "What do you hate most about {behavior}?",
+      "tl": "Ano ang pinaka-ayaw mo sa {behavior}?"
+    },
+    {
+      "tag": "situation",
+      "en": "What do you hate feeling before {situation}?",
+      "tl": "Ano ang ayaw mong maramdaman bago ang {situation}?"
+    },
+    {
+      "tag": "trait",
+      "en": "What is the fastest way to lose your respect?",
+      "tl": "Ano ang pinakamabilis na paraan para mawala ang respeto mo?"
+    },
+    {
+      "tag": "trait",
+      "en": "What is the worst part of {trait}?",
+      "tl": "Ano ang pinakamasamang parte ng {trait}?"
+    },
+    {
+      "tag": "situation",
+      "en": "What do you never want to feel again after {situation}?",
+      "tl": "Ano ang ayaw mo nang maramdaman muli pagkatapos ng {situation}?"
+    },
+    {
+      "tag": "situation",
+      "en": "What is the most {dateAdj} thing a person can do on a first date?",
+      "tl": "Ano ang pinaka-{dateAdj} na pwedeng gawin ng isang tao sa first date?"
+    },
+    {
+      "tag": "behavior",
+      "en": "Why do people tolerate {behavior}?",
+      "tl": "Bakit tinotolerate ng mga tao ang {behavior}?"
+    },
+    {
+      "tag": "situation",
+      "en": "What do you dislike most about {situation}?",
+      "tl": "Ano ang pinaka-ayaw mo sa {situation}?"
+    },
+    {
+      "tag": "feeling",
+      "en": "How do you avoid {feeling}?",
+      "tl": "Paano mo iniiwasan ang {feeling}?"
+    },
+    {
+      "tag": "trait",
+      "en": "What do you want to change about your {traitNoun}?",
+      "tl": "Ano ang gusto mong baguhin sa {traitNoun} mo?"
+    },
+    {
+      "tag": "trait",
+      "en": "What is the most {remarkAdj} thing someone can say to you?",
+      "tl": "Ano ang pinaka-{remarkAdj} na pwedeng sabihin sa iyo ng isang tao?"
+    },
+    {
+      "tag": "behavior",
+      "en": "Why do people think {behavior} is okay?",
+      "tl": "Bakit tingin ng mga tao okay lang ang {behavior}?"
+    },
+    {
+      "tag": "situation",
+      "en": "What do you hate about {situation}?",
+      "tl": "Ano ang ayaw mo sa {situation}?"
+    },
+    {
+      "tag": "feeling",
+      "en": "What makes {feeling} so hard?",
+      "tl": "Ano ang nagpapahirap sa {feeling}?"
+    },
+    {
+      "tag": "trait",
+      "en": "How does {trait} affect your trust?",
+      "tl": "Paano naaapektuhan ng {trait} ang tiwala mo?"
+    }
+  ]
+}

@@ -17,6 +17,7 @@ import {
   questionsToCsv,
   csvFilename,
 } from './dataTransfer.js';
+import { initDeckGenerator } from './deckGenerator.js';
 
 // Lucide icon SVG data
 const iconSvgs = {
@@ -124,7 +125,7 @@ const SESSION_PROGRESS_KEY = 'anonga_session_progress';
 const APPEARANCE_KEY = 'anonga_appearance';
 const SHUFFLE_ON_OPEN_KEY = 'anonga_shuffle_on_open';
 const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
-const APP_VERSION = '1.10.1';
+const APP_VERSION = '1.11.0';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -811,6 +812,24 @@ function setupEventListeners() {
   if (mixDecksBtn) {
     mixDecksBtn.addEventListener('click', openMixDecksModal);
   }
+
+  initDeckGenerator({
+    getDecks: () => allDecks,
+    addDeck: (deck) => {
+      const next = allDecks.concat(deck);
+      // Persist first: only show the deck if the write actually succeeded.
+      if (!writeJson(CUSTOM_DECKS_KEY, customDecksFrom(next))) {
+        notifySaveFailure();
+        return false;
+      }
+      allDecks = next;
+      renderDecksList();
+      renderCollectionsTab();
+      return true;
+    },
+    showToast,
+    themeForCollection,
+  });
 
   // Bind Edit Details once. Previously it was assigned each time the info modal
   // opened, which left the button dead if that assignment was ever skipped.
@@ -2619,6 +2638,16 @@ function scheduleCardTextFit() {
   requestAnimationFrame(() => fitCardQuestionText());
 }
 
+function setWhyVisible(visible) {
+  const text = currentLanguage === 'en' ? 'Why?' : 'Bakit?';
+  ['questionWhy', 'cardBackWhy'].forEach((id) => {
+    const node = document.getElementById(id);
+    if (!node) return;
+    node.textContent = text;
+    node.classList.toggle('hidden', !visible);
+  });
+}
+
 function renderCardContent() {
   const total = currentDeckQuestions.length;
   const question = getCurrentQuestion();
@@ -2632,6 +2661,7 @@ function renderCardContent() {
   if (!question) {
     setText('questionText', 'This deck has no questions yet.');
     setText('cardBackText', 'Open Info to add a question, or create a new collection.');
+    setWhyVisible(false);
     setText('cardDeckLabel', (currentDeck?.name || 'Deck').toUpperCase());
     setText('cardBackLabel', 'Empty deck');
     setText('cardCounter', '0 / 0');
@@ -2658,6 +2688,7 @@ function renderCardContent() {
 
   setText('questionText', front);
   setText('cardBackText', backText);
+  setWhyVisible(true);
   setText('cardDeckLabel', (currentDeck?.name || 'Deck').toUpperCase());
   setText('cardBackLabel', backLabel);
   setText('cardCounter', `${sessionPosition + 1} / ${total}`);
@@ -3271,7 +3302,7 @@ function closeModals() {
   const addQuestionsModal = document.getElementById('addQuestionsModal');
   const addQuestionsWasOpen = Boolean(addQuestionsModal && !addQuestionsModal.classList.contains('hidden'));
 
-  ['favoritesModal', 'deckInfoModal', 'themeModal', 'createDeckModal', 'addQuestionsModal', 'resetDataModal', 'mixDecksModal', 'moveQuestionsModal', 'settingsModal'].forEach((id) => {
+  ['favoritesModal', 'deckInfoModal', 'themeModal', 'createDeckModal', 'addQuestionsModal', 'resetDataModal', 'mixDecksModal', 'moveQuestionsModal', 'settingsModal', 'generateDeckModal'].forEach((id) => {
     const modal = document.getElementById(id);
     if (modal) modal.classList.add('hidden');
   });

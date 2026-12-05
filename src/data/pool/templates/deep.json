@@ -1,0 +1,210 @@
+{
+  "theme": "deep",
+  "label": "Deep talk",
+  "slots": {
+    "adj": {
+      "en": ["surprising", "painful", "freeing", "beautiful", "difficult", "unforgettable", "unexpected", "comforting"],
+      "tl": ["nakakagulat", "masakit", "nakakalaya", "maganda", "mahirap", "hindi malilimutan", "hindi inaasahan", "nakakagaan"]
+    },
+    "topic": {
+      "en": ["love", "friendship", "family", "yourself", "growing up", "faith", "money", "forgiveness"],
+      "tl": ["pag-ibig", "pagkakaibigan", "pamilya", "sarili mo", "paglaki", "pananampalataya", "pera", "kapatawaran"]
+    },
+    "person": {
+      "en": ["mother", "father", "best friend", "younger self", "partner", "sibling"],
+      "tl": ["nanay mo", "tatay mo", "best friend mo", "batang ikaw", "partner mo", "kapatid mo"]
+    },
+    "feeling": {
+      "en": ["truly happy", "completely at peace", "proud of yourself", "genuinely seen", "understood", "hopeful", "exhausted", "grateful"],
+      "tl": ["tunay na saya", "lubos na kapayapaan", "pagmamalaki sa sarili", "pagiging nakikita", "pagkakaintindi", "pag-asa", "matinding pagod", "pasasalamat"]
+    },
+    "state": {
+      "en": ["really happy", "at peace", "most yourself", "truly free", "fully seen", "safe", "honest", "relaxed"],
+      "tl": ["tunay na masaya", "payapa", "pinaka-ikaw", "tunay na malaya", "ramdam na ramdam", "ligtas", "tapat", "relaks"]
+    },
+    "behavior": {
+      "en": ["overthinking", "pleasing everyone", "comparing yourself", "hiding your feelings", "saying yes to everything", "apologizing too much", "checking your phone", "chasing approval"],
+      "tl": ["overthinking", "pagpaplease sa lahat", "pagkumpara sa sarili mo", "pagtatago ng feelings", "pagsasabi ng yes sa lahat", "sobrang pag-sorry", "pagcheck ng phone", "paghabol ng approval"]
+    },
+    "context": {
+      "en": ["daily life", "work", "family", "friendships", "quiet time"],
+      "tl": ["araw-araw na buhay", "trabaho", "pamilya", "pagkakaibigan", "tahimik na oras"]
+    },
+    "value": {
+      "en": ["love", "respect", "honesty", "patience", "faith", "loyalty", "kindness", "self-respect"],
+      "tl": ["pag-ibig", "respeto", "katapatan", "pasensya", "pananampalataya", "loyalty", "kabaitan", "paggalang sa sarili"]
+    },
+    "verb": {
+      "en": ["forgiving someone", "trying again", "saying it out loud", "letting go", "starting over", "asking for help", "apologizing", "choosing yourself"],
+      "tl": ["pagpapatawad sa isang tao", "pagsubok muli", "pagsasabi nito nang malakas", "pagbitaw", "pagsisimula muli", "paghingi ng tulong", "pag-sorry", "pagpili sa sarili mo"]
+    },
+    "role": {
+      "en": ["a friend", "a partner", "a sibling", "a child", "a leader", "an adult"],
+      "tl": ["kaibigan", "partner", "kapatid", "anak", "leader", "adult"]
+    },
+    "event": {
+      "en": ["heartbreak", "failure", "losing someone", "moving away", "a big fight", "a fresh start", "a long wait", "a quiet ending"],
+      "tl": ["heartbreak", "pagkabigo", "pagkawala ng isang tao", "paglipat", "malaking away", "bagong simula", "mahabang paghihintay", "tahimik na pagtatapos"]
+    },
+    "unit": {
+      "en": ["minute", "hour", "day"],
+      "tl": ["minuto", "oras", "araw"]
+    },
+    "emotion": {
+      "en": ["happiness", "sadness", "hope", "fear", "gratitude", "exhaustion", "love", "nervousness"],
+      "tl": ["kaligayahan", "lungkot", "pag-asa", "takot", "pasasalamat", "pagod", "pagmamahal", "kaba"]
+    },
+    "subject": {
+      "en": ["dream", "fear", "worry", "memory", "hope", "regret", "question", "secret"],
+      "tl": ["pangarap", "takot", "alala", "alaala", "pag-asa", "pagsisisi", "tanong", "lihim"]
+    },
+    "confidant": {
+      "en": ["mother", "father", "best friend", "partner", "sibling"],
+      "tl": ["nanay mo", "tatay mo", "best friend mo", "partner mo", "kapatid mo"]
+    },
+    "companion": {
+      "en": ["mother", "father", "best friend", "partner", "sibling"],
+      "tl": ["nanay mo", "tatay mo", "best friend mo", "partner mo", "kapatid mo"]
+    }
+  },
+  "tagMaps": {
+    "topic": {
+      "love": "love",
+      "friendship": "love",
+      "family": "family",
+      "yourself": "self",
+      "growing up": "growth",
+      "faith": "values",
+      "money": "values",
+      "forgiveness": "growth"
+    },
+    "person": {
+      "mother": "family",
+      "father": "family",
+      "best friend": "love",
+      "younger self": "self",
+      "partner": "love",
+      "sibling": "family"
+    },
+    "companion": {
+      "mother": "family",
+      "father": "family",
+      "best friend": "love",
+      "partner": "love",
+      "sibling": "family"
+    }
+  },
+  "templates": [
+    {
+      "tag": "values",
+      "tagBy": "topic",
+      "en": "What is the most {adj} thing about {topic}?",
+      "tl": "Ano ang pinaka-{adj} na bagay tungkol sa {topic}?"
+    },
+    {
+      "tag": "growth",
+      "tagBy": "topic",
+      "en": "What is the most {adj} thing you have learned about {topic}?",
+      "tl": "Ano ang pinaka-{adj} na natutunan mo tungkol sa {topic}?"
+    },
+    {
+      "tag": "love",
+      "tagBy": "companion",
+      "en": "When did you last feel {feeling} because of your {companion}?",
+      "tl": "Kailan ka huling nakaramdam ng {feeling} dahil sa {companion}?"
+    },
+    {
+      "tag": "love",
+      "tagBy": "person",
+      "en": "What would you say to your {person} if you had one {unit}?",
+      "tl": "Ano ang sasabihin mo sa {person} kung may isang {unit} ka?"
+    },
+    {
+      "tag": "family",
+      "tagBy": "person",
+      "en": "What is something about {topic} you wish you had asked your {person} sooner?",
+      "tl": "Ano ang isang bagay tungkol sa {topic} na sana tinanong mo ang {person} nang mas maaga?"
+    },
+    {
+      "tag": "love",
+      "tagBy": "companion",
+      "en": "How do you know when you are {state} around your {companion}?",
+      "tl": "Paano mo nalalaman kapag {state} ka kasama ang {companion}?"
+    },
+    {
+      "tag": "growth",
+      "tagBy": "person",
+      "en": "What is the most {adj} advice your {person} ever gave you?",
+      "tl": "Ano ang pinaka-{adj} na payo na binigay sa iyo ng {person}?"
+    },
+    {
+      "tag": "love",
+      "tagBy": "person",
+      "en": "What do you wish you could tell your {person} about {topic}?",
+      "tl": "Ano ang gusto mong sabihin sa {person} tungkol sa {topic}?"
+    },
+    {
+      "tag": "values",
+      "en": "What does {value} look like in your {context}?",
+      "tl": "Ano ang itsura ng {value} sa {context} mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "What would change in your {context} if you stopped {behavior}?",
+      "tl": "Ano ang magbabago sa {context} mo kung titigil ka sa {behavior}?"
+    },
+    {
+      "tag": "growth",
+      "en": "What makes {verb} easier for you?",
+      "tl": "Ano ang nagpapagaan ng {verb} para sa iyo?"
+    },
+    {
+      "tag": "love",
+      "tagBy": "person",
+      "en": "What do you wish your {person} understood about {topic}?",
+      "tl": "Ano ang gusto mong maintindihan ng {person} tungkol sa {topic}?"
+    },
+    {
+      "tag": "self",
+      "en": "What is a {subject} you think about more than you admit to your {confidant}?",
+      "tl": "Anong {subject} ang mas madalas mong iniisip kaysa inaamin mo sa {confidant}?"
+    },
+    {
+      "tag": "self",
+      "tagBy": "topic",
+      "en": "What kind of {emotion} shows up when you think about {topic}?",
+      "tl": "Anong klaseng {emotion} ang lumalabas kapag iniisip mo ang {topic}?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is the hardest part of {verb} for you?",
+      "tl": "Ano ang pinakamahirap na parte ng {verb} para sa iyo?"
+    },
+    {
+      "tag": "self",
+      "en": "What is the most {adj} part of being {role}?",
+      "tl": "Ano ang pinaka-{adj} na parte ng pagiging {role}?"
+    },
+    {
+      "tag": "past",
+      "en": "What did {event} teach you about {topic}?",
+      "tl": "Ano ang itinuro ng {event} sa iyo tungkol sa {topic}?"
+    },
+    {
+      "tag": "love",
+      "tagBy": "person",
+      "en": "What would your {person} say you need to hear about {topic}?",
+      "tl": "Ano ang sasabihin ng {person} na kailangan mong marinig tungkol sa {topic}?"
+    },
+    {
+      "tag": "self",
+      "en": "What is a {subject} you carry but rarely say out loud?",
+      "tl": "Anong {subject} ang dala-dala mo pero bihira mong sabihin nang malakas?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is the {adj} thing about this season of your life?",
+      "tl": "Ano ang pinaka-{adj} na bagay sa season na ito ng buhay mo?"
+    }
+  ]
+}

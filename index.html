@@ -111,12 +111,17 @@
 
           <!-- Create Deck Button -->
           <div class="collections-footer">
-            <button id="createDeckBtn" class="btn btn-primary btn-large">
-              <span class="icon-wrapper" data-icon="plus"></span> Create New Collection
+            <button id="generateDeckBtn" class="btn btn-primary btn-large" type="button">
+              Generate deck
             </button>
-            <button id="mixDecksBtn" class="btn btn-secondary btn-large" type="button">
-              <span class="icon-wrapper" data-icon="shuffle"></span> Mix Decks
-            </button>
+            <div class="collections-footer-row">
+              <button id="createDeckBtn" class="btn btn-secondary">
+                <span class="icon-wrapper" data-icon="plus"></span> Create collection
+              </button>
+              <button id="mixDecksBtn" class="btn btn-secondary" type="button">
+                <span class="icon-wrapper" data-icon="shuffle"></span> Mix decks
+              </button>
+            </div>
           </div>
 
           <!-- Data safety -->
@@ -175,6 +180,7 @@
                     <p id="questionText" class="question-text">
                       Tap to reveal a question
                     </p>
+                    <p id="questionWhy" class="question-why">Why?</p>
                   </div>
                   <div class="card-bottomline">
                     <span id="cardLanguage" class="card-chip">EN</span>
@@ -189,6 +195,7 @@
                   </div>
                   <div class="card-body">
                     <p id="cardBackText" class="question-text back-text">Turn the card over.</p>
+                    <p id="cardBackWhy" class="question-why">Why?</p>
                   </div>
                   <div class="card-bottomline">
                     <span id="cardBackDeck" class="card-chip">Deck</span>
@@ -601,6 +608,63 @@
         </section>
 
         <p class="settings-version">AnoNga <span id="settingsVersion">1.10</span></p>
+      </div>
+    </div>
+
+    <div id="generateDeckModal" class="modal hidden">
+      <div class="modal-content generator-modal" role="dialog" aria-modal="true" aria-labelledby="generateDeckTitle">
+        <div class="modal-header">
+          <h2 id="generateDeckTitle">Generate a deck</h2>
+          <button class="modal-close" aria-label="Close"><span class="icon-wrapper" data-icon="x"></span></button>
+        </div>
+
+        <div id="generatorForm" class="generator-step">
+          <p class="generator-intro">Pick a theme and a size. Every card asks why, so the answer needs a reason.</p>
+
+          <div class="generator-field">
+            <span class="generator-label" id="generatorThemeLabel">Theme</span>
+            <div id="generatorThemes" class="settings-segmented" role="radiogroup" aria-labelledby="generatorThemeLabel"></div>
+          </div>
+
+          <div class="generator-field">
+            <span class="generator-label" id="generatorTagLabel">Focus</span>
+            <div id="generatorTags" class="generator-chips" role="radiogroup" aria-labelledby="generatorTagLabel"></div>
+          </div>
+
+          <div class="generator-field">
+            <span class="generator-label" id="generatorCountLabel">Questions</span>
+            <div id="generatorCounts" class="settings-segmented" role="radiogroup" aria-labelledby="generatorCountLabel"></div>
+          </div>
+
+          <div class="generator-field">
+            <span class="generator-label" id="generatorLanguageLabel">Language</span>
+            <div id="generatorLanguages" class="settings-segmented" role="radiogroup" aria-labelledby="generatorLanguageLabel"></div>
+          </div>
+
+          <div class="generator-field">
+            <span class="generator-label" id="generatorCategoryLabel">Category</span>
+            <div id="generatorCategories" class="settings-segmented" role="radiogroup" aria-labelledby="generatorCategoryLabel"></div>
+          </div>
+
+          <div class="generator-actions">
+            <button id="generatorCancelBtn" class="btn btn-ghost" type="button">Cancel</button>
+            <button id="generatorRunBtn" class="btn btn-primary" type="button">Generate</button>
+          </div>
+        </div>
+
+        <div id="generatorPreview" class="generator-step hidden">
+          <label class="generator-name-field">
+            <span class="generator-label">Deck name</span>
+            <input id="generatorName" class="form-input" type="text" maxlength="60" autocomplete="off" spellcheck="false">
+          </label>
+          <p id="generatorSummary" class="generator-summary"></p>
+          <div id="generatorList" class="generator-list"></div>
+          <div class="generator-actions">
+            <button id="generatorBackBtn" class="btn btn-ghost" type="button">Back</button>
+            <button id="generatorRegenerateBtn" class="btn btn-secondary" type="button">Regenerate</button>
+            <button id="generatorSaveBtn" class="btn btn-primary" type="button">Save deck</button>
+          </div>
+        </div>
       </div>
     </div>
 

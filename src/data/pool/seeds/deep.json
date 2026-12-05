@@ -1,0 +1,306 @@
+{
+  "theme": "deep",
+  "label": "Deep talk",
+  "seeds": [
+    {
+      "tag": "self",
+      "en": "What is something you have never told anyone but would tell me?",
+      "tl": "Ano ang isang bagay na hindi mo pa nasasabi kahit kanino pero sasabihin mo sa akin?"
+    },
+    {
+      "tag": "growth",
+      "en": "When did you last feel truly proud of yourself?",
+      "tl": "Kailan ka huling nakaramdam ng tunay na pagmamalaki sa sarili mo?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you think people misunderstand about you?",
+      "tl": "Ano sa tingin mo ang hindi naiintindihan ng mga tao tungkol sa iyo?"
+    },
+    {
+      "tag": "fear",
+      "en": "What is a fear you have not said out loud?",
+      "tl": "Ano ang takot na hindi mo pa nasasabi nang malakas?"
+    },
+    {
+      "tag": "self",
+      "en": "What does home feel like to you?",
+      "tl": "Ano ang pakiramdam ng home para sa iyo?"
+    },
+    {
+      "tag": "future",
+      "en": "Which version of yourself are you still trying to become?",
+      "tl": "Anong bersyon ng sarili mo ang pinagsisikapan mong maging?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is something you forgave yourself for?",
+      "tl": "Ano ang isang bagay na pinatawad mo na sa sarili mo?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you wish people asked you more often?",
+      "tl": "Ano ang gusto mong mas madalas itanong sa iyo ng mga tao?"
+    },
+    {
+      "tag": "self",
+      "en": "When do you feel most like yourself?",
+      "tl": "Kailan mo pinakaramdam na ikaw talaga ang sarili mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is a lesson you learned the hard way?",
+      "tl": "Ano ang aral na pinagdaanan mo nang mahirap bago mo natutunan?"
+    },
+    {
+      "tag": "past",
+      "en": "What are you holding on to that you should let go of?",
+      "tl": "Ano ang hawak-hawak mo pa na dapat mo nang bitawan?"
+    },
+    {
+      "tag": "love",
+      "en": "What makes you feel safe with a person?",
+      "tl": "Ano ang nagpaparamdam sa iyong safe ka sa isang tao?"
+    },
+    {
+      "tag": "future",
+      "en": "What is a dream you are scared to say out loud?",
+      "tl": "Ano ang pangarap na kinatatakutan mong sabihin nang malakas?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you think you deserve but rarely ask for?",
+      "tl": "Ano ang tingin mong deserve mo pero bihira mong hingin?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "What is the kindest thing someone has done for you?",
+      "tl": "Ano ang pinakamabait na nagawa ng isang tao para sa iyo?"
+    },
+    {
+      "tag": "past",
+      "en": "What part of your past still visits you?",
+      "tl": "Anong parte ng past mo ang bumabalik-balik pa rin sa iyo?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you need more of right now?",
+      "tl": "Ano ang mas kailangan mo ngayon?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is something you are quietly working on?",
+      "tl": "Ano ang tahimik mong pinagtatrabahuhan ngayon?"
+    },
+    {
+      "tag": "self",
+      "en": "What does being strong mean to you?",
+      "tl": "Ano ang ibig sabihin ng pagiging matatag para sa iyo?"
+    },
+    {
+      "tag": "loss",
+      "en": "Who do you miss right now?",
+      "tl": "Sino ang namimiss mo ngayon?"
+    },
+    {
+      "tag": "fear",
+      "en": "What is a truth you avoid talking about?",
+      "tl": "Ano ang katotohanang iniiwasan mong pag-usapan?"
+    },
+    {
+      "tag": "fear",
+      "en": "What would you do if you were not afraid of failing?",
+      "tl": "Ano ang gagawin mo kung hindi ka takot mag-fail?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is something you changed your mind about?",
+      "tl": "Ano ang isang bagay na binago mo ang isip tungkol dito?"
+    },
+    {
+      "tag": "future",
+      "en": "What do you want to be remembered for by the people you love?",
+      "tl": "Ano ang gusto mong maalala sa iyo ng mga taong mahal mo?"
+    },
+    {
+      "tag": "loss",
+      "en": "What is the last thing that made you cry?",
+      "tl": "Ano ang huling bagay na nagpaiyak sa iyo?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you think you are too hard on yourself about?",
+      "tl": "Ano ang tingin mong sobra kang nagpapahirap sa sarili mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is a small win you are proud of?",
+      "tl": "Ano ang maliit na panalo na ipinagmamalaki mo?"
+    },
+    {
+      "tag": "future",
+      "en": "What do you want more time for?",
+      "tl": "Ano ang gusto mong bigyan ng mas maraming oras?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is something you have outgrown?",
+      "tl": "Ano ang isang bagay na lumampas ka na?"
+    },
+    {
+      "tag": "love",
+      "en": "What makes you trust someone?",
+      "tl": "Ano ang nagpapatiwala ka sa isang tao?"
+    },
+    {
+      "tag": "fear",
+      "en": "What is a question you are afraid to answer?",
+      "tl": "Ano ang tanong na kinatatakutan mong sagutin?"
+    },
+    {
+      "tag": "past",
+      "en": "What do you wish you had said sooner?",
+      "tl": "Ano ang gusto mong sinabi mo nang mas maaga?"
+    },
+    {
+      "tag": "self",
+      "en": "What does a good day look like for you now?",
+      "tl": "Ano ang itsura ng magandang araw para sa iyo ngayon?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "What is something you are grateful for today?",
+      "tl": "Ano ang isang bagay na pinasasalamatan mo ngayon?"
+    },
+    {
+      "tag": "past",
+      "en": "What do you think your younger self would say about you now?",
+      "tl": "Ano sa tingin mo ang sasabihin ng batang ikaw tungkol sa iyo ngayon?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is a habit you want to break?",
+      "tl": "Ano ang ugali na gusto mong iwanan?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you do when you feel alone?",
+      "tl": "Ano ang ginagawa mo kapag feeling mo mag-isa ka?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is something you want to understand better?",
+      "tl": "Ano ang isang bagay na gusto mong mas maintindihan?"
+    },
+    {
+      "tag": "love",
+      "en": "What does love look like on an ordinary day?",
+      "tl": "Ano ang itsura ng pag-ibig sa isang ordinaryong araw?"
+    },
+    {
+      "tag": "self",
+      "en": "What is a promise you made to yourself?",
+      "tl": "Ano ang pangakong ginawa mo sa sarili mo?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you think you need to hear right now?",
+      "tl": "Ano ang tingin mong kailangan mong marinig ngayon?"
+    },
+    {
+      "tag": "fear",
+      "en": "What is something you are not ready to talk about yet?",
+      "tl": "Ano ang isang bagay na hindi ka pa ready pag-usapan?"
+    },
+    {
+      "tag": "future",
+      "en": "What do you want your life to feel like in five years?",
+      "tl": "Ano ang gusto mong pakiramdam ng buhay mo in five years?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is the bravest thing you have done?",
+      "tl": "Ano ang pinakamatapang na nagawa mo?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you think you hide from people?",
+      "tl": "Ano ang tingin mong itinatago mo sa mga tao?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "What is a compliment you still remember?",
+      "tl": "Ano ang papuri na hanggang ngayon natatandaan mo?"
+    },
+    {
+      "tag": "love",
+      "en": "What do you need from the people around you?",
+      "tl": "Ano ang kailangan mo mula sa mga tao sa paligid mo?"
+    },
+    {
+      "tag": "love",
+      "en": "What is something you are still learning about love?",
+      "tl": "Ano ang isang bagay na pinag-aaralan mo pa tungkol sa pag-ibig?"
+    },
+    {
+      "tag": "growth",
+      "en": "What would you tell someone who feels like giving up?",
+      "tl": "Ano ang sasabihin mo sa isang taong feeling sumusuko na?"
+    },
+    {
+      "tag": "past",
+      "en": "What is a memory you wish you could relive?",
+      "tl": "Ano ang alaalang gusto mong balikan?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you think makes a person good?",
+      "tl": "Ano ang tingin mong nagpapabuti sa isang tao?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is something you want to say sorry for?",
+      "tl": "Ano ang isang bagay na gusto mong pagsabihan ng sorry?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you do to feel calm?",
+      "tl": "Ano ang ginagawa mo para kumalma?"
+    },
+    {
+      "tag": "self",
+      "en": "What is a part of you that few people know?",
+      "tl": "Anong parte ng sarili mo ang kaunti lang ang nakakaalam?"
+    },
+    {
+      "tag": "growth",
+      "en": "What do you think you are becoming?",
+      "tl": "Ano ang tingin mong nagiging ikaw?"
+    },
+    {
+      "tag": "love",
+      "en": "What is something you want to protect?",
+      "tl": "Ano ang isang bagay na gusto mong protektahan?"
+    },
+    {
+      "tag": "love",
+      "en": "What does being understood feel like?",
+      "tl": "Ano ang pakiramdam ng naiintindihan ka?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is a choice you would make again?",
+      "tl": "Ano ang desisyong gagawin mo ulit?"
+    },
+    {
+      "tag": "love",
+      "en": "What do you want to say to the person reading this?",
+      "tl": "Ano ang gusto mong sabihin sa taong nagbabasa nito?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is one thing you want to change this year?",
+      "tl": "Ano ang isang bagay na gusto mong baguhin ngayong taon?"
+    }
+  ]
+}
