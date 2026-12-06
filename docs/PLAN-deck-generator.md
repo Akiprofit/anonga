@@ -7,7 +7,10 @@ counts, and the original four collections and 201 questions survived the upgrade
 v1.13.1, a content-only refresh to 2,583 questions, installed over v1.13.0 with
 the same four collections, 201 questions, `en`, and `dark-cherry` intact. v1.13.2
 is a grammar-only pass over the built-in deck and the pool sources; the generated
-pool is now 2,584 questions. The headless browser flow also passes.
+pool is now 2,584 questions. v1.13.3 finishes the English cleanup, polishes the
+remaining awkward Taglish phrasing, and removes the "Why? / Bakit?" follow-up
+from both card faces and the generator preview. The headless browser flow also
+passes.
 
 ## Goal
 
@@ -16,9 +19,8 @@ collection inside AnoNga. No CSV file, no export/import round trip.
 
 ## Rules
 
-1. **Every question asks why.** Each card carries a follow-up prompt, "Why?" /
-   "Bakit?", so the answer needs an explanation. The prompt is UI, not data, so
-   it is not stored per card.
+1. **Questions stand alone.** Cards show only the question (and its translation
+   on the back). The "Why?" / "Bakit?" follow-up was removed in v1.13.3.
 2. **Questions have a theme.** Every card carries a `tag` inside its theme, and
    every theme has its own tag set (see the table below). A deck can be
    generated from one tag or from the whole theme.
@@ -128,12 +130,12 @@ multiplies against the existing slot pools.
 - `generateDeckModal`: form and preview in one bottom sheet, same modal styling
   as the rest of the app.
 - Form controls are real radio groups (`role="radiogroup"` + `aria-checked`).
-- Preview lists every card with its translation, an italic "Why?" line and a
-  small remove control (44 px touch target).
+- Preview lists every card with its translation and a small remove control
+  (44 px touch target).
 - Sticky action bar with a fade so content scrolls under it instead of being
   sliced; Save stays reachable at 200 cards.
-- The play card shows the "Why?" line under the question, in the deck's
-  language, on both faces.
+- The play card shows the question on the front and the translation/reflection on
+  the back; the old "Why?" line was removed in v1.13.3.
 - Loading, empty and error states use in-app toasts, never native dialogs.
 - Buttons keep the v1.10.1 rule: wrap-safe, 12 px gaps, never touch the edge.
 
@@ -152,7 +154,7 @@ multiplies against the existing slot pools.
 | --- | --- | --- |
 | 1 | Pool pipeline, themes, seeds, templates, builder, tests | done for 3 themes |
 | 2 | Loader + sampler + recent history + deck signature | done |
-| 3 | Generator modal + preview + save + play-card "Why?" | done |
+| 3 | Generator modal + preview + save + play-card rendering | done |
 | 4 | Remaining themes, more templates | done for 9 themes (2,584 cards) |
 | 5 | Unslop polish pass on existing chrome (labels, gradients, duplicate language control) | done |
 
@@ -176,8 +178,8 @@ multiplies against the existing slot pools.
 
 ## Open decisions
 
-1. ~~"Why?" on every card app-wide, or only generated decks?~~ Every card,
-   app-wide.
+1. ~~"Why?" on every card app-wide, or only generated decks?~~ Removed in
+   v1.13.3.
 2. ~~Generated decks in the normal list, or a "Generated" filter?~~ Normal list;
    `generated: true` is kept for a future filter.
 3. ~~English-only: mirror to Taglish or hide the flip?~~ Mirror, so the flip

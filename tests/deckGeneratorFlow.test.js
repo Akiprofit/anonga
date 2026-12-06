@@ -65,7 +65,7 @@ describe('deck generator flow', () => {
     expect(byId('generatorCounts').textContent).toContain('50');
   });
 
-  it('generates a preview where every card asks why, then saves it', async () => {
+  it('generates a preview, then saves it', async () => {
     byId('generateDeckBtn').click();
     await vi.waitFor(() => {
       expect(byId('generatorTags').querySelectorAll('button').length).toBeGreaterThan(1);
@@ -76,9 +76,6 @@ describe('deck generator flow', () => {
 
     const items = byId('generatorList').querySelectorAll('.generator-item');
     expect(items).toHaveLength(50);
-    for (const item of items) {
-      expect(item.querySelector('.generator-why')?.textContent).toBe('Why?');
-    }
 
     const name = byId('generatorName').value;
     expect(name).toBeTruthy();

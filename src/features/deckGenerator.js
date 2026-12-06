@@ -329,7 +329,6 @@ function renderPreview() {
     if (card.tl && card.tl !== card.en) {
       text.appendChild(element('p', 'generator-answer', card.tl));
     }
-    text.appendChild(element('p', 'generator-why', 'Why?'));
     item.appendChild(text);
 
     const remove = element('button', 'generator-remove', '×');

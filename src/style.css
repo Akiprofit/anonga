@@ -4203,14 +4203,6 @@ html[data-appearance="dark"] .app {
   color: var(--text-muted);
 }
 
-.generator-why {
-  margin: 8px 0 0;
-  font-family: var(--font-display, Fraunces, Georgia, serif);
-  font-style: italic;
-  font-size: 13px;
-  color: var(--text-muted);
-}
-
 .generator-remove {
   position: relative;
   flex: 0 0 auto;
@@ -4251,19 +4243,4 @@ html[data-appearance="dark"] .app {
 #generatorThemes .settings-choice {
   flex: 0 1 auto;
   min-width: 88px;
-}
-
-.question-why {
-  margin: 12px 0 0;
-  font-family: var(--font-display, Fraunces, Georgia, serif);
-  font-style: italic;
-  font-size: 14px;
-  letter-spacing: 0.01em;
-  color: var(--c-ink, var(--text-dark));
-  opacity: 0.62;
-}
-
-.card-back .question-why {
-  color: var(--c-back-ink, var(--text-light));
-  opacity: 0.85;
 }

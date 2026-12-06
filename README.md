@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.13.2" src="https://img.shields.io/badge/version-1.13.2-C9846F?style=for-the-badge" />
+  <img alt="Version 1.13.3" src="https://img.shields.io/badge/version-1.13.3-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.13.2.apk` from the latest release.
+1. Download `AnoNga-1.13.3.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -77,7 +77,6 @@ focus, a size (20, 50, 100, or 200), a language, and a category.
 - **Deep talk**, **Pinaka-ayaw**, **Getting to know**, **Relationship**,
   **Friends**, **Faith & life**, **Fun & games**, **Family & home**, and **Work &
   money** themes, with 2,584 original questions between them
-- **Why?** / **Bakit?** under every card, so the answer needs a reason
 - Preview the whole deck before saving and remove any card you don't want
 - **Regenerate** draws a fresh set and avoids cards you just used
 - The same question may appear in different decks, but two decks can never hold
@@ -324,6 +323,14 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.13.3** — Cleaner cards. The **Why? / Bakit?** follow-up is gone from the play
+card and the generator preview, the last untranslated English in the built-in
+deck (`with me`, `with friends`, `from friends`, `this year`, `this week`,
+`recently`, `favorite`, `childhood`, `memory`) is now natural Taglish, and the
+remaining awkward Taglish phrasing is polished (`Sino` for people, `sandaling`,
+`pinakakahiya`, `hinarap`, `tinustusan`). No new questions; the pool holds
+**2,584 original questions**.
 
 **v1.13.2** — Grammar pass. Every question in the built-in deck and the generated
 pool now uses corrected Taglish linkers, verb focus, and word order. No new

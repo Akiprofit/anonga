@@ -35,8 +35,8 @@
     },
     {
       "tag": "loyalty",
-      "en": "What is the most {trait} thing a friend can do?",
-      "tl": "Ano ang pinaka-{trait} na bagay na pwedeng gawin ng kaibigan?"
+      "en": "What is something really {trait} a friend can do?",
+      "tl": "Anong bagay ang talagang {trait} na pwedeng gawin ng kaibigan?"
     },
     {
       "tag": "history",
