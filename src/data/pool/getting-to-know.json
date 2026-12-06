@@ -13,7 +13,7 @@
   "cards": [
     {
       "en": "What is the best way to eat adobo?",
-      "tl": "Ano ang pinakamasarap na paraan para kainin ang adobo?",
+      "tl": "Ano ang pinakamagandang paraan para kainin ang adobo?",
       "tag": "taste"
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "en": "What does loyalty look like to you?",
-      "tl": "Ano ang hitsura ng loyalty para sa iyo?",
+      "tl": "Ano ang hitsura ng katapatan para sa iyo?",
       "tag": "values"
     },
     {
@@ -368,7 +368,7 @@
     },
     {
       "en": "What is the best way to eat fried chicken?",
-      "tl": "Ano ang pinakamasarap na paraan para kainin ang fried chicken?",
+      "tl": "Ano ang pinakamagandang paraan para kainin ang fried chicken?",
       "tag": "taste"
     },
     {
@@ -1163,7 +1163,7 @@
     },
     {
       "en": "What is your most useless talent?",
-      "tl": "Ano ang pinaka-useless na talent mo?",
+      "tl": "Ano ang pinakawalang-kwentang talento mo?",
       "tag": "quirks"
     },
     {
@@ -1188,7 +1188,7 @@
     },
     {
       "en": "Which quality do you wish you had more of?",
-      "tl": "Anong katangian ang gusto mong mas taglayin?",
+      "tl": "Anong katangian ang gusto mong taglayin pa?",
       "tag": "self"
     },
     {
@@ -1443,7 +1443,7 @@
     },
     {
       "en": "What is a rule you live by that others find strange?",
-      "tl": "Anong rule ang sinusunod mo na kakaiba para sa iba?",
+      "tl": "Anong tuntunin ang sinusunod mo na kakaiba para sa iba?",
       "tag": "values"
     },
     {
@@ -1488,7 +1488,7 @@
     },
     {
       "en": "What does your ideal evening look like?",
-      "tl": "Ano ang hitsura ng ideal mong gabi?",
+      "tl": "Ano ang hitsura ng perpekto mong gabi?",
       "tag": "self"
     },
     {
@@ -1693,7 +1693,7 @@
     },
     {
       "en": "What is the best way to eat pancit?",
-      "tl": "Ano ang pinakamasarap na paraan para kainin ang pancit?",
+      "tl": "Ano ang pinakamagandang paraan para kainin ang pancit?",
       "tag": "taste"
     },
     {
@@ -1728,7 +1728,7 @@
     },
     {
       "en": "What does your ideal weekend look like?",
-      "tl": "Ano ang hitsura ng ideal mong weekend?",
+      "tl": "Ano ang hitsura ng perpekto mong weekend?",
       "tag": "self"
     },
     {
@@ -1903,7 +1903,7 @@
     },
     {
       "en": "What is the best way to eat mango?",
-      "tl": "Ano ang pinakamasarap na paraan para kainin ang mangga?",
+      "tl": "Ano ang pinakamagandang paraan para kainin ang mangga?",
       "tag": "taste"
     },
     {
@@ -2048,7 +2048,7 @@
     },
     {
       "en": "What does your ideal afternoon look like?",
-      "tl": "Ano ang hitsura ng ideal mong hapon?",
+      "tl": "Ano ang hitsura ng perpekto mong hapon?",
       "tag": "self"
     },
     {
@@ -2913,7 +2913,7 @@
     },
     {
       "en": "What does your ideal morning look like?",
-      "tl": "Ano ang hitsura ng ideal mong umaga?",
+      "tl": "Ano ang hitsura ng perpekto mong umaga?",
       "tag": "self"
     },
     {
@@ -3073,7 +3073,7 @@
     },
     {
       "en": "What small thing made your week better?",
-      "tl": "Anong maliit na bagay ang nagpaganda ng week mo?",
+      "tl": "Anong maliit na bagay ang nagpaganda ng linggo mo?",
       "tag": "self"
     },
     {
@@ -3148,7 +3148,7 @@
     },
     {
       "en": "What does your ideal Sunday look like?",
-      "tl": "Ano ang hitsura ng ideal mong Linggo?",
+      "tl": "Ano ang hitsura ng perpekto mong Linggo?",
       "tag": "self"
     },
     {
@@ -3268,7 +3268,7 @@
     },
     {
       "en": "What is the best way to eat sinigang?",
-      "tl": "Ano ang pinakamasarap na paraan para kainin ang sinigang?",
+      "tl": "Ano ang pinakamagandang paraan para kainin ang sinigang?",
       "tag": "taste"
     },
     {
@@ -3313,7 +3313,7 @@
     },
     {
       "en": "What is the best way to eat chocolate?",
-      "tl": "Ano ang pinakamasarap na paraan para kainin ang tsokolate?",
+      "tl": "Ano ang pinakamagandang paraan para kainin ang tsokolate?",
       "tag": "taste"
     },
     {
@@ -3403,7 +3403,7 @@
     },
     {
       "en": "What is a quality you look for in a friend?",
-      "tl": "Anong quality ang hinahanap mo sa isang kaibigan?",
+      "tl": "Anong katangian ang hinahanap mo sa isang kaibigan?",
       "tag": "values"
     },
     {
@@ -3433,7 +3433,7 @@
     },
     {
       "en": "What is the best way to eat bread?",
-      "tl": "Ano ang pinakamasarap na paraan para kainin ang tinapay?",
+      "tl": "Ano ang pinakamagandang paraan para kainin ang tinapay?",
       "tag": "taste"
     },
     {
@@ -3443,7 +3443,7 @@
     },
     {
       "en": "What is the best way to eat coffee?",
-      "tl": "Ano ang pinakamasarap na paraan para kainin ang kape?",
+      "tl": "Ano ang pinakamagandang paraan para kainin ang kape?",
       "tag": "taste"
     },
     {
@@ -3543,7 +3543,7 @@
     },
     {
       "en": "What is a place where you feel most like yourself?",
-      "tl": "Anong lugar ang pinakanaramdaman mong ikaw talaga?",
+      "tl": "Anong lugar ang pinakanagiging sarili mo?",
       "tag": "self"
     },
     {

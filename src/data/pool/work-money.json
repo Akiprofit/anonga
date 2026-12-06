@@ -25,7 +25,7 @@
     },
     {
       "en": "What is a goal for your savings?",
-      "tl": "Anong layunin ang mayroon ka para sa iyong ipon?",
+      "tl": "Anong layunin mo para sa iyong ipon?",
       "tag": "money"
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "en": "What is a goal you have for travel?",
-      "tl": "Anong layunin ang mayroon ka para sa travel?",
+      "tl": "Anong layunin mo para sa travel?",
       "tag": "ambition"
     },
     {
@@ -65,12 +65,12 @@
     },
     {
       "en": "What is a risk you are glad you took?",
-      "tl": "Anong risk ang tinanggap mo na hindi mo pinagsisisihan?",
+      "tl": "Anong risk ang sinubukan mo na hindi mo pinagsisisihan?",
       "tag": "failure"
     },
     {
       "en": "What is a goal you have for family?",
-      "tl": "Anong layunin ang mayroon ka para sa pamilya?",
+      "tl": "Anong layunin mo para sa pamilya?",
       "tag": "ambition"
     },
     {
@@ -100,12 +100,12 @@
     },
     {
       "en": "What is a goal you have for business?",
-      "tl": "Anong layunin ang mayroon ka para sa negosyo?",
+      "tl": "Anong layunin mo para sa negosyo?",
       "tag": "ambition"
     },
     {
       "en": "What do you want your work to give you?",
-      "tl": "Ano ang gusto mong ibigay ng trabaho mo sa iyo?",
+      "tl": "Ano ang gusto mong ibigay sa iyo ng trabaho mo?",
       "tag": "work"
     },
     {
@@ -155,7 +155,7 @@
     },
     {
       "en": "What is a goal for your budget?",
-      "tl": "Anong layunin ang mayroon ka para sa iyong budget?",
+      "tl": "Anong layunin mo para sa iyong budget?",
       "tag": "money"
     },
     {
@@ -170,7 +170,7 @@
     },
     {
       "en": "What would you do with more savings?",
-      "tl": "Ano ang gagawin mo kung mas marami kang ipon?",
+      "tl": "Ano ang gagawin mo kung mas malaki ang ipon mo?",
       "tag": "dream"
     },
     {
@@ -235,7 +235,7 @@
     },
     {
       "en": "What is a sign you need a break?",
-      "tl": "Anong senyales na kailangan mo ng pahinga?",
+      "tl": "Anong senyales ang nagpapakita na kailangan mo ng pahinga?",
       "tag": "balance"
     },
     {
@@ -265,7 +265,7 @@
     },
     {
       "en": "What are you better at than last year?",
-      "tl": "Sa ano ka mas magaling ngayon kaysa noong nakaraang taon?",
+      "tl": "Ano ang mas magaling mong gawin ngayon kaysa noong nakaraang taon?",
       "tag": "growth"
     },
     {
@@ -290,7 +290,7 @@
     },
     {
       "en": "What is a goal you have for education?",
-      "tl": "Anong layunin ang mayroon ka para sa edukasyon?",
+      "tl": "Anong layunin mo para sa edukasyon?",
       "tag": "ambition"
     },
     {
@@ -300,7 +300,7 @@
     },
     {
       "en": "What is a goal you have for retirement?",
-      "tl": "Anong layunin ang mayroon ka para sa retirement?",
+      "tl": "Anong layunin mo para sa retirement?",
       "tag": "ambition"
     },
     {
@@ -330,7 +330,7 @@
     },
     {
       "en": "What makes you feel burned out?",
-      "tl": "Ano ang nagpaparamdam ng pagod sa iyo?",
+      "tl": "Ano ang nagpaparamdam ng matinding pagod sa iyo?",
       "tag": "balance"
     },
     {
@@ -410,17 +410,17 @@
     },
     {
       "en": "What is the best thing you ever saved for?",
-      "tl": "Ano ang pinakamagandang bagay na ipinag-ipon mo?",
+      "tl": "Ano ang pinakamagandang bagay na pinag-ipunan mo?",
       "tag": "money"
     },
     {
       "en": "What is a goal for your income?",
-      "tl": "Anong layunin ang mayroon ka para sa iyong kita?",
+      "tl": "Anong layunin mo para sa iyong kita?",
       "tag": "money"
     },
     {
       "en": "What would you do with more income?",
-      "tl": "Ano ang gagawin mo kung mas marami kang kita?",
+      "tl": "Ano ang gagawin mo kung mas malaki ang kita mo?",
       "tag": "dream"
     },
     {
@@ -430,7 +430,7 @@
     },
     {
       "en": "What would you do with more budget?",
-      "tl": "Ano ang gagawin mo kung mas marami kang budget?",
+      "tl": "Ano ang gagawin mo kung mas malaki ang budget mo?",
       "tag": "dream"
     },
     {
@@ -465,7 +465,7 @@
     },
     {
       "en": "What is a fear you have about the future?",
-      "tl": "Anong takot ang mayroon ka tungkol sa future?",
+      "tl": "Anong takot ang mayroon ka tungkol sa hinaharap?",
       "tag": "ambition"
     },
     {
@@ -505,7 +505,7 @@
     },
     {
       "en": "What is a goal that scares and excites you?",
-      "tl": "Anong goal ang nakakatakot at nakakasabik?",
+      "tl": "Anong layunin ang nakakatakot at nakakasabik?",
       "tag": "ambition"
     },
     {
@@ -555,7 +555,7 @@
     },
     {
       "en": "What would you do with more salary?",
-      "tl": "Ano ang gagawin mo kung mas marami kang sweldo?",
+      "tl": "Ano ang gagawin mo kung mas malaki ang sweldo mo?",
       "tag": "dream"
     },
     {
@@ -615,7 +615,7 @@
     },
     {
       "en": "What is a goal for your salary?",
-      "tl": "Anong layunin ang mayroon ka para sa iyong sweldo?",
+      "tl": "Anong layunin mo para sa iyong sweldo?",
       "tag": "money"
     }
   ]

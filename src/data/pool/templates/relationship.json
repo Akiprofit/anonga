@@ -11,8 +11,8 @@
       "tl": ["quality time", "words of affirmation", "acts of service", "physical touch", "regalo"]
     },
     "futureItem": {
-      "en": ["home", "pet", "trip abroad", "family", "small business", "garden"],
-      "tl": ["bahay", "alaga", "trip abroad", "pamilya", "maliit na negosyo", "hardin"]
+      "en": ["home", "family", "small business", "garden", "shared future", "savings fund"],
+      "tl": ["bahay", "pamilya", "maliit na negosyo", "hardin", "pinagsamang kinabukasan", "ipon"]
     },
     "quality": {
       "en": ["patience", "honesty", "affection", "humor", "steadiness", "adventure", "generosity", "curiosity"],
@@ -121,7 +121,7 @@
     {
       "tag": "boundaries",
       "en": "How do you protect your peace?",
-      "tl": "Paano mo pinoprotektahan ang peace of mind mo?"
+      "tl": "Paano mo pinoprotektahan ang kapanatagan ng isip mo?"
     },
     {
       "tag": "fun",
@@ -146,7 +146,7 @@
     {
       "tag": "conflict",
       "en": "What is a topic you avoid with your partner?",
-      "tl": "Anong topic ang iniiwasan mo sa partner mo?"
+      "tl": "Anong paksa ang iniiwasan mo sa partner mo?"
     },
     {
       "tag": "future",
@@ -191,7 +191,7 @@
     {
       "tag": "future",
       "en": "What is a {futureItem} you would build together?",
-      "tl": "Anong {futureItem} ang gusto mong itayo ninyong dalawa?"
+      "tl": "Anong {futureItem} ang gusto mong buuin ninyong dalawa?"
     },
     {
       "tag": "intimacy",

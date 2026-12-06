@@ -38,13 +38,13 @@
   "templates": [
     {
       "tag": "trait",
-      "en": "What is the most {adj} trait a person can have?",
-      "tl": "Ano ang pinaka-{adj} na trait na pwedeng magkaroon ang isang tao?"
+      "en": "Which {adj} trait can a person have?",
+      "tl": "Anong {adj} na katangian ang puwedeng magkaroon ang isang tao?"
     },
     {
       "tag": "behavior",
       "en": "What do you hate most about {behavior}?",
-      "tl": "Ano ang pinaka-ayaw mo sa {behavior}?"
+      "tl": "Ano ang pinakaayaw mo sa {behavior}?"
     },
     {
       "tag": "situation",
@@ -68,8 +68,8 @@
     },
     {
       "tag": "situation",
-      "en": "What is the most {dateAdj} thing a person can do on a first date?",
-      "tl": "Ano ang pinaka-{dateAdj} na pwedeng gawin ng isang tao sa first date?"
+      "en": "Which {dateAdj} thing can a person do on a first date?",
+      "tl": "Anong {dateAdj} na bagay ang pwedeng gawin ng isang tao sa first date?"
     },
     {
       "tag": "behavior",
@@ -79,7 +79,7 @@
     {
       "tag": "situation",
       "en": "What do you dislike most about {situation}?",
-      "tl": "Ano ang pinaka-ayaw mo sa {situation}?"
+      "tl": "Ano ang pinakaayaw mo sa {situation}?"
     },
     {
       "tag": "feeling",
@@ -93,13 +93,13 @@
     },
     {
       "tag": "trait",
-      "en": "What is the most {remarkAdj} thing someone can say to you?",
-      "tl": "Ano ang pinaka-{remarkAdj} na pwedeng sabihin sa iyo ng isang tao?"
+      "en": "Which {remarkAdj} thing can someone say to you?",
+      "tl": "Anong {remarkAdj} na bagay ang pwedeng sabihin sa iyo ng isang tao?"
     },
     {
       "tag": "behavior",
       "en": "Why do people think {behavior} is okay?",
-      "tl": "Bakit tingin ng mga tao na okay lang ang {behavior}?"
+      "tl": "Bakit iniisip ng mga tao na okay lang ang {behavior}?"
     },
     {
       "tag": "situation",

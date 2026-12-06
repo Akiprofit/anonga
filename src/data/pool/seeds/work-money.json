@@ -5,7 +5,7 @@
     {
       "tag": "work",
       "en": "What do you want your work to give you?",
-      "tl": "Ano ang gusto mong ibigay ng trabaho mo sa iyo?"
+      "tl": "Ano ang gusto mong ibigay sa iyo ng trabaho mo?"
     },
     {
       "tag": "ambition",
@@ -70,7 +70,7 @@
     {
       "tag": "balance",
       "en": "What makes you feel burned out?",
-      "tl": "Ano ang nagpaparamdam ng pagod sa iyo?"
+      "tl": "Ano ang nagpaparamdam ng matinding pagod sa iyo?"
     },
     {
       "tag": "growth",
@@ -135,7 +135,7 @@
     {
       "tag": "ambition",
       "en": "What is a fear you have about the future?",
-      "tl": "Anong takot ang mayroon ka tungkol sa future?"
+      "tl": "Anong takot ang mayroon ka tungkol sa hinaharap?"
     },
     {
       "tag": "success",
@@ -155,7 +155,7 @@
     {
       "tag": "growth",
       "en": "What are you better at than last year?",
-      "tl": "Sa ano ka mas magaling ngayon kaysa noong nakaraang taon?"
+      "tl": "Ano ang mas magaling mong gawin ngayon kaysa noong nakaraang taon?"
     },
     {
       "tag": "dream",
@@ -190,7 +190,7 @@
     {
       "tag": "balance",
       "en": "What is a sign you need a break?",
-      "tl": "Anong senyales na kailangan mo ng pahinga?"
+      "tl": "Anong senyales ang nagpapakita na kailangan mo ng pahinga?"
     },
     {
       "tag": "growth",
@@ -210,12 +210,12 @@
     {
       "tag": "ambition",
       "en": "What is a goal that scares and excites you?",
-      "tl": "Anong goal ang nakakatakot at nakakasabik?"
+      "tl": "Anong layunin ang nakakatakot at nakakasabik?"
     },
     {
       "tag": "money",
       "en": "What is the best thing you ever saved for?",
-      "tl": "Ano ang pinakamagandang bagay na ipinag-ipon mo?"
+      "tl": "Ano ang pinakamagandang bagay na pinag-ipunan mo?"
     },
     {
       "tag": "success",

@@ -76,12 +76,12 @@
     {
       "tag": "challenge",
       "en": "What is the weirdest way to eat {food}?",
-      "tl": "Ano ang pinaka-kakaibang paraan para kainin ang {food}?"
+      "tl": "Ano ang pinakakakaibang paraan para kainin ang {food}?"
     },
     {
       "tag": "silly",
       "en": "What is a rule you would break for fun?",
-      "tl": "Anong rule ang lalabagin mo para sa saya?"
+      "tl": "Anong patakaran ang lalabagin mo para sa kasiyahan?"
     },
     {
       "tag": "imagination",
@@ -126,7 +126,7 @@
     {
       "tag": "competition",
       "en": "What is a skill you want to beat someone at?",
-      "tl": "Anong skill ang gusto mong malampasan ang ibang tao?"
+      "tl": "Anong skill ang gusto mong pagbutihin para mahigitan ang iba?"
     },
     {
       "tag": "nostalgia",
@@ -141,12 +141,12 @@
     {
       "tag": "games",
       "en": "What is a game you would play for 24 hours straight?",
-      "tl": "Anong laro ang kaya mong laruin nang 24 oras straight?"
+      "tl": "Anong laro ang kaya mong laruin nang tuloy-tuloy sa loob ng 24 oras?"
     },
     {
       "tag": "challenge",
       "en": "What is the strangest dare you have done?",
-      "tl": "Ano ang pinaka-kakaibang dare na ginawa mo?"
+      "tl": "Ano ang pinakakakaibang dare na ginawa mo?"
     },
     {
       "tag": "silly",

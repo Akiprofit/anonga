@@ -93,7 +93,7 @@
     {
       "tag": "self",
       "en": "What does your ideal {daypart} look like?",
-      "tl": "Ano ang hitsura ng ideal mong {daypart}?"
+      "tl": "Ano ang hitsura ng perpekto mong {daypart}?"
     },
     {
       "tag": "values",
@@ -183,7 +183,7 @@
     {
       "tag": "self",
       "en": "What small thing made your week better?",
-      "tl": "Anong maliit na bagay ang nagpaganda ng week mo?"
+      "tl": "Anong maliit na bagay ang nagpaganda ng linggo mo?"
     },
     {
       "tag": "dreams",
@@ -198,7 +198,7 @@
     {
       "tag": "self",
       "en": "Which quality do you wish you had more of?",
-      "tl": "Anong katangian ang gusto mong mas taglayin?"
+      "tl": "Anong katangian ang gusto mong taglayin pa?"
     },
     {
       "tag": "values",
@@ -208,7 +208,7 @@
     {
       "tag": "taste",
       "en": "What is the best way to eat {food}?",
-      "tl": "Ano ang pinakamasarap na paraan para kainin ang {food}?"
+      "tl": "Ano ang pinakamagandang paraan para kainin ang {food}?"
     },
     {
       "tag": "story",

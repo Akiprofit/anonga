@@ -66,7 +66,7 @@
     {
       "tag": "dream",
       "en": "What would you do with more {moneyThing}?",
-      "tl": "Ano ang gagawin mo kung mas marami kang {moneyThing}?"
+      "tl": "Ano ang gagawin mo kung mas malaki ang {moneyThing} mo?"
     },
     {
       "tag": "work",
@@ -91,7 +91,7 @@
     {
       "tag": "failure",
       "en": "What is a risk you are glad you took?",
-      "tl": "Anong risk ang tinanggap mo na hindi mo pinagsisisihan?"
+      "tl": "Anong risk ang sinubukan mo na hindi mo pinagsisisihan?"
     },
     {
       "tag": "balance",
@@ -121,7 +121,7 @@
     {
       "tag": "ambition",
       "en": "What is a goal you have for {goal}?",
-      "tl": "Anong layunin ang mayroon ka para sa {goal}?"
+      "tl": "Anong layunin mo para sa {goal}?"
     },
     {
       "tag": "success",
@@ -196,7 +196,7 @@
     {
       "tag": "money",
       "en": "What is a goal for your {moneyThing}?",
-      "tl": "Anong layunin ang mayroon ka para sa iyong {moneyThing}?"
+      "tl": "Anong layunin mo para sa iyong {moneyThing}?"
     },
     {
       "tag": "ambition",

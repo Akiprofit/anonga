@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.13.5" src="https://img.shields.io/badge/version-1.13.5-C9846F?style=for-the-badge" />
+  <img alt="Version 1.13.6" src="https://img.shields.io/badge/version-1.13.5-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.13.5.apk` from the latest release.
+1. Download `AnoNga-1.13.6.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -323,6 +323,18 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.13.6** — Full grammar pass. All five built-in decks and all nine generated
+themes were read line by line: leftover English on the Tagalog side (`trait`,
+`skill`, `goal`, `boundary`, `rule`, `budget`, `future`, `failure`,
+`appreciation`) now reads as natural Filipino, and awkward constructions were
+reworded (`gusto lumago` to `gustong lumago`, `ipatayo` to `itayo`,
+`naiintindihan kita` to `naiintindihan ko`, `nagpapa-turn off` to
+`nagpapawala ng gana`, `mas marami kang budget` to `mas malaki ang budget
+mo`). Two frame values that produced `a a` were replaced, and mild linker
+and duplicate-frame slips were fixed. The pool still holds
+**2,586 original questions**. Your decks, favorites, language, theme, and
+backups are untouched.
 
 **v1.13.5** — Faith deck pass. The built-in Faith & Life deck and the generated
 faith theme got the same grammar treatment: the leftover English terms

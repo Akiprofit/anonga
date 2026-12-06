@@ -14,8 +14,9 @@ passes. v1.13.4 fixes the Tagalog linker after adjectives in the generated
 frames, which also surfaced two more unique cards, so the pool is now 2,586.
 v1.13.5 tightens the Faith & Life deck and the generated faith theme: leftover
 English terms (`spiritual dryness`, `rule`) are now Tagalog, a few forced
-superlatives and linkers are fixed, and a near-duplicate was removed. The pool
-stays at 2,586.
+superlatives and linkers are fixed, and a near-duplicate was removed. v1.13.6
+is a full grammar pass over all five built-in decks and all nine themes; the
+pool stays at 2,586.
 
 ## Goal
 

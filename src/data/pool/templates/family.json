@@ -96,7 +96,7 @@
     {
       "tag": "conflict",
       "en": "How do you say sorry to your {relative}?",
-      "tl": "Paano ka nagso-sorry sa {relative} mo?"
+      "tl": "Paano ka humihingi ng tawad sa {relative} mo?"
     },
     {
       "tag": "home",
@@ -106,12 +106,12 @@
     {
       "tag": "family",
       "en": "What is a rule in your family you now understand?",
-      "tl": "Anong rule sa pamilya ninyo ang naiintindihan mo na ngayon?"
+      "tl": "Anong tuntunin sa pamilya ninyo ang naiintindihan mo na ngayon?"
     },
     {
       "tag": "parents",
       "en": "What is a story you want to ask your {relative} about?",
-      "tl": "Anong kuwento ang gusto mong itanong tungkol sa {relative} mo?"
+      "tl": "Anong kuwento ang gusto mong itanong sa {relative} mo?"
     },
     {
       "tag": "siblings",
@@ -126,7 +126,7 @@
     {
       "tag": "tradition",
       "en": "What do you enjoy most about {trad}?",
-      "tl": "Ano ang pinaka-eenjoy mo sa {trad}?"
+      "tl": "Ano ang pinakagusto mo sa {trad}?"
     },
     {
       "tag": "care",

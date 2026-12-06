@@ -46,7 +46,7 @@
     },
     {
       "en": "What do you enjoy most about Sunday lunch?",
-      "tl": "Ano ang pinaka-eenjoy mo sa Sunday lunch?",
+      "tl": "Ano ang pinakagusto mo sa Sunday lunch?",
       "tag": "tradition"
     },
     {
@@ -91,12 +91,12 @@
     },
     {
       "en": "What is a story you want to ask your lolo about?",
-      "tl": "Anong kuwento ang gusto mong itanong tungkol sa lolo mo?",
+      "tl": "Anong kuwento ang gusto mong itanong sa lolo mo?",
       "tag": "parents"
     },
     {
       "en": "How do you say sorry to your lola?",
-      "tl": "Paano ka nagso-sorry sa lola mo?",
+      "tl": "Paano ka humihingi ng tawad sa lola mo?",
       "tag": "conflict"
     },
     {
@@ -141,7 +141,7 @@
     },
     {
       "en": "What is a story you want to ask your tita about?",
-      "tl": "Anong kuwento ang gusto mong itanong tungkol sa tita mo?",
+      "tl": "Anong kuwento ang gusto mong itanong sa tita mo?",
       "tag": "parents"
     },
     {
@@ -276,7 +276,7 @@
     },
     {
       "en": "How do you say sorry to your tito?",
-      "tl": "Paano ka nagso-sorry sa tito mo?",
+      "tl": "Paano ka humihingi ng tawad sa tito mo?",
       "tag": "conflict"
     },
     {
@@ -331,7 +331,7 @@
     },
     {
       "en": "What is a story you want to ask your lola about?",
-      "tl": "Anong kuwento ang gusto mong itanong tungkol sa lola mo?",
+      "tl": "Anong kuwento ang gusto mong itanong sa lola mo?",
       "tag": "parents"
     },
     {
@@ -346,7 +346,7 @@
     },
     {
       "en": "How do you say sorry to your sibling?",
-      "tl": "Paano ka nagso-sorry sa kapatid mo?",
+      "tl": "Paano ka humihingi ng tawad sa kapatid mo?",
       "tag": "conflict"
     },
     {
@@ -376,7 +376,7 @@
     },
     {
       "en": "What is a boundary you set with your family?",
-      "tl": "Anong boundary ang itinakda mo sa pamilya mo?",
+      "tl": "Anong hangganan ang itinakda mo sa pamilya mo?",
       "tag": "conflict"
     },
     {
@@ -396,12 +396,12 @@
     },
     {
       "en": "What is a story you want to ask your father about?",
-      "tl": "Anong kuwento ang gusto mong itanong tungkol sa tatay mo?",
+      "tl": "Anong kuwento ang gusto mong itanong sa tatay mo?",
       "tag": "parents"
     },
     {
       "en": "What is a rule in your family you now understand?",
-      "tl": "Anong rule sa pamilya ninyo ang naiintindihan mo na ngayon?",
+      "tl": "Anong tuntunin sa pamilya ninyo ang naiintindihan mo na ngayon?",
       "tag": "family"
     },
     {
@@ -466,7 +466,7 @@
     },
     {
       "en": "What is a story you want to ask your sibling about?",
-      "tl": "Anong kuwento ang gusto mong itanong tungkol sa kapatid mo?",
+      "tl": "Anong kuwento ang gusto mong itanong sa kapatid mo?",
       "tag": "parents"
     },
     {
@@ -501,12 +501,12 @@
     },
     {
       "en": "What is a story you want to ask your mother about?",
-      "tl": "Anong kuwento ang gusto mong itanong tungkol sa nanay mo?",
+      "tl": "Anong kuwento ang gusto mong itanong sa nanay mo?",
       "tag": "parents"
     },
     {
       "en": "How do you say sorry to your lolo?",
-      "tl": "Paano ka nagso-sorry sa lolo mo?",
+      "tl": "Paano ka humihingi ng tawad sa lolo mo?",
       "tag": "conflict"
     },
     {
@@ -526,7 +526,7 @@
     },
     {
       "en": "What is a family pattern you want to break?",
-      "tl": "Anong pattern sa pamilya ang gusto mong basagin?",
+      "tl": "Anong nakagawian sa pamilya ang gusto mong basagin?",
       "tag": "conflict"
     },
     {
@@ -556,7 +556,7 @@
     },
     {
       "en": "What is a food that means family to you?",
-      "tl": "Anong pagkain ang nagpaparamdam ng pamilya para sa iyo?",
+      "tl": "Anong pagkain ang pamilya para sa iyo?",
       "tag": "tradition"
     },
     {
@@ -631,7 +631,7 @@
     },
     {
       "en": "What is a story you want to ask your tito about?",
-      "tl": "Anong kuwento ang gusto mong itanong tungkol sa tito mo?",
+      "tl": "Anong kuwento ang gusto mong itanong sa tito mo?",
       "tag": "parents"
     },
     {
@@ -656,7 +656,7 @@
     },
     {
       "en": "How do you say sorry to your father?",
-      "tl": "Paano ka nagso-sorry sa tatay mo?",
+      "tl": "Paano ka humihingi ng tawad sa tatay mo?",
       "tag": "conflict"
     },
     {
@@ -756,7 +756,7 @@
     },
     {
       "en": "What do you enjoy most about Noche Buena?",
-      "tl": "Ano ang pinaka-eenjoy mo sa Noche Buena?",
+      "tl": "Ano ang pinakagusto mo sa Noche Buena?",
       "tag": "tradition"
     },
     {
@@ -801,7 +801,7 @@
     },
     {
       "en": "Who in your family do you admire most?",
-      "tl": "Sino sa pamilya mo ang pinaka-hinahangaan mo?",
+      "tl": "Sino sa pamilya mo ang pinakahinahangaan mo?",
       "tag": "family"
     },
     {
@@ -811,7 +811,7 @@
     },
     {
       "en": "What do you enjoy most about summer outing?",
-      "tl": "Ano ang pinaka-eenjoy mo sa summer outing?",
+      "tl": "Ano ang pinakagusto mo sa summer outing?",
       "tag": "tradition"
     },
     {
@@ -836,7 +836,7 @@
     },
     {
       "en": "How do you say sorry to your mother?",
-      "tl": "Paano ka nagso-sorry sa nanay mo?",
+      "tl": "Paano ka humihingi ng tawad sa nanay mo?",
       "tag": "conflict"
     },
     {
@@ -856,7 +856,7 @@
     },
     {
       "en": "What do you enjoy most about fiesta?",
-      "tl": "Ano ang pinaka-eenjoy mo sa fiesta?",
+      "tl": "Ano ang pinakagusto mo sa fiesta?",
       "tag": "tradition"
     },
     {
@@ -901,7 +901,7 @@
     },
     {
       "en": "How do you say sorry to your cousin?",
-      "tl": "Paano ka nagso-sorry sa pinsan mo?",
+      "tl": "Paano ka humihingi ng tawad sa pinsan mo?",
       "tag": "conflict"
     },
     {
@@ -966,7 +966,7 @@
     },
     {
       "en": "What do you enjoy most about family reunion?",
-      "tl": "Ano ang pinaka-eenjoy mo sa family reunion?",
+      "tl": "Ano ang pinakagusto mo sa family reunion?",
       "tag": "tradition"
     },
     {
@@ -991,7 +991,7 @@
     },
     {
       "en": "How do you say sorry to your tita?",
-      "tl": "Paano ka nagso-sorry sa tita mo?",
+      "tl": "Paano ka humihingi ng tawad sa tita mo?",
       "tag": "conflict"
     },
     {
@@ -1006,7 +1006,7 @@
     },
     {
       "en": "What is a rule from your parents you still follow?",
-      "tl": "Anong rule ng magulang mo ang sinusunod mo pa rin?",
+      "tl": "Anong tuntunin ng magulang mo ang sinusunod mo pa rin?",
       "tag": "parents"
     },
     {
@@ -1081,7 +1081,7 @@
     },
     {
       "en": "What is a story you want to ask your cousin about?",
-      "tl": "Anong kuwento ang gusto mong itanong tungkol sa pinsan mo?",
+      "tl": "Anong kuwento ang gusto mong itanong sa pinsan mo?",
       "tag": "parents"
     },
     {

@@ -16,7 +16,7 @@
     },
     {
       "en": "What is the most disrespectful thing a person can do?",
-      "tl": "Ano ang pinaka-bastos na pwedeng gawin ng isang tao?",
+      "tl": "Ano ang pinakabastos na puwedeng gawin ng isang tao?",
       "tag": "trait"
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "en": "What do you hate most about playing the victim?",
-      "tl": "Ano ang pinaka-ayaw mo sa pagpapakita ng pagiging biktima?",
+      "tl": "Ano ang pinakaayaw mo sa pagpapakita ng pagiging biktima?",
       "tag": "behavior"
     },
     {
@@ -55,8 +55,8 @@
       "tag": "feeling"
     },
     {
-      "en": "What is the most fake thing a person can do on a first date?",
-      "tl": "Ano ang pinaka-fake na pwedeng gawin ng isang tao sa first date?",
+      "en": "Which fake thing can a person do on a first date?",
+      "tl": "Anong fake na bagay ang pwedeng gawin ng isang tao sa first date?",
       "tag": "situation"
     },
     {
@@ -76,17 +76,17 @@
     },
     {
       "en": "What is the most awkward situation you have been in?",
-      "tl": "Ano ang pinaka-awkward na sitwasyon na napasukan mo?",
+      "tl": "Ano ang pinakanakakahiyang sitwasyon na napasukan mo?",
       "tag": "situation"
     },
     {
-      "en": "What is the most dismissive trait a person can have?",
-      "tl": "Ano ang pinaka-dismissive na trait na pwedeng magkaroon ang isang tao?",
+      "en": "Which dismissive trait can a person have?",
+      "tl": "Anong dismissive na katangian ang puwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
-      "en": "What is the most careless thing someone can say to you?",
-      "tl": "Ano ang pinaka-careless na pwedeng sabihin sa iyo ng isang tao?",
+      "en": "Which careless thing can someone say to you?",
+      "tl": "Anong careless na bagay ang pwedeng sabihin sa iyo ng isang tao?",
       "tag": "trait"
     },
     {
@@ -95,8 +95,8 @@
       "tag": "situation"
     },
     {
-      "en": "What is the most two-faced trait a person can have?",
-      "tl": "Ano ang pinaka-two-faced na trait na pwedeng magkaroon ang isang tao?",
+      "en": "Which two-faced trait can a person have?",
+      "tl": "Anong two-faced na katangian ang puwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
@@ -115,8 +115,8 @@
       "tag": "feeling"
     },
     {
-      "en": "What is the most awkward thing a person can do on a first date?",
-      "tl": "Ano ang pinaka-awkward na pwedeng gawin ng isang tao sa first date?",
+      "en": "Which awkward thing can a person do on a first date?",
+      "tl": "Anong awkward na bagay ang pwedeng gawin ng isang tao sa first date?",
       "tag": "situation"
     },
     {
@@ -126,7 +126,7 @@
     },
     {
       "en": "Why do people think bragging is okay?",
-      "tl": "Bakit tingin ng mga tao na okay lang ang pagyayabang?",
+      "tl": "Bakit iniisip ng mga tao na okay lang ang pagyayabang?",
       "tag": "behavior"
     },
     {
@@ -135,13 +135,13 @@
       "tag": "feeling"
     },
     {
-      "en": "What is the most selfish thing a person can do on a first date?",
-      "tl": "Ano ang pinaka-selfish na pwedeng gawin ng isang tao sa first date?",
+      "en": "Which selfish thing can a person do on a first date?",
+      "tl": "Anong selfish na bagay ang pwedeng gawin ng isang tao sa first date?",
       "tag": "situation"
     },
     {
-      "en": "What is the most annoying trait a person can have?",
-      "tl": "Ano ang pinaka-nakakainis na trait na pwedeng magkaroon ang isang tao?",
+      "en": "Which annoying trait can a person have?",
+      "tl": "Anong nakakainis na katangian ang puwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
@@ -150,8 +150,8 @@
       "tag": "behavior"
     },
     {
-      "en": "What is the most dismissive thing someone can say to you?",
-      "tl": "Ano ang pinaka-mapanghamak na pwedeng sabihin sa iyo ng isang tao?",
+      "en": "Which dismissive thing can someone say to you?",
+      "tl": "Anong mapanghamak na bagay ang pwedeng sabihin sa iyo ng isang tao?",
       "tag": "trait"
     },
     {
@@ -191,7 +191,7 @@
     },
     {
       "en": "Why do people think playing the victim is okay?",
-      "tl": "Bakit tingin ng mga tao na okay lang ang pagpapakita ng pagiging biktima?",
+      "tl": "Bakit iniisip ng mga tao na okay lang ang pagpapakita ng pagiging biktima?",
       "tag": "behavior"
     },
     {
@@ -200,13 +200,13 @@
       "tag": "situation"
     },
     {
-      "en": "What is the most disrespectful thing someone can say to you?",
-      "tl": "Ano ang pinaka-bastos na pwedeng sabihin sa iyo ng isang tao?",
+      "en": "Which disrespectful thing can someone say to you?",
+      "tl": "Anong bastos na bagay ang pwedeng sabihin sa iyo ng isang tao?",
       "tag": "trait"
     },
     {
       "en": "What is the most annoying habit someone can have?",
-      "tl": "Ano ang pinaka-nakakainis na ugali na pwedeng magkaroon ang isang tao?",
+      "tl": "Ano ang pinakanakakainis na ugali na puwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
@@ -251,7 +251,7 @@
     },
     {
       "en": "What kind of person drains your energy?",
-      "tl": "Anong klaseng tao ang nagdadrain ng energy mo?",
+      "tl": "Anong klaseng tao ang nagpapagod sa iyo?",
       "tag": "trait"
     },
     {
@@ -286,12 +286,12 @@
     },
     {
       "en": "Why do people think canceling plans is okay?",
-      "tl": "Bakit tingin ng mga tao na okay lang ang pag-cancel ng plano?",
+      "tl": "Bakit iniisip ng mga tao na okay lang ang pag-cancel ng plano?",
       "tag": "behavior"
     },
     {
       "en": "What do you hate most about being late?",
-      "tl": "Ano ang pinaka-ayaw mo sa pagiging late?",
+      "tl": "Ano ang pinakaayaw mo sa pagiging late?",
       "tag": "behavior"
     },
     {
@@ -321,7 +321,7 @@
     },
     {
       "en": "Why do people think giving unsolicited advice is okay?",
-      "tl": "Bakit tingin ng mga tao na okay lang ang pagbibigay ng advice na hindi hinihingi?",
+      "tl": "Bakit iniisip ng mga tao na okay lang ang pagbibigay ng advice na hindi hinihingi?",
       "tag": "behavior"
     },
     {
@@ -336,7 +336,7 @@
     },
     {
       "en": "What do you hate most about canceling plans?",
-      "tl": "Ano ang pinaka-ayaw mo sa pag-cancel ng plano?",
+      "tl": "Ano ang pinakaayaw mo sa pag-cancel ng plano?",
       "tag": "behavior"
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "en": "What do you dislike most about a long commute?",
-      "tl": "Ano ang pinaka-ayaw mo sa mahabang byahe?",
+      "tl": "Ano ang pinakaayaw mo sa mahabang byahe?",
       "tag": "situation"
     },
     {
@@ -366,7 +366,7 @@
     },
     {
       "en": "Why do people think talking over people is okay?",
-      "tl": "Bakit tingin ng mga tao na okay lang ang pagsingit sa usapan?",
+      "tl": "Bakit iniisip ng mga tao na okay lang ang pagsingit sa usapan?",
       "tag": "behavior"
     },
     {
@@ -385,23 +385,23 @@
       "tag": "trait"
     },
     {
-      "en": "What is the most condescending thing someone can say to you?",
-      "tl": "Ano ang pinaka-mapagmataas na pwedeng sabihin sa iyo ng isang tao?",
+      "en": "Which condescending thing can someone say to you?",
+      "tl": "Anong mapagmataas na bagay ang pwedeng sabihin sa iyo ng isang tao?",
       "tag": "trait"
     },
     {
       "en": "What is the most unattractive trait in a partner?",
-      "tl": "Ano ang pinaka-unattractive na trait sa isang partner?",
+      "tl": "Anong katangian sa isang partner ang pinakaayaw mo?",
       "tag": "trait"
     },
     {
-      "en": "What is the most careless thing a person can do on a first date?",
-      "tl": "Ano ang pinaka-careless na pwedeng gawin ng isang tao sa first date?",
+      "en": "Which careless thing can a person do on a first date?",
+      "tl": "Anong careless na bagay ang pwedeng gawin ng isang tao sa first date?",
       "tag": "situation"
     },
     {
-      "en": "What is the most passive-aggressive thing someone can say to you?",
-      "tl": "Ano ang pinaka-passive-aggressive na pwedeng sabihin sa iyo ng isang tao?",
+      "en": "Which passive-aggressive thing can someone say to you?",
+      "tl": "Anong passive-aggressive na bagay ang pwedeng sabihin sa iyo ng isang tao?",
       "tag": "trait"
     },
     {
@@ -415,13 +415,13 @@
       "tag": "trait"
     },
     {
-      "en": "What is the most careless trait a person can have?",
-      "tl": "Ano ang pinaka-careless na trait na pwedeng magkaroon ang isang tao?",
+      "en": "Which careless trait can a person have?",
+      "tl": "Anong careless na katangian ang puwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
       "en": "Why do people think being late is okay?",
-      "tl": "Bakit tingin ng mga tao na okay lang ang pagiging late?",
+      "tl": "Bakit iniisip ng mga tao na okay lang ang pagiging late?",
       "tag": "behavior"
     },
     {
@@ -431,12 +431,12 @@
     },
     {
       "en": "What do you dislike most about a party where you know no one?",
-      "tl": "Ano ang pinaka-ayaw mo sa party na wala kang kilala?",
+      "tl": "Ano ang pinakaayaw mo sa party na wala kang kilala?",
       "tag": "situation"
     },
     {
-      "en": "What is the most selfish trait a person can have?",
-      "tl": "Ano ang pinaka-selfish na trait na pwedeng magkaroon ang isang tao?",
+      "en": "Which selfish trait can a person have?",
+      "tl": "Anong selfish na katangian ang puwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
@@ -445,28 +445,28 @@
       "tag": "trait"
     },
     {
-      "en": "What is the most fake trait a person can have?",
-      "tl": "Ano ang pinaka-fake na trait na pwedeng magkaroon ang isang tao?",
+      "en": "Which fake trait can a person have?",
+      "tl": "Anong fake na katangian ang puwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
       "en": "What do you dislike most about a job interview?",
-      "tl": "Ano ang pinaka-ayaw mo sa job interview?",
+      "tl": "Ano ang pinakaayaw mo sa job interview?",
       "tag": "situation"
     },
     {
       "en": "What do you hate most about giving unsolicited advice?",
-      "tl": "Ano ang pinaka-ayaw mo sa pagbibigay ng advice na hindi hinihingi?",
+      "tl": "Ano ang pinakaayaw mo sa pagbibigay ng advice na hindi hinihingi?",
       "tag": "behavior"
     },
     {
       "en": "Why do people think gossiping is okay?",
-      "tl": "Bakit tingin ng mga tao na okay lang ang tsismis?",
+      "tl": "Bakit iniisip ng mga tao na okay lang ang tsismis?",
       "tag": "behavior"
     },
     {
       "en": "What kind of compliment feels fake to you?",
-      "tl": "Anong klaseng papuri ang feeling fake para sa iyo?",
+      "tl": "Anong klaseng papuri ang parang hindi tapat para sa iyo?",
       "tag": "trait"
     },
     {
@@ -476,7 +476,7 @@
     },
     {
       "en": "Why do people think lying is okay?",
-      "tl": "Bakit tingin ng mga tao na okay lang ang pagsisinungaling?",
+      "tl": "Bakit iniisip ng mga tao na okay lang ang pagsisinungaling?",
       "tag": "behavior"
     },
     {
@@ -511,17 +511,17 @@
     },
     {
       "en": "What do you dislike most about a group project?",
-      "tl": "Ano ang pinaka-ayaw mo sa group project?",
+      "tl": "Ano ang pinakaayaw mo sa group project?",
       "tag": "situation"
     },
     {
-      "en": "What is the most dismissive thing a person can do on a first date?",
-      "tl": "Ano ang pinaka-dismissive na pwedeng gawin ng isang tao sa first date?",
+      "en": "Which dismissive thing can a person do on a first date?",
+      "tl": "Anong dismissive na bagay ang pwedeng gawin ng isang tao sa first date?",
       "tag": "situation"
     },
     {
       "en": "What do you hate most about talking over people?",
-      "tl": "Ano ang pinaka-ayaw mo sa pagsingit sa usapan?",
+      "tl": "Ano ang pinakaayaw mo sa pagsingit sa usapan?",
       "tag": "behavior"
     },
     {
@@ -536,12 +536,12 @@
     },
     {
       "en": "What trait do you refuse to accept in yourself?",
-      "tl": "Anong trait ang ayaw mong tanggapin sa sarili mo?",
+      "tl": "Anong katangian ang ayaw mong tanggapin sa sarili mo?",
       "tag": "trait"
     },
     {
-      "en": "What is the most entitled thing someone can say to you?",
-      "tl": "Ano ang pinaka-entitled na pwedeng sabihin sa iyo ng isang tao?",
+      "en": "Which entitled thing can someone say to you?",
+      "tl": "Anong entitled na bagay ang pwedeng sabihin sa iyo ng isang tao?",
       "tag": "trait"
     },
     {
@@ -555,8 +555,8 @@
       "tag": "trait"
     },
     {
-      "en": "What is the most thoughtless thing a person can do on a first date?",
-      "tl": "Ano ang pinaka-walang pakialam na pwedeng gawin ng isang tao sa first date?",
+      "en": "Which thoughtless thing can a person do on a first date?",
+      "tl": "Anong walang pakialam na bagay ang pwedeng gawin ng isang tao sa first date?",
       "tag": "situation"
     },
     {
@@ -586,7 +586,7 @@
     },
     {
       "en": "What do you dislike most about a family reunion?",
-      "tl": "Ano ang pinaka-ayaw mo sa family reunion?",
+      "tl": "Ano ang pinakaayaw mo sa family reunion?",
       "tag": "situation"
     },
     {
@@ -606,12 +606,12 @@
     },
     {
       "en": "What do you dislike most about a first date?",
-      "tl": "Ano ang pinaka-ayaw mo sa first date?",
+      "tl": "Ano ang pinakaayaw mo sa first date?",
       "tag": "situation"
     },
     {
       "en": "What do you hate most about gossiping?",
-      "tl": "Ano ang pinaka-ayaw mo sa tsismis?",
+      "tl": "Ano ang pinakaayaw mo sa tsismis?",
       "tag": "behavior"
     },
     {
@@ -635,8 +635,8 @@
       "tag": "feeling"
     },
     {
-      "en": "What is the most disrespectful thing a person can do on a first date?",
-      "tl": "Ano ang pinaka-bastos na pwedeng gawin ng isang tao sa first date?",
+      "en": "Which disrespectful thing can a person do on a first date?",
+      "tl": "Anong bastos na bagay ang pwedeng gawin ng isang tao sa first date?",
       "tag": "situation"
     },
     {
@@ -645,18 +645,18 @@
       "tag": "trait"
     },
     {
-      "en": "What is the most fake thing someone can say to you?",
-      "tl": "Ano ang pinaka-fake na pwedeng sabihin sa iyo ng isang tao?",
+      "en": "Which fake thing can someone say to you?",
+      "tl": "Anong fake na bagay ang pwedeng sabihin sa iyo ng isang tao?",
       "tag": "trait"
     },
     {
-      "en": "What is the most entitled trait a person can have?",
-      "tl": "Ano ang pinaka-entitled na trait na pwedeng magkaroon ang isang tao?",
+      "en": "Which entitled trait can a person have?",
+      "tl": "Anong entitled na katangian ang puwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
       "en": "What do you hate most about lying?",
-      "tl": "Ano ang pinaka-ayaw mo sa pagsisinungaling?",
+      "tl": "Ano ang pinakaayaw mo sa pagsisinungaling?",
       "tag": "behavior"
     },
     {
@@ -671,12 +671,12 @@
     },
     {
       "en": "What kind of gathering drains you fastest?",
-      "tl": "Anong klaseng pagtitipon ang pinakamabilis kang mapagod?",
+      "tl": "Anong klaseng pagtitipon ang pinakamabilis na nagpapagod sa iyo?",
       "tag": "situation"
     },
     {
       "en": "What trait instantly turns you off in a person?",
-      "tl": "Anong trait ang agad na nagpapa-turn off sa iyo sa isang tao?",
+      "tl": "Anong katangian sa isang tao ang agad na nagpapawala ng gana mo?",
       "tag": "trait"
     },
     {
@@ -685,8 +685,8 @@
       "tag": "trait"
     },
     {
-      "en": "What is the most hurtful thing someone can say to you?",
-      "tl": "Ano ang pinaka-nakakasakit na pwedeng sabihin sa iyo ng isang tao?",
+      "en": "Which hurtful thing can someone say to you?",
+      "tl": "Anong nakakasakit na bagay ang pwedeng sabihin sa iyo ng isang tao?",
       "tag": "trait"
     },
     {
@@ -701,7 +701,7 @@
     },
     {
       "en": "What situation makes you want to disappear?",
-      "tl": "Anong sitwasyon ang nagtutulak sa iyong maglaho na lang?",
+      "tl": "Anong sitwasyon ang nagtutulak sa iyo na maglaho na lang?",
       "tag": "situation"
     },
     {
@@ -725,13 +725,13 @@
       "tag": "situation"
     },
     {
-      "en": "What is the most disrespectful trait a person can have?",
-      "tl": "Ano ang pinaka-bastos na trait na pwedeng magkaroon ang isang tao?",
+      "en": "Which disrespectful trait can a person have?",
+      "tl": "Anong bastos na katangian ang puwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
       "en": "What do you hate most about bragging?",
-      "tl": "Ano ang pinaka-ayaw mo sa pagyayabang?",
+      "tl": "Ano ang pinakaayaw mo sa pagyayabang?",
       "tag": "behavior"
     },
     {

@@ -50,12 +50,12 @@
     {
       "tag": "parents",
       "en": "What is a rule from your parents you still follow?",
-      "tl": "Anong rule ng magulang mo ang sinusunod mo pa rin?"
+      "tl": "Anong tuntunin ng magulang mo ang sinusunod mo pa rin?"
     },
     {
       "tag": "family",
       "en": "Who in your family do you admire most?",
-      "tl": "Sino sa pamilya mo ang pinaka-hinahangaan mo?"
+      "tl": "Sino sa pamilya mo ang pinakahinahangaan mo?"
     },
     {
       "tag": "tradition",
@@ -100,7 +100,7 @@
     {
       "tag": "tradition",
       "en": "What is a food that means family to you?",
-      "tl": "Anong pagkain ang nagpaparamdam ng pamilya para sa iyo?"
+      "tl": "Anong pagkain ang pamilya para sa iyo?"
     },
     {
       "tag": "childhood",
@@ -120,7 +120,7 @@
     {
       "tag": "conflict",
       "en": "What is a family pattern you want to break?",
-      "tl": "Anong pattern sa pamilya ang gusto mong basagin?"
+      "tl": "Anong nakagawian sa pamilya ang gusto mong basagin?"
     },
     {
       "tag": "home",
@@ -200,7 +200,7 @@
     {
       "tag": "conflict",
       "en": "What is a boundary you set with your family?",
-      "tl": "Anong boundary ang itinakda mo sa pamilya mo?"
+      "tl": "Anong hangganan ang itinakda mo sa pamilya mo?"
     },
     {
       "tag": "family",
