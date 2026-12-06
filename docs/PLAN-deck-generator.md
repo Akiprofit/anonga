@@ -19,7 +19,8 @@ is a full grammar pass over all five built-in decks and all nine themes. v1.13.7
 fixes the frames that pass missed (the unidiomatic `Which … thing` cards, the
 dream-home and skill wording, and a few leftover English nouns); the pool stays
 at 2,586. v1.14.0 adds 1,000 hand-written bilingual questions across the nine
-themes, so the pool is now 3,586.
+themes, so the pool is now 3,586. v1.14.1 adds a Credits section in Settings
+with links to the developer GitHub profile and the source repository.
 
 ## Goal
 
@@ -198,6 +199,9 @@ multiplies against the existing slot pools.
   The pool draw was checked on the same build: a throwaway Everything / 50 /
   Both / Solo deck generated, flipped, and drew new questions with no
   `Why?` line; deleting it returned autosave to 4 decks / 201 questions.
+  v1.14.1 installed over v1.14.0 on the same phone: `versionCode 24` / `1.14.1`,
+  no crash, autosave still 4 decks / 201 questions, and the Settings credits
+  links opened the GitHub app to the profile and the repository.
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions

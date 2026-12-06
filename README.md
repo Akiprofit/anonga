@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.14.0" src="https://img.shields.io/badge/version-1.14.0-C9846F?style=for-the-badge" />
+  <img alt="Version 1.14.1" src="https://img.shields.io/badge/version-1.14.1-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.14.0.apk` from the latest release.
+1. Download `AnoNga-1.14.1.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -323,6 +323,12 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.14.1** — Settings now has a Credits section: a **Made by Akiprofit**
+link to the developer profile and a **Source code** link to the repository.
+Both open outside the app, in the GitHub app or your browser. Nothing else
+changed; decks, favorites, language,
+theme, and backups are untouched.
 
 **v1.14.0** — Bigger pool. Added **1,000 hand-written bilingual questions**
 across all nine generator themes, so the offline pool grows from 2,586 to
