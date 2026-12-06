@@ -1,6 +1,6 @@
 # Plan: In-app deck generator
 
-Status: built end to end. Phases 1-5 are done: pool, loader/sampler, UI, seven
+Status: built end to end. Phases 1-5 are done: pool, loader/sampler, UI, nine
 themes, and the chrome polish. Device verification is pending; the headless
 browser flow passes.
 
@@ -81,7 +81,7 @@ src/features/deckGenerator.js          modal form, preview, save
 - The main bundle stays at ~152 KB; pools ship as separate chunks, largest 92 KB
   gzipped to 11 KB.
 
-Current output (2,192 cards):
+Current output (2,511 cards):
 
 | Theme | Cards | Tags |
 | --- | --- | --- |
@@ -92,6 +92,8 @@ Current output (2,192 cards):
 | Friends | 122 | friendship, loyalty, history, distance, support, honesty, fun, growth |
 | Faith & life | 116 | faith, purpose, gratitude, doubt, hope, meaning, practice, values |
 | Fun & games | 129 | playful, games, challenge, silly, imagination, competition, nostalgia |
+| Family & home | 209 | family, home, parents, siblings, childhood, tradition, care, conflict, values |
+| Work & money | 110 | work, ambition, money, success, failure, balance, growth, dream |
 
 Every theme covers a 50-card deck with no repeats. Each new template frame
 multiplies against the existing slot pools.
@@ -146,7 +148,7 @@ multiplies against the existing slot pools.
 | 1 | Pool pipeline, themes, seeds, templates, builder, tests | done for 3 themes |
 | 2 | Loader + sampler + recent history + deck signature | done |
 | 3 | Generator modal + preview + save + play-card "Why?" | done |
-| 4 | Remaining themes, more templates | done for 7 themes (2,192 cards) |
+| 4 | Remaining themes, more templates | done for 9 themes (2,511 cards) |
 | 5 | Unslop polish pass on existing chrome (labels, gradients, duplicate language control) | done |
 
 ## Testing

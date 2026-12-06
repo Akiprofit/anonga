@@ -1,0 +1,206 @@
+{
+  "theme": "family",
+  "label": "Family & home",
+  "seeds": [
+    {
+      "tag": "family",
+      "en": "What does family mean to you?",
+      "tl": "Ano ang kahulugan ng pamilya para sa iyo?"
+    },
+    {
+      "tag": "home",
+      "en": "What makes a house feel like home?",
+      "tl": "Ano ang nagpaparamdam na bahay ang isang tahanan?"
+    },
+    {
+      "tag": "parents",
+      "en": "What is something you learned from your mother?",
+      "tl": "Anong bagay ang natutunan mo sa nanay mo?"
+    },
+    {
+      "tag": "siblings",
+      "en": "What is the best thing about having siblings?",
+      "tl": "Ano ang pinakamagandang bagay sa pagkakaroon ng kapatid?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What is a childhood memory that still feels vivid?",
+      "tl": "Anong alaala noong bata ka ang malinaw pa rin?"
+    },
+    {
+      "tag": "tradition",
+      "en": "What family tradition do you want to keep?",
+      "tl": "Anong tradisyon ng pamilya ang gusto mong panatilihin?"
+    },
+    {
+      "tag": "care",
+      "en": "How does your family show love without saying it?",
+      "tl": "Paano ipinapakita ng pamilya mo ang pagmamahal nang hindi sinasabi?"
+    },
+    {
+      "tag": "conflict",
+      "en": "How does your family handle disagreement?",
+      "tl": "Paano hinaharap ng pamilya mo ang hindi pagkakasundo?"
+    },
+    {
+      "tag": "home",
+      "en": "What is a smell that reminds you of home?",
+      "tl": "Anong amoy ang nagpapaalala sa iyo ng bahay?"
+    },
+    {
+      "tag": "parents",
+      "en": "What is a rule from your parents you still follow?",
+      "tl": "Anong rule ng magulang mo ang sinusunod mo pa rin?"
+    },
+    {
+      "tag": "family",
+      "en": "Who in your family do you admire most?",
+      "tl": "Sino sa pamilya mo ang pinaka-hinahangaan mo?"
+    },
+    {
+      "tag": "tradition",
+      "en": "What is a holiday you always look forward to?",
+      "tl": "Anong okasyon ang lagi mong inaabangan?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What did you believe about your parents as a child?",
+      "tl": "Ano ang pinaniniwalaan mo tungkol sa magulang mo noong bata ka?"
+    },
+    {
+      "tag": "siblings",
+      "en": "What is a fight you and your sibling still laugh about?",
+      "tl": "Anong away ninyo ng kapatid mo ang pinagtatawanan pa rin ninyo?"
+    },
+    {
+      "tag": "care",
+      "en": "Who takes care of everyone in your family?",
+      "tl": "Sino ang nag-aalaga sa lahat sa pamilya mo?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What is a family topic you avoid?",
+      "tl": "Anong paksa sa pamilya ang iniiwasan mo?"
+    },
+    {
+      "tag": "home",
+      "en": "What is a place in your hometown you miss?",
+      "tl": "Anong lugar sa bayan mo ang namimiss mo?"
+    },
+    {
+      "tag": "family",
+      "en": "What is a story your family tells about you?",
+      "tl": "Anong kwento ng pamilya mo tungkol sa iyo?"
+    },
+    {
+      "tag": "parents",
+      "en": "What is something you wish you could ask your parents?",
+      "tl": "Anong bagay ang gusto mong itanong sa magulang mo?"
+    },
+    {
+      "tag": "tradition",
+      "en": "What is a food that means family to you?",
+      "tl": "Anong pagkain ang pamilya para sa iyo?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What is a chore you hated as a kid?",
+      "tl": "Anong gawaing bahay ang kinamumuhian mo noong bata ka?"
+    },
+    {
+      "tag": "siblings",
+      "en": "What is something only your sibling knows about you?",
+      "tl": "Anong bagay ang kapatid mo lang ang nakakaalam tungkol sa iyo?"
+    },
+    {
+      "tag": "care",
+      "en": "How do you help your family?",
+      "tl": "Paano ka tumutulong sa pamilya mo?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What is a family pattern you want to break?",
+      "tl": "Anong pattern sa pamilya ang gusto mong basagin?"
+    },
+    {
+      "tag": "home",
+      "en": "What would your dream home have?",
+      "tl": "Anong meron ang dream home mo?"
+    },
+    {
+      "tag": "family",
+      "en": "What is a lesson your family taught you about money?",
+      "tl": "Anong aral tungkol sa pera ang itinuro ng pamilya mo?"
+    },
+    {
+      "tag": "parents",
+      "en": "How are you like your father?",
+      "tl": "Paano ka katulad ng tatay mo?"
+    },
+    {
+      "tag": "tradition",
+      "en": "What is a tradition you started yourself?",
+      "tl": "Anong tradisyon ang sinimulan mo mismo?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What is a game you played with your cousins?",
+      "tl": "Anong laro ang nilalaro ninyo ng mga pinsan mo?"
+    },
+    {
+      "tag": "siblings",
+      "en": "What is the funniest thing your sibling has done?",
+      "tl": "Ano ang pinakamakatawang ginawa ng kapatid mo?"
+    },
+    {
+      "tag": "care",
+      "en": "What is a small thing your family does that you appreciate?",
+      "tl": "Anong maliit na bagay ang ginagawa ng pamilya mo na pinapahalagahan mo?"
+    },
+    {
+      "tag": "conflict",
+      "en": "How do you make peace after a family argument?",
+      "tl": "Paano ka nakikipagpayapaan pagkatapos ng away sa pamilya?"
+    },
+    {
+      "tag": "home",
+      "en": "Who do you call when you are homesick?",
+      "tl": "Sino ang tinatawagan mo kapag namimiss mo ang bahay?"
+    },
+    {
+      "tag": "family",
+      "en": "What is a family secret you can talk about now?",
+      "tl": "Anong sikreto ng pamilya ang kaya mo nang pag-usapan ngayon?"
+    },
+    {
+      "tag": "parents",
+      "en": "What is a sacrifice your parents made that you understand now?",
+      "tl": "Anong sakripisyo ng magulang mo ang naiintindihan mo na ngayon?"
+    },
+    {
+      "tag": "tradition",
+      "en": "What is a family song or karaoke staple?",
+      "tl": "Anong kanta ang laging kinakanta ng pamilya mo?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What is a place you went every summer?",
+      "tl": "Anong lugar ang pinupuntahan ninyo tuwing summer?"
+    },
+    {
+      "tag": "siblings",
+      "en": "What is a promise you made to your sibling?",
+      "tl": "Anong pangako ang ginawa mo sa kapatid mo?"
+    },
+    {
+      "tag": "care",
+      "en": "What does a good family dinner look like?",
+      "tl": "Ano ang itsura ng magandang hapunan ng pamilya?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What is a boundary you set with your family?",
+      "tl": "Anong boundary ang itinakda mo sa pamilya mo?"
+    }
+  ]
+}

@@ -14,6 +14,8 @@ const POOL_LOADERS = {
   friends: () => import('../data/pool/friends.json'),
   'faith-life': () => import('../data/pool/faith-life.json'),
   'fun-games': () => import('../data/pool/fun-games.json'),
+  family: () => import('../data/pool/family.json'),
+  'work-money': () => import('../data/pool/work-money.json'),
 };
 
 const RECENT_PREFIX = 'anonga_pool_recent_';

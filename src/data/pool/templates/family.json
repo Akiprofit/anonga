@@ -1,0 +1,207 @@
+{
+  "theme": "family",
+  "label": "Family & home",
+  "slots": {
+    "relative": {
+      "en": ["mother", "father", "lola", "lolo", "tita", "tito", "cousin", "sibling"],
+      "tl": ["nanay", "tatay", "lola", "lolo", "tita", "tito", "pinsan", "kapatid"]
+    },
+    "homePlace": {
+      "en": ["your childhood home", "lola's house", "the province", "your hometown", "the kitchen"],
+      "tl": ["lumang bahay", "bahay ng lola", "probinsya", "bayan mo", "kusina"]
+    },
+    "trad": {
+      "en": ["Sunday lunch", "Noche Buena", "fiesta", "family reunion", "summer outing"],
+      "tl": ["Sunday lunch", "Noche Buena", "fiesta", "family reunion", "summer outing"]
+    },
+    "feeling": {
+      "en": ["safe", "annoyed", "grateful", "guilty", "proud", "understood"],
+      "tl": ["kaligtasan", "inis", "pasasalamat", "pagkakasala", "pagmamalaki", "pagkaintindi"]
+    },
+    "value": {
+      "en": ["respect", "honesty", "generosity", "patience", "faith", "hard work"],
+      "tl": ["respeto", "katapatan", "pagkabukas-palad", "pasensya", "pananampalataya", "pagsisikap"]
+    },
+    "occasion": {
+      "en": ["birthday", "Christmas", "graduation", "wedding", "reunion"],
+      "tl": ["kaarawan", "Pasko", "graduation", "kasal", "reunion"]
+    }
+  },
+  "templates": [
+    {
+      "tag": "family",
+      "en": "What is a memory that always makes you think of family?",
+      "tl": "Anong alaala ang laging nagpapaalala sa iyo ng pamilya?"
+    },
+    {
+      "tag": "home",
+      "en": "What makes {homePlace} special to you?",
+      "tl": "Ano ang espesyal sa {homePlace} para sa iyo?"
+    },
+    {
+      "tag": "parents",
+      "en": "What is something you want to thank your {relative} for?",
+      "tl": "Ano ang gusto mong pasalamatan sa {relative} mo?"
+    },
+    {
+      "tag": "tradition",
+      "en": "How does your family make {occasion} special?",
+      "tl": "Paano ginagawang espesyal ng pamilya mo ang {occasion}?"
+    },
+    {
+      "tag": "siblings",
+      "en": "What is a secret you and your {relative} share?",
+      "tl": "Anong sikreto ang pinagsasaluhan ninyo ng {relative} mo?"
+    },
+    {
+      "tag": "care",
+      "en": "When did you last feel {feeling} with your family?",
+      "tl": "Kailan mo huling naramdaman ang {feeling} kasama ng pamilya mo?"
+    },
+    {
+      "tag": "values",
+      "en": "What did your family teach you about {value}?",
+      "tl": "Ano ang itinuro ng pamilya mo tungkol sa {value}?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What is a disagreement your family handles well?",
+      "tl": "Anong hindi pagkakasundo ang maganda ang paghawak ng pamilya mo?"
+    },
+    {
+      "tag": "home",
+      "en": "What is one thing you would change about {homePlace}?",
+      "tl": "Anong bagay ang babaguhin mo sa {homePlace}?"
+    },
+    {
+      "tag": "family",
+      "en": "Who is the glue in your family?",
+      "tl": "Sino ang nagbubuklod sa pamilya mo?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What is your favorite {occasion} memory?",
+      "tl": "Ano ang paborito mong alaala ng {occasion}?"
+    },
+    {
+      "tag": "tradition",
+      "en": "What always happens at {trad}?",
+      "tl": "Ano ang laging nangyayari sa {trad}?"
+    },
+    {
+      "tag": "care",
+      "en": "How do you take care of your {relative}?",
+      "tl": "Paano mo inaalagaan ang {relative} mo?"
+    },
+    {
+      "tag": "conflict",
+      "en": "How do you say sorry to your {relative}?",
+      "tl": "Paano ka nagso-sorry sa {relative} mo?"
+    },
+    {
+      "tag": "home",
+      "en": "What do you miss most about {homePlace}?",
+      "tl": "Ano ang pinakamiss mo sa {homePlace}?"
+    },
+    {
+      "tag": "family",
+      "en": "What is a rule in your family you now understand?",
+      "tl": "Anong rule sa pamilya ninyo ang naiintindihan mo na ngayon?"
+    },
+    {
+      "tag": "parents",
+      "en": "What is a story you want to ask your {relative} about?",
+      "tl": "Anong kwento ang gusto mong itanong sa {relative} mo?"
+    },
+    {
+      "tag": "siblings",
+      "en": "What is the best thing about your {relative}?",
+      "tl": "Ano ang pinakamagandang bagay tungkol sa {relative} mo?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What is a place from your childhood you want to visit again?",
+      "tl": "Anong lugar noong bata ka ang gusto mong balikan?"
+    },
+    {
+      "tag": "tradition",
+      "en": "What do you enjoy most about {trad}?",
+      "tl": "Ano ang pinaka-eenjoy mo sa {trad}?"
+    },
+    {
+      "tag": "care",
+      "en": "What is a small way you show love to your {relative}?",
+      "tl": "Anong maliit na paraan ng pagpapakita mo ng pagmamahal sa {relative} mo?"
+    },
+    {
+      "tag": "home",
+      "en": "Who makes {homePlace} feel like home?",
+      "tl": "Sino ang nagpaparamdam na bahay ang {homePlace}?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What is a family argument that changed you?",
+      "tl": "Anong away sa pamilya ang nagbago sa iyo?"
+    },
+    {
+      "tag": "family",
+      "en": "What is a family trait you are proud of?",
+      "tl": "Anong katangian ng pamilya ninyo ang ipinagmamalaki mo?"
+    },
+    {
+      "tag": "values",
+      "en": "How do you practice {value} at home?",
+      "tl": "Paano mo isinasabuhay ang {value} sa bahay?"
+    },
+    {
+      "tag": "care",
+      "en": "When did you last feel {feeling} at home?",
+      "tl": "Kailan mo huling naramdaman ang {feeling} sa bahay?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What is a song from your childhood?",
+      "tl": "Anong kanta ang mula sa pagkabata mo?"
+    },
+    {
+      "tag": "tradition",
+      "en": "Who do you always see at {trad}?",
+      "tl": "Sino ang lagi mong nakikita sa {trad}?"
+    },
+    {
+      "tag": "home",
+      "en": "What is your favorite corner of {homePlace}?",
+      "tl": "Anong paboritong sulok mo sa {homePlace}?"
+    },
+    {
+      "tag": "care",
+      "en": "What do you do when your {relative} is sick?",
+      "tl": "Ano ang ginagawa mo kapag may sakit ang {relative} mo?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What is a topic your family disagrees about?",
+      "tl": "Anong paksa ang hindi pinagkasunduan ng pamilya mo?"
+    },
+    {
+      "tag": "family",
+      "en": "What is a family memory you want to pass on?",
+      "tl": "Anong alaala ng pamilya ang gusto mong ipasa?"
+    },
+    {
+      "tag": "parents",
+      "en": "What is something your {relative} always says?",
+      "tl": "Anong bagay ang laging sinasabi ng {relative} mo?"
+    },
+    {
+      "tag": "siblings",
+      "en": "What is a game you played with your {relative}?",
+      "tl": "Anong laro ang nilalaro ninyo ng {relative} mo?"
+    },
+    {
+      "tag": "tradition",
+      "en": "What is a {trad} memory you keep?",
+      "tl": "Anong alaala sa {trad} ang itinatago mo?"
+    }
+  ]
+}

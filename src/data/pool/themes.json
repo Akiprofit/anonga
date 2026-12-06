@@ -34,6 +34,16 @@
       "id": "fun-games",
       "label": "Fun & games",
       "description": "Silly dares, games, and things that make no sense."
+    },
+    {
+      "id": "family",
+      "label": "Family & home",
+      "description": "Parents, siblings, traditions, and the place you come from."
+    },
+    {
+      "id": "work-money",
+      "label": "Work & money",
+      "description": "Ambition, rest, and what enough actually means."
     }
   ]
 }

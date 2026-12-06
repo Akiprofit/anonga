@@ -69,6 +69,19 @@ const TAG_LABELS = {
   imagination: 'Imagination',
   competition: 'Competition',
   nostalgia: 'Nostalgia',
+  home: 'Home',
+  parents: 'Parents',
+  siblings: 'Siblings',
+  childhood: 'Childhood',
+  tradition: 'Traditions',
+  care: 'Care',
+  work: 'Work',
+  ambition: 'Ambition',
+  money: 'Money',
+  success: 'Success',
+  failure: 'Failure',
+  balance: 'Balance',
+  dream: 'Dreams',
 };
 
 const THEME_COLLECTION = {
@@ -79,6 +92,8 @@ const THEME_COLLECTION = {
   friends: 'friends',
   'faith-life': 'solo',
   'fun-games': 'friends',
+  family: 'together',
+  'work-money': 'solo',
 };
 const THEME_COLOR = {
   deep: '#3d2f5c',
@@ -88,6 +103,8 @@ const THEME_COLOR = {
   friends: '#3f6f5a',
   'faith-life': '#5b5f8a',
   'fun-games': '#b9772f',
+  family: '#8b5e3c',
+  'work-money': '#2f6b6b',
 };
 const DEFAULT_COLOR = '#c9846f';
 
