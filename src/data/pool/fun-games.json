@@ -1,7 +1,7 @@
 {
   "theme": "fun-games",
   "label": "Fun & games",
-  "count": 129,
+  "count": 137,
   "tags": [
     "challenge",
     "competition",
@@ -13,94 +13,9 @@
   ],
   "cards": [
     {
-      "en": "What is the weirdest talent in your family?",
-      "tl": "Ano ang pinaka-kakaibang talent sa pamilya mo?",
-      "tag": "playful"
-    },
-    {
-      "en": "What is a silly fear you have?",
-      "tl": "Anong kalokohang takot ang meron ka?",
-      "tag": "silly"
-    },
-    {
-      "en": "What is a game from last summer you want to play again?",
-      "tl": "Anong laro noong nakaraang summer ang gusto mong laruin muli?",
-      "tag": "nostalgia"
-    },
-    {
-      "en": "What is a rule you would break for fun?",
-      "tl": "Anong rule ang lalabagin mo para sa saya?",
-      "tag": "silly"
-    },
-    {
-      "en": "What is a game you would bet money on?",
-      "tl": "Anong laro ang pustahan mo ng pera?",
-      "tag": "competition"
-    },
-    {
-      "en": "How good are you at tag?",
-      "tl": "Gaano ka kagaling sa tag?",
-      "tag": "games"
-    },
-    {
-      "en": "What is the funniest thing you have seen this week?",
-      "tl": "Ano ang pinakamakatawang nakita mo this week?",
-      "tag": "playful"
-    },
-    {
-      "en": "What is a game that is better with coffee?",
-      "tl": "Anong laro ang mas masaya kasama ang kape?",
-      "tag": "games"
-    },
-    {
-      "en": "What is something you do when no one is watching?",
-      "tl": "Anong bagay ang ginagawa mo kapag walang nakatingin?",
-      "tag": "silly"
-    },
-    {
-      "en": "If you had a theme song, what would it be?",
-      "tl": "Kung may theme song ka, ano ito?",
+      "en": "If you could time travel, what would you do first?",
+      "tl": "Kung kaya mong time travel, ano ang una mong gagawin?",
       "tag": "imagination"
-    },
-    {
-      "en": "What is the weirdest thing you have eaten?",
-      "tl": "Ano ang pinaka-kakaibang bagay na nakain mo?",
-      "tag": "challenge"
-    },
-    {
-      "en": "If you could fly, what would you do first?",
-      "tl": "Kung kaya mong lumipad, ano ang una mong gagawin?",
-      "tag": "imagination"
-    },
-    {
-      "en": "What is the funniest sound you can make?",
-      "tl": "Ano ang pinakamakatawang tunog na kaya mong gawin?",
-      "tag": "playful"
-    },
-    {
-      "en": "What is the funniest thing a bird has done?",
-      "tl": "Ano ang pinakamakatawang ginawa ng ibon?",
-      "tag": "playful"
-    },
-    {
-      "en": "What is the best joke you know?",
-      "tl": "Ano ang pinakamagandang joke na alam mo?",
-      "tag": "playful"
-    },
-    {
-      "en": "What is a memory from college that makes you laugh?",
-      "tl": "Anong alaala noong college ang nagpapatawa sa iyo?",
-      "tag": "nostalgia"
-    },
-    {
-      "en": "If your life were a movie, what genre would it be?",
-      "tl": "Kung movie ang buhay mo, anong genre ito?",
-      "tag": "imagination"
-    },
-    {
-      "en": "What is a video game you could play forever?",
-      "tl": "Anong video game ang kaya mong laruin habang buhay?",
-      "tag": "games"
     },
     {
       "en": "What is something you find funny that others do not?",
@@ -108,19 +23,14 @@
       "tag": "silly"
     },
     {
-      "en": "What is a song from high school you still know by heart?",
-      "tl": "Anong kanta noong high school ang kabisado mo pa rin?",
-      "tag": "nostalgia"
-    },
-    {
-      "en": "Would you rather read minds or never sleep again?",
-      "tl": "Mas gusto mo bang magbasa ng isip o hindi na matulog?",
+      "en": "Would you rather turn invisible or never sleep again?",
+      "tl": "Mas gusto mo bang maging invisible o hindi na matulog?",
       "tag": "challenge"
     },
     {
-      "en": "What is a nickname you have had?",
-      "tl": "Anong palayaw ang naging tawag sa iyo?",
-      "tag": "silly"
+      "en": "What is the funniest thing a fish has done?",
+      "tl": "Ano ang pinakamakatawang ginawa ng isda?",
+      "tag": "playful"
     },
     {
       "en": "What is a song that takes you back to being a kid?",
@@ -128,78 +38,23 @@
       "tag": "nostalgia"
     },
     {
-      "en": "What would you do if you woke up invisible?",
-      "tl": "Ano ang gagawin mo kung nagising kang invisible?",
-      "tag": "imagination"
-    },
-    {
-      "en": "What is a game you are secretly bad at?",
-      "tl": "Anong laro ang tahimik kang hindi magaling?",
-      "tag": "games"
-    },
-    {
-      "en": "What is a game that is better with adobo?",
-      "tl": "Anong laro ang mas masaya kasama ang adobo?",
-      "tag": "games"
-    },
-    {
-      "en": "What would you do with a whole day in the mall?",
-      "tl": "Ano ang gagawin mo sa isang buong araw sa mall?",
-      "tag": "imagination"
-    },
-    {
-      "en": "What is the best prank you have seen?",
-      "tl": "Ano ang pinakamagandang prank na nakita mo?",
-      "tag": "playful"
-    },
-    {
-      "en": "How good are you at karaoke?",
-      "tl": "Gaano ka kagaling sa karaoke?",
-      "tag": "games"
-    },
-    {
-      "en": "What is a challenge you would accept for money?",
-      "tl": "Anong challenge ang tatanggapin mo kapalit ng pera?",
-      "tag": "challenge"
-    },
-    {
-      "en": "What is a game you would invent?",
-      "tl": "Anong laro ang imbento mo?",
-      "tag": "games"
-    },
-    {
-      "en": "What would your perfect day in a friend's house look like?",
-      "tl": "Ano ang itsura ng perpektong araw mo sa bahay ng kaibigan?",
-      "tag": "imagination"
-    },
-    {
-      "en": "What is a show you watched on repeat as a kid?",
-      "tl": "Anong show ang paulit-ulit mong pinanood noong bata ka?",
+      "en": "What is a song from high school you still know by heart?",
+      "tl": "Anong kanta noong high school ang kabisado mo pa rin?",
       "tag": "nostalgia"
     },
     {
-      "en": "How good are you at mobile games?",
-      "tl": "Gaano ka kagaling sa mobile games?",
-      "tag": "games"
+      "en": "What is a song from college you still know by heart?",
+      "tl": "Anong kanta noong college ang kabisado mo pa rin?",
+      "tag": "nostalgia"
     },
     {
-      "en": "What would you do with a whole day in a friend's house?",
-      "tl": "Ano ang gagawin mo sa isang buong araw sa bahay ng kaibigan?",
-      "tag": "imagination"
+      "en": "What is a game from college you want to play again?",
+      "tl": "Anong laro noong college ang gusto mong laruin muli?",
+      "tag": "nostalgia"
     },
     {
-      "en": "What is a dare you regret accepting?",
-      "tl": "Anong dare ang pinagsisisihan mong tinanggap?",
-      "tag": "challenge"
-    },
-    {
-      "en": "What would your perfect day in the mall look like?",
-      "tl": "Ano ang itsura ng perpektong araw mo sa mall?",
-      "tag": "imagination"
-    },
-    {
-      "en": "What is a harmless prank you would play on a friend?",
-      "tl": "Anong harmless na prank ang gagawin mo sa kaibigan?",
+      "en": "What is something you do when no one is watching?",
+      "tl": "Anong bagay ang ginagawa mo kapag walang nakatingin?",
       "tag": "silly"
     },
     {
@@ -208,238 +63,8 @@
       "tag": "imagination"
     },
     {
-      "en": "If you could read minds, what would you do first?",
-      "tl": "Kung kaya mong magbasa ng isip, ano ang una mong gagawin?",
-      "tag": "imagination"
-    },
-    {
-      "en": "What is a game that is better with mango?",
-      "tl": "Anong laro ang mas masaya kasama ang mangga?",
-      "tag": "games"
-    },
-    {
-      "en": "What is the worst joke you still laugh at?",
-      "tl": "Ano ang pinakamasamang joke na pinagtatawanan mo pa rin?",
-      "tag": "playful"
-    },
-    {
-      "en": "What is the funniest thing a dog has done?",
-      "tl": "Ano ang pinakamakatawang ginawa ng aso?",
-      "tag": "playful"
-    },
-    {
-      "en": "What game do you always win?",
-      "tl": "Anong laro ang lagi mong panalo?",
-      "tag": "games"
-    },
-    {
-      "en": "What is a competition you would enter tomorrow?",
-      "tl": "Anong kompetisyon ang sasalihan mo bukas?",
-      "tag": "competition"
-    },
-    {
-      "en": "What is the most useless world record you could set?",
-      "tl": "Ano ang pinaka-walang silbing world record na kaya mong gawin?",
-      "tag": "challenge"
-    },
-    {
-      "en": "What is a game from childhood you want to play again?",
-      "tl": "Anong laro noong pagkabata ang gusto mong laruin muli?",
-      "tag": "nostalgia"
-    },
-    {
-      "en": "What is a game that ruins friendships?",
-      "tl": "Anong laro ang nakakasira ng pagkakaibigan?",
-      "tag": "games"
-    },
-    {
-      "en": "What is a trend from childhood you miss?",
-      "tl": "Anong trend noong pagkabata ang namimiss mo?",
-      "tag": "nostalgia"
-    },
-    {
-      "en": "What is a food from high school you want to eat again?",
-      "tl": "Anong pagkain noong high school ang gusto mong kainin muli?",
-      "tag": "nostalgia"
-    },
-    {
-      "en": "What would you do with a whole day in a concert?",
-      "tl": "Ano ang gagawin mo sa isang buong araw sa concert?",
-      "tag": "imagination"
-    },
-    {
-      "en": "What is the strangest dare you have done?",
-      "tl": "Ano ang pinaka-kakaibang dare na ginawa mo?",
-      "tag": "challenge"
-    },
-    {
-      "en": "What is a trend from high school you miss?",
-      "tl": "Anong trend noong high school ang namimiss mo?",
-      "tag": "nostalgia"
-    },
-    {
-      "en": "What would your perfect day in the beach look like?",
-      "tl": "Ano ang itsura ng perpektong araw mo sa beach?",
-      "tag": "imagination"
-    },
-    {
-      "en": "What is a game from college you want to play again?",
-      "tl": "Anong laro noong college ang gusto mong laruin muli?",
-      "tag": "nostalgia"
-    },
-    {
-      "en": "What is a word you cannot say without laughing?",
-      "tl": "Anong salita ang hindi mo masabi nang hindi tumatawa?",
-      "tag": "silly"
-    },
-    {
-      "en": "What is a song from last summer you still know by heart?",
-      "tl": "Anong kanta noong nakaraang summer ang kabisado mo pa rin?",
-      "tag": "nostalgia"
-    },
-    {
-      "en": "What would you do with a whole day in the beach?",
-      "tl": "Ano ang gagawin mo sa isang buong araw sa beach?",
-      "tag": "imagination"
-    },
-    {
-      "en": "What is the weirdest way to eat coffee?",
-      "tl": "Ano ang pinaka-kakaibang paraan para kainin ang kape?",
-      "tag": "challenge"
-    },
-    {
-      "en": "How good are you at chess?",
-      "tl": "Gaano ka kagaling sa chess?",
-      "tag": "games"
-    },
-    {
-      "en": "What is a game you always lose at?",
-      "tl": "Anong laro ang lagi mong talo?",
-      "tag": "competition"
-    },
-    {
-      "en": "What is a game you want to play with your fish?",
-      "tl": "Anong laro ang gusto mong laruin kasama ng isda mo?",
-      "tag": "games"
-    },
-    {
-      "en": "What would you do with a whole day in an arcade?",
-      "tl": "Ano ang gagawin mo sa isang buong araw sa arcade?",
-      "tag": "imagination"
-    },
-    {
-      "en": "What is the weirdest way to eat ramen?",
-      "tl": "Ano ang pinaka-kakaibang paraan para kainin ang ramen?",
-      "tag": "challenge"
-    },
-    {
-      "en": "If you could talk to animals, what would you do first?",
-      "tl": "Kung kaya mong kausapin ang mga hayop, ano ang una mong gagawin?",
-      "tag": "imagination"
-    },
-    {
-      "en": "What is a game you take too seriously?",
-      "tl": "Anong laro ang seryoso ka masyado?",
-      "tag": "competition"
-    },
-    {
-      "en": "What would your perfect day in an arcade look like?",
-      "tl": "Ano ang itsura ng perpektong araw mo sa arcade?",
-      "tag": "imagination"
-    },
-    {
-      "en": "What is a snack that reminds you of school?",
-      "tl": "Anong meryenda ang nagpapaalala sa iyo ng school?",
-      "tag": "nostalgia"
-    },
-    {
-      "en": "What is a trend from last summer you miss?",
-      "tl": "Anong trend noong nakaraang summer ang namimiss mo?",
-      "tag": "nostalgia"
-    },
-    {
-      "en": "What is the longest you have stayed awake?",
-      "tl": "Ano ang pinakamatagal na panahon na gising ka?",
-      "tag": "challenge"
-    },
-    {
-      "en": "How good are you at card games?",
-      "tl": "Gaano ka kagaling sa card games?",
-      "tag": "games"
-    },
-    {
-      "en": "What is a trend from college you miss?",
-      "tl": "Anong trend noong college ang namimiss mo?",
-      "tag": "nostalgia"
-    },
-    {
-      "en": "What would you say if you could talk to a bird?",
-      "tl": "Ano ang sasabihin mo kung kaya mong kausapin ang isang ibon?",
-      "tag": "imagination"
-    },
-    {
-      "en": "What is the weirdest way to eat mango?",
-      "tl": "Ano ang pinaka-kakaibang paraan para kainin ang mangga?",
-      "tag": "challenge"
-    },
-    {
-      "en": "What is a memory from childhood that makes you laugh?",
-      "tl": "Anong alaala noong pagkabata ang nagpapatawa sa iyo?",
-      "tag": "nostalgia"
-    },
-    {
-      "en": "What is a game you want to play with your cat?",
-      "tl": "Anong laro ang gusto mong laruin kasama ng pusa mo?",
-      "tag": "games"
-    },
-    {
-      "en": "What are you secretly competitive about?",
-      "tl": "Ano ang tahimik mong pinagkukumpetensyahan?",
-      "tag": "competition"
-    },
-    {
-      "en": "What would you say if you could talk to a cat?",
-      "tl": "Ano ang sasabihin mo kung kaya mong kausapin ang isang pusa?",
-      "tag": "imagination"
-    },
-    {
-      "en": "What is a board game you refuse to play?",
-      "tl": "Anong board game ang ayaw mong laruin?",
-      "tag": "games"
-    },
-    {
-      "en": "What is the silliest thing you laughed at recently?",
-      "tl": "Ano ang pinaka-kalokohang bagay na pinagtawanan mo recently?",
-      "tag": "playful"
-    },
-    {
-      "en": "Would you rather talk to animals or never sleep again?",
-      "tl": "Mas gusto mo bang kausapin ang mga hayop o hindi na matulog?",
-      "tag": "challenge"
-    },
-    {
-      "en": "What is a sport you are bad at but love?",
-      "tl": "Anong sport ang hindi ka magaling pero mahal mo?",
-      "tag": "competition"
-    },
-    {
-      "en": "What is a food from last summer you want to eat again?",
-      "tl": "Anong pagkain noong nakaraang summer ang gusto mong kainin muli?",
-      "tag": "nostalgia"
-    },
-    {
-      "en": "What is the silliest thing in your bag right now?",
-      "tl": "Ano ang pinaka-kalokohang bagay sa bag mo ngayon?",
-      "tag": "playful"
-    },
-    {
-      "en": "What is your most useless skill?",
-      "tl": "Ano ang pinaka-walang silbing skill mo?",
-      "tag": "silly"
-    },
-    {
-      "en": "How good are you at basketball?",
-      "tl": "Gaano ka kagaling sa basketball?",
+      "en": "How good are you at hide and seek?",
+      "tl": "Gaano ka kagaling sa hide and seek?",
       "tag": "games"
     },
     {
@@ -448,19 +73,119 @@
       "tag": "silly"
     },
     {
-      "en": "What is a competition you would never join?",
-      "tl": "Anong kompetisyon ang hindi mo sasalihan kahit kailan?",
+      "en": "How good are you at chess?",
+      "tl": "Gaano ka kagaling sa chess?",
+      "tag": "games"
+    },
+    {
+      "en": "What is a snack that reminds you of school?",
+      "tl": "Anong meryenda ang nagpapaalala sa iyo ng school?",
+      "tag": "nostalgia"
+    },
+    {
+      "en": "What is the best thing to do on a rainy day?",
+      "tl": "Ano ang pinakamasarap gawin kapag umuulan?",
+      "tag": "playful"
+    },
+    {
+      "en": "What is a video game you could play forever?",
+      "tl": "Anong video game ang kaya mong laruin habang buhay?",
+      "tag": "games"
+    },
+    {
+      "en": "What is a game from last summer you want to play again?",
+      "tl": "Anong laro noong nakaraang summer ang gusto mong laruin muli?",
+      "tag": "nostalgia"
+    },
+    {
+      "en": "What is a silly thing you want to win at?",
+      "tl": "Anong kalokohang bagay ang gusto mong panaluan?",
       "tag": "competition"
     },
     {
-      "en": "If you could have any superpower, what would it be?",
-      "tl": "Kung pwede kang magkaroon ng kahit anong superpower, ano ito?",
+      "en": "What is a food from high school you want to eat again?",
+      "tl": "Anong pagkain noong high school ang gusto mong kainin muli?",
+      "tag": "nostalgia"
+    },
+    {
+      "en": "What is a word you cannot say without laughing?",
+      "tl": "Anong salita ang hindi mo masabi nang hindi tumatawa?",
+      "tag": "silly"
+    },
+    {
+      "en": "What is a memory from last summer that makes you laugh?",
+      "tl": "Anong alaala noong nakaraang summer ang nagpapatawa sa iyo?",
+      "tag": "nostalgia"
+    },
+    {
+      "en": "What is a trend from high school you miss?",
+      "tl": "Anong trend noong high school ang namimiss mo?",
+      "tag": "nostalgia"
+    },
+    {
+      "en": "What would you do if you woke up invisible?",
+      "tl": "Ano ang gagawin mo kung nagising kang invisible?",
       "tag": "imagination"
     },
     {
-      "en": "Would you rather time travel or never sleep again?",
-      "tl": "Mas gusto mo bang time travel o hindi na matulog?",
+      "en": "How good are you at card games?",
+      "tl": "Gaano ka kagaling sa card games?",
+      "tag": "games"
+    },
+    {
+      "en": "What is a competition you would enter tomorrow?",
+      "tl": "Anong kompetisyon ang sasalihan mo bukas?",
+      "tag": "competition"
+    },
+    {
+      "en": "What would you say if you could talk to a bird?",
+      "tl": "Ano ang sasabihin mo kung kaya mong kausapin ang isang ibon?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What is the weirdest way to eat ice cream?",
+      "tl": "Ano ang pinaka-kakaibang paraan para kainin ang ice cream?",
       "tag": "challenge"
+    },
+    {
+      "en": "What is a game you would bet money on?",
+      "tl": "Anong laro ang pustahan mo ng pera?",
+      "tag": "competition"
+    },
+    {
+      "en": "What is the longest you have stayed awake?",
+      "tl": "Ano ang pinakamatagal na panahon na gising ka?",
+      "tag": "challenge"
+    },
+    {
+      "en": "What is a dare you regret accepting?",
+      "tl": "Anong dare ang pinagsisisihan mong tinanggap?",
+      "tag": "challenge"
+    },
+    {
+      "en": "What is a show you watched on repeat as a kid?",
+      "tl": "Anong show ang paulit-ulit mong pinanood noong bata ka?",
+      "tag": "nostalgia"
+    },
+    {
+      "en": "What is the funniest sound you can make?",
+      "tl": "Ano ang pinakamakatawang tunog na kaya mong gawin?",
+      "tag": "playful"
+    },
+    {
+      "en": "What is a game that is better with coffee?",
+      "tl": "Anong laro ang mas masaya kasama ang kape?",
+      "tag": "games"
+    },
+    {
+      "en": "What is the worst joke you still laugh at?",
+      "tl": "Ano ang pinakamasamang joke na pinagtatawanan mo pa rin?",
+      "tag": "playful"
+    },
+    {
+      "en": "What is a song from childhood you still know by heart?",
+      "tl": "Anong kanta noong pagkabata ang kabisado mo pa rin?",
+      "tag": "nostalgia"
     },
     {
       "en": "Would you rather fly or never sleep again?",
@@ -468,14 +193,19 @@
       "tag": "challenge"
     },
     {
-      "en": "What is a game you want to play with your bird?",
-      "tl": "Anong laro ang gusto mong laruin kasama ng ibon mo?",
-      "tag": "games"
+      "en": "What is a game you always lose at?",
+      "tl": "Anong laro ang lagi mong talo?",
+      "tag": "competition"
     },
     {
-      "en": "What is a food from college you want to eat again?",
-      "tl": "Anong pagkain noong college ang gusto mong kainin muli?",
-      "tag": "nostalgia"
+      "en": "What is a silly fear you have?",
+      "tl": "Anong kalokohang takot ang meron ka?",
+      "tag": "silly"
+    },
+    {
+      "en": "What is a game that is better with mango?",
+      "tl": "Anong laro ang mas masaya kasama ang mangga?",
+      "tag": "games"
     },
     {
       "en": "What is a contest you could win right now?",
@@ -483,38 +213,53 @@
       "tag": "competition"
     },
     {
-      "en": "What would your dream house have?",
-      "tl": "Anong meron ang dream house mo?",
-      "tag": "imagination"
+      "en": "What is a game you take too seriously?",
+      "tl": "Anong laro ang seryoso ka masyado?",
+      "tag": "competition"
     },
     {
-      "en": "What is a game that is better with pizza?",
-      "tl": "Anong laro ang mas masaya kasama ang pizza?",
+      "en": "What is a competition you would never join?",
+      "tl": "Anong kompetisyon ang hindi mo sasalihan kahit kailan?",
+      "tag": "competition"
+    },
+    {
+      "en": "What is a board game you refuse to play?",
+      "tl": "Anong board game ang ayaw mong laruin?",
       "tag": "games"
     },
     {
-      "en": "What is a game you would play for 24 hours straight?",
-      "tl": "Anong laro ang kaya mong laruin nang 24 oras straight?",
+      "en": "What is the weirdest talent in your family?",
+      "tl": "Ano ang pinaka-kakaibang talent sa pamilya mo?",
+      "tag": "playful"
+    },
+    {
+      "en": "What is a sport you are bad at but love?",
+      "tl": "Anong sport ang hindi ka magaling pero mahal mo?",
+      "tag": "competition"
+    },
+    {
+      "en": "What is a harmless prank you would play on a friend?",
+      "tl": "Anong harmless na prank ang gagawin mo sa kaibigan?",
+      "tag": "silly"
+    },
+    {
+      "en": "What is your most useless skill?",
+      "tl": "Ano ang pinaka-walang silbing skill mo?",
+      "tag": "silly"
+    },
+    {
+      "en": "What is a game that ruins friendships?",
+      "tl": "Anong laro ang nakakasira ng pagkakaibigan?",
       "tag": "games"
     },
     {
-      "en": "If you could turn invisible, what would you do first?",
-      "tl": "Kung kaya mong maging invisible, ano ang una mong gagawin?",
+      "en": "If you could talk to animals, what would you do first?",
+      "tl": "Kung kaya mong kausapin ang mga hayop, ano ang una mong gagawin?",
       "tag": "imagination"
     },
     {
-      "en": "What is the most reckless thing you have done?",
-      "tl": "Ano ang pinaka-reckless na ginawa mo?",
-      "tag": "challenge"
-    },
-    {
-      "en": "What would you say if you could talk to a fish?",
-      "tl": "Ano ang sasabihin mo kung kaya mong kausapin ang isang isda?",
-      "tag": "imagination"
-    },
-    {
-      "en": "What is a memory from last summer that makes you laugh?",
-      "tl": "Anong alaala noong nakaraang summer ang nagpapatawa sa iyo?",
+      "en": "What is a food from childhood you want to eat again?",
+      "tl": "Anong pagkain noong pagkabata ang gusto mong kainin muli?",
       "tag": "nostalgia"
     },
     {
@@ -523,24 +268,319 @@
       "tag": "competition"
     },
     {
-      "en": "What is the funniest thing a fish has done?",
-      "tl": "Ano ang pinakamakatawang ginawa ng isda?",
+      "en": "What is a challenge you would accept for money?",
+      "tl": "Anong challenge ang tatanggapin mo kapalit ng pera?",
+      "tag": "challenge"
+    },
+    {
+      "en": "What is the most reckless thing you have done?",
+      "tl": "Ano ang pinaka-reckless na ginawa mo?",
+      "tag": "challenge"
+    },
+    {
+      "en": "What would you do with a whole day in a friend's house?",
+      "tl": "Ano ang gagawin mo sa isang buong araw sa bahay ng kaibigan?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What is the funniest thing a cat has done?",
+      "tl": "Ano ang pinakamakatawang ginawa ng pusa?",
       "tag": "playful"
     },
     {
-      "en": "What is a sound that always makes you laugh?",
-      "tl": "Anong tunog ang laging nagpapatawa sa iyo?",
+      "en": "What is the weirdest thing you have eaten?",
+      "tl": "Ano ang pinaka-kakaibang bagay na nakain mo?",
+      "tag": "challenge"
+    },
+    {
+      "en": "What is the funniest thing a bird has done?",
+      "tl": "Ano ang pinakamakatawang ginawa ng ibon?",
+      "tag": "playful"
+    },
+    {
+      "en": "If you had a theme song, what would it be?",
+      "tl": "Kung may theme song ka, ano ito?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What is a memory from childhood that makes you laugh?",
+      "tl": "Anong alaala noong pagkabata ang nagpapatawa sa iyo?",
+      "tag": "nostalgia"
+    },
+    {
+      "en": "What would you do with a whole day in an arcade?",
+      "tl": "Ano ang gagawin mo sa isang buong araw sa arcade?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What is a game you would invent?",
+      "tl": "Anong laro ang imbento mo?",
+      "tag": "games"
+    },
+    {
+      "en": "What is the weirdest way to eat pizza?",
+      "tl": "Ano ang pinaka-kakaibang paraan para kainin ang pizza?",
+      "tag": "challenge"
+    },
+    {
+      "en": "What would you say if you could talk to a fish?",
+      "tl": "Ano ang sasabihin mo kung kaya mong kausapin ang isang isda?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What game do you always lose but still play?",
+      "tl": "Anong laro ang lagi mong talo pero nilalaro mo pa rin?",
+      "tag": "games"
+    },
+    {
+      "en": "What is a game that is better with pizza?",
+      "tl": "Anong laro ang mas masaya kasama ang pizza?",
+      "tag": "games"
+    },
+    {
+      "en": "What would you do with a whole day in the beach?",
+      "tl": "Ano ang gagawin mo sa isang buong araw sa beach?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What would you name a pet dragon?",
+      "tl": "Ano ang ipapangalan mo sa alagang dragon?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What is a rule you would break for fun?",
+      "tl": "Anong rule ang lalabagin mo para sa saya?",
       "tag": "silly"
     },
     {
-      "en": "What is a game you want to play with your dog?",
-      "tl": "Anong laro ang gusto mong laruin kasama ng aso mo?",
+      "en": "What would you do with a whole day in a concert?",
+      "tl": "Ano ang gagawin mo sa isang buong araw sa concert?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What are you secretly competitive about?",
+      "tl": "Ano ang tahimik mong pinagkukumpetensyahan?",
+      "tag": "competition"
+    },
+    {
+      "en": "What game do you always win?",
+      "tl": "Anong laro ang lagi mong panalo?",
       "tag": "games"
+    },
+    {
+      "en": "What is the strangest dare you have done?",
+      "tl": "Ano ang pinaka-kakaibang dare na ginawa mo?",
+      "tag": "challenge"
+    },
+    {
+      "en": "If you could turn invisible, what would you do first?",
+      "tl": "Kung kaya mong maging invisible, ano ang una mong gagawin?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What is a food challenge you would actually try?",
+      "tl": "Anong food challenge ang talagang susubukan mo?",
+      "tag": "challenge"
+    },
+    {
+      "en": "What is a game that is better with ice cream?",
+      "tl": "Anong laro ang mas masaya kasama ang ice cream?",
+      "tag": "games"
+    },
+    {
+      "en": "What is a completely useless fact you know?",
+      "tl": "Anong walang kwentang fact ang alam mo?",
+      "tag": "silly"
+    },
+    {
+      "en": "What is a trend from last summer you miss?",
+      "tl": "Anong trend noong nakaraang summer ang namimiss mo?",
+      "tag": "nostalgia"
+    },
+    {
+      "en": "If your life were a movie, what genre would it be?",
+      "tl": "Kung movie ang buhay mo, anong genre ito?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What is a childhood game you want to play again?",
+      "tl": "Anong laro noong bata ka ang gusto mong laruin muli?",
+      "tag": "nostalgia"
+    },
+    {
+      "en": "What is a trend from college you miss?",
+      "tl": "Anong trend noong college ang namimiss mo?",
+      "tag": "nostalgia"
+    },
+    {
+      "en": "What is a game you want to play with your hamster?",
+      "tl": "Anong laro ang gusto mong laruin kasama ng hamster mo?",
+      "tag": "games"
+    },
+    {
+      "en": "What is a game you want to play with your bird?",
+      "tl": "Anong laro ang gusto mong laruin kasama ng ibon mo?",
+      "tag": "games"
+    },
+    {
+      "en": "What is the funniest thing a dog has done?",
+      "tl": "Ano ang pinakamakatawang ginawa ng aso?",
+      "tag": "playful"
+    },
+    {
+      "en": "What is a game you want to play with your cat?",
+      "tl": "Anong laro ang gusto mong laruin kasama ng pusa mo?",
+      "tag": "games"
+    },
+    {
+      "en": "What would your perfect day in the mall look like?",
+      "tl": "Ano ang itsura ng perpektong araw mo sa mall?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What would you say if you could talk to a cat?",
+      "tl": "Ano ang sasabihin mo kung kaya mong kausapin ang isang pusa?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What is a nickname you have had?",
+      "tl": "Anong palayaw ang naging tawag sa iyo?",
+      "tag": "silly"
+    },
+    {
+      "en": "What is the silliest thing you laughed at recently?",
+      "tl": "Ano ang pinaka-kalokohang bagay na pinagtawanan mo recently?",
+      "tag": "playful"
+    },
+    {
+      "en": "What would your perfect day in the beach look like?",
+      "tl": "Ano ang itsura ng perpektong araw mo sa beach?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What is the best joke you know?",
+      "tl": "Ano ang pinakamagandang joke na alam mo?",
+      "tag": "playful"
+    },
+    {
+      "en": "What is the best prank you have seen?",
+      "tl": "Ano ang pinakamagandang prank na nakita mo?",
+      "tag": "playful"
+    },
+    {
+      "en": "What would your perfect day in an arcade look like?",
+      "tl": "Ano ang itsura ng perpektong araw mo sa arcade?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What is the most useless world record you could set?",
+      "tl": "Ano ang pinaka-walang silbing world record na kaya mong gawin?",
+      "tag": "challenge"
+    },
+    {
+      "en": "What is the funniest thing you have seen this week?",
+      "tl": "Ano ang pinakamakatawang nakita mo this week?",
+      "tag": "playful"
+    },
+    {
+      "en": "What is a game from childhood you want to play again?",
+      "tl": "Anong laro noong pagkabata ang gusto mong laruin muli?",
+      "tag": "nostalgia"
+    },
+    {
+      "en": "How good are you at karaoke?",
+      "tl": "Gaano ka kagaling sa karaoke?",
+      "tag": "games"
+    },
+    {
+      "en": "If you could have any superpower, what would it be?",
+      "tl": "Kung pwede kang magkaroon ng kahit anong superpower, ano ito?",
+      "tag": "imagination"
+    },
+    {
+      "en": "How good are you at basketball?",
+      "tl": "Gaano ka kagaling sa basketball?",
+      "tag": "games"
+    },
+    {
+      "en": "Would you rather time travel or never sleep again?",
+      "tl": "Mas gusto mo bang time travel o hindi na matulog?",
+      "tag": "challenge"
+    },
+    {
+      "en": "What is a game you are secretly bad at?",
+      "tl": "Anong laro ang tahimik kang hindi magaling?",
+      "tag": "games"
+    },
+    {
+      "en": "What is the weirdest way to eat adobo?",
+      "tl": "Ano ang pinaka-kakaibang paraan para kainin ang adobo?",
+      "tag": "challenge"
+    },
+    {
+      "en": "What would you do with a whole day in the mall?",
+      "tl": "Ano ang gagawin mo sa isang buong araw sa mall?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What is the dumbest thing you have laughed at this week?",
+      "tl": "Ano ang pinakabobong bagay na pinagtawanan mo ngayong linggo?",
+      "tag": "playful"
+    },
+    {
+      "en": "What is a game that is better with ramen?",
+      "tl": "Anong laro ang mas masaya kasama ang ramen?",
+      "tag": "games"
+    },
+    {
+      "en": "What is a game you would play for 24 hours straight?",
+      "tl": "Anong laro ang kaya mong laruin nang 24 oras straight?",
+      "tag": "games"
+    },
+    {
+      "en": "Would you rather read minds or never sleep again?",
+      "tl": "Mas gusto mo bang magbasa ng isip o hindi na matulog?",
+      "tag": "challenge"
+    },
+    {
+      "en": "What would your dream house have?",
+      "tl": "Anong meron ang dream house mo?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What is a game that is better with adobo?",
+      "tl": "Anong laro ang mas masaya kasama ang adobo?",
+      "tag": "games"
+    },
+    {
+      "en": "If you could fly, what would you do first?",
+      "tl": "Kung kaya mong lumipad, ano ang una mong gagawin?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What would your perfect day in a friend's house look like?",
+      "tl": "Ano ang itsura ng perpektong araw mo sa bahay ng kaibigan?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What is the silliest thing in your bag right now?",
+      "tl": "Ano ang pinaka-kalokohang bagay sa bag mo ngayon?",
+      "tag": "playful"
     },
     {
       "en": "What is the longest you could go without your phone?",
       "tl": "Gaano katagal ka kayang mabuhay na walang phone?",
       "tag": "challenge"
+    },
+    {
+      "en": "What is the best meme you have seen?",
+      "tl": "Ano ang pinakamagandang meme na nakita mo?",
+      "tag": "playful"
+    },
+    {
+      "en": "What is a game you want to play with your fish?",
+      "tl": "Anong laro ang gusto mong laruin kasama ng isda mo?",
+      "tag": "games"
     },
     {
       "en": "What would you say if you could talk to a dog?",
@@ -553,8 +593,8 @@
       "tag": "nostalgia"
     },
     {
-      "en": "How good are you at hide and seek?",
-      "tl": "Gaano ka kagaling sa hide and seek?",
+      "en": "How good are you at tag?",
+      "tl": "Gaano ka kagaling sa tag?",
       "tag": "games"
     },
     {
@@ -563,19 +603,19 @@
       "tag": "nostalgia"
     },
     {
-      "en": "What is the weirdest way to eat pizza?",
-      "tl": "Ano ang pinaka-kakaibang paraan para kainin ang pizza?",
+      "en": "What is the weirdest way to eat mango?",
+      "tl": "Ano ang pinaka-kakaibang paraan para kainin ang mangga?",
       "tag": "challenge"
     },
     {
-      "en": "What is a song from childhood you still know by heart?",
-      "tl": "Anong kanta noong pagkabata ang kabisado mo pa rin?",
-      "tag": "nostalgia"
+      "en": "What is a skill you want to beat someone at?",
+      "tl": "Anong skill ang gusto mong malampasan ang ibang tao?",
+      "tag": "competition"
     },
     {
-      "en": "If you could time travel, what would you do first?",
-      "tl": "Kung kaya mong time travel, ano ang una mong gagawin?",
-      "tag": "imagination"
+      "en": "Would you rather talk to animals or never sleep again?",
+      "tl": "Mas gusto mo bang kausapin ang mga hayop o hindi na matulog?",
+      "tag": "challenge"
     },
     {
       "en": "What is the funniest thing a hamster has done?",
@@ -583,9 +623,9 @@
       "tag": "playful"
     },
     {
-      "en": "What is a game that is better with ramen?",
-      "tl": "Anong laro ang mas masaya kasama ang ramen?",
-      "tag": "games"
+      "en": "What is a memory from college that makes you laugh?",
+      "tl": "Anong alaala noong college ang nagpapatawa sa iyo?",
+      "tag": "nostalgia"
     },
     {
       "en": "What would your perfect day in a concert look like?",
@@ -593,8 +633,8 @@
       "tag": "imagination"
     },
     {
-      "en": "What is a game you want to play with your hamster?",
-      "tl": "Anong laro ang gusto mong laruin kasama ng hamster mo?",
+      "en": "What is a game you want to play with your dog?",
+      "tl": "Anong laro ang gusto mong laruin kasama ng aso mo?",
       "tag": "games"
     },
     {
@@ -603,9 +643,19 @@
       "tag": "imagination"
     },
     {
-      "en": "What is the weirdest way to eat adobo?",
-      "tl": "Ano ang pinaka-kakaibang paraan para kainin ang adobo?",
+      "en": "What is the weirdest way to eat ramen?",
+      "tl": "Ano ang pinaka-kakaibang paraan para kainin ang ramen?",
       "tag": "challenge"
+    },
+    {
+      "en": "If you could read minds, what would you do first?",
+      "tl": "Kung kaya mong magbasa ng isip, ano ang una mong gagawin?",
+      "tag": "imagination"
+    },
+    {
+      "en": "What is a sound that always makes you laugh?",
+      "tl": "Anong tunog ang laging nagpapatawa sa iyo?",
+      "tag": "silly"
     },
     {
       "en": "What is a memory from high school that makes you laugh?",
@@ -613,49 +663,39 @@
       "tag": "nostalgia"
     },
     {
-      "en": "What is a skill you want to beat someone at?",
-      "tl": "Anong skill ang gusto mong malampasan ang ibang tao?",
-      "tag": "competition"
-    },
-    {
-      "en": "What is a game that is better with ice cream?",
-      "tl": "Anong laro ang mas masaya kasama ang ice cream?",
-      "tag": "games"
-    },
-    {
       "en": "What is a toy you wish you still had?",
       "tl": "Anong laruan ang wish mong meron ka pa rin?",
       "tag": "nostalgia"
     },
     {
-      "en": "What is a food from childhood you want to eat again?",
-      "tl": "Anong pagkain noong pagkabata ang gusto mong kainin muli?",
+      "en": "What is a food from last summer you want to eat again?",
+      "tl": "Anong pagkain noong nakaraang summer ang gusto mong kainin muli?",
       "tag": "nostalgia"
     },
     {
-      "en": "Would you rather turn invisible or never sleep again?",
-      "tl": "Mas gusto mo bang maging invisible o hindi na matulog?",
+      "en": "How good are you at mobile games?",
+      "tl": "Gaano ka kagaling sa mobile games?",
+      "tag": "games"
+    },
+    {
+      "en": "What is the weirdest way to eat coffee?",
+      "tl": "Ano ang pinaka-kakaibang paraan para kainin ang kape?",
       "tag": "challenge"
     },
     {
-      "en": "What is the weirdest way to eat ice cream?",
-      "tl": "Ano ang pinaka-kakaibang paraan para kainin ang ice cream?",
-      "tag": "challenge"
-    },
-    {
-      "en": "What is a song from college you still know by heart?",
-      "tl": "Anong kanta noong college ang kabisado mo pa rin?",
+      "en": "What is a song from last summer you still know by heart?",
+      "tl": "Anong kanta noong nakaraang summer ang kabisado mo pa rin?",
       "tag": "nostalgia"
     },
     {
-      "en": "What is the funniest thing a cat has done?",
-      "tl": "Ano ang pinakamakatawang ginawa ng pusa?",
-      "tag": "playful"
+      "en": "What is a food from college you want to eat again?",
+      "tl": "Anong pagkain noong college ang gusto mong kainin muli?",
+      "tag": "nostalgia"
     },
     {
-      "en": "What is the best meme you have seen?",
-      "tl": "Ano ang pinakamagandang meme na nakita mo?",
-      "tag": "playful"
+      "en": "What is a trend from childhood you miss?",
+      "tl": "Anong trend noong pagkabata ang namimiss mo?",
+      "tag": "nostalgia"
     }
   ]
 }

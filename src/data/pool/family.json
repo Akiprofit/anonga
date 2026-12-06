@@ -1,7 +1,7 @@
 {
   "theme": "family",
   "label": "Family & home",
-  "count": 209,
+  "count": 217,
   "tags": [
     "care",
     "childhood",
@@ -15,39 +15,79 @@
   ],
   "cards": [
     {
-      "en": "What is the best thing about your sibling?",
-      "tl": "Ano ang pinakamagandang bagay tungkol sa kapatid mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "What is a story you want to ask your lola about?",
-      "tl": "Anong kwento ang gusto mong itanong sa lola mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "What is a smell that reminds you of home?",
-      "tl": "Anong amoy ang nagpapaalala sa iyo ng bahay?",
-      "tag": "home"
-    },
-    {
-      "en": "How do you take care of your cousin?",
-      "tl": "Paano mo inaalagaan ang pinsan mo?",
+      "en": "What does a good family dinner look like?",
+      "tl": "Ano ang itsura ng magandang hapunan ng pamilya?",
       "tag": "care"
     },
     {
-      "en": "How do you say sorry to your father?",
-      "tl": "Paano ka nagso-sorry sa tatay mo?",
-      "tag": "conflict"
-    },
-    {
-      "en": "What makes the province special to you?",
-      "tl": "Ano ang espesyal sa probinsya para sa iyo?",
+      "en": "What do you miss most about the kitchen?",
+      "tl": "Ano ang pinakamiss mo sa kusina?",
       "tag": "home"
     },
     {
-      "en": "Who makes the kitchen feel like home?",
-      "tl": "Sino ang nagpaparamdam na bahay ang kusina?",
+      "en": "Who do you always see at family reunion?",
+      "tl": "Sino ang lagi mong nakikita sa family reunion?",
+      "tag": "tradition"
+    },
+    {
+      "en": "What is a small way you show love to your lolo?",
+      "tl": "Anong maliit na paraan ng pagpapakita mo ng pagmamahal sa lolo mo?",
+      "tag": "care"
+    },
+    {
+      "en": "What is a holiday you always look forward to?",
+      "tl": "Anong okasyon ang lagi mong inaabangan?",
+      "tag": "tradition"
+    },
+    {
+      "en": "Who makes your hometown feel like home?",
+      "tl": "Sino ang nagpaparamdam na bahay ang bayan mo?",
       "tag": "home"
+    },
+    {
+      "en": "What do you enjoy most about Sunday lunch?",
+      "tl": "Ano ang pinaka-eenjoy mo sa Sunday lunch?",
+      "tag": "tradition"
+    },
+    {
+      "en": "What is your favorite reunion memory?",
+      "tl": "Ano ang paborito mong alaala ng reunion?",
+      "tag": "childhood"
+    },
+    {
+      "en": "What do you do when your tita is sick?",
+      "tl": "Ano ang ginagawa mo kapag may sakit ang tita mo?",
+      "tag": "care"
+    },
+    {
+      "en": "What is something your family does better than most?",
+      "tl": "Anong bagay ang mas magaling gawin ng pamilya mo kaysa sa iba?",
+      "tag": "family"
+    },
+    {
+      "en": "What is a chore you hated as a kid?",
+      "tl": "Anong gawaing bahay ang kinamumuhian mo noong bata ka?",
+      "tag": "childhood"
+    },
+    {
+      "en": "What is a tradition you want to change?",
+      "tl": "Anong tradisyon ang gusto mong baguhin?",
+      "tag": "tradition"
+    },
+    {
+      "en": "When did you last feel understood at home?",
+      "tl": "Kailan mo huling naramdaman ang pagkaintindi sa bahay?",
+      "tag": "care"
+    },
+    {
+      "en": "What is something your lolo always says?",
+      "tl": "Anong bagay ang laging sinasabi ng lolo mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "What is the best thing about having siblings?",
+      "tl": "Ano ang pinakamagandang bagay sa pagkakaroon ng kapatid?",
+      "tag": "siblings"
     },
     {
       "en": "What is a story you want to ask your lolo about?",
@@ -55,43 +95,28 @@
       "tag": "parents"
     },
     {
-      "en": "What is a secret you and your tita share?",
-      "tl": "Anong sikreto ang pinagsasaluhan ninyo ng tita mo?",
-      "tag": "siblings"
+      "en": "How do you say sorry to your lola?",
+      "tl": "Paano ka nagso-sorry sa lola mo?",
+      "tag": "conflict"
     },
     {
-      "en": "What is a sacrifice your parents made that you understand now?",
-      "tl": "Anong sakripisyo ng magulang mo ang naiintindihan mo na ngayon?",
-      "tag": "parents"
+      "en": "What is your favorite corner of your childhood home?",
+      "tl": "Anong paboritong sulok mo sa lumang bahay?",
+      "tag": "home"
     },
     {
-      "en": "What did your family teach you about generosity?",
-      "tl": "Ano ang itinuro ng pamilya mo tungkol sa pagkabukas-palad?",
-      "tag": "values"
+      "en": "What is a topic your family disagrees about?",
+      "tl": "Anong paksa ang hindi pinagkasunduan ng pamilya mo?",
+      "tag": "conflict"
     },
     {
-      "en": "When did you last feel proud at home?",
-      "tl": "Kailan mo huling naramdaman ang pagmamalaki sa bahay?",
+      "en": "When did you last feel understood with your family?",
+      "tl": "Kailan mo huling naramdaman ang pagkaintindi kasama ng pamilya mo?",
       "tag": "care"
     },
     {
-      "en": "How do you take care of your mother?",
-      "tl": "Paano mo inaalagaan ang nanay mo?",
-      "tag": "care"
-    },
-    {
-      "en": "What always happens at summer outing?",
-      "tl": "Ano ang laging nangyayari sa summer outing?",
-      "tag": "tradition"
-    },
-    {
-      "en": "What did your family teach you about respect?",
-      "tl": "Ano ang itinuro ng pamilya mo tungkol sa respeto?",
-      "tag": "values"
-    },
-    {
-      "en": "What is the best thing about your tita?",
-      "tl": "Ano ang pinakamagandang bagay tungkol sa tita mo?",
+      "en": "What is a secret you and your father share?",
+      "tl": "Anong sikreto ang pinagsasaluhan ninyo ng tatay mo?",
       "tag": "siblings"
     },
     {
@@ -100,54 +125,29 @@
       "tag": "care"
     },
     {
-      "en": "When did you last feel grateful with your family?",
-      "tl": "Kailan mo huling naramdaman ang pasasalamat kasama ng pamilya mo?",
+      "en": "What is something you want to thank your father for?",
+      "tl": "Ano ang gusto mong pasalamatan sa tatay mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "What is a summer outing memory you keep?",
+      "tl": "Anong alaala sa summer outing ang itinatago mo?",
+      "tag": "tradition"
+    },
+    {
+      "en": "How do you take care of your tito?",
+      "tl": "Paano mo inaalagaan ang tito mo?",
       "tag": "care"
     },
     {
-      "en": "Who makes your hometown feel like home?",
-      "tl": "Sino ang nagpaparamdam na bahay ang bayan mo?",
-      "tag": "home"
+      "en": "What is a story you want to ask your tita about?",
+      "tl": "Anong kwento ang gusto mong itanong sa tita mo?",
+      "tag": "parents"
     },
     {
-      "en": "What is a game you played with your father?",
-      "tl": "Anong laro ang nilalaro ninyo ng tatay mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "Who in your family do you admire most?",
-      "tl": "Sino sa pamilya mo ang pinaka-hinahangaan mo?",
-      "tag": "family"
-    },
-    {
-      "en": "What is a game you played with your tito?",
-      "tl": "Anong laro ang nilalaro ninyo ng tito mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "How do you take care of your tita?",
-      "tl": "Paano mo inaalagaan ang tita mo?",
+      "en": "When did you last feel safe at home?",
+      "tl": "Kailan mo huling naramdaman ang kaligtasan sa bahay?",
       "tag": "care"
-    },
-    {
-      "en": "What is the best thing about having siblings?",
-      "tl": "Ano ang pinakamagandang bagay sa pagkakaroon ng kapatid?",
-      "tag": "siblings"
-    },
-    {
-      "en": "What is a secret you and your mother share?",
-      "tl": "Anong sikreto ang pinagsasaluhan ninyo ng nanay mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "What is a small way you show love to your cousin?",
-      "tl": "Anong maliit na paraan ng pagpapakita mo ng pagmamahal sa pinsan mo?",
-      "tag": "care"
-    },
-    {
-      "en": "What is the best thing about your tito?",
-      "tl": "Ano ang pinakamagandang bagay tungkol sa tito mo?",
-      "tag": "siblings"
     },
     {
       "en": "What do you miss most about your hometown?",
@@ -155,14 +155,29 @@
       "tag": "home"
     },
     {
-      "en": "When did you last feel proud with your family?",
-      "tl": "Kailan mo huling naramdaman ang pagmamalaki kasama ng pamilya mo?",
-      "tag": "care"
+      "en": "What is something your sibling always says?",
+      "tl": "Anong bagay ang laging sinasabi ng kapatid mo?",
+      "tag": "parents"
     },
     {
-      "en": "Who do you always see at Noche Buena?",
-      "tl": "Sino ang lagi mong nakikita sa Noche Buena?",
-      "tag": "tradition"
+      "en": "What is a game you played with your sibling?",
+      "tl": "Anong laro ang nilalaro ninyo ng kapatid mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "What makes lola's house special to you?",
+      "tl": "Ano ang espesyal sa bahay ng lola para sa iyo?",
+      "tag": "home"
+    },
+    {
+      "en": "What is something your father always says?",
+      "tl": "Anong bagay ang laging sinasabi ng tatay mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "What is a family topic you avoid?",
+      "tl": "Anong paksa sa pamilya ang iniiwasan mo?",
+      "tag": "conflict"
     },
     {
       "en": "What is a secret you and your lola share?",
@@ -170,18 +185,78 @@
       "tag": "siblings"
     },
     {
+      "en": "What do you miss most about your childhood home?",
+      "tl": "Ano ang pinakamiss mo sa lumang bahay?",
+      "tag": "home"
+    },
+    {
+      "en": "What is one thing you would change about the province?",
+      "tl": "Anong bagay ang babaguhin mo sa probinsya?",
+      "tag": "home"
+    },
+    {
+      "en": "When did you last feel guilty at home?",
+      "tl": "Kailan mo huling naramdaman ang pagkakasala sa bahay?",
+      "tag": "care"
+    },
+    {
+      "en": "What do you do when your father is sick?",
+      "tl": "Ano ang ginagawa mo kapag may sakit ang tatay mo?",
+      "tag": "care"
+    },
+    {
+      "en": "What is a game you played with your mother?",
+      "tl": "Anong laro ang nilalaro ninyo ng nanay mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "What did your family teach you about honesty?",
+      "tl": "Ano ang itinuro ng pamilya mo tungkol sa katapatan?",
+      "tag": "values"
+    },
+    {
+      "en": "What did your family teach you about generosity?",
+      "tl": "Ano ang itinuro ng pamilya mo tungkol sa pagkabukas-palad?",
+      "tag": "values"
+    },
+    {
+      "en": "How do you make peace after a family argument?",
+      "tl": "Paano ka nakikipagpayapaan pagkatapos ng away sa pamilya?",
+      "tag": "conflict"
+    },
+    {
+      "en": "Who makes your childhood home feel like home?",
+      "tl": "Sino ang nagpaparamdam na bahay ang lumang bahay?",
+      "tag": "home"
+    },
+    {
+      "en": "What is a tradition you started yourself?",
+      "tl": "Anong tradisyon ang sinimulan mo mismo?",
+      "tag": "tradition"
+    },
+    {
       "en": "How does your family show love without saying it?",
       "tl": "Paano ipinapakita ng pamilya mo ang pagmamahal nang hindi sinasabi?",
       "tag": "care"
     },
     {
-      "en": "What is your favorite wedding memory?",
-      "tl": "Ano ang paborito mong alaala ng kasal?",
-      "tag": "childhood"
+      "en": "When did you last feel annoyed with your family?",
+      "tl": "Kailan mo huling naramdaman ang inis kasama ng pamilya mo?",
+      "tag": "care"
     },
     {
-      "en": "How does your family make graduation special?",
-      "tl": "Paano ginagawang espesyal ng pamilya mo ang graduation?",
+      "en": "What is the best thing about your sibling?",
+      "tl": "Ano ang pinakamagandang bagay tungkol sa kapatid mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "How does your family make reunion special?",
+      "tl": "Paano ginagawang espesyal ng pamilya mo ang reunion?",
+      "tag": "tradition"
+    },
+    {
+      "en": "What always happens at summer outing?",
+      "tl": "Ano ang laging nangyayari sa summer outing?",
       "tag": "tradition"
     },
     {
@@ -190,49 +265,14 @@
       "tag": "care"
     },
     {
-      "en": "How does your family make reunion special?",
-      "tl": "Paano ginagawang espesyal ng pamilya mo ang reunion?",
+      "en": "What is your favorite wedding memory?",
+      "tl": "Ano ang paborito mong alaala ng kasal?",
+      "tag": "childhood"
+    },
+    {
+      "en": "How does your family make wedding special?",
+      "tl": "Paano ginagawang espesyal ng pamilya mo ang kasal?",
       "tag": "tradition"
-    },
-    {
-      "en": "What family tradition do you want to keep?",
-      "tl": "Anong tradisyon ng pamilya ang gusto mong panatilihin?",
-      "tag": "tradition"
-    },
-    {
-      "en": "How do you say sorry to your lolo?",
-      "tl": "Paano ka nagso-sorry sa lolo mo?",
-      "tag": "conflict"
-    },
-    {
-      "en": "How does your family make birthday special?",
-      "tl": "Paano ginagawang espesyal ng pamilya mo ang kaarawan?",
-      "tag": "tradition"
-    },
-    {
-      "en": "What always happens at fiesta?",
-      "tl": "Ano ang laging nangyayari sa fiesta?",
-      "tag": "tradition"
-    },
-    {
-      "en": "What is something your tita always says?",
-      "tl": "Anong bagay ang laging sinasabi ng tita mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "What is a promise you made to your sibling?",
-      "tl": "Anong pangako ang ginawa mo sa kapatid mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "What do you do when your cousin is sick?",
-      "tl": "Ano ang ginagawa mo kapag may sakit ang pinsan mo?",
-      "tag": "care"
-    },
-    {
-      "en": "When did you last feel understood with your family?",
-      "tl": "Kailan mo huling naramdaman ang pagkaintindi kasama ng pamilya mo?",
-      "tag": "care"
     },
     {
       "en": "How do you say sorry to your tito?",
@@ -240,144 +280,14 @@
       "tag": "conflict"
     },
     {
-      "en": "What is a game you played with your tita?",
-      "tl": "Anong laro ang nilalaro ninyo ng tita mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "What is a secret you and your sibling share?",
-      "tl": "Anong sikreto ang pinagsasaluhan ninyo ng kapatid mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "How do you say sorry to your mother?",
-      "tl": "Paano ka nagso-sorry sa nanay mo?",
-      "tag": "conflict"
-    },
-    {
-      "en": "How do you take care of your tito?",
-      "tl": "Paano mo inaalagaan ang tito mo?",
+      "en": "Who takes care of everyone in your family?",
+      "tl": "Sino ang nag-aalaga sa lahat sa pamilya mo?",
       "tag": "care"
     },
     {
-      "en": "When did you last feel grateful at home?",
-      "tl": "Kailan mo huling naramdaman ang pasasalamat sa bahay?",
-      "tag": "care"
-    },
-    {
-      "en": "What is something you wish you could ask your parents?",
-      "tl": "Anong bagay ang gusto mong itanong sa magulang mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "What is a story you want to ask your father about?",
-      "tl": "Anong kwento ang gusto mong itanong sa tatay mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "What is something your father always says?",
-      "tl": "Anong bagay ang laging sinasabi ng tatay mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "What is the funniest thing your sibling has done?",
-      "tl": "Ano ang pinakamakatawang ginawa ng kapatid mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "What is one thing you would change about your hometown?",
-      "tl": "Anong bagay ang babaguhin mo sa bayan mo?",
-      "tag": "home"
-    },
-    {
-      "en": "What is a rule in your family you now understand?",
-      "tl": "Anong rule sa pamilya ninyo ang naiintindihan mo na ngayon?",
-      "tag": "family"
-    },
-    {
-      "en": "What is a holiday you always look forward to?",
-      "tl": "Anong okasyon ang lagi mong inaabangan?",
+      "en": "What is a family reunion memory you keep?",
+      "tl": "Anong alaala sa family reunion ang itinatago mo?",
       "tag": "tradition"
-    },
-    {
-      "en": "When did you last feel guilty with your family?",
-      "tl": "Kailan mo huling naramdaman ang pagkakasala kasama ng pamilya mo?",
-      "tag": "care"
-    },
-    {
-      "en": "What do you miss most about the province?",
-      "tl": "Ano ang pinakamiss mo sa probinsya?",
-      "tag": "home"
-    },
-    {
-      "en": "Who do you always see at fiesta?",
-      "tl": "Sino ang lagi mong nakikita sa fiesta?",
-      "tag": "tradition"
-    },
-    {
-      "en": "What is a story you want to ask your mother about?",
-      "tl": "Anong kwento ang gusto mong itanong sa nanay mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "What is your favorite birthday memory?",
-      "tl": "Ano ang paborito mong alaala ng kaarawan?",
-      "tag": "childhood"
-    },
-    {
-      "en": "What is a game you played with your lola?",
-      "tl": "Anong laro ang nilalaro ninyo ng lola mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "What is the best thing about your father?",
-      "tl": "Ano ang pinakamagandang bagay tungkol sa tatay mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "When did you last feel guilty at home?",
-      "tl": "Kailan mo huling naramdaman ang pagkakasala sa bahay?",
-      "tag": "care"
-    },
-    {
-      "en": "What is one thing you would change about lola's house?",
-      "tl": "Anong bagay ang babaguhin mo sa bahay ng lola?",
-      "tag": "home"
-    },
-    {
-      "en": "Who do you always see at Sunday lunch?",
-      "tl": "Sino ang lagi mong nakikita sa Sunday lunch?",
-      "tag": "tradition"
-    },
-    {
-      "en": "What is something you want to thank your tita for?",
-      "tl": "Ano ang gusto mong pasalamatan sa tita mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "What is a family pattern you want to break?",
-      "tl": "Anong pattern sa pamilya ang gusto mong basagin?",
-      "tag": "conflict"
-    },
-    {
-      "en": "What is a small way you show love to your lolo?",
-      "tl": "Anong maliit na paraan ng pagpapakita mo ng pagmamahal sa lolo mo?",
-      "tag": "care"
-    },
-    {
-      "en": "What is a secret you and your lolo share?",
-      "tl": "Anong sikreto ang pinagsasaluhan ninyo ng lolo mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "What is a story you want to ask your sibling about?",
-      "tl": "Anong kwento ang gusto mong itanong sa kapatid mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "What is a story you want to ask your tita about?",
-      "tl": "Anong kwento ang gusto mong itanong sa tita mo?",
-      "tag": "parents"
     },
     {
       "en": "What is the best thing about your cousin?",
@@ -385,74 +295,99 @@
       "tag": "siblings"
     },
     {
-      "en": "Who takes care of everyone in your family?",
-      "tl": "Sino ang nag-aalaga sa lahat sa pamilya mo?",
+      "en": "How are you like your father?",
+      "tl": "Paano ka katulad ng tatay mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "When did you last feel grateful at home?",
+      "tl": "Kailan mo huling naramdaman ang pasasalamat sa bahay?",
       "tag": "care"
     },
     {
-      "en": "How do you practice honesty at home?",
-      "tl": "Paano mo isinasabuhay ang katapatan sa bahay?",
-      "tag": "values"
+      "en": "What is a disagreement your family handles well?",
+      "tl": "Anong hindi pagkakasundo ang maganda ang paghawak ng pamilya mo?",
+      "tag": "conflict"
     },
     {
-      "en": "Who do you call when you are homesick?",
-      "tl": "Sino ang tinatawagan mo kapag namimiss mo ang bahay?",
+      "en": "What do you miss most about the province?",
+      "tl": "Ano ang pinakamiss mo sa probinsya?",
       "tag": "home"
     },
     {
-      "en": "What did your family teach you about patience?",
-      "tl": "Ano ang itinuro ng pamilya mo tungkol sa pasensya?",
+      "en": "What family tradition do you want to keep?",
+      "tl": "Anong tradisyon ng pamilya ang gusto mong panatilihin?",
+      "tag": "tradition"
+    },
+    {
+      "en": "What is a sacrifice your parents made that you understand now?",
+      "tl": "Anong sakripisyo ng magulang mo ang naiintindihan mo na ngayon?",
+      "tag": "parents"
+    },
+    {
+      "en": "What did your family teach you about hard work?",
+      "tl": "Ano ang itinuro ng pamilya mo tungkol sa pagsisikap?",
       "tag": "values"
     },
     {
-      "en": "What makes your hometown special to you?",
-      "tl": "Ano ang espesyal sa bayan mo para sa iyo?",
-      "tag": "home"
+      "en": "What is a story you want to ask your lola about?",
+      "tl": "Anong kwento ang gusto mong itanong sa lola mo?",
+      "tag": "parents"
     },
     {
-      "en": "What is a food that means family to you?",
-      "tl": "Anong pagkain ang pamilya para sa iyo?",
+      "en": "What is something your lola always says?",
+      "tl": "Anong bagay ang laging sinasabi ng lola mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "What is a secret you and your lolo share?",
+      "tl": "Anong sikreto ang pinagsasaluhan ninyo ng lolo mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "How do you say sorry to your sibling?",
+      "tl": "Paano ka nagso-sorry sa kapatid mo?",
+      "tag": "conflict"
+    },
+    {
+      "en": "What always happens at Sunday lunch?",
+      "tl": "Ano ang laging nangyayari sa Sunday lunch?",
       "tag": "tradition"
     },
     {
-      "en": "What always happens at family reunion?",
-      "tl": "Ano ang laging nangyayari sa family reunion?",
-      "tag": "tradition"
+      "en": "What is a secret you and your tita share?",
+      "tl": "Anong sikreto ang pinagsasaluhan ninyo ng tita mo?",
+      "tag": "siblings"
     },
     {
-      "en": "How do you practice generosity at home?",
-      "tl": "Paano mo isinasabuhay ang pagkabukas-palad sa bahay?",
-      "tag": "values"
-    },
-    {
-      "en": "What is a Noche Buena memory you keep?",
-      "tl": "Anong alaala sa Noche Buena ang itinatago mo?",
-      "tag": "tradition"
-    },
-    {
-      "en": "What is one thing you would change about the kitchen?",
-      "tl": "Anong bagay ang babaguhin mo sa kusina?",
-      "tag": "home"
-    },
-    {
-      "en": "What is a song from your childhood?",
-      "tl": "Anong kanta ang mula sa pagkabata mo?",
-      "tag": "childhood"
-    },
-    {
-      "en": "What is a family secret you can talk about now?",
-      "tl": "Anong sikreto ng pamilya ang kaya mo nang pag-usapan ngayon?",
-      "tag": "family"
-    },
-    {
-      "en": "How does your family make Christmas special?",
-      "tl": "Paano ginagawang espesyal ng pamilya mo ang Pasko?",
-      "tag": "tradition"
-    },
-    {
-      "en": "How do you take care of your sibling?",
-      "tl": "Paano mo inaalagaan ang kapatid mo?",
+      "en": "What is a small way you show love to your tito?",
+      "tl": "Anong maliit na paraan ng pagpapakita mo ng pagmamahal sa tito mo?",
       "tag": "care"
+    },
+    {
+      "en": "What is one thing you would change about your hometown?",
+      "tl": "Anong bagay ang babaguhin mo sa bayan mo?",
+      "tag": "home"
+    },
+    {
+      "en": "When did you last feel proud at home?",
+      "tl": "Kailan mo huling naramdaman ang pagmamalaki sa bahay?",
+      "tag": "care"
+    },
+    {
+      "en": "What is a boundary you set with your family?",
+      "tl": "Anong boundary ang itinakda mo sa pamilya mo?",
+      "tag": "conflict"
+    },
+    {
+      "en": "What is something you want to thank your sibling for?",
+      "tl": "Ano ang gusto mong pasalamatan sa kapatid mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "What is a secret code you had with your sibling?",
+      "tl": "Anong secret code ang meron kayo ng kapatid mo?",
+      "tag": "siblings"
     },
     {
       "en": "What is your favorite corner of your hometown?",
@@ -460,38 +395,143 @@
       "tag": "home"
     },
     {
+      "en": "What is a story you want to ask your father about?",
+      "tl": "Anong kwento ang gusto mong itanong sa tatay mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "What is a rule in your family you now understand?",
+      "tl": "Anong rule sa pamilya ninyo ang naiintindihan mo na ngayon?",
+      "tag": "family"
+    },
+    {
+      "en": "What is a secret you and your cousin share?",
+      "tl": "Anong sikreto ang pinagsasaluhan ninyo ng pinsan mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "How do you practice generosity at home?",
+      "tl": "Paano mo isinasabuhay ang pagkabukas-palad sa bahay?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something your tito always says?",
+      "tl": "Anong bagay ang laging sinasabi ng tito mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "What always happens at family reunion?",
+      "tl": "Ano ang laging nangyayari sa family reunion?",
+      "tag": "tradition"
+    },
+    {
+      "en": "What is the best thing about your tito?",
+      "tl": "Ano ang pinakamagandang bagay tungkol sa tito mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "What is a game you played with your tita?",
+      "tl": "Anong laro ang nilalaro ninyo ng tita mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "What is a family song or karaoke staple?",
+      "tl": "Anong kanta ang laging kinakanta ng pamilya mo?",
+      "tag": "tradition"
+    },
+    {
+      "en": "Who do you always see at fiesta?",
+      "tl": "Sino ang lagi mong nakikita sa fiesta?",
+      "tag": "tradition"
+    },
+    {
+      "en": "What is a family argument you now understand?",
+      "tl": "Anong away sa pamilya ang naiintindihan mo na ngayon?",
+      "tag": "conflict"
+    },
+    {
+      "en": "What is a small way you show love to your tita?",
+      "tl": "Anong maliit na paraan ng pagpapakita mo ng pagmamahal sa tita mo?",
+      "tag": "care"
+    },
+    {
+      "en": "How do you take care of your tita?",
+      "tl": "Paano mo inaalagaan ang tita mo?",
+      "tag": "care"
+    },
+    {
+      "en": "What did your family teach you about faith?",
+      "tl": "Ano ang itinuro ng pamilya mo tungkol sa pananampalataya?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a story you want to ask your sibling about?",
+      "tl": "Anong kwento ang gusto mong itanong sa kapatid mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "What do you do when your lola is sick?",
+      "tl": "Ano ang ginagawa mo kapag may sakit ang lola mo?",
+      "tag": "care"
+    },
+    {
+      "en": "What is a secret you and your tito share?",
+      "tl": "Anong sikreto ang pinagsasaluhan ninyo ng tito mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "What is a place you went every summer?",
+      "tl": "Anong lugar ang pinupuntahan ninyo tuwing summer?",
+      "tag": "childhood"
+    },
+    {
+      "en": "What is something you want to thank your mother for?",
+      "tl": "Ano ang gusto mong pasalamatan sa nanay mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "How do you take care of your sibling?",
+      "tl": "Paano mo inaalagaan ang kapatid mo?",
+      "tag": "care"
+    },
+    {
+      "en": "What is a secret you and your mother share?",
+      "tl": "Anong sikreto ang pinagsasaluhan ninyo ng nanay mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "What is a story you want to ask your mother about?",
+      "tl": "Anong kwento ang gusto mong itanong sa nanay mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "How do you say sorry to your lolo?",
+      "tl": "Paano ka nagso-sorry sa lolo mo?",
+      "tag": "conflict"
+    },
+    {
+      "en": "What is a family argument that changed you?",
+      "tl": "Anong away sa pamilya ang nagbago sa iyo?",
+      "tag": "conflict"
+    },
+    {
       "en": "What is something your mother always says?",
       "tl": "Anong bagay ang laging sinasabi ng nanay mo?",
       "tag": "parents"
     },
     {
-      "en": "What is a lesson your family taught you about money?",
-      "tl": "Anong aral tungkol sa pera ang itinuro ng pamilya mo?",
-      "tag": "family"
-    },
-    {
-      "en": "When did you last feel understood at home?",
-      "tl": "Kailan mo huling naramdaman ang pagkaintindi sa bahay?",
+      "en": "How do you take care of your mother?",
+      "tl": "Paano mo inaalagaan ang nanay mo?",
       "tag": "care"
     },
     {
-      "en": "What is your favorite corner of lola's house?",
-      "tl": "Anong paboritong sulok mo sa bahay ng lola?",
-      "tag": "home"
+      "en": "What is a family pattern you want to break?",
+      "tl": "Anong pattern sa pamilya ang gusto mong basagin?",
+      "tag": "conflict"
     },
     {
-      "en": "What is one thing you would change about your childhood home?",
-      "tl": "Anong bagay ang babaguhin mo sa lumang bahay?",
-      "tag": "home"
-    },
-    {
-      "en": "What is something only your sibling knows about you?",
-      "tl": "Anong bagay ang kapatid mo lang ang nakakaalam tungkol sa iyo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "What is something you want to thank your mother for?",
-      "tl": "Ano ang gusto mong pasalamatan sa nanay mo?",
+      "en": "What is something you want to thank your lolo for?",
+      "tl": "Ano ang gusto mong pasalamatan sa lolo mo?",
       "tag": "parents"
     },
     {
@@ -500,34 +540,34 @@
       "tag": "care"
     },
     {
-      "en": "What makes your childhood home special to you?",
-      "tl": "Ano ang espesyal sa lumang bahay para sa iyo?",
-      "tag": "home"
+      "en": "What is a game you played with your father?",
+      "tl": "Anong laro ang nilalaro ninyo ng tatay mo?",
+      "tag": "siblings"
     },
     {
-      "en": "What is a small way you show love to your tito?",
-      "tl": "Anong maliit na paraan ng pagpapakita mo ng pagmamahal sa tito mo?",
-      "tag": "care"
-    },
-    {
-      "en": "How do you say sorry to your sibling?",
-      "tl": "Paano ka nagso-sorry sa kapatid mo?",
-      "tag": "conflict"
-    },
-    {
-      "en": "What is a topic your family disagrees about?",
-      "tl": "Anong paksa ang hindi pinagkasunduan ng pamilya mo?",
-      "tag": "conflict"
-    },
-    {
-      "en": "What do you enjoy most about Sunday lunch?",
-      "tl": "Ano ang pinaka-eenjoy mo sa Sunday lunch?",
+      "en": "What always happens at Noche Buena?",
+      "tl": "Ano ang laging nangyayari sa Noche Buena?",
       "tag": "tradition"
     },
     {
-      "en": "When did you last feel safe at home?",
-      "tl": "Kailan mo huling naramdaman ang kaligtasan sa bahay?",
-      "tag": "care"
+      "en": "How do you practice respect at home?",
+      "tl": "Paano mo isinasabuhay ang respeto sa bahay?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a food that means family to you?",
+      "tl": "Anong pagkain ang pamilya para sa iyo?",
+      "tag": "tradition"
+    },
+    {
+      "en": "What is a song from your childhood?",
+      "tl": "Anong kanta ang mula sa pagkabata mo?",
+      "tag": "childhood"
+    },
+    {
+      "en": "What is the best thing about your lolo?",
+      "tl": "Ano ang pinakamagandang bagay tungkol sa lolo mo?",
+      "tag": "siblings"
     },
     {
       "en": "How do you take care of your lolo?",
@@ -540,394 +580,14 @@
       "tag": "home"
     },
     {
-      "en": "How do you practice respect at home?",
-      "tl": "Paano mo isinasabuhay ang respeto sa bahay?",
-      "tag": "values"
+      "en": "What is one thing you would change about your childhood home?",
+      "tl": "Anong bagay ang babaguhin mo sa lumang bahay?",
+      "tag": "home"
     },
     {
       "en": "Who makes the province feel like home?",
       "tl": "Sino ang nagpaparamdam na bahay ang probinsya?",
       "tag": "home"
-    },
-    {
-      "en": "What is your favorite reunion memory?",
-      "tl": "Ano ang paborito mong alaala ng reunion?",
-      "tag": "childhood"
-    },
-    {
-      "en": "How are you like your father?",
-      "tl": "Paano ka katulad ng tatay mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "What is a family argument that changed you?",
-      "tl": "Anong away sa pamilya ang nagbago sa iyo?",
-      "tag": "conflict"
-    },
-    {
-      "en": "What does a good family dinner look like?",
-      "tl": "Ano ang itsura ng magandang hapunan ng pamilya?",
-      "tag": "care"
-    },
-    {
-      "en": "How do you make peace after a family argument?",
-      "tl": "Paano ka nakikipagpayapaan pagkatapos ng away sa pamilya?",
-      "tag": "conflict"
-    },
-    {
-      "en": "What is your favorite corner of your childhood home?",
-      "tl": "Anong paboritong sulok mo sa lumang bahay?",
-      "tag": "home"
-    },
-    {
-      "en": "When did you last feel safe with your family?",
-      "tl": "Kailan mo huling naramdaman ang kaligtasan kasama ng pamilya mo?",
-      "tag": "care"
-    },
-    {
-      "en": "What is a disagreement your family handles well?",
-      "tl": "Anong hindi pagkakasundo ang maganda ang paghawak ng pamilya mo?",
-      "tag": "conflict"
-    },
-    {
-      "en": "What is a story you want to ask your tito about?",
-      "tl": "Anong kwento ang gusto mong itanong sa tito mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "How do you take care of your lola?",
-      "tl": "Paano mo inaalagaan ang lola mo?",
-      "tag": "care"
-    },
-    {
-      "en": "What do you do when your tito is sick?",
-      "tl": "Ano ang ginagawa mo kapag may sakit ang tito mo?",
-      "tag": "care"
-    },
-    {
-      "en": "What is a story you want to ask your cousin about?",
-      "tl": "Anong kwento ang gusto mong itanong sa pinsan mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "How does your family make wedding special?",
-      "tl": "Paano ginagawang espesyal ng pamilya mo ang kasal?",
-      "tag": "tradition"
-    },
-    {
-      "en": "How do you say sorry to your cousin?",
-      "tl": "Paano ka nagso-sorry sa pinsan mo?",
-      "tag": "conflict"
-    },
-    {
-      "en": "What do you do when your lola is sick?",
-      "tl": "Ano ang ginagawa mo kapag may sakit ang lola mo?",
-      "tag": "care"
-    },
-    {
-      "en": "What is a small way you show love to your tita?",
-      "tl": "Anong maliit na paraan ng pagpapakita mo ng pagmamahal sa tita mo?",
-      "tag": "care"
-    },
-    {
-      "en": "What does family mean to you?",
-      "tl": "Ano ang kahulugan ng pamilya para sa iyo?",
-      "tag": "family"
-    },
-    {
-      "en": "What is something your sibling always says?",
-      "tl": "Anong bagay ang laging sinasabi ng kapatid mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "What is a place from your childhood you want to visit again?",
-      "tl": "Anong lugar noong bata ka ang gusto mong balikan?",
-      "tag": "childhood"
-    },
-    {
-      "en": "What is something you want to thank your lola for?",
-      "tl": "Ano ang gusto mong pasalamatan sa lola mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "How do you help your family?",
-      "tl": "Paano ka tumutulong sa pamilya mo?",
-      "tag": "care"
-    },
-    {
-      "en": "What is something you want to thank your tito for?",
-      "tl": "Ano ang gusto mong pasalamatan sa tito mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "What is something you want to thank your father for?",
-      "tl": "Ano ang gusto mong pasalamatan sa tatay mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "What is your favorite corner of the province?",
-      "tl": "Anong paboritong sulok mo sa probinsya?",
-      "tag": "home"
-    },
-    {
-      "en": "What is a family topic you avoid?",
-      "tl": "Anong paksa sa pamilya ang iniiwasan mo?",
-      "tag": "conflict"
-    },
-    {
-      "en": "What do you do when your tita is sick?",
-      "tl": "Ano ang ginagawa mo kapag may sakit ang tita mo?",
-      "tag": "care"
-    },
-    {
-      "en": "What is a game you played with your mother?",
-      "tl": "Anong laro ang nilalaro ninyo ng nanay mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "When did you last feel annoyed at home?",
-      "tl": "Kailan mo huling naramdaman ang inis sa bahay?",
-      "tag": "care"
-    },
-    {
-      "en": "What would your dream home have?",
-      "tl": "Anong meron ang dream home mo?",
-      "tag": "home"
-    },
-    {
-      "en": "How do you practice faith at home?",
-      "tl": "Paano mo isinasabuhay ang pananampalataya sa bahay?",
-      "tag": "values"
-    },
-    {
-      "en": "What do you do when your mother is sick?",
-      "tl": "Ano ang ginagawa mo kapag may sakit ang nanay mo?",
-      "tag": "care"
-    },
-    {
-      "en": "Who is the glue in your family?",
-      "tl": "Sino ang nagbubuklod sa pamilya mo?",
-      "tag": "family"
-    },
-    {
-      "en": "What is a secret you and your tito share?",
-      "tl": "Anong sikreto ang pinagsasaluhan ninyo ng tito mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "How do you practice patience at home?",
-      "tl": "Paano mo isinasabuhay ang pasensya sa bahay?",
-      "tag": "values"
-    },
-    {
-      "en": "What makes lola's house special to you?",
-      "tl": "Ano ang espesyal sa bahay ng lola para sa iyo?",
-      "tag": "home"
-    },
-    {
-      "en": "What is a small way you show love to your father?",
-      "tl": "Anong maliit na paraan ng pagpapakita mo ng pagmamahal sa tatay mo?",
-      "tag": "care"
-    },
-    {
-      "en": "What did your family teach you about hard work?",
-      "tl": "Ano ang itinuro ng pamilya mo tungkol sa pagsisikap?",
-      "tag": "values"
-    },
-    {
-      "en": "What is a chore you hated as a kid?",
-      "tl": "Anong gawaing bahay ang kinamumuhian mo noong bata ka?",
-      "tag": "childhood"
-    },
-    {
-      "en": "What always happens at Sunday lunch?",
-      "tl": "Ano ang laging nangyayari sa Sunday lunch?",
-      "tag": "tradition"
-    },
-    {
-      "en": "What is a tradition you started yourself?",
-      "tl": "Anong tradisyon ang sinimulan mo mismo?",
-      "tag": "tradition"
-    },
-    {
-      "en": "What is a game you played with your cousin?",
-      "tl": "Anong laro ang nilalaro ninyo ng pinsan mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "What do you miss most about the kitchen?",
-      "tl": "Ano ang pinakamiss mo sa kusina?",
-      "tag": "home"
-    },
-    {
-      "en": "What do you do when your father is sick?",
-      "tl": "Ano ang ginagawa mo kapag may sakit ang tatay mo?",
-      "tag": "care"
-    },
-    {
-      "en": "What makes a house feel like home?",
-      "tl": "Ano ang nagpaparamdam na bahay ang isang tahanan?",
-      "tag": "home"
-    },
-    {
-      "en": "What do you enjoy most about fiesta?",
-      "tl": "Ano ang pinaka-eenjoy mo sa fiesta?",
-      "tag": "tradition"
-    },
-    {
-      "en": "What is a fight you and your sibling still laugh about?",
-      "tl": "Anong away ninyo ng kapatid mo ang pinagtatawanan pa rin ninyo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "What always happens at Noche Buena?",
-      "tl": "Ano ang laging nangyayari sa Noche Buena?",
-      "tag": "tradition"
-    },
-    {
-      "en": "What is one thing you would change about the province?",
-      "tl": "Anong bagay ang babaguhin mo sa probinsya?",
-      "tag": "home"
-    },
-    {
-      "en": "Who do you always see at family reunion?",
-      "tl": "Sino ang lagi mong nakikita sa family reunion?",
-      "tag": "tradition"
-    },
-    {
-      "en": "How do you say sorry to your tita?",
-      "tl": "Paano ka nagso-sorry sa tita mo?",
-      "tag": "conflict"
-    },
-    {
-      "en": "What is the best thing about your lola?",
-      "tl": "Ano ang pinakamagandang bagay tungkol sa lola mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "What is a game you played with your sibling?",
-      "tl": "Anong laro ang nilalaro ninyo ng kapatid mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "What is something your lola always says?",
-      "tl": "Anong bagay ang laging sinasabi ng lola mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "What do you enjoy most about family reunion?",
-      "tl": "Ano ang pinaka-eenjoy mo sa family reunion?",
-      "tag": "tradition"
-    },
-    {
-      "en": "What is your favorite graduation memory?",
-      "tl": "Ano ang paborito mong alaala ng graduation?",
-      "tag": "childhood"
-    },
-    {
-      "en": "What is something your tito always says?",
-      "tl": "Anong bagay ang laging sinasabi ng tito mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "What is a family song or karaoke staple?",
-      "tl": "Anong kanta ang laging kinakanta ng pamilya mo?",
-      "tag": "tradition"
-    },
-    {
-      "en": "What is a small thing your family does that you appreciate?",
-      "tl": "Anong maliit na bagay ang ginagawa ng pamilya mo na pinapahalagahan mo?",
-      "tag": "care"
-    },
-    {
-      "en": "What is a Sunday lunch memory you keep?",
-      "tl": "Anong alaala sa Sunday lunch ang itinatago mo?",
-      "tag": "tradition"
-    },
-    {
-      "en": "What is something you want to thank your sibling for?",
-      "tl": "Ano ang gusto mong pasalamatan sa kapatid mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "What is a secret you and your father share?",
-      "tl": "Anong sikreto ang pinagsasaluhan ninyo ng tatay mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "What is a family trait you are proud of?",
-      "tl": "Anong katangian ng pamilya ninyo ang ipinagmamalaki mo?",
-      "tag": "family"
-    },
-    {
-      "en": "How do you say sorry to your lola?",
-      "tl": "Paano ka nagso-sorry sa lola mo?",
-      "tag": "conflict"
-    },
-    {
-      "en": "What is a small way you show love to your sibling?",
-      "tl": "Anong maliit na paraan ng pagpapakita mo ng pagmamahal sa kapatid mo?",
-      "tag": "care"
-    },
-    {
-      "en": "What is a game you played with your lolo?",
-      "tl": "Anong laro ang nilalaro ninyo ng lolo mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "What is something your lolo always says?",
-      "tl": "Anong bagay ang laging sinasabi ng lolo mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "Who makes your childhood home feel like home?",
-      "tl": "Sino ang nagpaparamdam na bahay ang lumang bahay?",
-      "tag": "home"
-    },
-    {
-      "en": "What makes the kitchen special to you?",
-      "tl": "Ano ang espesyal sa kusina para sa iyo?",
-      "tag": "home"
-    },
-    {
-      "en": "What is a summer outing memory you keep?",
-      "tl": "Anong alaala sa summer outing ang itinatago mo?",
-      "tag": "tradition"
-    },
-    {
-      "en": "What do you miss most about your childhood home?",
-      "tl": "Ano ang pinakamiss mo sa lumang bahay?",
-      "tag": "home"
-    },
-    {
-      "en": "What is a family reunion memory you keep?",
-      "tl": "Anong alaala sa family reunion ang itinatago mo?",
-      "tag": "tradition"
-    },
-    {
-      "en": "What is something your cousin always says?",
-      "tl": "Anong bagay ang laging sinasabi ng pinsan mo?",
-      "tag": "parents"
-    },
-    {
-      "en": "What is a memory that always makes you think of family?",
-      "tl": "Anong alaala ang laging nagpapaalala sa iyo ng pamilya?",
-      "tag": "family"
-    },
-    {
-      "en": "What is a boundary you set with your family?",
-      "tl": "Anong boundary ang itinakda mo sa pamilya mo?",
-      "tag": "conflict"
-    },
-    {
-      "en": "What is the best thing about your mother?",
-      "tl": "Ano ang pinakamagandang bagay tungkol sa nanay mo?",
-      "tag": "siblings"
-    },
-    {
-      "en": "What is a small way you show love to your mother?",
-      "tl": "Anong maliit na paraan ng pagpapakita mo ng pagmamahal sa nanay mo?",
-      "tag": "care"
     },
     {
       "en": "What is your favorite Christmas memory?",
@@ -940,14 +600,339 @@
       "tag": "childhood"
     },
     {
-      "en": "What do you do when your sibling is sick?",
-      "tl": "Ano ang ginagawa mo kapag may sakit ang kapatid mo?",
+      "en": "What always happens at fiesta?",
+      "tl": "Ano ang laging nangyayari sa fiesta?",
+      "tag": "tradition"
+    },
+    {
+      "en": "What do you do when your cousin is sick?",
+      "tl": "Ano ang ginagawa mo kapag may sakit ang pinsan mo?",
       "tag": "care"
     },
     {
-      "en": "What is a story your family tells about you?",
-      "tl": "Anong kwento ng pamilya mo tungkol sa iyo?",
+      "en": "What is a family secret you can talk about now?",
+      "tl": "Anong sikreto ng pamilya ang kaya mo nang pag-usapan ngayon?",
       "tag": "family"
+    },
+    {
+      "en": "How do you take care of your lola?",
+      "tl": "Paano mo inaalagaan ang lola mo?",
+      "tag": "care"
+    },
+    {
+      "en": "What is a secret you and your sibling share?",
+      "tl": "Anong sikreto ang pinagsasaluhan ninyo ng kapatid mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "What did your family teach you about respect?",
+      "tl": "Ano ang itinuro ng pamilya mo tungkol sa respeto?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a story you want to ask your tito about?",
+      "tl": "Anong kwento ang gusto mong itanong sa tito mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "How do you take care of your cousin?",
+      "tl": "Paano mo inaalagaan ang pinsan mo?",
+      "tag": "care"
+    },
+    {
+      "en": "What is a small thing your family does that you appreciate?",
+      "tl": "Anong maliit na bagay ang ginagawa ng pamilya mo na pinapahalagahan mo?",
+      "tag": "care"
+    },
+    {
+      "en": "What is a Noche Buena memory you keep?",
+      "tl": "Anong alaala sa Noche Buena ang itinatago mo?",
+      "tag": "tradition"
+    },
+    {
+      "en": "What is something you want to thank your tito for?",
+      "tl": "Ano ang gusto mong pasalamatan sa tito mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "How do you say sorry to your father?",
+      "tl": "Paano ka nagso-sorry sa tatay mo?",
+      "tag": "conflict"
+    },
+    {
+      "en": "What is a small way you show love to your mother?",
+      "tl": "Anong maliit na paraan ng pagpapakita mo ng pagmamahal sa nanay mo?",
+      "tag": "care"
+    },
+    {
+      "en": "How do you help your family?",
+      "tl": "Paano ka tumutulong sa pamilya mo?",
+      "tag": "care"
+    },
+    {
+      "en": "What does family mean to you?",
+      "tl": "Ano ang kahulugan ng pamilya para sa iyo?",
+      "tag": "family"
+    },
+    {
+      "en": "What makes your hometown special to you?",
+      "tl": "Ano ang espesyal sa bayan mo para sa iyo?",
+      "tag": "home"
+    },
+    {
+      "en": "How do you practice patience at home?",
+      "tl": "Paano mo isinasabuhay ang pasensya sa bahay?",
+      "tag": "values"
+    },
+    {
+      "en": "What is something you want to thank your cousin for?",
+      "tl": "Ano ang gusto mong pasalamatan sa pinsan mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "What would your dream home have?",
+      "tl": "Anong meron ang dream home mo?",
+      "tag": "home"
+    },
+    {
+      "en": "What makes the province special to you?",
+      "tl": "Ano ang espesyal sa probinsya para sa iyo?",
+      "tag": "home"
+    },
+    {
+      "en": "What makes the kitchen special to you?",
+      "tl": "Ano ang espesyal sa kusina para sa iyo?",
+      "tag": "home"
+    },
+    {
+      "en": "What is your favorite corner of the province?",
+      "tl": "Anong paboritong sulok mo sa probinsya?",
+      "tag": "home"
+    },
+    {
+      "en": "What is your favorite corner of the kitchen?",
+      "tl": "Anong paboritong sulok mo sa kusina?",
+      "tag": "home"
+    },
+    {
+      "en": "What is the best thing about your mother?",
+      "tl": "Ano ang pinakamagandang bagay tungkol sa nanay mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "What is a small way you show love to your sibling?",
+      "tl": "Anong maliit na paraan ng pagpapakita mo ng pagmamahal sa kapatid mo?",
+      "tag": "care"
+    },
+    {
+      "en": "When did you last feel annoyed at home?",
+      "tl": "Kailan mo huling naramdaman ang inis sa bahay?",
+      "tag": "care"
+    },
+    {
+      "en": "What is a lesson your family taught you about money?",
+      "tl": "Anong aral tungkol sa pera ang itinuro ng pamilya mo?",
+      "tag": "family"
+    },
+    {
+      "en": "How do you practice faith at home?",
+      "tl": "Paano mo isinasabuhay ang pananampalataya sa bahay?",
+      "tag": "values"
+    },
+    {
+      "en": "What is one thing you would change about lola's house?",
+      "tl": "Anong bagay ang babaguhin mo sa bahay ng lola?",
+      "tag": "home"
+    },
+    {
+      "en": "What do you do when your mother is sick?",
+      "tl": "Ano ang ginagawa mo kapag may sakit ang nanay mo?",
+      "tag": "care"
+    },
+    {
+      "en": "How does your family make birthday special?",
+      "tl": "Paano ginagawang espesyal ng pamilya mo ang kaarawan?",
+      "tag": "tradition"
+    },
+    {
+      "en": "What do you enjoy most about Noche Buena?",
+      "tl": "Ano ang pinaka-eenjoy mo sa Noche Buena?",
+      "tag": "tradition"
+    },
+    {
+      "en": "What is a place you were not allowed to go as a kid?",
+      "tl": "Anong lugar ang bawal kang puntahan noong bata ka?",
+      "tag": "childhood"
+    },
+    {
+      "en": "Who do you always see at summer outing?",
+      "tl": "Sino ang lagi mong nakikita sa summer outing?",
+      "tag": "tradition"
+    },
+    {
+      "en": "Who do you always see at Noche Buena?",
+      "tl": "Sino ang lagi mong nakikita sa Noche Buena?",
+      "tag": "tradition"
+    },
+    {
+      "en": "What is something only your sibling knows about you?",
+      "tl": "Anong bagay ang kapatid mo lang ang nakakaalam tungkol sa iyo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "What is your favorite birthday memory?",
+      "tl": "Ano ang paborito mong alaala ng kaarawan?",
+      "tag": "childhood"
+    },
+    {
+      "en": "What do you do when your tito is sick?",
+      "tl": "Ano ang ginagawa mo kapag may sakit ang tito mo?",
+      "tag": "care"
+    },
+    {
+      "en": "Who makes the kitchen feel like home?",
+      "tl": "Sino ang nagpaparamdam na bahay ang kusina?",
+      "tag": "home"
+    },
+    {
+      "en": "What is something your tita always says?",
+      "tl": "Anong bagay ang laging sinasabi ng tita mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "Who in your family do you admire most?",
+      "tl": "Sino sa pamilya mo ang pinaka-hinahangaan mo?",
+      "tag": "family"
+    },
+    {
+      "en": "What makes a house feel like home?",
+      "tl": "Ano ang nagpaparamdam na bahay ang isang tahanan?",
+      "tag": "home"
+    },
+    {
+      "en": "What do you enjoy most about summer outing?",
+      "tl": "Ano ang pinaka-eenjoy mo sa summer outing?",
+      "tag": "tradition"
+    },
+    {
+      "en": "How do you practice hard work at home?",
+      "tl": "Paano mo isinasabuhay ang pagsisikap sa bahay?",
+      "tag": "values"
+    },
+    {
+      "en": "What is your favorite graduation memory?",
+      "tl": "Ano ang paborito mong alaala ng graduation?",
+      "tag": "childhood"
+    },
+    {
+      "en": "What did your family teach you about patience?",
+      "tl": "Ano ang itinuro ng pamilya mo tungkol sa pasensya?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a place from your childhood you want to visit again?",
+      "tl": "Anong lugar noong bata ka ang gusto mong balikan?",
+      "tag": "childhood"
+    },
+    {
+      "en": "How do you say sorry to your mother?",
+      "tl": "Paano ka nagso-sorry sa nanay mo?",
+      "tag": "conflict"
+    },
+    {
+      "en": "What is the best thing about your tita?",
+      "tl": "Ano ang pinakamagandang bagay tungkol sa tita mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "What is a smell that reminds you of home?",
+      "tl": "Anong amoy ang nagpapaalala sa iyo ng bahay?",
+      "tag": "home"
+    },
+    {
+      "en": "What is a fight you and your sibling still laugh about?",
+      "tl": "Anong away ninyo ng kapatid mo ang pinagtatawanan pa rin ninyo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "What do you enjoy most about fiesta?",
+      "tl": "Ano ang pinaka-eenjoy mo sa fiesta?",
+      "tag": "tradition"
+    },
+    {
+      "en": "Who is the glue in your family?",
+      "tl": "Sino ang nagbubuklod sa pamilya mo?",
+      "tag": "family"
+    },
+    {
+      "en": "What is a game you played with your lola?",
+      "tl": "Anong laro ang nilalaro ninyo ng lola mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "What is a game you played with your tito?",
+      "tl": "Anong laro ang nilalaro ninyo ng tito mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "Who do you call when you are homesick?",
+      "tl": "Sino ang tinatawagan mo kapag namimiss mo ang bahay?",
+      "tag": "home"
+    },
+    {
+      "en": "What is a Sunday lunch memory you keep?",
+      "tl": "Anong alaala sa Sunday lunch ang itinatago mo?",
+      "tag": "tradition"
+    },
+    {
+      "en": "What is something you want to thank your tita for?",
+      "tl": "Ano ang gusto mong pasalamatan sa tita mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "How does your family make graduation special?",
+      "tl": "Paano ginagawang espesyal ng pamilya mo ang graduation?",
+      "tag": "tradition"
+    },
+    {
+      "en": "What is a family trait you are proud of?",
+      "tl": "Anong katangian ng pamilya ninyo ang ipinagmamalaki mo?",
+      "tag": "family"
+    },
+    {
+      "en": "How do you say sorry to your cousin?",
+      "tl": "Paano ka nagso-sorry sa pinsan mo?",
+      "tag": "conflict"
+    },
+    {
+      "en": "What is a small way you show love to your father?",
+      "tl": "Anong maliit na paraan ng pagpapakita mo ng pagmamahal sa tatay mo?",
+      "tag": "care"
+    },
+    {
+      "en": "What is a game you played with your cousin?",
+      "tl": "Anong laro ang nilalaro ninyo ng pinsan mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "When did you last feel guilty with your family?",
+      "tl": "Kailan mo huling naramdaman ang pagkakasala kasama ng pamilya mo?",
+      "tag": "care"
+    },
+    {
+      "en": "What is a small way you show love to your cousin?",
+      "tl": "Anong maliit na paraan ng pagpapakita mo ng pagmamahal sa pinsan mo?",
+      "tag": "care"
+    },
+    {
+      "en": "How do you know your family is worried about you?",
+      "tl": "Paano mo nalalaman na nag-aalala sa iyo ang pamilya mo?",
+      "tag": "care"
+    },
+    {
+      "en": "What is a place in your hometown you miss?",
+      "tl": "Anong lugar sa bayan mo ang namimiss mo?",
+      "tag": "home"
     },
     {
       "en": "What do you miss most about lola's house?",
@@ -955,9 +940,64 @@
       "tag": "home"
     },
     {
-      "en": "What is something you want to thank your cousin for?",
-      "tl": "Ano ang gusto mong pasalamatan sa pinsan mo?",
+      "en": "How does your family make Christmas special?",
+      "tl": "Paano ginagawang espesyal ng pamilya mo ang Pasko?",
+      "tag": "tradition"
+    },
+    {
+      "en": "What is something your cousin always says?",
+      "tl": "Anong bagay ang laging sinasabi ng pinsan mo?",
       "tag": "parents"
+    },
+    {
+      "en": "What is a habit you got from your mother?",
+      "tl": "Anong ugali ang namana mo sa nanay mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "What is a sound that means home to you?",
+      "tl": "Anong tunog ang kahulugan ng bahay para sa iyo?",
+      "tag": "home"
+    },
+    {
+      "en": "What is the best thing about your father?",
+      "tl": "Ano ang pinakamagandang bagay tungkol sa tatay mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "What do you enjoy most about family reunion?",
+      "tl": "Ano ang pinaka-eenjoy mo sa family reunion?",
+      "tag": "tradition"
+    },
+    {
+      "en": "What is one thing you would change about the kitchen?",
+      "tl": "Anong bagay ang babaguhin mo sa kusina?",
+      "tag": "home"
+    },
+    {
+      "en": "What is the funniest thing your sibling has done?",
+      "tl": "Ano ang pinakamakatawang ginawa ng kapatid mo?",
+      "tag": "siblings"
+    },
+    {
+      "en": "What do you do when your sibling is sick?",
+      "tl": "Ano ang ginagawa mo kapag may sakit ang kapatid mo?",
+      "tag": "care"
+    },
+    {
+      "en": "What is something you wish you could ask your parents?",
+      "tl": "Anong bagay ang gusto mong itanong sa magulang mo?",
+      "tag": "parents"
+    },
+    {
+      "en": "How do you say sorry to your tita?",
+      "tl": "Paano ka nagso-sorry sa tita mo?",
+      "tag": "conflict"
+    },
+    {
+      "en": "What makes your childhood home special to you?",
+      "tl": "Ano ang espesyal sa lumang bahay para sa iyo?",
+      "tag": "home"
     },
     {
       "en": "What is a family memory you want to pass on?",
@@ -975,9 +1015,9 @@
       "tag": "childhood"
     },
     {
-      "en": "What did your family teach you about honesty?",
-      "tl": "Ano ang itinuro ng pamilya mo tungkol sa katapatan?",
-      "tag": "values"
+      "en": "When did you last feel grateful with your family?",
+      "tl": "Kailan mo huling naramdaman ang pasasalamat kasama ng pamilya mo?",
+      "tag": "care"
     },
     {
       "en": "What is a childhood memory that still feels vivid?",
@@ -985,9 +1025,9 @@
       "tag": "childhood"
     },
     {
-      "en": "What is something you want to thank your lolo for?",
-      "tl": "Ano ang gusto mong pasalamatan sa lolo mo?",
-      "tag": "parents"
+      "en": "What is a memory that always makes you think of family?",
+      "tl": "Anong alaala ang laging nagpapaalala sa iyo ng pamilya?",
+      "tag": "family"
     },
     {
       "en": "What is a fiesta memory you keep?",
@@ -995,33 +1035,33 @@
       "tag": "tradition"
     },
     {
-      "en": "What do you enjoy most about summer outing?",
-      "tl": "Ano ang pinaka-eenjoy mo sa summer outing?",
-      "tag": "tradition"
+      "en": "What is a game you played with your lolo?",
+      "tl": "Anong laro ang nilalaro ninyo ng lolo mo?",
+      "tag": "siblings"
     },
     {
-      "en": "What do you enjoy most about Noche Buena?",
-      "tl": "Ano ang pinaka-eenjoy mo sa Noche Buena?",
-      "tag": "tradition"
+      "en": "What is the best thing about your lola?",
+      "tl": "Ano ang pinakamagandang bagay tungkol sa lola mo?",
+      "tag": "siblings"
     },
     {
-      "en": "What is your favorite corner of the kitchen?",
-      "tl": "Anong paboritong sulok mo sa kusina?",
+      "en": "What is your favorite corner of lola's house?",
+      "tl": "Anong paboritong sulok mo sa bahay ng lola?",
       "tag": "home"
     },
     {
-      "en": "Who do you always see at summer outing?",
-      "tl": "Sino ang lagi mong nakikita sa summer outing?",
+      "en": "Who do you always see at Sunday lunch?",
+      "tl": "Sino ang lagi mong nakikita sa Sunday lunch?",
       "tag": "tradition"
     },
     {
-      "en": "What is a place you went every summer?",
-      "tl": "Anong lugar ang pinupuntahan ninyo tuwing summer?",
-      "tag": "childhood"
+      "en": "What is a promise you made to your sibling?",
+      "tl": "Anong pangako ang ginawa mo sa kapatid mo?",
+      "tag": "siblings"
     },
     {
-      "en": "How do you practice hard work at home?",
-      "tl": "Paano mo isinasabuhay ang pagsisikap sa bahay?",
+      "en": "How do you practice honesty at home?",
+      "tl": "Paano mo isinasabuhay ang katapatan sa bahay?",
       "tag": "values"
     },
     {
@@ -1030,19 +1070,19 @@
       "tag": "conflict"
     },
     {
-      "en": "What did your family teach you about faith?",
-      "tl": "Ano ang itinuro ng pamilya mo tungkol sa pananampalataya?",
-      "tag": "values"
+      "en": "When did you last feel safe with your family?",
+      "tl": "Kailan mo huling naramdaman ang kaligtasan kasama ng pamilya mo?",
+      "tag": "care"
     },
     {
-      "en": "What is a secret you and your cousin share?",
-      "tl": "Anong sikreto ang pinagsasaluhan ninyo ng pinsan mo?",
-      "tag": "siblings"
+      "en": "What is something you want to thank your lola for?",
+      "tl": "Ano ang gusto mong pasalamatan sa lola mo?",
+      "tag": "parents"
     },
     {
-      "en": "What is the best thing about your lolo?",
-      "tl": "Ano ang pinakamagandang bagay tungkol sa lolo mo?",
-      "tag": "siblings"
+      "en": "What is a story you want to ask your cousin about?",
+      "tl": "Anong kwento ang gusto mong itanong sa pinsan mo?",
+      "tag": "parents"
     },
     {
       "en": "What is something you learned from your mother?",
@@ -1050,14 +1090,14 @@
       "tag": "parents"
     },
     {
-      "en": "When did you last feel annoyed with your family?",
-      "tl": "Kailan mo huling naramdaman ang inis kasama ng pamilya mo?",
+      "en": "When did you last feel proud with your family?",
+      "tl": "Kailan mo huling naramdaman ang pagmamalaki kasama ng pamilya mo?",
       "tag": "care"
     },
     {
-      "en": "What is a place in your hometown you miss?",
-      "tl": "Anong lugar sa bayan mo ang namimiss mo?",
-      "tag": "home"
+      "en": "What is a story your family tells about you?",
+      "tl": "Anong kwento ng pamilya mo tungkol sa iyo?",
+      "tag": "family"
     }
   ]
 }

@@ -201,6 +201,46 @@
       "tag": "taste",
       "en": "What is a hobby you want to get into?",
       "tl": "Anong hobby ang gusto mong subukan?"
+    },
+    {
+      "tag": "self",
+      "en": "What is something you like about your personality?",
+      "tl": "Anong bagay ang gusto mo sa personalidad mo?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a family story you never get tired of hearing?",
+      "tl": "Anong kwento ng pamilya ang hindi ka nagsasawa sa pakikinig?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is a smell that instantly changes your mood?",
+      "tl": "Anong amoy ang agad nagbabago ng mood mo?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What is a place you would move to tomorrow?",
+      "tl": "Anong lugar ang lilipatan mo bukas kung kaya?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What is a small thing you do without noticing?",
+      "tl": "Anong maliit na bagay ang ginagawa mo nang hindi mo namamalayan?"
+    },
+    {
+      "tag": "values",
+      "en": "What is a lesson you wish everyone learned early?",
+      "tl": "Anong aral ang gusto mong matutunan ng lahat nang maaga?"
+    },
+    {
+      "tag": "self",
+      "en": "What is something you are better at than you admit?",
+      "tl": "Anong bagay ang mas magaling ka kaysa sa inaamin mo?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is a drink that fits your mood today?",
+      "tl": "Anong inumin ang bagay sa mood mo ngayon?"
     }
   ]
 }

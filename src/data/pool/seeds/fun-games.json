@@ -176,6 +176,46 @@
       "tag": "nostalgia",
       "en": "What is a snack that reminds you of school?",
       "tl": "Anong meryenda ang nagpapaalala sa iyo ng school?"
+    },
+    {
+      "tag": "playful",
+      "en": "What is the dumbest thing you have laughed at this week?",
+      "tl": "Ano ang pinakabobong bagay na pinagtawanan mo ngayong linggo?"
+    },
+    {
+      "tag": "games",
+      "en": "What game do you always lose but still play?",
+      "tl": "Anong laro ang lagi mong talo pero nilalaro mo pa rin?"
+    },
+    {
+      "tag": "challenge",
+      "en": "What is a food challenge you would actually try?",
+      "tl": "Anong food challenge ang talagang susubukan mo?"
+    },
+    {
+      "tag": "silly",
+      "en": "What is a completely useless fact you know?",
+      "tl": "Anong walang kwentang fact ang alam mo?"
+    },
+    {
+      "tag": "imagination",
+      "en": "What would you name a pet dragon?",
+      "tl": "Ano ang ipapangalan mo sa alagang dragon?"
+    },
+    {
+      "tag": "competition",
+      "en": "What is a silly thing you want to win at?",
+      "tl": "Anong kalokohang bagay ang gusto mong panaluan?"
+    },
+    {
+      "tag": "nostalgia",
+      "en": "What is a childhood game you want to play again?",
+      "tl": "Anong laro noong bata ka ang gusto mong laruin muli?"
+    },
+    {
+      "tag": "playful",
+      "en": "What is the best thing to do on a rainy day?",
+      "tl": "Ano ang pinakamasarap gawin kapag umuulan?"
     }
   ]
 }

@@ -176,6 +176,46 @@
       "tag": "gratitude",
       "en": "What is something ordinary you want to appreciate more?",
       "tl": "Anong ordinaryong bagay ang gusto mong mas pahalagahan?"
+    },
+    {
+      "tag": "faith",
+      "en": "What is something you trust even when you cannot see it?",
+      "tl": "Anong bagay ang pinagkakatiwalaan mo kahit hindi mo nakikita?"
+    },
+    {
+      "tag": "purpose",
+      "en": "What makes you feel useful in a good way?",
+      "tl": "Ano ang nagpaparamdam na kapaki-pakinabang ka sa mabuting paraan?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "What is a small thing you want to say thank you for?",
+      "tl": "Anong maliit na bagay ang gusto mong pasalamatan?"
+    },
+    {
+      "tag": "doubt",
+      "en": "What is a question you carry without an answer?",
+      "tl": "Anong tanong ang dala-dala mo nang walang sagot?"
+    },
+    {
+      "tag": "hope",
+      "en": "What is a small sign that things can get better?",
+      "tl": "Anong maliit na senyales na pwedeng gumanda ang mga bagay?"
+    },
+    {
+      "tag": "meaning",
+      "en": "What is a moment that made you feel part of something bigger?",
+      "tl": "Anong sandali ang naramdaman mong parte ka ng mas malaking bagay?"
+    },
+    {
+      "tag": "practice",
+      "en": "What is a small habit that brings you back to yourself?",
+      "tl": "Anong maliit na gawi ang nagbabalik sa iyo sa sarili mo?"
+    },
+    {
+      "tag": "values",
+      "en": "What is a value you want to pass on?",
+      "tl": "Anong pagpapahalaga ang gusto mong ipasa?"
     }
   ]
 }

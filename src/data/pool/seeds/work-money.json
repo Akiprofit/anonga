@@ -201,6 +201,46 @@
       "tag": "dream",
       "en": "What is a small step you can take today?",
       "tl": "Anong maliit na hakbang ang kaya mong gawin ngayon?"
+    },
+    {
+      "tag": "work",
+      "en": "What is a work habit you are proud of?",
+      "tl": "Anong ugali sa trabaho ang ipinagmamalaki mo?"
+    },
+    {
+      "tag": "ambition",
+      "en": "What is a goal that scares and excites you?",
+      "tl": "Anong goal ang nakakatakot at nakakasabik?"
+    },
+    {
+      "tag": "money",
+      "en": "What is the best thing you ever saved for?",
+      "tl": "Ano ang pinakamagandang bagay na inipunan mo?"
+    },
+    {
+      "tag": "success",
+      "en": "What is a success nobody saw?",
+      "tl": "Anong tagumpay ang walang nakakita?"
+    },
+    {
+      "tag": "failure",
+      "en": "What is a mistake that made you kinder?",
+      "tl": "Anong pagkakamali ang nagpabait sa iyo?"
+    },
+    {
+      "tag": "balance",
+      "en": "What is a small boundary that protects your rest?",
+      "tl": "Anong maliit na hangganan ang nagpoprotekta sa pahinga mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is something you are unlearning?",
+      "tl": "Anong bagay ang unti-unti mong tinatanggal sa sarili mo?"
+    },
+    {
+      "tag": "dream",
+      "en": "What is a simple life you would be happy with?",
+      "tl": "Anong simpleng buhay ang masaya ka na?"
     }
   ]
 }

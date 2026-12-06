@@ -201,6 +201,46 @@
       "tag": "fun",
       "en": "What is a game you would play on a long trip?",
       "tl": "Anong laro ang gusto mong laruin sa mahabang byahe?"
+    },
+    {
+      "tag": "love",
+      "en": "What is a small habit of your partner that you would miss?",
+      "tl": "Anong maliit na ugali ng partner mo ang mamimiss mo?"
+    },
+    {
+      "tag": "trust",
+      "en": "What makes you feel safe enough to be honest?",
+      "tl": "Ano ang nagpaparamdam na safe kang maging tapat?"
+    },
+    {
+      "tag": "communication",
+      "en": "What is something you need to hear without asking?",
+      "tl": "Anong bagay ang kailangan mong marinig nang hindi mo hinihingi?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What helps you reconnect after a hard conversation?",
+      "tl": "Ano ang tumutulong sa iyo na muling kumonekta pagkatapos ng mabigat na usapan?"
+    },
+    {
+      "tag": "future",
+      "en": "What is a small future you can picture clearly?",
+      "tl": "Anong maliit na hinaharap ang malinaw mong nakikita?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "What is a moment when you felt fully accepted?",
+      "tl": "Anong sandali ang naramdaman mong tanggap ka nang buo?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "What is a boundary that makes your relationships better?",
+      "tl": "Anong hangganan ang nagpapaganda sa mga relasyon mo?"
+    },
+    {
+      "tag": "fun",
+      "en": "What is a silly thing you want to do together?",
+      "tl": "Anong kalokohang bagay ang gusto mong gawin ninyo nang sabay?"
     }
   ]
 }

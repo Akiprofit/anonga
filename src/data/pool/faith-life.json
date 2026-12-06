@@ -1,7 +1,7 @@
 {
   "theme": "faith-life",
   "label": "Faith & life",
-  "count": 116,
+  "count": 124,
   "tags": [
     "doubt",
     "faith",
@@ -14,58 +14,28 @@
   ],
   "cards": [
     {
-      "en": "What is a question you want to ask your friend?",
-      "tl": "Anong tanong ang gusto mong itanong sa kaibigan mo?",
+      "en": "What is a question you want to ask your teacher?",
+      "tl": "Anong tanong ang gusto mong itanong sa teacher mo?",
       "tag": "faith"
     },
     {
-      "en": "Which love gives your life meaning?",
-      "tl": "Aling pag-ibig ang nagbibigay saysay sa buhay mo?",
-      "tag": "meaning"
+      "en": "How do you make time for quiet time?",
+      "tl": "Paano ka naglalaan ng oras para sa tahimik na oras?",
+      "tag": "practice"
     },
     {
-      "en": "What is something you want to leave behind?",
-      "tl": "Anong bagay ang gusto mong iwanan sa mundo?",
+      "en": "What do you do when you feel doubtful?",
+      "tl": "Ano ang ginagawa mo kapag nagdududa ka?",
+      "tag": "doubt"
+    },
+    {
+      "en": "How do you practice faith?",
+      "tl": "Paano mo sinasanay ang pananampalataya?",
       "tag": "purpose"
     },
     {
-      "en": "What is something you are looking forward to?",
-      "tl": "Anong bagay ang inaabangan mo?",
-      "tag": "hope"
-    },
-    {
-      "en": "What is a moment that felt bigger than you?",
-      "tl": "Anong sandali ang naramdaman mong mas malaki pa sa iyo?",
-      "tag": "faith"
-    },
-    {
-      "en": "What is a belief you inherited from your grandmother?",
-      "tl": "Anong paniniwala ang namana mo sa lola mo?",
-      "tag": "doubt"
-    },
-    {
-      "en": "What is a question you want to ask your grandmother?",
-      "tl": "Anong tanong ang gusto mong itanong sa lola mo?",
-      "tag": "faith"
-    },
-    {
-      "en": "What is a reason to keep going?",
-      "tl": "Anong dahilan para magpatuloy?",
-      "tag": "hope"
-    },
-    {
-      "en": "How do you sit with uncertainty?",
-      "tl": "Paano ka nakikisama sa kawalan ng kasiguraduhan?",
-      "tag": "doubt"
-    },
-    {
-      "en": "What helps you through a loss?",
-      "tl": "Ano ang tumutulong sa iyo sa isang pagkawala?",
-      "tag": "hope"
-    },
-    {
-      "en": "What do you believe in even when life is hard?",
-      "tl": "Ano ang pinaniniwalaan mo kahit mahirap ang buhay?",
+      "en": "What is a question you want to ask your mother?",
+      "tl": "Anong tanong ang gusto mong itanong sa nanay mo?",
       "tag": "faith"
     },
     {
@@ -74,248 +44,8 @@
       "tag": "faith"
     },
     {
-      "en": "What is a sign that something is bigger than us?",
-      "tl": "Anong senyales na may mas malaki sa atin?",
-      "tag": "faith"
-    },
-    {
-      "en": "How do you practice love?",
-      "tl": "Paano mo sinasanay ang pag-ibig?",
-      "tag": "purpose"
-    },
-    {
-      "en": "What is a way to show faith today?",
-      "tl": "Paano ka magpapakita ng pananampalataya ngayon?",
-      "tag": "purpose"
-    },
-    {
-      "en": "What is something you used to believe that you question now?",
-      "tl": "Anong bagay ang dati mong pinaniniwalaan na pinag-iisipan mo na ngayon?",
-      "tag": "doubt"
-    },
-    {
-      "en": "How do you practice honesty?",
-      "tl": "Paano mo sinasanay ang katapatan?",
-      "tag": "purpose"
-    },
-    {
-      "en": "How do you make time for quiet time?",
-      "tl": "Paano ka naglalaan ng oras para sa tahimik na oras?",
-      "tag": "practice"
-    },
-    {
-      "en": "Who shaped the way you see the world?",
-      "tl": "Sino ang humubog sa pananaw mo sa mundo?",
-      "tag": "gratitude"
-    },
-    {
-      "en": "What is a small blessing you almost missed?",
-      "tl": "Anong maliit na biyaya ang halos hindi mo napansin?",
-      "tag": "gratitude"
-    },
-    {
-      "en": "How do you practice humility?",
-      "tl": "Paano mo sinasanay ang kababaang-loob?",
-      "tag": "purpose"
-    },
-    {
-      "en": "What is a gift you did not know you had?",
-      "tl": "Anong regalo ang hindi mo alam na meron ka?",
-      "tag": "purpose"
-    },
-    {
-      "en": "How do you make time for meditation?",
-      "tl": "Paano ka naglalaan ng oras para sa meditasyon?",
-      "tag": "practice"
-    },
-    {
-      "en": "What is a ritual you share with your family?",
-      "tl": "Anong ritwal ang ginagawa ninyo ng pamilya mo?",
-      "tag": "practice"
-    },
-    {
-      "en": "What is a cause you care about?",
-      "tl": "Anong adhikain ang mahalaga sa iyo?",
-      "tag": "purpose"
-    },
-    {
-      "en": "Which courage gives your life meaning?",
-      "tl": "Aling tapang ang nagbibigay saysay sa buhay mo?",
-      "tag": "meaning"
-    },
-    {
-      "en": "How do you make time for journaling?",
-      "tl": "Paano ka naglalaan ng oras para sa journaling?",
-      "tag": "practice"
-    },
-    {
-      "en": "What helps you through a hard year?",
-      "tl": "Ano ang tumutulong sa iyo sa mahirap na taon?",
-      "tag": "hope"
-    },
-    {
-      "en": "Where do you feel most connected?",
-      "tl": "Saan ka pinakakonektado?",
-      "tag": "meaning"
-    },
-    {
-      "en": "What makes the mountains feel sacred to you?",
-      "tl": "Ano ang nagpaparamdam ng sagrado sa iyo sa bundok?",
-      "tag": "meaning"
-    },
-    {
-      "en": "What is a journaling you want to start?",
-      "tl": "Anong journaling ang gusto mong simulan?",
-      "tag": "practice"
-    },
-    {
-      "en": "What is a belief you inherited from your teacher?",
-      "tl": "Anong paniniwala ang namana mo sa teacher mo?",
-      "tag": "doubt"
-    },
-    {
-      "en": "What is a memory you are thankful for?",
-      "tl": "Anong alaala ang pinasasalamatan mo?",
-      "tag": "gratitude"
-    },
-    {
-      "en": "How do you practice faith?",
-      "tl": "Paano mo sinasanay ang pananampalataya?",
-      "tag": "purpose"
-    },
-    {
-      "en": "How do you pray or reflect?",
-      "tl": "Paano ka nagdarasal o nagrereflect?",
-      "tag": "practice"
-    },
-    {
-      "en": "How do you practice service?",
-      "tl": "Paano mo sinasanay ang paglilingkod?",
-      "tag": "purpose"
-    },
-    {
-      "en": "What is a belief you inherited from your father?",
-      "tl": "Anong paniniwala ang namana mo sa tatay mo?",
-      "tag": "doubt"
-    },
-    {
-      "en": "Who do you want to thank?",
-      "tl": "Sino ang gusto mong pasalamatan?",
-      "tag": "gratitude"
-    },
-    {
       "en": "Which humility gives your life meaning?",
       "tl": "Aling kababaang-loob ang nagbibigay saysay sa buhay mo?",
-      "tag": "meaning"
-    },
-    {
-      "en": "What keeps you going on the hardest days?",
-      "tl": "Ano ang nagpapatuloy sa iyo sa pinakamahirap na araw?",
-      "tag": "hope"
-    },
-    {
-      "en": "What do you want to be remembered for?",
-      "tl": "Ano ang gusto mong maalala sa iyo?",
-      "tag": "purpose"
-    },
-    {
-      "en": "What do you do when you feel hopeful?",
-      "tl": "Ano ang ginagawa mo kapag may pag-asa ka?",
-      "tag": "doubt"
-    },
-    {
-      "en": "What is a rule you follow even when no one sees?",
-      "tl": "Anong rule ang sinusunod mo kahit walang nakatingin?",
-      "tag": "values"
-    },
-    {
-      "en": "What is a problem you want to help solve?",
-      "tl": "Anong problema ang gusto mong tulungan solusyunan?",
-      "tag": "purpose"
-    },
-    {
-      "en": "Which service gives your life meaning?",
-      "tl": "Aling paglilingkod ang nagbibigay saysay sa buhay mo?",
-      "tag": "meaning"
-    },
-    {
-      "en": "Which faith gives your life meaning?",
-      "tl": "Aling pananampalataya ang nagbibigay saysay sa buhay mo?",
-      "tag": "meaning"
-    },
-    {
-      "en": "What gives you hope on a bad day?",
-      "tl": "Ano ang nagbibigay sa iyo ng pag-asa sa masamang araw?",
-      "tag": "hope"
-    },
-    {
-      "en": "What is a small change you want to make in the world?",
-      "tl": "Anong maliit na pagbabago ang gusto mong gawin sa mundo?",
-      "tag": "purpose"
-    },
-    {
-      "en": "What makes the sky feel sacred to you?",
-      "tl": "Ano ang nagpaparamdam ng sagrado sa iyo sa langit?",
-      "tag": "meaning"
-    },
-    {
-      "en": "What is a question you want to ask your grandfather?",
-      "tl": "Anong tanong ang gusto mong itanong sa lolo mo?",
-      "tag": "faith"
-    },
-    {
-      "en": "What is a prayer or wish you repeat?",
-      "tl": "Anong dasal o hiling ang paulit-ulit mong sinasabi?",
-      "tag": "practice"
-    },
-    {
-      "en": "What is a teaching you carry with you?",
-      "tl": "Anong aral ang dala-dala mo?",
-      "tag": "faith"
-    },
-    {
-      "en": "What helps you through a quiet season?",
-      "tl": "Ano ang tumutulong sa iyo sa tahimik na panahon?",
-      "tag": "hope"
-    },
-    {
-      "en": "What is a way to show love today?",
-      "tl": "Paano ka magpapakita ng pag-ibig ngayon?",
-      "tag": "purpose"
-    },
-    {
-      "en": "What would you stand up for, even alone?",
-      "tl": "Ano ang ipaglalaban mo kahit mag-isa ka?",
-      "tag": "values"
-    },
-    {
-      "en": "What is a belief you inherited from your friend?",
-      "tl": "Anong paniniwala ang namana mo sa kaibigan mo?",
-      "tag": "doubt"
-    },
-    {
-      "en": "What is a mystery you are okay not solving?",
-      "tl": "Anong misteryo ang okay lang sa iyong hindi sagutin?",
-      "tag": "faith"
-    },
-    {
-      "en": "Which honesty gives your life meaning?",
-      "tl": "Aling katapatan ang nagbibigay saysay sa buhay mo?",
-      "tag": "meaning"
-    },
-    {
-      "en": "What do you do when you feel overwhelmed?",
-      "tl": "Ano ang ginagawa mo kapag nalulula ka?",
-      "tag": "doubt"
-    },
-    {
-      "en": "What helps you through a fresh start?",
-      "tl": "Ano ang tumutulong sa iyo sa bagong umpisa?",
-      "tag": "hope"
-    },
-    {
-      "en": "What makes a quiet room feel sacred to you?",
-      "tl": "Ano ang nagpaparamdam ng sagrado sa iyo sa tahimik na kwarto?",
       "tag": "meaning"
     },
     {
@@ -324,33 +54,48 @@
       "tag": "doubt"
     },
     {
-      "en": "What is a small ritual that grounds you?",
-      "tl": "Anong maliit na ritwal ang nagpapakalma sa iyo?",
-      "tag": "meaning"
+      "en": "What is a prayer you want to start?",
+      "tl": "Anong dasal ang gusto mong simulan?",
+      "tag": "practice"
     },
     {
-      "en": "What is a way to show patience today?",
-      "tl": "Paano ka magpapakita ng pasensya ngayon?",
-      "tag": "purpose"
+      "en": "How do you sit with uncertainty?",
+      "tl": "Paano ka nakikisama sa kawalan ng kasiguraduhan?",
+      "tag": "doubt"
     },
     {
-      "en": "How do you practice patience?",
-      "tl": "Paano mo sinasanay ang pasensya?",
-      "tag": "purpose"
-    },
-    {
-      "en": "What is a question you want to ask your father?",
-      "tl": "Anong tanong ang gusto mong itanong sa tatay mo?",
-      "tag": "faith"
-    },
-    {
-      "en": "What helps you through a new beginning?",
-      "tl": "Ano ang tumutulong sa iyo sa bagong simula?",
+      "en": "What gives you hope on a bad day?",
+      "tl": "Ano ang nagbibigay sa iyo ng pag-asa sa masamang araw?",
       "tag": "hope"
     },
     {
-      "en": "What do you do when you feel doubtful?",
-      "tl": "Ano ang ginagawa mo kapag nagdududa ka?",
+      "en": "What is a small sign that things can get better?",
+      "tl": "Anong maliit na senyales na pwedeng gumanda ang mga bagay?",
+      "tag": "hope"
+    },
+    {
+      "en": "Which honesty gives your life meaning?",
+      "tl": "Aling katapatan ang nagbibigay saysay sa buhay mo?",
+      "tag": "meaning"
+    },
+    {
+      "en": "What do you want to be remembered for?",
+      "tl": "Ano ang gusto mong maalala sa iyo?",
+      "tag": "purpose"
+    },
+    {
+      "en": "What makes a day feel well spent?",
+      "tl": "Ano ang nagpaparamdam na sulit ang isang araw?",
+      "tag": "meaning"
+    },
+    {
+      "en": "What is a belief you inherited from your mother?",
+      "tl": "Anong paniniwala ang namana mo sa nanay mo?",
+      "tag": "doubt"
+    },
+    {
+      "en": "What is a belief you inherited from your friend?",
+      "tl": "Anong paniniwala ang namana mo sa kaibigan mo?",
       "tag": "doubt"
     },
     {
@@ -359,13 +104,308 @@
       "tag": "values"
     },
     {
-      "en": "What is a moment that felt sacred?",
-      "tl": "Anong sandali ang naramdaman mong sagrado?",
+      "en": "What do you believe in even when life is hard?",
+      "tl": "Ano ang pinaniniwalaan mo kahit mahirap ang buhay?",
+      "tag": "faith"
+    },
+    {
+      "en": "What is something you trust even when you cannot see it?",
+      "tl": "Anong bagay ang pinagkakatiwalaan mo kahit hindi mo nakikita?",
+      "tag": "faith"
+    },
+    {
+      "en": "Which love gives your life meaning?",
+      "tl": "Aling pag-ibig ang nagbibigay saysay sa buhay mo?",
       "tag": "meaning"
+    },
+    {
+      "en": "Who reminds you that things can get better?",
+      "tl": "Sino ang nagpapaalala sa iyong pwedeng gumanda ang mga bagay?",
+      "tag": "hope"
+    },
+    {
+      "en": "How do you practice honesty?",
+      "tl": "Paano mo sinasanay ang katapatan?",
+      "tag": "purpose"
+    },
+    {
+      "en": "How do you practice patience?",
+      "tl": "Paano mo sinasanay ang pasensya?",
+      "tag": "purpose"
+    },
+    {
+      "en": "What is a gift you did not know you had?",
+      "tl": "Anong regalo ang hindi mo alam na meron ka?",
+      "tag": "purpose"
+    },
+    {
+      "en": "What is a memory you are thankful for?",
+      "tl": "Anong alaala ang pinasasalamatan mo?",
+      "tag": "gratitude"
+    },
+    {
+      "en": "What is a habit that keeps you steady?",
+      "tl": "Anong ugali ang nagpapanatili sa iyong kalmado?",
+      "tag": "practice"
+    },
+    {
+      "en": "What is a ritual you share with your family?",
+      "tl": "Anong ritwal ang ginagawa ninyo ng pamilya mo?",
+      "tag": "practice"
+    },
+    {
+      "en": "What is a line you will not cross?",
+      "tl": "Anong linya ang hindi mo tatawirin?",
+      "tag": "values"
+    },
+    {
+      "en": "Who shaped the way you see the world?",
+      "tl": "Sino ang humubog sa pananaw mo sa mundo?",
+      "tag": "gratitude"
+    },
+    {
+      "en": "What is a belief you inherited from your grandmother?",
+      "tl": "Anong paniniwala ang namana mo sa lola mo?",
+      "tag": "doubt"
+    },
+    {
+      "en": "What do you do when you feel peaceful?",
+      "tl": "Ano ang ginagawa mo kapag payapa ka?",
+      "tag": "doubt"
+    },
+    {
+      "en": "What is a value you want to pass on?",
+      "tl": "Anong pagpapahalaga ang gusto mong ipasa?",
+      "tag": "values"
+    },
+    {
+      "en": "What do you do when you feel lost?",
+      "tl": "Ano ang ginagawa mo kapag naliligaw ka?",
+      "tag": "practice"
+    },
+    {
+      "en": "What is a belief you inherited from your grandfather?",
+      "tl": "Anong paniniwala ang namana mo sa lolo mo?",
+      "tag": "doubt"
+    },
+    {
+      "en": "What is a small habit that brings you back to yourself?",
+      "tl": "Anong maliit na gawi ang nagbabalik sa iyo sa sarili mo?",
+      "tag": "practice"
+    },
+    {
+      "en": "What is a cause you care about?",
+      "tl": "Anong adhikain ang mahalaga sa iyo?",
+      "tag": "purpose"
+    },
+    {
+      "en": "What helps you through a hard year?",
+      "tl": "Ano ang tumutulong sa iyo sa mahirap na taon?",
+      "tag": "hope"
+    },
+    {
+      "en": "What do you do when you feel hopeful?",
+      "tl": "Ano ang ginagawa mo kapag may pag-asa ka?",
+      "tag": "doubt"
+    },
+    {
+      "en": "What makes you feel useful in a good way?",
+      "tl": "Ano ang nagpaparamdam na kapaki-pakinabang ka sa mabuting paraan?",
+      "tag": "purpose"
+    },
+    {
+      "en": "What makes a church feel sacred to you?",
+      "tl": "Ano ang nagpaparamdam ng sagrado sa iyo sa simbahan?",
+      "tag": "meaning"
+    },
+    {
+      "en": "How do you practice courage?",
+      "tl": "Paano mo sinasanay ang tapang?",
+      "tag": "purpose"
+    },
+    {
+      "en": "What is a value you will not trade for comfort?",
+      "tl": "Anong value ang hindi mo ipagpapalit sa kaginhawahan?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a small change you want to make in the world?",
+      "tl": "Anong maliit na pagbabago ang gusto mong gawin sa mundo?",
+      "tag": "purpose"
+    },
+    {
+      "en": "What is a belief that calms you?",
+      "tl": "Anong paniniwala ang nagpapakalma sa iyo?",
+      "tag": "faith"
+    },
+    {
+      "en": "What is a way to show courage today?",
+      "tl": "Paano ka magpapakita ng tapang ngayon?",
+      "tag": "purpose"
+    },
+    {
+      "en": "What is something you used to believe that you question now?",
+      "tl": "Anong bagay ang dati mong pinaniniwalaan na pinag-iisipan mo na ngayon?",
+      "tag": "doubt"
+    },
+    {
+      "en": "What is a question you want to ask your grandfather?",
+      "tl": "Anong tanong ang gusto mong itanong sa lolo mo?",
+      "tag": "faith"
+    },
+    {
+      "en": "What is a question you are not afraid to ask?",
+      "tl": "Anong tanong ang hindi ka natatakot itanong?",
+      "tag": "doubt"
+    },
+    {
+      "en": "What is something you want to leave behind?",
+      "tl": "Anong bagay ang gusto mong iwanan sa mundo?",
+      "tag": "purpose"
+    },
+    {
+      "en": "Which service gives your life meaning?",
+      "tl": "Aling paglilingkod ang nagbibigay saysay sa buhay mo?",
+      "tag": "meaning"
+    },
+    {
+      "en": "What is a reason to keep going?",
+      "tl": "Anong dahilan para magpatuloy?",
+      "tag": "hope"
+    },
+    {
+      "en": "What do you say when you pray?",
+      "tl": "Ano ang sinasabi mo kapag nagdarasal ka?",
+      "tag": "faith"
+    },
+    {
+      "en": "What is a question you want to ask your grandmother?",
+      "tl": "Anong tanong ang gusto mong itanong sa lola mo?",
+      "tag": "faith"
+    },
+    {
+      "en": "What is a small ritual that grounds you?",
+      "tl": "Anong maliit na ritwal ang nagpapakalma sa iyo?",
+      "tag": "meaning"
+    },
+    {
+      "en": "What is a belief you inherited from your father?",
+      "tl": "Anong paniniwala ang namana mo sa tatay mo?",
+      "tag": "doubt"
+    },
+    {
+      "en": "What makes the sky feel sacred to you?",
+      "tl": "Ano ang nagpaparamdam ng sagrado sa iyo sa langit?",
+      "tag": "meaning"
+    },
+    {
+      "en": "What is a journaling you want to start?",
+      "tl": "Anong journaling ang gusto mong simulan?",
+      "tag": "practice"
     },
     {
       "en": "What is something ordinary you want to appreciate more?",
       "tl": "Anong ordinaryong bagay ang gusto mong mas pahalagahan?",
+      "tag": "gratitude"
+    },
+    {
+      "en": "What is a small blessing you almost missed?",
+      "tl": "Anong maliit na biyaya ang halos hindi mo napansin?",
+      "tag": "gratitude"
+    },
+    {
+      "en": "What helps you through a quiet season?",
+      "tl": "Ano ang tumutulong sa iyo sa tahimik na panahon?",
+      "tag": "hope"
+    },
+    {
+      "en": "What do you do when you feel overwhelmed?",
+      "tl": "Ano ang ginagawa mo kapag nalulula ka?",
+      "tag": "doubt"
+    },
+    {
+      "en": "What is a problem you want to help solve?",
+      "tl": "Anong problema ang gusto mong tulungan solusyunan?",
+      "tag": "purpose"
+    },
+    {
+      "en": "What is a sign of hope you noticed recently?",
+      "tl": "Anong senyales ng pag-asa ang napansin mo recently?",
+      "tag": "hope"
+    },
+    {
+      "en": "What makes the sea feel sacred to you?",
+      "tl": "Ano ang nagpaparamdam ng sagrado sa iyo sa dagat?",
+      "tag": "meaning"
+    },
+    {
+      "en": "What keeps you going on the hardest days?",
+      "tl": "Ano ang nagpapatuloy sa iyo sa pinakamahirap na araw?",
+      "tag": "hope"
+    },
+    {
+      "en": "What is a way to show love today?",
+      "tl": "Paano ka magpapakita ng pag-ibig ngayon?",
+      "tag": "purpose"
+    },
+    {
+      "en": "What helps you through a loss?",
+      "tl": "Ano ang tumutulong sa iyo sa isang pagkawala?",
+      "tag": "hope"
+    },
+    {
+      "en": "What makes a quiet room feel sacred to you?",
+      "tl": "Ano ang nagpaparamdam ng sagrado sa iyo sa tahimik na kwarto?",
+      "tag": "meaning"
+    },
+    {
+      "en": "Where do you feel most connected?",
+      "tl": "Saan ka pinakakonektado?",
+      "tag": "meaning"
+    },
+    {
+      "en": "How do you pray or reflect?",
+      "tl": "Paano ka nagdarasal o nagrereflect?",
+      "tag": "practice"
+    },
+    {
+      "en": "What is a way to show patience today?",
+      "tl": "Paano ka magpapakita ng pasensya ngayon?",
+      "tag": "purpose"
+    },
+    {
+      "en": "Which courage gives your life meaning?",
+      "tl": "Aling tapang ang nagbibigay saysay sa buhay mo?",
+      "tag": "meaning"
+    },
+    {
+      "en": "What is a question you want to ask your father?",
+      "tl": "Anong tanong ang gusto mong itanong sa tatay mo?",
+      "tag": "faith"
+    },
+    {
+      "en": "What is a mystery you are okay not solving?",
+      "tl": "Anong misteryo ang okay lang sa iyong hindi sagutin?",
+      "tag": "faith"
+    },
+    {
+      "en": "What are you grateful for today?",
+      "tl": "Ano ang pinasasalamatan mo ngayon?",
+      "tag": "gratitude"
+    },
+    {
+      "en": "What is a way to show humility today?",
+      "tl": "Paano ka magpapakita ng kababaang-loob ngayon?",
+      "tag": "purpose"
+    },
+    {
+      "en": "What is a sign that something is bigger than us?",
+      "tl": "Anong senyales na may mas malaki sa atin?",
+      "tag": "faith"
+    },
+    {
+      "en": "What is a small thing you want to say thank you for?",
+      "tl": "Anong maliit na bagay ang gusto mong pasalamatan?",
       "tag": "gratitude"
     },
     {
@@ -374,18 +414,48 @@
       "tag": "purpose"
     },
     {
-      "en": "What is a way to show service today?",
-      "tl": "Paano ka magpapakita ng paglilingkod ngayon?",
-      "tag": "purpose"
+      "en": "How do you make time for meditation?",
+      "tl": "Paano ka naglalaan ng oras para sa meditasyon?",
+      "tag": "practice"
     },
     {
-      "en": "What do you do when you feel peaceful?",
-      "tl": "Ano ang ginagawa mo kapag payapa ka?",
+      "en": "What do you do when you feel grateful?",
+      "tl": "Ano ang ginagawa mo kapag mapagpasalamat ka?",
       "tag": "doubt"
     },
     {
-      "en": "How do you make time for prayer?",
-      "tl": "Paano ka naglalaan ng oras para sa dasal?",
+      "en": "What makes the mountains feel sacred to you?",
+      "tl": "Ano ang nagpaparamdam ng sagrado sa iyo sa bundok?",
+      "tag": "meaning"
+    },
+    {
+      "en": "What would you do if no one was watching?",
+      "tl": "Ano ang gagawin mo kung walang nakatingin?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a hard year you are grateful for?",
+      "tl": "Anong mahirap na taon ang pinasasalamatan mo?",
+      "tag": "gratitude"
+    },
+    {
+      "en": "What is a rule you follow even when no one sees?",
+      "tl": "Anong rule ang sinusunod mo kahit walang nakatingin?",
+      "tag": "values"
+    },
+    {
+      "en": "How do you make time for journaling?",
+      "tl": "Paano ka naglalaan ng oras para sa journaling?",
+      "tag": "practice"
+    },
+    {
+      "en": "What is a kindness you try to practice?",
+      "tl": "Anong kabaitan ang sinasanay mong gawin?",
+      "tag": "values"
+    },
+    {
+      "en": "What is a meditation you want to start?",
+      "tl": "Anong meditasyon ang gusto mong simulan?",
       "tag": "practice"
     },
     {
@@ -394,64 +464,34 @@
       "tag": "meaning"
     },
     {
-      "en": "What do you do when you doubt?",
-      "tl": "Ano ang ginagawa mo kapag nagdududa ka?",
-      "tag": "faith"
+      "en": "What is a question you carry without an answer?",
+      "tl": "Anong tanong ang dala-dala mo nang walang sagot?",
+      "tag": "doubt"
     },
     {
-      "en": "What do you say when you pray?",
-      "tl": "Ano ang sinasabi mo kapag nagdarasal ka?",
-      "tag": "faith"
-    },
-    {
-      "en": "What is a question you want to ask your teacher?",
-      "tl": "Anong tanong ang gusto mong itanong sa teacher mo?",
-      "tag": "faith"
-    },
-    {
-      "en": "What makes a day feel well spent?",
-      "tl": "Ano ang nagpaparamdam na sulit ang isang araw?",
+      "en": "What is a moment that made you feel part of something bigger?",
+      "tl": "Anong sandali ang naramdaman mong parte ka ng mas malaking bagay?",
       "tag": "meaning"
     },
     {
-      "en": "What is a meditation you want to start?",
-      "tl": "Anong meditasyon ang gusto mong simulan?",
-      "tag": "practice"
+      "en": "Who gives you hope?",
+      "tl": "Sino ang nagbibigay sa iyo ng pag-asa?",
+      "tag": "hope"
     },
     {
-      "en": "What does a good life mean to you?",
-      "tl": "Ano ang kahulugan ng magandang buhay para sa iyo?",
-      "tag": "meaning"
-    },
-    {
-      "en": "What is a belief that calms you?",
-      "tl": "Anong paniniwala ang nagpapakalma sa iyo?",
-      "tag": "faith"
-    },
-    {
-      "en": "How do you practice courage?",
-      "tl": "Paano mo sinasanay ang tapang?",
+      "en": "What is a way to show faith today?",
+      "tl": "Paano ka magpapakita ng pananampalataya ngayon?",
       "tag": "purpose"
     },
     {
-      "en": "What is a hard year you are grateful for?",
-      "tl": "Anong mahirap na taon ang pinasasalamatan mo?",
-      "tag": "gratitude"
-    },
-    {
-      "en": "What is a way to show courage today?",
-      "tl": "Paano ka magpapakita ng tapang ngayon?",
+      "en": "How do you practice service?",
+      "tl": "Paano mo sinasanay ang paglilingkod?",
       "tag": "purpose"
     },
     {
-      "en": "What is a line you will not cross?",
-      "tl": "Anong linya ang hindi mo tatawirin?",
-      "tag": "values"
-    },
-    {
-      "en": "What is a gift you want to give the world?",
-      "tl": "Anong regalo ang gusto mong ibigay sa mundo?",
-      "tag": "purpose"
+      "en": "What belief would you like to understand better?",
+      "tl": "Anong paniniwala ang gusto mong maintindihan pa?",
+      "tag": "doubt"
     },
     {
       "en": "What are you quietly grateful for?",
@@ -459,9 +499,9 @@
       "tag": "gratitude"
     },
     {
-      "en": "What do you do when you feel grateful?",
-      "tl": "Ano ang ginagawa mo kapag mapagpasalamat ka?",
-      "tag": "doubt"
+      "en": "How do you practice love?",
+      "tl": "Paano mo sinasanay ang pag-ibig?",
+      "tag": "purpose"
     },
     {
       "en": "What is an ordinary thing that feels like a gift?",
@@ -474,19 +514,19 @@
       "tag": "practice"
     },
     {
-      "en": "What is a question you want to ask your mother?",
-      "tl": "Anong tanong ang gusto mong itanong sa nanay mo?",
+      "en": "What is a question you want to ask your friend?",
+      "tl": "Anong tanong ang gusto mong itanong sa kaibigan mo?",
       "tag": "faith"
     },
     {
-      "en": "What is a belief you inherited from your mother?",
-      "tl": "Anong paniniwala ang namana mo sa nanay mo?",
-      "tag": "doubt"
+      "en": "Who do you want to thank?",
+      "tl": "Sino ang gusto mong pasalamatan?",
+      "tag": "gratitude"
     },
     {
-      "en": "What is a way to show honesty today?",
-      "tl": "Paano ka magpapakita ng katapatan ngayon?",
-      "tag": "purpose"
+      "en": "What does a good life mean to you?",
+      "tl": "Ano ang kahulugan ng magandang buhay para sa iyo?",
+      "tag": "meaning"
     },
     {
       "en": "What is a quiet time you want to start?",
@@ -494,24 +534,24 @@
       "tag": "practice"
     },
     {
-      "en": "What are you grateful for today?",
-      "tl": "Ano ang pinasasalamatan mo ngayon?",
-      "tag": "gratitude"
+      "en": "How do you practice humility?",
+      "tl": "Paano mo sinasanay ang kababaang-loob?",
+      "tag": "purpose"
     },
     {
-      "en": "Who gives you hope?",
-      "tl": "Sino ang nagbibigay sa iyo ng pag-asa?",
-      "tag": "hope"
+      "en": "What is a prayer or wish you repeat?",
+      "tl": "Anong dasal o hiling ang paulit-ulit mong sinasabi?",
+      "tag": "practice"
     },
     {
-      "en": "What is a sign of hope you noticed recently?",
-      "tl": "Anong senyales ng pag-asa ang napansin mo recently?",
-      "tag": "hope"
+      "en": "What is a belief you inherited from your teacher?",
+      "tl": "Anong paniniwala ang namana mo sa teacher mo?",
+      "tag": "doubt"
     },
     {
-      "en": "Who reminds you that things can get better?",
-      "tl": "Sino ang nagpapaalala sa iyong pwedeng gumanda ang mga bagay?",
-      "tag": "hope"
+      "en": "What is a teaching you carry with you?",
+      "tl": "Anong aral ang dala-dala mo?",
+      "tag": "faith"
     },
     {
       "en": "What is a truth you try to live by?",
@@ -519,29 +559,29 @@
       "tag": "values"
     },
     {
-      "en": "What belief would you like to understand better?",
-      "tl": "Anong paniniwala ang gusto mong maintindihan pa?",
-      "tag": "doubt"
+      "en": "What is a moment that felt sacred?",
+      "tl": "Anong sandali ang naramdaman mong sagrado?",
+      "tag": "meaning"
     },
     {
-      "en": "What is a way to show humility today?",
-      "tl": "Paano ka magpapakita ng kababaang-loob ngayon?",
+      "en": "What is a way to show service today?",
+      "tl": "Paano ka magpapakita ng paglilingkod ngayon?",
       "tag": "purpose"
     },
     {
-      "en": "What is a kindness you try to practice?",
-      "tl": "Anong kabaitan ang sinasanay mong gawin?",
-      "tag": "values"
+      "en": "What is a gift you want to give the world?",
+      "tl": "Anong regalo ang gusto mong ibigay sa mundo?",
+      "tag": "purpose"
     },
     {
-      "en": "Which patience gives your life meaning?",
-      "tl": "Aling pasensya ang nagbibigay saysay sa buhay mo?",
+      "en": "Which faith gives your life meaning?",
+      "tl": "Aling pananampalataya ang nagbibigay saysay sa buhay mo?",
       "tag": "meaning"
     },
     {
-      "en": "What makes a church feel sacred to you?",
-      "tl": "Ano ang nagpaparamdam ng sagrado sa iyo sa simbahan?",
-      "tag": "meaning"
+      "en": "What helps you through a new beginning?",
+      "tl": "Ano ang tumutulong sa iyo sa bagong simula?",
+      "tag": "hope"
     },
     {
       "en": "Who do you want to thank before it is too late?",
@@ -549,9 +589,9 @@
       "tag": "gratitude"
     },
     {
-      "en": "What do you do when you feel lost?",
-      "tl": "Ano ang ginagawa mo kapag naliligaw ka?",
-      "tag": "practice"
+      "en": "What do you do when you doubt?",
+      "tl": "Ano ang ginagawa mo kapag nagdududa ka?",
+      "tag": "faith"
     },
     {
       "en": "How do you make peace with not knowing?",
@@ -559,39 +599,39 @@
       "tag": "doubt"
     },
     {
-      "en": "What is a habit that keeps you steady?",
-      "tl": "Anong ugali ang nagpapanatili sa iyong kalmado?",
-      "tag": "practice"
+      "en": "What would you stand up for, even alone?",
+      "tl": "Ano ang ipaglalaban mo kahit mag-isa ka?",
+      "tag": "values"
     },
     {
-      "en": "What is a belief you inherited from your grandfather?",
-      "tl": "Anong paniniwala ang namana mo sa lolo mo?",
-      "tag": "doubt"
+      "en": "What is a way to show honesty today?",
+      "tl": "Paano ka magpapakita ng katapatan ngayon?",
+      "tag": "purpose"
     },
     {
-      "en": "What is a prayer you want to start?",
-      "tl": "Anong dasal ang gusto mong simulan?",
-      "tag": "practice"
-    },
-    {
-      "en": "What is a question you are not afraid to ask?",
-      "tl": "Anong tanong ang hindi ka natatakot itanong?",
-      "tag": "doubt"
-    },
-    {
-      "en": "What makes the sea feel sacred to you?",
-      "tl": "Ano ang nagpaparamdam ng sagrado sa iyo sa dagat?",
+      "en": "Which patience gives your life meaning?",
+      "tl": "Aling pasensya ang nagbibigay saysay sa buhay mo?",
       "tag": "meaning"
     },
     {
-      "en": "What is a value you will not trade for comfort?",
-      "tl": "Anong value ang hindi mo ipagpapalit sa kaginhawahan?",
-      "tag": "values"
+      "en": "What is something you are looking forward to?",
+      "tl": "Anong bagay ang inaabangan mo?",
+      "tag": "hope"
     },
     {
-      "en": "What would you do if no one was watching?",
-      "tl": "Ano ang gagawin mo kung walang nakatingin?",
-      "tag": "values"
+      "en": "What helps you through a fresh start?",
+      "tl": "Ano ang tumutulong sa iyo sa bagong umpisa?",
+      "tag": "hope"
+    },
+    {
+      "en": "What is a moment that felt bigger than you?",
+      "tl": "Anong sandali ang naramdaman mong mas malaki pa sa iyo?",
+      "tag": "faith"
+    },
+    {
+      "en": "How do you make time for prayer?",
+      "tl": "Paano ka naglalaan ng oras para sa dasal?",
+      "tag": "practice"
     }
   ]
 }

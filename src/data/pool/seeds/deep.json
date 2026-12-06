@@ -301,6 +301,46 @@
       "tag": "growth",
       "en": "What is one thing you want to change this year?",
       "tl": "Ano ang isang bagay na gusto mong baguhin ngayong taon?"
+    },
+    {
+      "tag": "self",
+      "en": "What is something you are pretending not to need?",
+      "tl": "Ano ang isang bagay na kunwari hindi mo kailangan?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is a compliment you have a hard time accepting?",
+      "tl": "Anong papuri ang nahihirapan kang tanggapin?"
+    },
+    {
+      "tag": "fear",
+      "en": "What is a fear that has quietly shaped your choices?",
+      "tl": "Anong takot ang tahimik na humubog sa mga desisyon mo?"
+    },
+    {
+      "tag": "future",
+      "en": "What is a future you are afraid to want?",
+      "tl": "Anong kinabukasan ang natatakot kang hangarin?"
+    },
+    {
+      "tag": "past",
+      "en": "What is a goodbye you never really finished?",
+      "tl": "Anong paalam ang hindi mo talaga natapos?"
+    },
+    {
+      "tag": "love",
+      "en": "What is a small thing that makes you feel chosen?",
+      "tl": "Anong maliit na bagay ang nagpaparamdam na pinili ka?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "Who believed in you before you believed in yourself?",
+      "tl": "Sino ang naniwala sa iyo bago ka pa naniwala sa sarili mo?"
+    },
+    {
+      "tag": "loss",
+      "en": "What is something you miss that is not a person?",
+      "tl": "Anong bagay ang namimiss mo na hindi tao?"
     }
   ]
 }

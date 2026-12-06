@@ -31,6 +31,14 @@
     { "tag": "behavior", "en": "What do you wish people stopped asking you?", "tl": "Ano ang gusto mong tigilan nang itanong sa iyo ng mga tao?" },
     { "tag": "situation", "en": "What event do you never want to attend again?", "tl": "Anong event ang ayaw mo nang puntahan muli?" },
     { "tag": "feeling", "en": "What is the feeling you hide the most?", "tl": "Ano ang pakiramdam na pinakatinatago mo?" },
-    { "tag": "trait", "en": "What is the fastest way for someone to annoy you?", "tl": "Ano ang pinakamabilis na paraan para mainis ka sa isang tao?" }
+    { "tag": "trait", "en": "What is the fastest way for someone to annoy you?", "tl": "Ano ang pinakamabilis na paraan para mainis ka sa isang tao?" },
+    { "tag": "feeling", "en": "What feeling makes you want to hide?", "tl": "Anong pakiramdam ang nagpaparamdam na gusto mong magtago?" },
+    { "tag": "trait", "en": "What trait makes someone hard to trust?", "tl": "Anong katangian ang nagpapahirap magtiwala sa isang tao?" },
+    { "tag": "situation", "en": "What situation makes you feel out of place?", "tl": "Anong sitwasyon ang nagpaparamdam na hindi ka bagay doon?" },
+    { "tag": "behavior", "en": "What behavior makes you quietly angry?", "tl": "Anong ugali ang tahimik na nagpapagalit sa iyo?" },
+    { "tag": "feeling", "en": "What is the worst feeling to bring into a new day?", "tl": "Ano ang pinakamasamang pakiramdam na dadalhin mo sa bagong araw?" },
+    { "tag": "trait", "en": "What trait do you find hard to forgive?", "tl": "Anong katangian ang nahihirapan kang patawarin?" },
+    { "tag": "situation", "en": "What kind of gathering drains you fastest?", "tl": "Anong klaseng pagtitipon ang pinakamabilis makapagod sa iyo?" },
+    { "tag": "behavior", "en": "What do people do that makes you stop listening?", "tl": "Ano ang ginagawa ng mga tao na nagpapahinto sa iyo sa pakikinig?" }
   ]
 }

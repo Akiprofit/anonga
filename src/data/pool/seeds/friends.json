@@ -201,6 +201,46 @@
       "tag": "friendship",
       "en": "What makes you feel chosen by a friend?",
       "tl": "Ano ang nagpaparamdam sa iyong pinili ka ng kaibigan mo?"
+    },
+    {
+      "tag": "friendship",
+      "en": "What is something a good friend never makes you explain?",
+      "tl": "Anong bagay ang hindi kailangang ipaliwanag sa isang mabuting kaibigan?"
+    },
+    {
+      "tag": "loyalty",
+      "en": "What is a quiet way you show up for a friend?",
+      "tl": "Anong tahimik na paraan ng pagdamay mo sa kaibigan?"
+    },
+    {
+      "tag": "history",
+      "en": "What is an inside joke that still makes you smile?",
+      "tl": "Anong inside joke ang nakakapagpangiti pa rin sa iyo?"
+    },
+    {
+      "tag": "distance",
+      "en": "What is a message from a friend that made your day?",
+      "tl": "Anong mensahe ng kaibigan ang nagpaganda ng araw mo?"
+    },
+    {
+      "tag": "support",
+      "en": "What is the difference between helping and hovering?",
+      "tl": "Ano ang pagkakaiba ng tumutulong at nangingialam?"
+    },
+    {
+      "tag": "honesty",
+      "en": "What is a kind way to say a hard truth?",
+      "tl": "Anong magandang paraan ng pagsabi ng mahirap na katotohanan?"
+    },
+    {
+      "tag": "fun",
+      "en": "What is a plan that always ends in laughter?",
+      "tl": "Anong plano ang laging nauuwi sa tawanan?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is a friend who makes you want to be better?",
+      "tl": "Anong kaibigan ang nagpaparamdam na gusto mong maging mas mabuti?"
     }
   ]
 }

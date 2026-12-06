@@ -4,7 +4,9 @@ Status: built end to end and verified. Phases 1-5 are done: pool, loader/sampler
 UI, nine themes, and the chrome polish. v1.13.0 passed the on-device checks on a
 Samsung SM-A366B (Android 17): generate 50, play/flip, favorite, backup, restore,
 counts, and the original four collections and 201 questions survived the upgrade.
-The headless browser flow also passes.
+v1.13.1, a content-only refresh to 2,583 questions, installed over v1.13.0 with
+the same four collections, 201 questions, `en`, and `dark-cherry` intact. The
+headless browser flow also passes.
 
 ## Goal
 
@@ -83,19 +85,19 @@ src/features/deckGenerator.js          modal form, preview, save
 - The main bundle stays at ~152 KB; pools ship as separate chunks, largest 92 KB
   gzipped to 11 KB.
 
-Current output (2,511 cards):
+Current output (2,583 cards):
 
 | Theme | Cards | Tags |
 | --- | --- | --- |
-| Deep talk | 854 | self, love, growth, family, past, future, fear, loss, gratitude, values |
-| Pinaka-ayaw | 142 | trait, feeling, situation, behavior |
-| Getting to know | 706 | self, story, taste, values, dreams, quirks |
-| Relationship | 123 | love, trust, communication, conflict, future, intimacy, boundaries, fun |
-| Friends | 122 | friendship, loyalty, history, distance, support, honesty, fun, growth |
-| Faith & life | 116 | faith, purpose, gratitude, doubt, hope, meaning, practice, values |
-| Fun & games | 129 | playful, games, challenge, silly, imagination, competition, nostalgia |
-| Family & home | 209 | family, home, parents, siblings, childhood, tradition, care, conflict, values |
-| Work & money | 110 | work, ambition, money, success, failure, balance, growth, dream |
+| Deep talk | 862 | self, love, growth, family, past, future, fear, loss, gratitude, values |
+| Pinaka-ayaw | 150 | trait, feeling, situation, behavior |
+| Getting to know | 714 | self, story, taste, values, dreams, quirks |
+| Relationship | 131 | love, trust, communication, conflict, future, intimacy, boundaries, fun |
+| Friends | 130 | friendship, loyalty, history, distance, support, honesty, fun, growth |
+| Faith & life | 124 | faith, purpose, gratitude, doubt, hope, meaning, practice, values |
+| Fun & games | 137 | playful, games, challenge, silly, imagination, competition, nostalgia |
+| Family & home | 217 | family, home, parents, siblings, childhood, tradition, care, conflict, values |
+| Work & money | 118 | work, ambition, money, success, failure, balance, growth, dream |
 
 Every theme covers a 50-card deck with no repeats. Each new template frame
 multiplies against the existing slot pools.
@@ -150,7 +152,7 @@ multiplies against the existing slot pools.
 | 1 | Pool pipeline, themes, seeds, templates, builder, tests | done for 3 themes |
 | 2 | Loader + sampler + recent history + deck signature | done |
 | 3 | Generator modal + preview + save + play-card "Why?" | done |
-| 4 | Remaining themes, more templates | done for 9 themes (2,511 cards) |
+| 4 | Remaining themes, more templates | done for 9 themes (2,583 cards) |
 | 5 | Unslop polish pass on existing chrome (labels, gradients, duplicate language control) | done |
 
 ## Testing
@@ -166,6 +168,8 @@ multiplies against the existing slot pools.
 - Device: 50-card generate, play/flip, favorite, backup share sheet, restore
   from file picker, and count check passed on a Samsung SM-A366B (Android 17);
   4 collections / 201 questions, `en`, and `dark-cherry` survived the upgrade.
+  v1.13.1 passed the install-over smoke check on the same phone: launched
+  clean, no crash, autosave still held the same 4 / 201 / `en` / `dark-cherry`.
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions

@@ -201,6 +201,46 @@
       "tag": "conflict",
       "en": "What is a boundary you set with your family?",
       "tl": "Anong boundary ang itinakda mo sa pamilya mo?"
+    },
+    {
+      "tag": "family",
+      "en": "What is something your family does better than most?",
+      "tl": "Anong bagay ang mas magaling gawin ng pamilya mo kaysa sa iba?"
+    },
+    {
+      "tag": "home",
+      "en": "What is a sound that means home to you?",
+      "tl": "Anong tunog ang kahulugan ng bahay para sa iyo?"
+    },
+    {
+      "tag": "parents",
+      "en": "What is a habit you got from your mother?",
+      "tl": "Anong ugali ang namana mo sa nanay mo?"
+    },
+    {
+      "tag": "siblings",
+      "en": "What is a secret code you had with your sibling?",
+      "tl": "Anong secret code ang meron kayo ng kapatid mo?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What is a place you were not allowed to go as a kid?",
+      "tl": "Anong lugar ang bawal kang puntahan noong bata ka?"
+    },
+    {
+      "tag": "tradition",
+      "en": "What is a tradition you want to change?",
+      "tl": "Anong tradisyon ang gusto mong baguhin?"
+    },
+    {
+      "tag": "care",
+      "en": "How do you know your family is worried about you?",
+      "tl": "Paano mo nalalaman na nag-aalala sa iyo ang pamilya mo?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What is a family argument you now understand?",
+      "tl": "Anong away sa pamilya ang naiintindihan mo na ngayon?"
     }
   ]
 }
