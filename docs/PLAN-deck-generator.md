@@ -192,6 +192,9 @@ multiplies against the existing slot pools.
   no crash, autosave still held 4 decks / 201 questions, `en`, and the
   `dark-cherry` deck theme. Card front and back still showed only the question
   and translation.
+  v1.14.0 installed over v1.13.7 on the same phone: `versionCode 23` / `1.14.0`,
+  no crash, autosave still held 4 decks / 201 questions, `en`, and the
+  `dark-cherry` deck theme.
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions

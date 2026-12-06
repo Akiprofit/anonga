@@ -328,7 +328,9 @@ android/app/build/outputs/apk/release/app-release.apk
 across all nine generator themes, so the offline pool grows from 2,586 to
 **3,586 original questions**. The built-in decks stay at 60 each. The
 duplicate rules, sampling, and offline-only behaviour are unchanged, and your
-decks, favorites, language, theme, and backups are untouched.
+decks, favorites, language, theme, and backups are untouched. Installed over
+v1.13.7 on the test phone with the same 4 decks / 201 questions, `en`, and
+`dark-cherry` intact.
 
 **v1.13.7** — Review pass. Caught the frames the grammar pass left behind: the
 dislikes theme now asks `What is one {adj} trait you cannot stand?` instead of
