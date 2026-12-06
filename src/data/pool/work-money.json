@@ -1,7 +1,7 @@
 {
   "theme": "work-money",
   "label": "Work & money",
-  "count": 201,
+  "count": 311,
   "tags": [
     "ambition",
     "balance",
@@ -14,119 +14,99 @@
   ],
   "cards": [
     {
-      "en": "What is a small boundary that protects your rest?",
-      "tl": "Anong maliit na hangganan ang nagpoprotekta sa pahinga mo?",
-      "tag": "balance"
-    },
-    {
-      "en": "What would you do with more savings?",
-      "tl": "Ano ang gagawin mo kung mas malaki ang ipon mo?",
-      "tag": "dream"
-    },
-    {
-      "en": "Where would you retire if you could choose?",
-      "tl": "Saan ka magreretiro kung ikaw ang pipili?",
-      "tag": "dream"
-    },
-    {
-      "en": "What did you learn from losing something important?",
-      "tl": "Anong natutunan mo nang mawala ang isang mahalagang bagay?",
-      "tag": "failure"
-    },
-    {
-      "en": "How do you separate work from rest?",
-      "tl": "Paano mo pinaghihiwalay ang trabaho at pahinga?",
-      "tag": "balance"
-    },
-    {
-      "en": "What do you do to rest without sleeping?",
-      "tl": "Ano ang ginagawa mo para magpahinga nang hindi natutulog?",
-      "tag": "balance"
-    },
-    {
-      "en": "What is a risk you are glad you took?",
-      "tl": "Anong risk ang sinubukan mo na hindi mo pinagsisisihan?",
-      "tag": "failure"
-    },
-    {
-      "en": "What would you attempt if you knew you could not fail?",
-      "tl": "Ano ang susubukan mo kung alam mong hindi ka pwedeng pumalya?",
+      "en": "Which skill would change your career the most?",
+      "tl": "Anong kasanayan ang pinakamakapagbabago ng career mo?",
       "tag": "ambition"
     },
     {
-      "en": "What is the best part of your small business?",
-      "tl": "Ano ang pinakamagandang bahagi ng maliit na negosyo mo?",
-      "tag": "work"
-    },
-    {
-      "en": "When was the last time you failed at something?",
-      "tl": "Kailan ang huling pagkakataon na nabigo ka sa isang bagay?",
-      "tag": "failure"
-    },
-    {
-      "en": "What is a failure you are grateful for?",
-      "tl": "Anong kabiguan ang pinagpapasalamatan mo?",
-      "tag": "failure"
-    },
-    {
-      "en": "Is there a success you never got to celebrate?",
-      "tl": "May tagumpay ka bang hindi mo naipagdiwang?",
-      "tag": "success"
-    },
-    {
-      "en": "What is a fear you have about education?",
-      "tl": "Anong takot ang mayroon ka tungkol sa edukasyon?",
+      "en": "How do you measure your own progress?",
+      "tl": "Paano mo sinusukat ang sarili mong pag-unlad?",
       "tag": "ambition"
     },
     {
-      "en": "What is the best advice you got from a boss?",
-      "tl": "Ano ang pinakamagandang payo na natanggap mo mula sa boss?",
+      "en": "How do you handle learning something from scratch?",
+      "tl": "Paano mo hinaharap ang pag-aaral ng isang bagay mula sa simula?",
       "tag": "growth"
     },
     {
-      "en": "Which city do you dream of living in someday?",
-      "tl": "Anong lungsod ang pinapangarap mong tirahan balang araw?",
-      "tag": "dream"
+      "en": "What do you hope to be doing at fifty?",
+      "tl": "Ano ang inaasahan mong ginagawa mo sa edad na limampu?",
+      "tag": "ambition"
     },
     {
-      "en": "Have you ever quit a job without a backup plan?",
-      "tl": "Naranasan mo na bang mag-quit sa trabaho kahit walang backup?",
+      "en": "What does your phone do to your evenings?",
+      "tl": "Ano ang ginagawa ng phone mo sa gabi mo?",
+      "tag": "balance"
+    },
+    {
+      "en": "Which small ritual helps you focus?",
+      "tl": "Anong maliit na ritwal ang tumutulong sa iyo para makapag-focus?",
       "tag": "work"
     },
     {
-      "en": "How did you actually learn to budget your money?",
-      "tl": "Paano ka ba natutong mag-budget ng pera mo?",
+      "en": "What would you do with more salary?",
+      "tl": "Ano ang gagawin mo kung mas malaki ang sweldo mo?",
+      "tag": "dream"
+    },
+    {
+      "en": "What would you do if your job disappeared tomorrow?",
+      "tl": "Ano ang gagawin mo kung mawala ang trabaho mo bukas?",
+      "tag": "dream"
+    },
+    {
+      "en": "Which big risk did you decide to walk away from?",
+      "tl": "Anong malaking risk ang pinili mong talikuran?",
+      "tag": "failure"
+    },
+    {
+      "en": "What is a goal you have for travel?",
+      "tl": "Anong layunin mo para sa travel?",
+      "tag": "ambition"
+    },
+    {
+      "en": "Which part of your week do you protect fiercely?",
+      "tl": "Anong bahagi ng linggo mo ang mahigpit mong pinoprotektahan?",
+      "tag": "balance"
+    },
+    {
+      "en": "Who is the first person you call with good news?",
+      "tl": "Sino ang unang taong tinatawagan mo kapag may magandang balita?",
+      "tag": "success"
+    },
+    {
+      "en": "Who pushed you to grow the most this year?",
+      "tl": "Sino ang nagtulak sa iyo na umunlad nang husto ngayong taon?",
+      "tag": "growth"
+    },
+    {
+      "en": "What time of day do you think most clearly?",
+      "tl": "Anong oras ng araw ka pinakamalinaw mag-isip?",
+      "tag": "work"
+    },
+    {
+      "en": "How do you begin a task you have been avoiding?",
+      "tl": "Paano mo sinisimulan ang gawaing iniiwasan mo?",
+      "tag": "work"
+    },
+    {
+      "en": "What is a lesson you learned from a client?",
+      "tl": "Anong aral ang natutunan mo sa client?",
+      "tag": "growth"
+    },
+    {
+      "en": "What did your family teach you about salary?",
+      "tl": "Ano ang itinuro ng pamilya mo tungkol sa sweldo?",
       "tag": "money"
     },
     {
-      "en": "What would your younger self think of your plans?",
-      "tl": "Ano kaya ang iisipin ng mas bata mong sarili sa mga plano mo?",
-      "tag": "ambition"
+      "en": "What is a purchase you made just to fit in?",
+      "tl": "Anong binili mo para lang maging pareho ka sa iba?",
+      "tag": "money"
     },
     {
-      "en": "What is the hardest part of your first job?",
-      "tl": "Ano ang pinakamahirap na bahagi ng unang trabaho mo?",
+      "en": "When you sit down to work, what do you do first?",
+      "tl": "Pagkaupo mo para magtrabaho, ano ang una mong ginagawa?",
       "tag": "work"
-    },
-    {
-      "en": "Have you ever asked your boss for a promotion?",
-      "tl": "Naranasan mo na bang humingi ng promotion sa boss mo?",
-      "tag": "growth"
-    },
-    {
-      "en": "What is a fear you have about travel?",
-      "tl": "Anong takot ang mayroon ka tungkol sa travel?",
-      "tag": "ambition"
-    },
-    {
-      "en": "Which success do you owe to someone else?",
-      "tl": "Anong tagumpay ang utang mo sa ibang tao?",
-      "tag": "success"
-    },
-    {
-      "en": "How do you recover after a bad week?",
-      "tl": "Paano ka nakakabawi pagkatapos ng malas na linggo?",
-      "tag": "failure"
     },
     {
       "en": "How do you practice discipline at work?",
@@ -134,99 +114,14 @@
       "tag": "growth"
     },
     {
-      "en": "How do you practice patience at work?",
-      "tl": "Paano mo pinapraktis ang pasensya sa trabaho?",
-      "tag": "growth"
-    },
-    {
-      "en": "What is the hardest part of your job?",
-      "tl": "Ano ang pinakamahirap na bahagi ng trabaho mo?",
-      "tag": "work"
-    },
-    {
-      "en": "What mistake taught you the most about yourself?",
-      "tl": "Anong pagkakamali ang pinakanagturo sa iyo tungkol sa sarili mo?",
-      "tag": "growth"
-    },
-    {
-      "en": "What is the best advice you got at work?",
-      "tl": "Ano ang pinakamagandang payong natanggap mo sa trabaho?",
-      "tag": "growth"
-    },
-    {
-      "en": "What is a project you want to finish?",
-      "tl": "Anong proyekto ang gusto mong tapusin?",
-      "tag": "dream"
-    },
-    {
-      "en": "What does a really good boss do differently?",
-      "tl": "Ano ang kakaiba sa ginagawa ng isang magaling na boss?",
-      "tag": "work"
-    },
-    {
-      "en": "What is a success nobody saw?",
-      "tl": "Anong tagumpay ang hindi nakita ng iba?",
-      "tag": "success"
-    },
-    {
-      "en": "Which failure ended up opening a new door?",
-      "tl": "Anong kabiguan ang nauwi sa pagbukas ng bagong pinto?",
-      "tag": "failure"
-    },
-    {
-      "en": "What is the best advice you got from a mentor?",
-      "tl": "Ano ang pinakamagandang payo na natanggap mo mula sa mentor?",
-      "tag": "growth"
-    },
-    {
-      "en": "How do you protect your time off?",
-      "tl": "Paano mo pinoprotektahan ang pahinga mo?",
+      "en": "What makes you feel tired?",
+      "tl": "Ano ang nagpaparamdam ng pagod sa iyo?",
       "tag": "balance"
     },
     {
-      "en": "Which boss will you never forget?",
-      "tl": "Sino ang boss na hindi mo makakalimutan?",
-      "tag": "work"
-    },
-    {
-      "en": "What is a lesson you learned from a teammate?",
-      "tl": "Anong aral ang natutunan mo sa teammate?",
-      "tag": "growth"
-    },
-    {
-      "en": "How do you practice effort at work?",
-      "tl": "Paano mo pinapraktis ang pagsisikap sa trabaho?",
-      "tag": "growth"
-    },
-    {
-      "en": "What did your family teach you about money?",
-      "tl": "Ano ang itinuro ng pamilya mo tungkol sa pera?",
+      "en": "What is something you own that was worth every peso?",
+      "tl": "Anong bagay na pag-aari mo ang sulit ang bawat piso?",
       "tag": "money"
-    },
-    {
-      "en": "Which hobby would you turn into a job someday?",
-      "tl": "Anong libangan ang gusto mong gawing trabaho balang araw?",
-      "tag": "dream"
-    },
-    {
-      "en": "Which version of yourself are you chasing these days?",
-      "tl": "Anong bersyon ng sarili mo ang hinahabol mo ngayon?",
-      "tag": "ambition"
-    },
-    {
-      "en": "Who do you compare yourself to?",
-      "tl": "Kanino mo ikinukumpara ang sarili mo?",
-      "tag": "success"
-    },
-    {
-      "en": "What is a compliment you still remember?",
-      "tl": "Anong papuri ang naaalala mo pa rin?",
-      "tag": "success"
-    },
-    {
-      "en": "What is something you are unlearning?",
-      "tl": "Anong bagay ang unti-unti mong tinatanggal sa sarili mo?",
-      "tag": "growth"
     },
     {
       "en": "When did you last feel proud to say where you work?",
@@ -234,19 +129,189 @@
       "tag": "work"
     },
     {
-      "en": "What is a mistake that made you kinder?",
-      "tl": "Anong pagkakamali ang nagpabait sa iyo?",
+      "en": "What is a skill you want to learn this year?",
+      "tl": "Anong kasanayan ang gusto mong matutunan ngayong taon?",
+      "tag": "growth"
+    },
+    {
+      "en": "What is something you are unlearning?",
+      "tl": "Anong bagay ang unti-unti mong tinatanggal sa sarili mo?",
+      "tag": "growth"
+    },
+    {
+      "en": "Which part of your morning decides how the rest of the day goes?",
+      "tl": "Anong bahagi ng umaga mo ang nagtatakda ng takbo ng buong araw?",
+      "tag": "work"
+    },
+    {
+      "en": "What is the hardest part of your first job?",
+      "tl": "Ano ang pinakamahirap na bahagi ng unang trabaho mo?",
+      "tag": "work"
+    },
+    {
+      "en": "What do you do to rest without sleeping?",
+      "tl": "Ano ang ginagawa mo para magpahinga nang hindi natutulog?",
+      "tag": "balance"
+    },
+    {
+      "en": "What is the best advice you got from a teacher?",
+      "tl": "Ano ang pinakamagandang payo na natanggap mo mula sa teacher?",
+      "tag": "growth"
+    },
+    {
+      "en": "When you were twenty, what did success mean to you?",
+      "tl": "Noong dalawampung taong gulang ka, ano ang ibig sabihin ng tagumpay para sa iyo?",
+      "tag": "success"
+    },
+    {
+      "en": "How do you talk to yourself after a mistake?",
+      "tl": "Paano ka nagsasalita sa sarili mo pagkatapos ng pagkakamali?",
       "tag": "failure"
     },
     {
-      "en": "Do you know how much you spend on coffee?",
-      "tl": "Alam mo ba kung magkano ang nagagastos mo sa kape?",
+      "en": "What did your family teach you about money?",
+      "tl": "Ano ang itinuro ng pamilya mo tungkol sa pera?",
       "tag": "money"
     },
     {
-      "en": "What is something you quit and do not regret?",
-      "tl": "Anong bagay ang itinigil mo at hindi mo pinagsisisihan?",
+      "en": "Which skill are you still learning very slowly?",
+      "tl": "Anong kasanayan ang mabagal mong natututunan hanggang ngayon?",
+      "tag": "growth"
+    },
+    {
+      "en": "Do you look at the price before or after you decide to buy?",
+      "tl": "Tinitingnan mo ba ang presyo bago o pagkatapos mong magdesisyong bumili?",
+      "tag": "money"
+    },
+    {
+      "en": "What is the hardest part of your dream job?",
+      "tl": "Ano ang pinakamahirap na bahagi ng dream job mo?",
+      "tag": "work"
+    },
+    {
+      "en": "Who reminds you to slow down when you forget?",
+      "tl": "Sino ang nagpapaalala sa iyo na bumagal kapag nakakalimutan mo?",
+      "tag": "balance"
+    },
+    {
+      "en": "Which job would your younger self be proud of?",
+      "tl": "Anong trabaho ang ipagmamalaki ng mas bata mong sarili?",
+      "tag": "dream"
+    },
+    {
+      "en": "How do you practice honesty at work?",
+      "tl": "Paano mo pinapraktis ang katapatan sa trabaho?",
+      "tag": "growth"
+    },
+    {
+      "en": "What makes you feel stuck?",
+      "tl": "Ano ang nagpaparamdam ng pagkastuck sa iyo?",
+      "tag": "balance"
+    },
+    {
+      "en": "If your family were not watching, what would you try?",
+      "tl": "Kung hindi nakatingin ang pamilya mo, ano ang susubukan mo?",
+      "tag": "ambition"
+    },
+    {
+      "en": "How do you say no without explaining yourself?",
+      "tl": "Paano ka tumatanggi nang hindi nagpapaliwanag?",
+      "tag": "balance"
+    },
+    {
+      "en": "What is a goal you have not told anyone?",
+      "tl": "Anong layunin ang hindi mo pa nasasabi kahit kanino?",
+      "tag": "ambition"
+    },
+    {
+      "en": "How do you stay close to friends from old jobs?",
+      "tl": "Paano mo pinapanatiling malapit ang mga kaibigan mula sa dating trabaho?",
+      "tag": "work"
+    },
+    {
+      "en": "What is a risk you are glad you took?",
+      "tl": "Anong risk ang sinubukan mo na hindi mo pinagsisisihan?",
       "tag": "failure"
+    },
+    {
+      "en": "What failure are you still explaining to yourself?",
+      "tl": "Anong kabiguan ang ipinapaliwanag mo pa rin sa sarili mo?",
+      "tag": "failure"
+    },
+    {
+      "en": "How do you know you are doing well without asking anyone?",
+      "tl": "Paano mo nalalaman na maayos ang takbo mo nang hindi nagtatanong sa iba?",
+      "tag": "success"
+    },
+    {
+      "en": "Have you ever asked your boss for a promotion?",
+      "tl": "Naranasan mo na bang humingi ng promotion sa boss mo?",
+      "tag": "growth"
+    },
+    {
+      "en": "Which job would you like to watch for a day?",
+      "tl": "Anong trabaho ang gusto mong panoorin nang isang araw?",
+      "tag": "dream"
+    },
+    {
+      "en": "Which client will you never forget?",
+      "tl": "Sino ang client na hindi mo makakalimutan?",
+      "tag": "work"
+    },
+    {
+      "en": "What is a goal for your income?",
+      "tl": "Anong layunin mo para sa iyong kita?",
+      "tag": "money"
+    },
+    {
+      "en": "What do you do when a friend borrows money?",
+      "tl": "Ano ang ginagawa mo kapag may kaibigang nangungutang?",
+      "tag": "money"
+    },
+    {
+      "en": "What makes you feel burned out?",
+      "tl": "Ano ang nagpaparamdam ng matinding pagod sa iyo?",
+      "tag": "balance"
+    },
+    {
+      "en": "How do you know when to stop trying at something?",
+      "tl": "Paano mo nalalaman kung kailan titigil sa pagsubok sa isang bagay?",
+      "tag": "failure"
+    },
+    {
+      "en": "What is a mistake you would make again?",
+      "tl": "Anong pagkakamali ang gagawin mo muli?",
+      "tag": "failure"
+    },
+    {
+      "en": "What is a goal for your budget?",
+      "tl": "Anong layunin mo para sa iyong budget?",
+      "tag": "money"
+    },
+    {
+      "en": "What is a work habit you are proud of?",
+      "tl": "Anong ugali sa trabaho ang ipinagmamalaki mo?",
+      "tag": "work"
+    },
+    {
+      "en": "How do you separate work from rest?",
+      "tl": "Paano mo pinaghihiwalay ang trabaho at pahinga?",
+      "tag": "balance"
+    },
+    {
+      "en": "What is a mentor you want?",
+      "tl": "Anong klaseng mentor ang gusto mo?",
+      "tag": "growth"
+    },
+    {
+      "en": "Who has your dream job right now?",
+      "tl": "Sino ang may pangarap na trabaho mo ngayon?",
+      "tag": "dream"
+    },
+    {
+      "en": "Who is the most generous person you know with money?",
+      "tl": "Sino ang pinakamapagbigay sa pera na kilala mo?",
+      "tag": "money"
     },
     {
       "en": "Which promise did you make to your future self?",
@@ -259,154 +324,14 @@
       "tag": "work"
     },
     {
-      "en": "What is the best thing you ever saved for?",
-      "tl": "Ano ang pinakamagandang bagay na pinag-ipunan mo?",
-      "tag": "money"
-    },
-    {
-      "en": "What is a goal you have for business?",
-      "tl": "Anong layunin mo para sa negosyo?",
-      "tag": "ambition"
-    },
-    {
-      "en": "What is a colleague you will never forget?",
-      "tl": "Anong katrabaho ang hindi mo makakalimutan?",
+      "en": "What part of your job would you never miss?",
+      "tl": "Anong parte ng trabaho mo ang hindi mo hahanap-hanapin?",
       "tag": "work"
     },
     {
-      "en": "What compliment about your work stuck with you?",
-      "tl": "Anong papuri tungkol sa trabaho mo ang tumatak sa iyo?",
-      "tag": "growth"
-    },
-    {
-      "en": "What does success look like to you?",
-      "tl": "Ano ang hitsura ng tagumpay para sa iyo?",
-      "tag": "success"
-    },
-    {
-      "en": "What is a small win you are proud of?",
-      "tl": "Anong maliit na panalo ang ipinagmamalaki mo?",
-      "tag": "success"
-    },
-    {
-      "en": "How do you practice creativity at work?",
-      "tl": "Paano mo pinapraktis ang pagkamalikhain sa trabaho?",
-      "tag": "growth"
-    },
-    {
-      "en": "Which trip do you keep planning but never take?",
-      "tl": "Anong biyahe ang paulit-ulit mong pinaplano pero hindi natutuloy?",
-      "tag": "dream"
-    },
-    {
-      "en": "What is a sign you need a break?",
-      "tl": "Anong senyales ang nagpapakita na kailangan mo ng pahinga?",
-      "tag": "balance"
-    },
-    {
-      "en": "How do you feel when you check your savings?",
-      "tl": "Ano ang nararamdaman mo kapag tinitingnan mo ang ipon mo?",
-      "tag": "money"
-    },
-    {
-      "en": "When did you last feel truly successful at something?",
-      "tl": "Kailan ka huling nakaramdam ng tunay na tagumpay sa isang bagay?",
-      "tag": "success"
-    },
-    {
-      "en": "What is your ideal weekend?",
-      "tl": "Ano ang ideal weekend mo?",
-      "tag": "balance"
-    },
-    {
-      "en": "What makes you feel nervous?",
-      "tl": "Ano ang nagpaparamdam ng kaba sa iyo?",
-      "tag": "balance"
-    },
-    {
-      "en": "How much are you willing to sacrifice for your goals?",
-      "tl": "Gaano kalaki ang kaya mong isakripisyo para sa mga layunin mo?",
-      "tag": "ambition"
-    },
-    {
-      "en": "Who usually handles the money in your household?",
-      "tl": "Sino ang karaniwang humahawak ng pera sa bahay niyo?",
-      "tag": "money"
-    },
-    {
-      "en": "What would you do after reaching your biggest goal?",
-      "tl": "Ano ang gagawin mo pagkatapos mong maabot ang pinakamalaking layunin mo?",
-      "tag": "success"
-    },
-    {
-      "en": "Who reminds you to slow down when you forget?",
-      "tl": "Sino ang nagpapaalala sa iyo na bumagal kapag nakakalimutan mo?",
-      "tag": "balance"
-    },
-    {
-      "en": "What is your first memory of money?",
-      "tl": "Ano ang unang alaala mo sa pera?",
-      "tag": "money"
-    },
-    {
-      "en": "Whose life do you most want to change?",
-      "tl": "Kaninong buhay ang pinakagusto mong mabago?",
-      "tag": "ambition"
-    },
-    {
-      "en": "What would you do with more income?",
-      "tl": "Ano ang gagawin mo kung mas malaki ang kita mo?",
-      "tag": "dream"
-    },
-    {
-      "en": "What is a lesson you learned the hard way?",
-      "tl": "Anong aral ang natutunan mo sa mahirap na paraan?",
-      "tag": "growth"
-    },
-    {
-      "en": "How many hours of sleep do you actually get?",
-      "tl": "Ilang oras ba talaga ang tulog mo?",
-      "tag": "balance"
-    },
-    {
-      "en": "What do you do when a friend borrows money?",
-      "tl": "Ano ang ginagawa mo kapag may kaibigang nangungutang?",
-      "tag": "money"
-    },
-    {
-      "en": "How do you handle learning something from scratch?",
-      "tl": "Paano mo hinaharap ang pag-aaral ng isang bagay mula sa simula?",
-      "tag": "growth"
-    },
-    {
-      "en": "What would you build if you had free land?",
-      "tl": "Ano ang itatayo mo kung may libre kang lupa?",
-      "tag": "dream"
-    },
-    {
-      "en": "How do you talk to yourself after a mistake?",
-      "tl": "Paano ka nagsasalita sa sarili mo pagkatapos ng pagkakamali?",
+      "en": "How do you tell people about a mistake you made?",
+      "tl": "Paano mo ikinukwento sa iba ang pagkakamaling nagawa mo?",
       "tag": "failure"
-    },
-    {
-      "en": "What is a dream you have not told anyone?",
-      "tl": "Anong pangarap ang hindi mo pa sinasabi kahit kanino?",
-      "tag": "ambition"
-    },
-    {
-      "en": "What is a business you would start?",
-      "tl": "Anong negosyo ang sisimulan mo?",
-      "tag": "dream"
-    },
-    {
-      "en": "What is a title you want?",
-      "tl": "Anong titulo ang gusto mo?",
-      "tag": "ambition"
-    },
-    {
-      "en": "What are you better at than last year?",
-      "tl": "Sa aling bagay ka mas magaling ngayon kaysa noong nakaraang taon?",
-      "tag": "growth"
     },
     {
       "en": "What is a goal you have for family?",
@@ -414,73 +339,58 @@
       "tag": "ambition"
     },
     {
-      "en": "What is a fear you have about retirement?",
-      "tl": "Anong takot ang mayroon ka tungkol sa retirement?",
-      "tag": "ambition"
-    },
-    {
-      "en": "What do you never feel guilty spending on?",
-      "tl": "Anong bagay ang hindi mo pinagsisisihan gastusan?",
-      "tag": "money"
-    },
-    {
-      "en": "What is the best advice you got from a teacher?",
-      "tl": "Ano ang pinakamagandang payo na natanggap mo mula sa teacher?",
-      "tag": "growth"
-    },
-    {
-      "en": "What part of your job would you never miss?",
-      "tl": "Anong parte ng trabaho mo ang hindi mo hahanap-hanapin?",
-      "tag": "work"
-    },
-    {
-      "en": "What is a skill you want to learn?",
-      "tl": "Anong kasanayan ang gusto mong matutunan?",
-      "tag": "growth"
-    },
-    {
-      "en": "How would your closest friends describe your success?",
-      "tl": "Paano ilalarawan ng pinakamalapit mong kaibigan ang tagumpay mo?",
+      "en": "Which success do you owe to someone else?",
+      "tl": "Anong tagumpay ang utang mo sa ibang tao?",
       "tag": "success"
     },
     {
-      "en": "How far would you move for the right opportunity?",
-      "tl": "Gaano kalayo ang lilipatan mo para sa tamang pagkakataon?",
-      "tag": "ambition"
-    },
-    {
-      "en": "What did you learn from your first paycheck?",
-      "tl": "Anong natutunan mo sa unang sweldo mo?",
-      "tag": "money"
-    },
-    {
-      "en": "How do you handle criticism?",
-      "tl": "Paano mo hinaharap ang kritisismo?",
+      "en": "How do you get back to work after a bad mistake?",
+      "tl": "Paano ka bumabalik sa trabaho pagkatapos ng malaking pagkakamali?",
       "tag": "failure"
     },
     {
-      "en": "Which skill are you still learning very slowly?",
-      "tl": "Anong kasanayan ang mabagal mong natututunan hanggang ngayon?",
-      "tag": "growth"
-    },
-    {
-      "en": "What is the best advice you got from a teammate?",
-      "tl": "Ano ang pinakamagandang payo na natanggap mo mula sa teammate?",
-      "tag": "growth"
-    },
-    {
-      "en": "Which big goal do you keep pushing to next year?",
-      "tl": "Anong malaking layunin ang paulit-ulit mong inilalagay sa susunod na taon?",
-      "tag": "ambition"
-    },
-    {
-      "en": "What is the hardest part of your small business?",
-      "tl": "Ano ang pinakamahirap na bahagi ng maliit na negosyo mo?",
+      "en": "Which task do you always leave for the last minute?",
+      "tl": "Anong gawain ang laging iniiwan mo sa huling minuto?",
       "tag": "work"
     },
     {
-      "en": "What is the best part of your side hustle?",
-      "tl": "Ano ang pinakamagandang bahagi ng side hustle mo?",
+      "en": "What is a small win you are proud of?",
+      "tl": "Anong maliit na panalo ang ipinagmamalaki mo?",
+      "tag": "success"
+    },
+    {
+      "en": "Which job would you do even without pay?",
+      "tl": "Anong trabaho ang gagawin mo kahit walang bayad?",
+      "tag": "dream"
+    },
+    {
+      "en": "What is the best advice you got from a mentor?",
+      "tl": "Ano ang pinakamagandang payo na natanggap mo mula sa mentor?",
+      "tag": "growth"
+    },
+    {
+      "en": "What is a success that felt empty?",
+      "tl": "Anong tagumpay ang naramdaman mong walang laman?",
+      "tag": "success"
+    },
+    {
+      "en": "How did you actually learn to budget your money?",
+      "tl": "Paano ka ba natutong mag-budget ng pera mo?",
+      "tag": "money"
+    },
+    {
+      "en": "What would you do with more budget?",
+      "tl": "Ano ang gagawin mo kung mas malaki ang budget mo?",
+      "tag": "dream"
+    },
+    {
+      "en": "Which success took years before it finally happened?",
+      "tl": "Anong tagumpay ang inabot ng ilang taon bago tuluyang nangyari?",
+      "tag": "success"
+    },
+    {
+      "en": "Which boss will you never forget?",
+      "tl": "Sino ang boss na hindi mo makakalimutan?",
       "tag": "work"
     },
     {
@@ -489,364 +399,19 @@
       "tag": "dream"
     },
     {
-      "en": "Which teacher will you never forget?",
-      "tl": "Sino ang teacher na hindi mo makakalimutan?",
-      "tag": "work"
-    },
-    {
-      "en": "Who would you bring with you to your dream life?",
-      "tl": "Sino ang isasama mo sa pangarap mong buhay?",
-      "tag": "dream"
-    },
-    {
-      "en": "What is a mistake you would make again?",
-      "tl": "Anong pagkakamali ang gagawin mo muli?",
-      "tag": "failure"
-    },
-    {
-      "en": "What do you want your work to give you?",
-      "tl": "Ano ang gusto mong ibigay sa iyo ng trabaho mo?",
-      "tag": "work"
-    },
-    {
-      "en": "Which big risk did you decide to walk away from?",
-      "tl": "Anong malaking risk ang pinili mong talikuran?",
-      "tag": "failure"
-    },
-    {
-      "en": "Who helped you get back up after failing?",
-      "tl": "Sino ang tumulong sa iyo para bumangon muli matapos mabigo?",
-      "tag": "failure"
-    },
-    {
-      "en": "What is a money habit you want to change?",
-      "tl": "Anong ugali sa pera ang gusto mong baguhin?",
-      "tag": "money"
-    },
-    {
-      "en": "What is a goal you are working toward?",
-      "tl": "Anong layunin ang pinagsisikapan mo?",
+      "en": "What would your younger self think of your plans?",
+      "tl": "Ano kaya ang iisipin ng mas bata mong sarili sa mga plano mo?",
       "tag": "ambition"
     },
     {
-      "en": "What book or video changed your thinking lately?",
-      "tl": "Anong libro o video ang nagbago ng pananaw mo kamakailan?",
-      "tag": "growth"
-    },
-    {
-      "en": "What makes you feel happy?",
-      "tl": "Ano ang nagpaparamdam ng saya sa iyo?",
-      "tag": "balance"
-    },
-    {
-      "en": "Have you ever failed a subject in school?",
-      "tl": "Naranasan mo na bang bumagsak sa isang subject?",
-      "tag": "failure"
-    },
-    {
-      "en": "How do you practice honesty at work?",
-      "tl": "Paano mo pinapraktis ang katapatan sa trabaho?",
-      "tag": "growth"
-    },
-    {
-      "en": "How do you usually spend a free afternoon?",
-      "tl": "Paano mo karaniwang ginugugol ang libreng hapon?",
-      "tag": "balance"
-    },
-    {
-      "en": "What is the best part of your current job?",
-      "tl": "Ano ang pinakamagandang bahagi ng kasalukuyang trabaho mo?",
-      "tag": "work"
-    },
-    {
-      "en": "What is a goal you have for travel?",
-      "tl": "Anong layunin mo para sa travel?",
+      "en": "What is a title you want?",
+      "tl": "Anong titulo ang gusto mo?",
       "tag": "ambition"
     },
     {
-      "en": "What is a goal you have for retirement?",
-      "tl": "Anong layunin mo para sa retirement?",
-      "tag": "ambition"
-    },
-    {
-      "en": "What is a small step you can take today?",
-      "tl": "Anong maliit na hakbang ang kaya mong gawin ngayon?",
-      "tag": "dream"
-    },
-    {
-      "en": "What is a dream you are still chasing?",
-      "tl": "Anong pangarap ang hinahabol mo pa rin?",
-      "tag": "ambition"
-    },
-    {
-      "en": "What is a goal for your salary?",
-      "tl": "Anong layunin mo para sa iyong sweldo?",
-      "tag": "money"
-    },
-    {
-      "en": "When did a plan of yours fall apart?",
-      "tl": "Kailan bumagsak ang isang plano mo?",
-      "tag": "failure"
-    },
-    {
-      "en": "What is a mentor you want?",
-      "tl": "Anong klaseng mentor ang gusto mo?",
+      "en": "How do you practice a skill you are learning?",
+      "tl": "Paano mo pinagsasanay ang kasanayang natututunan mo?",
       "tag": "growth"
-    },
-    {
-      "en": "Which teammate will you never forget?",
-      "tl": "Sino ang teammate na hindi mo makakalimutan?",
-      "tag": "work"
-    },
-    {
-      "en": "What is a goal for your savings?",
-      "tl": "Anong layunin mo para sa iyong ipon?",
-      "tag": "money"
-    },
-    {
-      "en": "What do you do first after clocking out?",
-      "tl": "Ano ang una mong ginagawa pagkatapos mag-out?",
-      "tag": "balance"
-    },
-    {
-      "en": "What makes you feel tired?",
-      "tl": "Ano ang nagpaparamdam ng pagod sa iyo?",
-      "tag": "balance"
-    },
-    {
-      "en": "What is the best part of your dream job?",
-      "tl": "Ano ang pinakamagandang bahagi ng dream job mo?",
-      "tag": "work"
-    },
-    {
-      "en": "Who pushed you to grow the most this year?",
-      "tl": "Sino ang nagtulak sa iyo na umunlad nang husto ngayong taon?",
-      "tag": "growth"
-    },
-    {
-      "en": "What would you do with a whole free year?",
-      "tl": "Ano ang gagawin mo kung may isang buong taon kang libre?",
-      "tag": "dream"
-    },
-    {
-      "en": "Which skill would change your career the most?",
-      "tl": "Anong kasanayan ang pinakamakapagbabago ng career mo?",
-      "tag": "ambition"
-    },
-    {
-      "en": "Have you ever said no to extra work?",
-      "tl": "Naranasan mo na bang tumanggi sa dagdag na trabaho?",
-      "tag": "balance"
-    },
-    {
-      "en": "How do you rest after a long week?",
-      "tl": "Paano ka nagpapahinga pagkatapos ng mahabang linggo?",
-      "tag": "balance"
-    },
-    {
-      "en": "What is a lesson you learned from a mentor?",
-      "tl": "Anong aral ang natutunan mo sa mentor?",
-      "tag": "growth"
-    },
-    {
-      "en": "What would you do with an unexpected bonus?",
-      "tl": "Ano ang gagawin mo sa sorpresang bonus?",
-      "tag": "money"
-    },
-    {
-      "en": "Is there a job you secretly wish you had?",
-      "tl": "May trabaho ka bang lihim mong pinapangarap?",
-      "tag": "work"
-    },
-    {
-      "en": "Would you rather have more time or more money?",
-      "tl": "Ano ang pipiliin mo, mas maraming oras o mas maraming pera?",
-      "tag": "money"
-    },
-    {
-      "en": "What did success look like in your family growing up?",
-      "tl": "Ano ang itsura ng tagumpay sa pamilya mo noong bata ka?",
-      "tag": "success"
-    },
-    {
-      "en": "What is the best part of your first job?",
-      "tl": "Ano ang pinakamagandang bahagi ng unang trabaho mo?",
-      "tag": "work"
-    },
-    {
-      "en": "What is a place you want to work from?",
-      "tl": "Anong lugar ang gusto mong pagtrabahuhan?",
-      "tag": "dream"
-    },
-    {
-      "en": "If you could master one skill, what would it be?",
-      "tl": "Kung isang kasanayan lang ang pwede mong maging eksperto, ano iyon?",
-      "tag": "dream"
-    },
-    {
-      "en": "Which mentor will you never forget?",
-      "tl": "Sino ang mentor na hindi mo makakalimutan?",
-      "tag": "work"
-    },
-    {
-      "en": "Who do you want to prove wrong someday?",
-      "tl": "Kanino mo gustong patunayan na nagkakamali siya?",
-      "tag": "ambition"
-    },
-    {
-      "en": "What is a skill you want to learn this year?",
-      "tl": "Anong kasanayan ang gusto mong matutunan ngayong taon?",
-      "tag": "growth"
-    },
-    {
-      "en": "What did your family teach you about salary?",
-      "tl": "Ano ang itinuro ng pamilya mo tungkol sa sweldo?",
-      "tag": "money"
-    },
-    {
-      "en": "What did it feel like to hold your first paycheck?",
-      "tl": "Ano ang naramdaman mo noong hawak mo ang unang sweldo mo?",
-      "tag": "work"
-    },
-    {
-      "en": "Do you still check work messages on weekends?",
-      "tl": "Nagche-check ka pa ba ng messages sa trabaho tuwing weekend?",
-      "tag": "balance"
-    },
-    {
-      "en": "Who taught you how to behave at work?",
-      "tl": "Sino ang nagturo sa iyo kung paano kumilos sa trabaho?",
-      "tag": "work"
-    },
-    {
-      "en": "What is the best advice you got from a client?",
-      "tl": "Ano ang pinakamagandang payo na natanggap mo mula sa client?",
-      "tag": "growth"
-    },
-    {
-      "en": "What makes you feel worried?",
-      "tl": "Ano ang nagpaparamdam ng pag-aalala sa iyo?",
-      "tag": "balance"
-    },
-    {
-      "en": "What is a lesson you learned from a teacher?",
-      "tl": "Anong aral ang natutunan mo sa teacher?",
-      "tag": "growth"
-    },
-    {
-      "en": "What is a goal you have for education?",
-      "tl": "Anong layunin mo para sa edukasyon?",
-      "tag": "ambition"
-    },
-    {
-      "en": "How do you want people to remember your name?",
-      "tl": "Paano mo gustong matandaan ng mga tao ang pangalan mo?",
-      "tag": "ambition"
-    },
-    {
-      "en": "What did your family teach you about budget?",
-      "tl": "Ano ang itinuro ng pamilya mo tungkol sa budget?",
-      "tag": "money"
-    },
-    {
-      "en": "What does a good day at work look like?",
-      "tl": "Anong itsura ng magandang araw sa trabaho?",
-      "tag": "success"
-    },
-    {
-      "en": "What is a fear you have about the future?",
-      "tl": "Anong takot ang mayroon ka tungkol sa hinaharap?",
-      "tag": "ambition"
-    },
-    {
-      "en": "How do you decide what is worth spending on?",
-      "tl": "Paano ka nagdedesisyon kung ano ang sulit gastusan?",
-      "tag": "money"
-    },
-    {
-      "en": "What is the best job you have had?",
-      "tl": "Ano ang pinakamagandang trabahong napasukan mo?",
-      "tag": "work"
-    },
-    {
-      "en": "What does success look like at your age?",
-      "tl": "Ano ang hitsura ng tagumpay sa edad mo?",
-      "tag": "success"
-    },
-    {
-      "en": "What makes you feel burned out?",
-      "tl": "Ano ang nagpaparamdam ng matinding pagod sa iyo?",
-      "tag": "balance"
-    },
-    {
-      "en": "What is a risk you are glad you took?",
-      "tl": "Anong risk ang natutuwa kang tinanggap mo?",
-      "tag": "failure"
-    },
-    {
-      "en": "What is a work habit you are proud of?",
-      "tl": "Anong ugali sa trabaho ang ipinagmamalaki mo?",
-      "tag": "work"
-    },
-    {
-      "en": "What does a good day at work look like?",
-      "tl": "Ano ang hitsura ng isang magandang araw sa trabaho?",
-      "tag": "work"
-    },
-    {
-      "en": "What do you do when work follows you home?",
-      "tl": "Ano ang ginagawa mo kapag sinusundan ka ng trabaho sa bahay?",
-      "tag": "balance"
-    },
-    {
-      "en": "Which failure did you keep hidden from everyone?",
-      "tl": "Anong kabiguan ang itinago mo sa lahat?",
-      "tag": "failure"
-    },
-    {
-      "en": "What would you do with more budget?",
-      "tl": "Ano ang gagawin mo kung mas malaki ang budget mo?",
-      "tag": "dream"
-    },
-    {
-      "en": "Does success feel different from what you expected?",
-      "tl": "Iba ba ang pakiramdam ng tagumpay sa inaasahan mo?",
-      "tag": "success"
-    },
-    {
-      "en": "What is a goal that scares and excites you?",
-      "tl": "Anong layunin ang nakakatakot at nakakasabik?",
-      "tag": "ambition"
-    },
-    {
-      "en": "What is the hardest part of your side hustle?",
-      "tl": "Ano ang pinakamahirap na bahagi ng side hustle mo?",
-      "tag": "work"
-    },
-    {
-      "en": "What is a lesson you learned from a boss?",
-      "tl": "Anong aral ang natutunan mo sa boss?",
-      "tag": "growth"
-    },
-    {
-      "en": "Where do you hope your skills will take you in five years?",
-      "tl": "Saan mo inaasahang dadalhin ka ng mga kasanayan mo sa loob ng limang taon?",
-      "tag": "growth"
-    },
-    {
-      "en": "What is a job you would never do?",
-      "tl": "Anong trabaho ang hindi mo gagawin kahit kailan?",
-      "tag": "work"
-    },
-    {
-      "en": "If you got a raise, what would you buy first?",
-      "tl": "Kung ma-increase ang sweldo mo, ano ang una mong bibilhin?",
-      "tag": "money"
-    },
-    {
-      "en": "What is a simple life you would be happy with?",
-      "tl": "Anong simpleng buhay ang makapagpapasaya sa iyo?",
-      "tag": "dream"
     },
     {
       "en": "What makes you feel calm?",
@@ -854,49 +419,39 @@
       "tag": "balance"
     },
     {
-      "en": "What is a failure that taught you something?",
-      "tl": "Anong kabiguan ang may itinuro sa iyo?",
-      "tag": "failure"
+      "en": "What does success look like at your age?",
+      "tl": "Ano ang hitsura ng tagumpay sa edad mo?",
+      "tag": "success"
     },
     {
-      "en": "What would you do with more salary?",
-      "tl": "Ano ang gagawin mo kung mas malaki ang sweldo mo?",
-      "tag": "dream"
-    },
-    {
-      "en": "What is a goal for your budget?",
-      "tl": "Anong layunin mo para sa iyong budget?",
-      "tag": "money"
-    },
-    {
-      "en": "What did your family teach you about savings?",
-      "tl": "Ano ang itinuro ng pamilya mo tungkol sa ipon?",
-      "tag": "money"
-    },
-    {
-      "en": "What is the hardest part of your dream job?",
-      "tl": "Ano ang pinakamahirap na bahagi ng dream job mo?",
-      "tag": "work"
-    },
-    {
-      "en": "What is a goal you have not told anyone?",
-      "tl": "Anong layunin ang hindi mo pa nasasabi kahit kanino?",
-      "tag": "ambition"
-    },
-    {
-      "en": "What is a dream you gave up on?",
-      "tl": "Anong pangarap ang binitawan mo na?",
-      "tag": "ambition"
-    },
-    {
-      "en": "What is a lesson you learned from a client?",
-      "tl": "Anong aral ang natutunan mo sa client?",
+      "en": "What feedback changed the way you work the most?",
+      "tl": "Anong feedback ang pinakamalaki ang naging epekto sa paraan ng pagtatrabaho mo?",
       "tag": "growth"
     },
     {
-      "en": "Where do you want to work from?",
-      "tl": "Saan mo gustong magtrabaho?",
+      "en": "What is a project you want to finish?",
+      "tl": "Anong proyekto ang gusto mong tapusin?",
       "tag": "dream"
+    },
+    {
+      "en": "What is something you do only for yourself?",
+      "tl": "Anong bagay ang ginagawa mo para sa sarili mo lang?",
+      "tag": "balance"
+    },
+    {
+      "en": "How do you decide what is worth spending on?",
+      "tl": "Paano ka nagdedesisyon kung ano ang sulit gastusan?",
+      "tag": "money"
+    },
+    {
+      "en": "What did your family teach you about budget?",
+      "tl": "Ano ang itinuro ng pamilya mo tungkol sa budget?",
+      "tag": "money"
+    },
+    {
+      "en": "How do you recover after a bad week?",
+      "tl": "Paano ka nakakabawi pagkatapos ng malas na linggo?",
+      "tag": "failure"
     },
     {
       "en": "What are you better at than last year?",
@@ -909,23 +464,393 @@
       "tag": "money"
     },
     {
-      "en": "What is a success that felt empty?",
-      "tl": "Anong tagumpay ang naramdaman mong walang laman?",
+      "en": "Who do you usually eat lunch with at work?",
+      "tl": "Sinong kasama mo kadalasan sa tanghalian sa trabaho?",
+      "tag": "work"
+    },
+    {
+      "en": "Which mistake at work still makes you laugh?",
+      "tl": "Anong pagkakamali sa trabaho ang natatawa ka pa rin hanggang ngayon?",
+      "tag": "failure"
+    },
+    {
+      "en": "What is your first memory of money?",
+      "tl": "Ano ang unang alaala mo sa pera?",
+      "tag": "money"
+    },
+    {
+      "en": "Have you ever failed a subject in school?",
+      "tl": "Naranasan mo na bang bumagsak sa isang subject?",
+      "tag": "failure"
+    },
+    {
+      "en": "What is a goal you have for retirement?",
+      "tl": "Anong layunin mo para sa retirement?",
+      "tag": "ambition"
+    },
+    {
+      "en": "How do you keep track of everything you have to do?",
+      "tl": "Paano mo sinusubaybayan ang lahat ng kailangan mong gawin?",
+      "tag": "work"
+    },
+    {
+      "en": "Who celebrates your wins louder than you do?",
+      "tl": "Sino ang mas malakas magdiwang ng panalo mo kaysa sa iyo?",
       "tag": "success"
     },
     {
-      "en": "What feedback changed the way you work the most?",
-      "tl": "Anong feedback ang pinakamalaki ang naging epekto sa paraan ng pagtatrabaho mo?",
+      "en": "What do you do first after clocking out?",
+      "tl": "Ano ang una mong ginagawa pagkatapos mag-out?",
+      "tag": "balance"
+    },
+    {
+      "en": "When you want something you cannot afford yet, what do you do?",
+      "tl": "Kapag may gusto ka na hindi mo pa kayang bilhin, ano ang ginagawa mo?",
+      "tag": "money"
+    },
+    {
+      "en": "What does success look like to you?",
+      "tl": "Ano ang hitsura ng tagumpay para sa iyo?",
+      "tag": "success"
+    },
+    {
+      "en": "What did a failed project teach you about your limits?",
+      "tl": "Anong itinuro ng isang bigong proyekto tungkol sa hangganan mo?",
+      "tag": "failure"
+    },
+    {
+      "en": "What is the hardest part of your job?",
+      "tl": "Ano ang pinakamahirap na bahagi ng trabaho mo?",
+      "tag": "work"
+    },
+    {
+      "en": "What is something only your closest coworker knows about you?",
+      "tl": "Anong bagay ang alam lang ng pinakamalapit mong katrabaho tungkol sa iyo?",
+      "tag": "work"
+    },
+    {
+      "en": "What did it feel like to hold your first paycheck?",
+      "tl": "Ano ang naramdaman mo noong hawak mo ang unang sweldo mo?",
+      "tag": "work"
+    },
+    {
+      "en": "Which hobby would you turn into a job someday?",
+      "tl": "Anong libangan ang gusto mong gawing trabaho balang araw?",
+      "tag": "dream"
+    },
+    {
+      "en": "What is the best part of your first job?",
+      "tl": "Ano ang pinakamagandang bahagi ng unang trabaho mo?",
+      "tag": "work"
+    },
+    {
+      "en": "What is the best team you have ever been part of?",
+      "tl": "Ano ang pinakamagandang team na nasalihan mo?",
+      "tag": "work"
+    },
+    {
+      "en": "What do you do on a day when you wake up tired?",
+      "tl": "Ano ang ginagawa mo sa araw na pagod ka pa pagkagising?",
+      "tag": "balance"
+    },
+    {
+      "en": "Which city do you dream of living in someday?",
+      "tl": "Anong lungsod ang pinapangarap mong tirahan balang araw?",
+      "tag": "dream"
+    },
+    {
+      "en": "How do you practice creativity at work?",
+      "tl": "Paano mo pinapraktis ang pagkamalikhain sa trabaho?",
       "tag": "growth"
     },
     {
-      "en": "Which success took years before it finally happened?",
-      "tl": "Anong tagumpay ang inabot ng ilang taon bago tuluyang nangyari?",
+      "en": "How do you keep going when nobody is clapping?",
+      "tl": "Paano ka nagpapatuloy kapag walang pumapalakpak?",
+      "tag": "ambition"
+    },
+    {
+      "en": "How do you handle criticism?",
+      "tl": "Paano mo hinaharap ang kritisismo?",
+      "tag": "failure"
+    },
+    {
+      "en": "Do you make a list before starting something big?",
+      "tl": "Naglilista ka ba bago magsimula ng malaking gawain?",
+      "tag": "work"
+    },
+    {
+      "en": "What do you want your work to give you?",
+      "tl": "Ano ang gusto mong ibigay sa iyo ng trabaho mo?",
+      "tag": "work"
+    },
+    {
+      "en": "If you could master one skill, what would it be?",
+      "tl": "Kung isang kasanayan lang ang pwede mong maging eksperto, ano iyon?",
+      "tag": "dream"
+    },
+    {
+      "en": "How do you deal with someone who takes credit for your work?",
+      "tl": "Paano mo hinaharap ang taong kumukuha ng credit sa trabaho mo?",
+      "tag": "work"
+    },
+    {
+      "en": "What would you do after reaching your biggest goal?",
+      "tl": "Ano ang gagawin mo pagkatapos mong maabot ang pinakamalaking layunin mo?",
       "tag": "success"
     },
     {
-      "en": "What would you do if money were not a problem?",
-      "tl": "Ano ang gagawin mo kung walang problema sa pera?",
+      "en": "What makes you trust a person at work?",
+      "tl": "Anong katangian ang nagpapatiwala sa iyo sa isang tao?",
+      "tag": "work"
+    },
+    {
+      "en": "What is the funniest thing that has happened to you at work?",
+      "tl": "Ano ang pinakanakakatawang nangyari sa iyo sa trabaho?",
+      "tag": "work"
+    },
+    {
+      "en": "What is the hardest part of your side hustle?",
+      "tl": "Ano ang pinakamahirap na bahagi ng side hustle mo?",
+      "tag": "work"
+    },
+    {
+      "en": "What is a sign you need a break?",
+      "tl": "Anong senyales ang nagpapakita na kailangan mo ng pahinga?",
+      "tag": "balance"
+    },
+    {
+      "en": "What is a skill you want to learn?",
+      "tl": "Anong kasanayan ang gusto mong matutunan?",
+      "tag": "growth"
+    },
+    {
+      "en": "What is the best job you have had?",
+      "tl": "Ano ang pinakamagandang trabahong napasukan mo?",
+      "tag": "work"
+    },
+    {
+      "en": "What did you learn from losing something important?",
+      "tl": "Anong natutunan mo nang mawala ang isang mahalagang bagay?",
+      "tag": "failure"
+    },
+    {
+      "en": "What book or video changed your thinking lately?",
+      "tl": "Anong libro o video ang nagbago ng pananaw mo kamakailan?",
+      "tag": "growth"
+    },
+    {
+      "en": "Which former coworker would you work with again in a heartbeat?",
+      "tl": "Sinong dating katrabaho ang gusto mong makatrabaho muli?",
+      "tag": "work"
+    },
+    {
+      "en": "How long does a win stay exciting for you?",
+      "tl": "Gaano katagal bago mawala ang saya ng isang panalo?",
+      "tag": "success"
+    },
+    {
+      "en": "How do you feel when you check your savings?",
+      "tl": "Ano ang nararamdaman mo kapag tinitingnan mo ang ipon mo?",
+      "tag": "money"
+    },
+    {
+      "en": "Which small habit makes an ordinary day feel successful?",
+      "tl": "Anong maliit na ugali ang nagpaparamdam ng tagumpay sa ordinaryong araw?",
+      "tag": "success"
+    },
+    {
+      "en": "What is a purchase you regret?",
+      "tl": "Anong binili mo na pinagsisisihan mo?",
+      "tag": "money"
+    },
+    {
+      "en": "How would you define making it in your own words?",
+      "tl": "Paano mo bibigyang kahulugan ang pag-asenso sa sarili mong mga salita?",
+      "tag": "ambition"
+    },
+    {
+      "en": "What is a lesson you learned the hard way?",
+      "tl": "Anong aral ang natutunan mo sa mahirap na paraan?",
+      "tag": "growth"
+    },
+    {
+      "en": "Is there a success you never got to celebrate?",
+      "tl": "May tagumpay ka bang hindi mo naipagdiwang?",
+      "tag": "success"
+    },
+    {
+      "en": "Where do you hope your skills will take you in five years?",
+      "tl": "Saan mo inaasahang dadalhin ka ng mga kasanayan mo sa loob ng limang taon?",
+      "tag": "growth"
+    },
+    {
+      "en": "Which door are you trying to open right now?",
+      "tl": "Anong pinto ang sinusubukan mong buksan ngayon?",
+      "tag": "ambition"
+    },
+    {
+      "en": "How do you feel about asking for a discount?",
+      "tl": "Ano ang nararamdaman mo kapag humihingi ka ng diskwento?",
+      "tag": "money"
+    },
+    {
+      "en": "Which part of your ambition feels borrowed?",
+      "tl": "Anong bahagi ng ambisyon mo ang parang hiram lang?",
+      "tag": "ambition"
+    },
+    {
+      "en": "If you got a raise, what would you buy first?",
+      "tl": "Kung ma-increase ang sweldo mo, ano ang una mong bibilhin?",
+      "tag": "money"
+    },
+    {
+      "en": "Would you rather have more time or more money?",
+      "tl": "Ano ang pipiliin mo, mas maraming oras o mas maraming pera?",
+      "tag": "money"
+    },
+    {
+      "en": "Which failure did you keep hidden from everyone?",
+      "tl": "Anong kabiguan ang itinago mo sa lahat?",
+      "tag": "failure"
+    },
+    {
+      "en": "What is the best thing you ever saved for?",
+      "tl": "Ano ang pinakamagandang bagay na pinag-ipunan mo?",
+      "tag": "money"
+    },
+    {
+      "en": "How do you rest after a long week?",
+      "tl": "Paano ka nagpapahinga pagkatapos ng mahabang linggo?",
+      "tag": "balance"
+    },
+    {
+      "en": "Which habit did you pick up from someone you worked with?",
+      "tl": "Anong ugali ang nakuha mo sa isang katrabaho?",
+      "tag": "work"
+    },
+    {
+      "en": "How do you spend a rainy day off?",
+      "tl": "Paano mo ginugugol ang maulan na araw na walang trabaho?",
+      "tag": "balance"
+    },
+    {
+      "en": "What is a goal for your savings?",
+      "tl": "Anong layunin mo para sa iyong ipon?",
+      "tag": "money"
+    },
+    {
+      "en": "What makes a day feel balanced for you?",
+      "tl": "Ano ang nagpaparamdam ng balanse sa isang araw para sa iyo?",
+      "tag": "balance"
+    },
+    {
+      "en": "What is a job you would never do?",
+      "tl": "Anong trabaho ang hindi mo gagawin kahit kailan?",
+      "tag": "work"
+    },
+    {
+      "en": "How do you practice effort at work?",
+      "tl": "Paano mo pinapraktis ang pagsisikap sa trabaho?",
+      "tag": "growth"
+    },
+    {
+      "en": "Who would you want on your team for a big goal?",
+      "tl": "Sino ang gusto mong kasama sa team para sa isang malaking layunin?",
+      "tag": "ambition"
+    },
+    {
+      "en": "What did you learn from your first paycheck?",
+      "tl": "Anong natutunan mo sa unang sweldo mo?",
+      "tag": "money"
+    },
+    {
+      "en": "What is a goal that scares and excites you?",
+      "tl": "Anong layunin ang nakakatakot at nakakasabik?",
+      "tag": "ambition"
+    },
+    {
+      "en": "What is the best part of your current job?",
+      "tl": "Ano ang pinakamagandang bahagi ng kasalukuyang trabaho mo?",
+      "tag": "work"
+    },
+    {
+      "en": "Do you know how much you spend on coffee?",
+      "tl": "Alam mo ba kung magkano ang nagagastos mo sa kape?",
+      "tag": "money"
+    },
+    {
+      "en": "What would you do with an unexpected bonus?",
+      "tl": "Ano ang gagawin mo sa sorpresang bonus?",
+      "tag": "money"
+    },
+    {
+      "en": "How do you want to be known in your line of work?",
+      "tl": "Anong tatak ang gusto mong iwan sa larangan mo?",
+      "tag": "ambition"
+    },
+    {
+      "en": "Whose career do you quietly admire?",
+      "tl": "Kaninong career ang tahimik mong hinahangaan?",
+      "tag": "ambition"
+    },
+    {
+      "en": "What is the best part of your side hustle?",
+      "tl": "Ano ang pinakamagandang bahagi ng side hustle mo?",
+      "tag": "work"
+    },
+    {
+      "en": "What is a compliment you still remember?",
+      "tl": "Anong papuri ang naaalala mo pa rin?",
+      "tag": "success"
+    },
+    {
+      "en": "What would you do with more savings?",
+      "tl": "Ano ang gagawin mo kung mas malaki ang ipon mo?",
+      "tag": "dream"
+    },
+    {
+      "en": "How do you spend the hour before bed?",
+      "tl": "Paano mo ginugugol ang isang oras bago matulog?",
+      "tag": "balance"
+    },
+    {
+      "en": "What makes you feel happy?",
+      "tl": "Ano ang nagpaparamdam ng saya sa iyo?",
+      "tag": "balance"
+    },
+    {
+      "en": "What would you do if you could never be promoted again?",
+      "tl": "Ano ang gagawin mo kung hindi ka na puwedeng ma-promote?",
+      "tag": "dream"
+    },
+    {
+      "en": "Who would you bring with you to your dream life?",
+      "tl": "Sino ang isasama mo sa pangarap mong buhay?",
+      "tag": "dream"
+    },
+    {
+      "en": "What is a goal you are working toward?",
+      "tl": "Anong layunin ang pinagsisikapan mo?",
+      "tag": "ambition"
+    },
+    {
+      "en": "What would you attempt if you knew you could not fail?",
+      "tl": "Ano ang susubukan mo kung alam mong hindi ka pwedeng pumalya?",
+      "tag": "ambition"
+    },
+    {
+      "en": "What is something you quit and do not regret?",
+      "tl": "Anong bagay ang itinigil mo at hindi mo pinagsisisihan?",
+      "tag": "failure"
+    },
+    {
+      "en": "Which job would you be terrible at?",
+      "tl": "Anong trabaho ang siguradong hindi mo kaya?",
+      "tag": "dream"
+    },
+    {
+      "en": "What would you do with more income?",
+      "tl": "Ano ang gagawin mo kung mas malaki ang kita mo?",
       "tag": "dream"
     },
     {
@@ -934,24 +859,54 @@
       "tag": "money"
     },
     {
-      "en": "Who is the first person you call with good news?",
-      "tl": "Sino ang unang taong tinatawagan mo kapag may magandang balita?",
-      "tag": "success"
-    },
-    {
-      "en": "How do you practice courage at work?",
-      "tl": "Paano mo pinapraktis ang tapang sa trabaho?",
+      "en": "What is a lesson you learned from a teacher?",
+      "tl": "Anong aral ang natutunan mo sa teacher?",
       "tag": "growth"
     },
     {
-      "en": "What makes a day feel balanced for you?",
-      "tl": "Ano ang nagpaparamdam ng balanse sa isang araw para sa iyo?",
+      "en": "What is something you were bad at until you kept doing it?",
+      "tl": "Anong bagay ang hindi mo dati magaling gawin hanggang sa paulit-ulit mong gawin?",
+      "tag": "failure"
+    },
+    {
+      "en": "Who do you call when you need to breathe?",
+      "tl": "Kanino ka tumatawag kapag kailangan mong huminga?",
       "tag": "balance"
     },
     {
-      "en": "What is a fear you have about business?",
-      "tl": "Anong takot ang mayroon ka tungkol sa negosyo?",
+      "en": "How do you want people to remember your name?",
+      "tl": "Paano mo gustong matandaan ng mga tao ang pangalan mo?",
       "tag": "ambition"
+    },
+    {
+      "en": "Have you ever said no to extra work?",
+      "tl": "Naranasan mo na bang tumanggi sa dagdag na trabaho?",
+      "tag": "balance"
+    },
+    {
+      "en": "Would you take a job that paid half but felt right?",
+      "tl": "Tatanggapin mo ba ang trabahong kalahati ang sweldo pero tama ang pakiramdam?",
+      "tag": "dream"
+    },
+    {
+      "en": "Who do you want to prove wrong someday?",
+      "tl": "Kanino mo gustong patunayan na nagkakamali siya?",
+      "tag": "ambition"
+    },
+    {
+      "en": "What is a fear you have about the future?",
+      "tl": "Anong takot ang mayroon ka tungkol sa hinaharap?",
+      "tag": "ambition"
+    },
+    {
+      "en": "What is a fear you have about travel?",
+      "tl": "Anong takot ang mayroon ka tungkol sa travel?",
+      "tag": "ambition"
+    },
+    {
+      "en": "What is the best advice you got from a client?",
+      "tl": "Ano ang pinakamagandang payo na natanggap mo mula sa client?",
+      "tag": "growth"
     },
     {
       "en": "When do you finally stop thinking about work?",
@@ -959,14 +914,124 @@
       "tag": "balance"
     },
     {
-      "en": "What is a goal for your income?",
-      "tl": "Anong layunin mo para sa iyong kita?",
+      "en": "How do you spend a night when you cannot sleep?",
+      "tl": "Paano mo ginugugol ang gabi kapag hindi ka makatulog?",
+      "tag": "balance"
+    },
+    {
+      "en": "What is a goal for your salary?",
+      "tl": "Anong layunin mo para sa iyong sweldo?",
       "tag": "money"
     },
     {
-      "en": "What does enough mean to you?",
-      "tl": "Ano ang ibig sabihin ng sapat para sa iyo?",
+      "en": "What does a good day at work look like?",
+      "tl": "Anong itsura ng magandang araw sa trabaho?",
       "tag": "success"
+    },
+    {
+      "en": "What is on your desk right now?",
+      "tl": "Ano ang nasa mesa mo ngayon?",
+      "tag": "work"
+    },
+    {
+      "en": "Which success cost you something you miss?",
+      "tl": "Anong tagumpay ang naging kapalit ng isang bagay na hinahanap-hanap mo?",
+      "tag": "success"
+    },
+    {
+      "en": "What is a failure that taught you something?",
+      "tl": "Anong kabiguan ang may itinuro sa iyo?",
+      "tag": "failure"
+    },
+    {
+      "en": "What is a money habit you want to change?",
+      "tl": "Anong ugali sa pera ang gusto mong baguhin?",
+      "tag": "money"
+    },
+    {
+      "en": "What is a mistake that made you kinder?",
+      "tl": "Anong pagkakamali ang nagpabait sa iyo?",
+      "tag": "failure"
+    },
+    {
+      "en": "How would your ideal workday begin?",
+      "tl": "Paano magsisimula ang pangarap mong araw ng trabaho?",
+      "tag": "dream"
+    },
+    {
+      "en": "What is a lesson you learned from a boss?",
+      "tl": "Anong aral ang natutunan mo sa boss?",
+      "tag": "growth"
+    },
+    {
+      "en": "What do you do on the first day of a long weekend?",
+      "tl": "Ano ang ginagawa mo sa unang araw ng mahabang weekend?",
+      "tag": "balance"
+    },
+    {
+      "en": "Which success changed how you see yourself?",
+      "tl": "Anong tagumpay ang nagbago ng tingin mo sa sarili mo?",
+      "tag": "success"
+    },
+    {
+      "en": "Where do your coins and small bills usually end up?",
+      "tl": "Saan kadalasan napupunta ang barya at maliit na pera mo?",
+      "tag": "money"
+    },
+    {
+      "en": "Where would you retire if you could choose?",
+      "tl": "Saan ka magreretiro kung ikaw ang pipili?",
+      "tag": "dream"
+    },
+    {
+      "en": "What is a small step you can take today?",
+      "tl": "Anong maliit na hakbang ang kaya mong gawin ngayon?",
+      "tag": "dream"
+    },
+    {
+      "en": "What is the best advice you got from a teammate?",
+      "tl": "Ano ang pinakamagandang payo na natanggap mo mula sa teammate?",
+      "tag": "growth"
+    },
+    {
+      "en": "What makes you feel worried?",
+      "tl": "Ano ang nagpaparamdam ng pag-aalala sa iyo?",
+      "tag": "balance"
+    },
+    {
+      "en": "What would make this year feel like a win?",
+      "tl": "Ano ang kailangang mangyari para maging panalo ang taong ito sa iyo?",
+      "tag": "success"
+    },
+    {
+      "en": "What do you do when you feel guilty for resting?",
+      "tl": "Ano ang ginagawa mo kapag nakokonsensya ka sa pagpapahinga?",
+      "tag": "balance"
+    },
+    {
+      "en": "What is a fear you have about education?",
+      "tl": "Anong takot ang mayroon ka tungkol sa edukasyon?",
+      "tag": "ambition"
+    },
+    {
+      "en": "Whose life do you most want to change?",
+      "tl": "Kaninong buhay ang pinakagusto mong mabago?",
+      "tag": "ambition"
+    },
+    {
+      "en": "What is the hardest part of your small business?",
+      "tl": "Ano ang pinakamahirap na bahagi ng maliit na negosyo mo?",
+      "tag": "work"
+    },
+    {
+      "en": "How did failing change the way you ask for help?",
+      "tl": "Paano binago ng pagkabigo ang paraan ng paghingi mo ng tulong?",
+      "tag": "failure"
+    },
+    {
+      "en": "Which cheap thing makes you feel rich?",
+      "tl": "Anong murang bagay ang nagpaparamdam ng yaman sa iyo?",
+      "tag": "money"
     },
     {
       "en": "What is a dream you gave up on?",
@@ -974,34 +1039,54 @@
       "tag": "ambition"
     },
     {
-      "en": "What is a purchase you regret?",
-      "tl": "Anong binili mo na pinagsisisihan mo?",
-      "tag": "money"
-    },
-    {
-      "en": "If you started over, what would you do differently?",
-      "tl": "Kung magsisimula ka ulit, ano ang gagawin mo nang iba?",
-      "tag": "dream"
-    },
-    {
-      "en": "What makes you feel stuck?",
-      "tl": "Ano ang nagpaparamdam ng pagkastuck sa iyo?",
+      "en": "How do you protect your time off?",
+      "tl": "Paano mo pinoprotektahan ang pahinga mo?",
       "tag": "balance"
     },
     {
-      "en": "What is the hardest part of your current job?",
-      "tl": "Ano ang pinakamahirap na bahagi ng kasalukuyang trabaho mo?",
+      "en": "Which teammate will you never forget?",
+      "tl": "Sino ang teammate na hindi mo makakalimutan?",
       "tag": "work"
     },
     {
-      "en": "Which rule at your workplace makes no sense to you?",
-      "tl": "Anong patakaran sa trabaho mo ang walang saysay para sa iyo?",
-      "tag": "work"
+      "en": "How far would you move for the right opportunity?",
+      "tl": "Gaano kalayo ang lilipatan mo para sa tamang pagkakataon?",
+      "tag": "ambition"
     },
     {
-      "en": "Which part of your job do you actually enjoy?",
-      "tl": "Anong part ng trabaho mo ang talagang gusto mo?",
-      "tag": "work"
+      "en": "What is a dream you have not told anyone?",
+      "tl": "Anong pangarap ang hindi mo pa sinasabi kahit kanino?",
+      "tag": "ambition"
+    },
+    {
+      "en": "How do you practice patience at work?",
+      "tl": "Paano mo pinapraktis ang pasensya sa trabaho?",
+      "tag": "growth"
+    },
+    {
+      "en": "How much cash do you usually keep in your wallet?",
+      "tl": "Magkano ang karaniwang laman ng wallet mo?",
+      "tag": "money"
+    },
+    {
+      "en": "What did you want to be when you were a kid?",
+      "tl": "Ano ang gusto mong maging noong bata ka?",
+      "tag": "dream"
+    },
+    {
+      "en": "What makes you feel nervous?",
+      "tl": "Ano ang nagpaparamdam ng kaba sa iyo?",
+      "tag": "balance"
+    },
+    {
+      "en": "What is a simple life you would be happy with?",
+      "tl": "Anong simpleng buhay ang makapagpapasaya sa iyo?",
+      "tag": "dream"
+    },
+    {
+      "en": "When did you last feel truly successful at something?",
+      "tl": "Kailan ka huling nakaramdam ng tunay na tagumpay sa isang bagay?",
+      "tag": "success"
     },
     {
       "en": "What is a fear you have about family?",
@@ -1009,14 +1094,479 @@
       "tag": "ambition"
     },
     {
-      "en": "How do you practice a skill you are learning?",
-      "tl": "Paano mo pinagsasanay ang kasanayang natututunan mo?",
+      "en": "Which trip do you keep planning but never take?",
+      "tl": "Anong biyahe ang paulit-ulit mong pinaplano pero hindi natutuloy?",
+      "tag": "dream"
+    },
+    {
+      "en": "Which job looks easy until you try it?",
+      "tl": "Anong trabaho ang mukhang madali hanggang sa subukan mo?",
+      "tag": "dream"
+    },
+    {
+      "en": "What do you do when you find money on the street?",
+      "tl": "Ano ang ginagawa mo kapag may nakita kang pera sa daan?",
+      "tag": "money"
+    },
+    {
+      "en": "What is the most you have ever spent on one meal?",
+      "tl": "Ano ang pinakamalaking gastos mo sa isang kainan?",
+      "tag": "money"
+    },
+    {
+      "en": "How do you practice courage at work?",
+      "tl": "Paano mo pinapraktis ang tapang sa trabaho?",
       "tag": "growth"
     },
     {
-      "en": "Which client will you never forget?",
-      "tl": "Sino ang client na hindi mo makakalimutan?",
+      "en": "What is a goal you have for education?",
+      "tl": "Anong layunin mo para sa edukasyon?",
+      "tag": "ambition"
+    },
+    {
+      "en": "Who taught you how to behave at work?",
+      "tl": "Sino ang nagturo sa iyo kung paano kumilos sa trabaho?",
       "tag": "work"
+    },
+    {
+      "en": "What mistake taught you the most about yourself?",
+      "tl": "Anong pagkakamali ang pinakanagturo sa iyo tungkol sa sarili mo?",
+      "tag": "growth"
+    },
+    {
+      "en": "What is a success you are still waiting to feel?",
+      "tl": "Anong tagumpay ang hinihintay mo pang maramdaman?",
+      "tag": "success"
+    },
+    {
+      "en": "What is a failure you are grateful for?",
+      "tl": "Anong kabiguan ang pinagpapasalamatan mo?",
+      "tag": "failure"
+    },
+    {
+      "en": "Which version of yourself are you chasing these days?",
+      "tl": "Anong bersyon ng sarili mo ang hinahabol mo ngayon?",
+      "tag": "ambition"
+    },
+    {
+      "en": "Which chore actually feels like rest to you?",
+      "tl": "Anong gawain sa bahay ang parang pahinga para sa iyo?",
+      "tag": "balance"
+    },
+    {
+      "en": "What is a business you would start?",
+      "tl": "Anong negosyo ang sisimulan mo?",
+      "tag": "dream"
+    },
+    {
+      "en": "What do you do when work follows you home?",
+      "tl": "Ano ang ginagawa mo kapag sinusundan ka ng trabaho sa bahay?",
+      "tag": "balance"
+    },
+    {
+      "en": "Do you still check work messages on weekends?",
+      "tl": "Nagche-check ka pa ba ng messages sa trabaho tuwing weekend?",
+      "tag": "balance"
+    },
+    {
+      "en": "Which bill do you dread opening?",
+      "tl": "Anong bill ang kinakabahan kang buksan?",
+      "tag": "money"
+    },
+    {
+      "en": "If money got tight, what would you cut first?",
+      "tl": "Kung kumonti ang pera, ano ang una mong babawasan sa gastos?",
+      "tag": "money"
+    },
+    {
+      "en": "What would you do with a whole free year?",
+      "tl": "Ano ang gagawin mo kung may isang buong taon kang libre?",
+      "tag": "dream"
+    },
+    {
+      "en": "What did a job you hated teach you about money?",
+      "tl": "Anong itinuro ng trabahong kinamumuhian mo tungkol sa pera?",
+      "tag": "money"
+    },
+    {
+      "en": "Which job did you think was glamorous until you tried it?",
+      "tl": "Anong trabaho ang akala mong bongga hanggang sinubukan mo?",
+      "tag": "dream"
+    },
+    {
+      "en": "How much are you willing to sacrifice for your goals?",
+      "tl": "Gaano kalaki ang kaya mong isakripisyo para sa mga layunin mo?",
+      "tag": "ambition"
+    },
+    {
+      "en": "Which big goal do you keep pushing to next year?",
+      "tl": "Anong malaking layunin ang paulit-ulit mong inilalagay sa susunod na taon?",
+      "tag": "ambition"
+    },
+    {
+      "en": "How do you usually spend a free afternoon?",
+      "tl": "Paano mo karaniwang ginugugol ang libreng hapon?",
+      "tag": "balance"
+    },
+    {
+      "en": "How do you get through a task that bores you?",
+      "tl": "Paano mo tinatapos ang gawaing nakakabagot?",
+      "tag": "work"
+    },
+    {
+      "en": "How do you handle a coworker who never stops talking?",
+      "tl": "Paano mo hinaharap ang katrabahong hindi matigil sa pagsasalita?",
+      "tag": "work"
+    },
+    {
+      "en": "Who helped you get back up after failing?",
+      "tl": "Sino ang tumulong sa iyo para bumangon muli matapos mabigo?",
+      "tag": "failure"
+    },
+    {
+      "en": "What are you better at than last year?",
+      "tl": "Sa aling bagay ka mas magaling ngayon kaysa noong nakaraang taon?",
+      "tag": "growth"
+    },
+    {
+      "en": "What is the best part of your dream job?",
+      "tl": "Ano ang pinakamagandang bahagi ng dream job mo?",
+      "tag": "work"
+    },
+    {
+      "en": "What is a colleague you will never forget?",
+      "tl": "Anong katrabaho ang hindi mo makakalimutan?",
+      "tag": "work"
+    },
+    {
+      "en": "What did your family teach you about savings?",
+      "tl": "Ano ang itinuro ng pamilya mo tungkol sa ipon?",
+      "tag": "money"
+    },
+    {
+      "en": "Who do you compare yourself to?",
+      "tl": "Kanino mo ikinukumpara ang sarili mo?",
+      "tag": "success"
+    },
+    {
+      "en": "If you had a little more influence, what would you change?",
+      "tl": "Kung may kaunti pang impluwensya ka, ano ang babaguhin mo?",
+      "tag": "ambition"
+    },
+    {
+      "en": "When did a plan of yours fall apart?",
+      "tl": "Kailan bumagsak ang isang plano mo?",
+      "tag": "failure"
+    },
+    {
+      "en": "Which failure still makes you flinch?",
+      "tl": "Anong kabiguan ang hindi mo pa rin maiwasang ikangiwi kapag naaalala mo?",
+      "tag": "failure"
+    },
+    {
+      "en": "Which failure ended up opening a new door?",
+      "tl": "Anong kabiguan ang nauwi sa pagbukas ng bagong pinto?",
+      "tag": "failure"
+    },
+    {
+      "en": "How do you want your work to matter in ten years?",
+      "tl": "Paano mo gustong maging mahalaga ang trabaho mo sa loob ng sampung taon?",
+      "tag": "ambition"
+    },
+    {
+      "en": "Whose job would you trade for a month?",
+      "tl": "Kaninong trabaho ang ipagpapalit mo nang isang buwan?",
+      "tag": "dream"
+    },
+    {
+      "en": "Is there a job you secretly wish you had?",
+      "tl": "May trabaho ka bang lihim mong pinapangarap?",
+      "tag": "work"
+    },
+    {
+      "en": "Does success feel different from what you expected?",
+      "tl": "Iba ba ang pakiramdam ng tagumpay sa inaasahan mo?",
+      "tag": "success"
+    },
+    {
+      "en": "How many hours of sleep do you actually get?",
+      "tl": "Ilang oras ba talaga ang tulog mo?",
+      "tag": "balance"
+    },
+    {
+      "en": "What is the best part of your small business?",
+      "tl": "Ano ang pinakamagandang bahagi ng maliit na negosyo mo?",
+      "tag": "work"
+    },
+    {
+      "en": "What is something you would never say to a coworker?",
+      "tl": "Anong bagay ang hindi mo sasabihin kahit kailan sa katrabaho mo?",
+      "tag": "work"
+    },
+    {
+      "en": "What is a small boundary that protects your rest?",
+      "tl": "Anong maliit na hangganan ang nagpoprotekta sa pahinga mo?",
+      "tag": "balance"
+    },
+    {
+      "en": "If you started over, what would you do differently?",
+      "tl": "Kung magsisimula ka ulit, ano ang gagawin mo nang iba?",
+      "tag": "dream"
+    },
+    {
+      "en": "What is the best advice you got at work?",
+      "tl": "Ano ang pinakamagandang payong natanggap mo sa trabaho?",
+      "tag": "growth"
+    },
+    {
+      "en": "If you had your own office, what would be in it?",
+      "tl": "Kung may sarili kang opisina, ano ang laman nito?",
+      "tag": "dream"
+    },
+    {
+      "en": "What is a place you want to work from?",
+      "tl": "Anong lugar ang gusto mong pagtrabahuhan?",
+      "tag": "dream"
+    },
+    {
+      "en": "What is your ideal weekend?",
+      "tl": "Ano ang ideal weekend mo?",
+      "tag": "balance"
+    },
+    {
+      "en": "What is the best advice you got from a boss?",
+      "tl": "Ano ang pinakamagandang payo na natanggap mo mula sa boss?",
+      "tag": "growth"
+    },
+    {
+      "en": "What would a slower week look like for you?",
+      "tl": "Ano ang itsura ng mas mabagal na linggo para sa iyo?",
+      "tag": "balance"
+    },
+    {
+      "en": "Whose definition of success do you disagree with?",
+      "tl": "Kaninong kahulugan ng tagumpay ang hindi mo sinasang-ayunan?",
+      "tag": "success"
+    },
+    {
+      "en": "What small kindness from a coworker do you still remember?",
+      "tl": "Anong maliit na kabaitan mula sa katrabaho ang natatandaan mo pa?",
+      "tag": "work"
+    },
+    {
+      "en": "What is a dream you gave up on?",
+      "tl": "Anong pangarap ang binitawan mo na?",
+      "tag": "ambition"
+    },
+    {
+      "en": "Who at work makes the day feel lighter?",
+      "tl": "Sino sa trabaho ang nagpapagaan ng araw mo?",
+      "tag": "work"
+    },
+    {
+      "en": "Who usually handles the money in your household?",
+      "tl": "Sino ang karaniwang humahawak ng pera sa bahay niyo?",
+      "tag": "money"
+    },
+    {
+      "en": "When did you last admit you were wrong at work?",
+      "tl": "Kailan ka huling umamin na mali ka sa trabaho?",
+      "tag": "failure"
+    },
+    {
+      "en": "How do you split the bill when you eat out with friends?",
+      "tl": "Paano kayo naghahati ng bayad kapag kumakain kayo sa labas kasama ang mga kaibigan?",
+      "tag": "money"
+    },
+    {
+      "en": "Which mistake did you make twice before learning?",
+      "tl": "Anong pagkakamali ang inulit mo bago ka natuto?",
+      "tag": "failure"
+    },
+    {
+      "en": "Which mentor will you never forget?",
+      "tl": "Sino ang mentor na hindi mo makakalimutan?",
+      "tag": "work"
+    },
+    {
+      "en": "What compliment about your work stuck with you?",
+      "tl": "Anong papuri tungkol sa trabaho mo ang tumatak sa iyo?",
+      "tag": "growth"
+    },
+    {
+      "en": "What did success look like in your family growing up?",
+      "tl": "Ano ang itsura ng tagumpay sa pamilya mo noong bata ka?",
+      "tag": "success"
+    },
+    {
+      "en": "What is a dream you are still chasing?",
+      "tl": "Anong pangarap ang hinahabol mo pa rin?",
+      "tag": "ambition"
+    },
+    {
+      "en": "What would you do if money were not a problem?",
+      "tl": "Ano ang gagawin mo kung walang problema sa pera?",
+      "tag": "dream"
+    },
+    {
+      "en": "What would you do if you could work with your hands all day?",
+      "tl": "Ano ang gagawin mo kung buong araw kang puwedeng magtrabaho gamit ang mga kamay mo?",
+      "tag": "dream"
+    },
+    {
+      "en": "How would your closest friends describe your success?",
+      "tl": "Paano ilalarawan ng pinakamalapit mong kaibigan ang tagumpay mo?",
+      "tag": "success"
+    },
+    {
+      "en": "Which teacher will you never forget?",
+      "tl": "Sino ang teacher na hindi mo makakalimutan?",
+      "tag": "work"
+    },
+    {
+      "en": "How do you decide what to do first when everything feels urgent?",
+      "tl": "Paano mo pinipili ang uunahin kapag lahat ay parang apurahan?",
+      "tag": "work"
+    },
+    {
+      "en": "When did you last take a day with no plans at all?",
+      "tl": "Kailan ka huling naglaan ng araw na walang plano?",
+      "tag": "balance"
+    },
+    {
+      "en": "Which of your purchases do other people think is a waste?",
+      "tl": "Alin sa mga binibili mo ang akala ng iba ay sayang?",
+      "tag": "money"
+    },
+    {
+      "en": "Have you ever quit a job without a backup plan?",
+      "tl": "Naranasan mo na bang mag-quit sa trabaho kahit walang backup?",
+      "tag": "work"
+    },
+    {
+      "en": "Where do you want to work from?",
+      "tl": "Saan mo gustong magtrabaho?",
+      "tag": "dream"
+    },
+    {
+      "en": "Which part of your job do you actually enjoy?",
+      "tl": "Anong part ng trabaho mo ang talagang gusto mo?",
+      "tag": "work"
+    },
+    {
+      "en": "What would you build if you had free land?",
+      "tl": "Ano ang itatayo mo kung may libre kang lupa?",
+      "tag": "dream"
+    },
+    {
+      "en": "Which rule at your workplace makes no sense to you?",
+      "tl": "Anong patakaran sa trabaho mo ang walang saysay para sa iyo?",
+      "tag": "work"
+    },
+    {
+      "en": "Which win almost slipped past you because you were busy?",
+      "tl": "Anong panalo ang halos hindi mo napansin dahil abala ka?",
+      "tag": "success"
+    },
+    {
+      "en": "When three people need you at once, what do you do?",
+      "tl": "Kapag tatlong tao ang sabay na kailangan ka, ano ang ginagawa mo?",
+      "tag": "work"
+    },
+    {
+      "en": "What is a risk you are glad you took?",
+      "tl": "Anong risk ang kinuha mo kahit kinakabahan ka?",
+      "tag": "failure"
+    },
+    {
+      "en": "What job would you do if nobody could see you?",
+      "tl": "Anong trabaho ang gagawin mo kung hindi ka makikita ng iba?",
+      "tag": "dream"
+    },
+    {
+      "en": "Is there something you always forget before a day off?",
+      "tl": "May laging nakakalimutan ka ba bago ang day off?",
+      "tag": "work"
+    },
+    {
+      "en": "What is a goal you have for business?",
+      "tl": "Anong layunin mo para sa negosyo?",
+      "tag": "ambition"
+    },
+    {
+      "en": "Which table would you like a seat at?",
+      "tl": "Sa anong mesa ang gusto mong may upuan ka?",
+      "tag": "ambition"
+    },
+    {
+      "en": "What is a fear you have about business?",
+      "tl": "Anong takot ang mayroon ka tungkol sa negosyo?",
+      "tag": "ambition"
+    },
+    {
+      "en": "Which opportunity did you turn down and still think about?",
+      "tl": "Anong pagkakataon ang tinanggihan mo pero iniisip mo pa rin?",
+      "tag": "ambition"
+    },
+    {
+      "en": "What is the hardest part of your current job?",
+      "tl": "Ano ang pinakamahirap na bahagi ng kasalukuyang trabaho mo?",
+      "tag": "work"
+    },
+    {
+      "en": "What is a success nobody saw?",
+      "tl": "Anong tagumpay ang hindi nakita ng iba?",
+      "tag": "success"
+    },
+    {
+      "en": "What does a really good boss do differently?",
+      "tl": "Ano ang kakaiba sa ginagawa ng isang magaling na boss?",
+      "tag": "work"
+    },
+    {
+      "en": "What does enough mean to you?",
+      "tl": "Ano ang ibig sabihin ng sapat para sa iyo?",
+      "tag": "success"
+    },
+    {
+      "en": "Which failure made you change direction completely?",
+      "tl": "Anong kabiguan ang nagpabago nang tuluyan sa direksyon mo?",
+      "tag": "failure"
+    },
+    {
+      "en": "What does a good day at work look like?",
+      "tl": "Ano ang hitsura ng isang magandang araw sa trabaho?",
+      "tag": "work"
+    },
+    {
+      "en": "What is a lesson you learned from a mentor?",
+      "tl": "Anong aral ang natutunan mo sa mentor?",
+      "tag": "growth"
+    },
+    {
+      "en": "When was the last time you failed at something?",
+      "tl": "Kailan ang huling pagkakataon na nabigo ka sa isang bagay?",
+      "tag": "failure"
+    },
+    {
+      "en": "What do you never feel guilty spending on?",
+      "tl": "Anong bagay ang hindi mo pinagsisisihan gastusan?",
+      "tag": "money"
+    },
+    {
+      "en": "What is a lesson you learned from a teammate?",
+      "tl": "Anong aral ang natutunan mo sa teammate?",
+      "tag": "growth"
+    },
+    {
+      "en": "When did you last surprise yourself with what you could do?",
+      "tl": "Kailan ka huling nagulat sa sarili mo sa kaya mong gawin?",
+      "tag": "success"
+    },
+    {
+      "en": "What is a fear you have about retirement?",
+      "tl": "Anong takot ang mayroon ka tungkol sa retirement?",
+      "tag": "ambition"
     }
   ]
 }
