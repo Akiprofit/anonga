@@ -20,7 +20,9 @@ fixes the frames that pass missed (the unidiomatic `Which … thing` cards, the
 dream-home and skill wording, and a few leftover English nouns); the pool stays
 at 2,586. v1.14.0 adds 1,000 hand-written bilingual questions across the nine
 themes, so the pool is now 3,586. v1.14.1 adds a Credits section in Settings
-with links to the developer GitHub profile and the source repository.
+with links to the developer GitHub profile and the source repository. v1.15.0
+adds another 1,000 hand-written bilingual questions, bringing the pool to
+4,586.
 
 ## Goal
 
@@ -95,22 +97,22 @@ src/features/deckGenerator.js          modal form, preview, save
 - Deterministic seed, so a rebuild gives the same pool.
 - Dedupes exact normalized EN + TL pairs inside a theme.
 - Compact output, one file per theme, loaded on first use only.
-- The main bundle stays at ~152 KB; pools ship as separate chunks, largest 92 KB
-  gzipped to 11 KB.
+- The main bundle stays at ~152 KB; pools ship as separate chunks, largest 182 KB
+  gzipped to 30 KB.
 
-Current output (3,586 cards):
+Current output (4,586 cards):
 
 | Theme | Cards | Tags |
 | --- | --- | --- |
-| Deep talk | 1,122 | self, love, growth, family, past, future, fear, loss, gratitude, values |
-| Pinaka-ayaw | 220 | trait, feeling, situation, behavior |
-| Getting to know | 934 | self, story, taste, values, dreams, quirks |
-| Relationship | 201 | love, trust, communication, conflict, future, intimacy, boundaries, fun |
-| Friends | 195 | friendship, loyalty, history, distance, support, honesty, fun, growth |
-| Faith & life | 189 | faith, purpose, gratitude, doubt, hope, meaning, practice, values |
-| Fun & games | 207 | playful, games, challenge, silly, imagination, competition, nostalgia |
-| Family & home | 317 | family, home, parents, siblings, childhood, tradition, care, conflict, values |
-| Work & money | 201 | work, ambition, money, success, failure, balance, growth, dream |
+| Deep talk | 1,222 | self, love, growth, family, past, future, fear, loss, gratitude, values |
+| Pinaka-ayaw | 330 | trait, feeling, situation, behavior |
+| Getting to know | 1,034 | self, story, taste, values, dreams, quirks |
+| Relationship | 311 | love, trust, communication, conflict, future, intimacy, boundaries, fun |
+| Friends | 315 | friendship, loyalty, history, distance, support, honesty, fun, growth |
+| Faith & life | 329 | faith, purpose, gratitude, doubt, hope, meaning, practice, values |
+| Fun & games | 317 | playful, games, challenge, silly, imagination, competition, nostalgia |
+| Family & home | 417 | family, home, parents, siblings, childhood, tradition, care, conflict, values |
+| Work & money | 311 | work, ambition, money, success, failure, balance, growth, dream |
 
 Every theme covers a 50-card deck with no repeats. Each new template frame
 multiplies against the existing slot pools.
@@ -165,7 +167,7 @@ multiplies against the existing slot pools.
 | 1 | Pool pipeline, themes, seeds, templates, builder, tests | done for 3 themes |
 | 2 | Loader + sampler + recent history + deck signature | done |
 | 3 | Generator modal + preview + save + play-card rendering | done |
-| 4 | Remaining themes, more templates | done for 9 themes (3,586 cards) |
+| 4 | Remaining themes, more templates | done for 9 themes (4,586 cards) |
 | 5 | Unslop polish pass on existing chrome (labels, gradients, duplicate language control) | done |
 
 ## Testing
