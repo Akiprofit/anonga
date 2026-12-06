@@ -10,7 +10,8 @@ is a grammar-only pass over the built-in deck and the pool sources; the generate
 pool is now 2,584 questions. v1.13.3 finishes the English cleanup, polishes the
 remaining awkward Taglish phrasing, and removes the "Why? / Bakit?" follow-up
 from both card faces and the generator preview. The headless browser flow also
-passes.
+passes. v1.13.4 fixes the Tagalog linker after adjectives in the generated
+frames, which also surfaced two more unique cards, so the pool is now 2,586.
 
 ## Goal
 
@@ -88,7 +89,7 @@ src/features/deckGenerator.js          modal form, preview, save
 - The main bundle stays at ~152 KB; pools ship as separate chunks, largest 92 KB
   gzipped to 11 KB.
 
-Current output (2,584 cards):
+Current output (2,586 cards):
 
 | Theme | Cards | Tags |
 | --- | --- | --- |
@@ -100,7 +101,7 @@ Current output (2,584 cards):
 | Faith & life | 124 | faith, purpose, gratitude, doubt, hope, meaning, practice, values |
 | Fun & games | 137 | playful, games, challenge, silly, imagination, competition, nostalgia |
 | Family & home | 217 | family, home, parents, siblings, childhood, tradition, care, conflict, values |
-| Work & money | 119 | work, ambition, money, success, failure, balance, growth, dream |
+| Work & money | 121 | work, ambition, money, success, failure, balance, growth, dream |
 
 Every theme covers a 50-card deck with no repeats. Each new template frame
 multiplies against the existing slot pools.
@@ -155,7 +156,7 @@ multiplies against the existing slot pools.
 | 1 | Pool pipeline, themes, seeds, templates, builder, tests | done for 3 themes |
 | 2 | Loader + sampler + recent history + deck signature | done |
 | 3 | Generator modal + preview + save + play-card rendering | done |
-| 4 | Remaining themes, more templates | done for 9 themes (2,584 cards) |
+| 4 | Remaining themes, more templates | done for 9 themes (2,586 cards) |
 | 5 | Unslop polish pass on existing chrome (labels, gradients, duplicate language control) | done |
 
 ## Testing

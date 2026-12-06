@@ -22,8 +22,8 @@
       "tag": "story"
     },
     {
-      "en": "What is a gentle lesson your barkada taught you?",
-      "tl": "Ano ang isang mahinahon na aral na itinuro ng barkada mo?",
+      "en": "What is a lesson your church taught you that was painful?",
+      "tl": "Anong aral ang itinuro sa iyo ng simbahan mo na masakit?",
       "tag": "values"
     },
     {
@@ -32,8 +32,8 @@
       "tag": "dreams"
     },
     {
-      "en": "What is a simple lesson you learned in college?",
-      "tl": "Ano ang isang simple na aral na natutunan mo noong college?",
+      "en": "What is a lesson from your first job that felt painful?",
+      "tl": "Anong aral ang natutunan mo noong first job na masakit?",
       "tag": "story"
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "en": "What is a curious trait your teacher has?",
-      "tl": "Anong curious na trait ang mayroon ang teacher mo?",
+      "tl": "Anong katangiang curious ang mayroon ang teacher mo?",
       "tag": "values"
     },
     {
@@ -73,7 +73,7 @@
     },
     {
       "en": "What is a curious trait you inherited from your grandmother?",
-      "tl": "Anong curious na trait ang namana mo sa lola mo?",
+      "tl": "Anong katangiang curious ang namana mo sa lola mo?",
       "tag": "story"
     },
     {
@@ -82,13 +82,13 @@
       "tag": "story"
     },
     {
-      "en": "What is a freeing lesson your workplace taught you?",
-      "tl": "Ano ang isang nakakalaya na aral na itinuro ng trabaho mo?",
+      "en": "What is a lesson your class taught you that was funny?",
+      "tl": "Anong aral ang itinuro sa iyo ng klase mo na nakakatawa?",
       "tag": "values"
     },
     {
-      "en": "What is a funny lesson you learned in high school?",
-      "tl": "Ano ang isang nakakatawa na aral na natutunan mo noong high school?",
+      "en": "What is a lesson from high school that felt painful?",
+      "tl": "Anong aral ang natutunan mo noong high school na masakit?",
       "tag": "story"
     },
     {
@@ -98,12 +98,12 @@
     },
     {
       "en": "What is a sound you would miss the most?",
-      "tl": "Anong tunog ang pinakamamimiss mo?",
+      "tl": "Anong tunog ang pinakamimiss mo?",
       "tag": "self"
     },
     {
-      "en": "What is a freeing lesson you learned in childhood?",
-      "tl": "Ano ang isang nakakalaya na aral na natutunan mo noong pagkabata?",
+      "en": "What is a lesson from college that felt freeing?",
+      "tl": "Anong aral ang natutunan mo noong college na nakakalaya?",
       "tag": "story"
     },
     {
@@ -113,12 +113,12 @@
     },
     {
       "en": "What is a truthful trait your best friend has?",
-      "tl": "Anong tapat na trait ang mayroon ang best friend mo?",
+      "tl": "Anong katangiang tapat ang mayroon ang best friend mo?",
       "tag": "values"
     },
     {
-      "en": "What is a simple lesson your class taught you?",
-      "tl": "Ano ang isang simple na aral na itinuro ng klase mo?",
+      "en": "What is a lesson your neighborhood taught you that was surprising?",
+      "tl": "Anong aral ang itinuro sa iyo ng kapitbahayan mo na nakakagulat?",
       "tag": "values"
     },
     {
@@ -127,8 +127,8 @@
       "tag": "story"
     },
     {
-      "en": "What is a freeing lesson your barkada taught you?",
-      "tl": "Ano ang isang nakakalaya na aral na itinuro ng barkada mo?",
+      "en": "What is a lesson your class taught you that was surprising?",
+      "tl": "Anong aral ang itinuro sa iyo ng klase mo na nakakagulat?",
       "tag": "values"
     },
     {
@@ -142,8 +142,8 @@
       "tag": "values"
     },
     {
-      "en": "What is something lively about your hometown?",
-      "tl": "Anong masigla na bagay ang masasabi mo tungkol sa probinsya mo?",
+      "en": "What about a busy market feels familiar to you?",
+      "tl": "Anong bagay tungkol sa palengke ang pamilyar para sa iyo?",
       "tag": "taste"
     },
     {
@@ -158,7 +158,7 @@
     },
     {
       "en": "What is a brave trait you inherited from your aunt?",
-      "tl": "Anong matapang na trait ang namana mo sa tita mo?",
+      "tl": "Anong katangiang matapang ang namana mo sa tita mo?",
       "tag": "story"
     },
     {
@@ -183,17 +183,17 @@
     },
     {
       "en": "What is a kind trait your sibling has?",
-      "tl": "Anong mabait na trait ang mayroon ang kapatid mo?",
+      "tl": "Anong katangiang mabait ang mayroon ang kapatid mo?",
       "tag": "values"
     },
     {
       "en": "What is a loyal trait you inherited from your mother?",
-      "tl": "Anong loyal na trait ang namana mo sa nanay mo?",
+      "tl": "Anong katangiang loyal ang namana mo sa nanay mo?",
       "tag": "story"
     },
     {
-      "en": "What is something memorable you learned about movies?",
-      "tl": "Anong hindi malilimutan na bagay ang natutunan mo tungkol sa movies?",
+      "en": "What did you learn about food that was surprising?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa pagkain na nakakagulat?",
       "tag": "taste"
     },
     {
@@ -202,8 +202,8 @@
       "tag": "taste"
     },
     {
-      "en": "What is something important you learned about games?",
-      "tl": "Anong importante na bagay ang natutunan mo tungkol sa laro?",
+      "en": "What did you learn about sports that was surprising?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa sports na nakakagulat?",
       "tag": "taste"
     },
     {
@@ -223,7 +223,7 @@
     },
     {
       "en": "What is a kind trait your father has?",
-      "tl": "Anong mabait na trait ang mayroon ang tatay mo?",
+      "tl": "Anong katangiang mabait ang mayroon ang tatay mo?",
       "tag": "values"
     },
     {
@@ -238,7 +238,7 @@
     },
     {
       "en": "What is a funny trait your best friend has?",
-      "tl": "Anong nakakatawa na trait ang mayroon ang best friend mo?",
+      "tl": "Anong katangiang nakakatawa ang mayroon ang best friend mo?",
       "tag": "values"
     },
     {
@@ -247,13 +247,13 @@
       "tag": "taste"
     },
     {
-      "en": "What is a memorable lesson your church taught you?",
-      "tl": "Ano ang isang hindi malilimutan na aral na itinuro ng simbahan mo?",
+      "en": "What is a lesson your family taught you that was simple?",
+      "tl": "Anong aral ang itinuro sa iyo ng pamilya mo na simple?",
       "tag": "values"
     },
     {
       "en": "What is a calm trait you inherited from your father?",
-      "tl": "Anong kalmado na trait ang namana mo sa tatay mo?",
+      "tl": "Anong katangiang kalmado ang namana mo sa tatay mo?",
       "tag": "story"
     },
     {
@@ -268,7 +268,7 @@
     },
     {
       "en": "What is a brave trait you inherited from your mother?",
-      "tl": "Anong matapang na trait ang namana mo sa nanay mo?",
+      "tl": "Anong katangiang matapang ang namana mo sa nanay mo?",
       "tag": "story"
     },
     {
@@ -277,43 +277,43 @@
       "tag": "values"
     },
     {
-      "en": "What is a freeing lesson your class taught you?",
-      "tl": "Ano ang isang nakakalaya na aral na itinuro ng klase mo?",
+      "en": "What is a lesson your class taught you that was painful?",
+      "tl": "Anong aral ang itinuro sa iyo ng klase mo na masakit?",
       "tag": "values"
     },
     {
-      "en": "What is something funny you learned about games?",
-      "tl": "Anong nakakatawa na bagay ang natutunan mo tungkol sa laro?",
+      "en": "What did you learn about movies that was surprising?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa movies na nakakagulat?",
       "tag": "taste"
     },
     {
       "en": "What is a loyal trait you inherited from your sibling?",
-      "tl": "Anong loyal na trait ang namana mo sa kapatid mo?",
+      "tl": "Anong katangiang loyal ang namana mo sa kapatid mo?",
       "tag": "story"
     },
     {
-      "en": "What is a big lesson your family taught you?",
-      "tl": "Ano ang isang malaki na aral na itinuro ng pamilya mo?",
+      "en": "What is a lesson your neighborhood taught you that was freeing?",
+      "tl": "Anong aral ang itinuro sa iyo ng kapitbahayan mo na nakakalaya?",
       "tag": "values"
     },
     {
-      "en": "What is something painful you learned about books?",
-      "tl": "Anong masakit na bagay ang natutunan mo tungkol sa libro?",
+      "en": "What did you learn about movies that was ordinary?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa movies na ordinaryo?",
       "tag": "taste"
     },
     {
       "en": "What is a curious trait you inherited from your mother?",
-      "tl": "Anong curious na trait ang namana mo sa nanay mo?",
+      "tl": "Anong katangiang curious ang namana mo sa nanay mo?",
       "tag": "story"
     },
     {
-      "en": "What is something useful you learned about books?",
-      "tl": "Anong kapaki-pakinabang na bagay ang natutunan mo tungkol sa libro?",
+      "en": "What did you learn about books that was painful?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa libro na masakit?",
       "tag": "taste"
     },
     {
       "en": "What is a kind trait you inherited from your grandfather?",
-      "tl": "Anong mabait na trait ang namana mo sa lolo mo?",
+      "tl": "Anong katangiang mabait ang namana mo sa lolo mo?",
       "tag": "story"
     },
     {
@@ -323,7 +323,7 @@
     },
     {
       "en": "What is one step you are taking toward a quieter life?",
-      "tl": "Anong hakbang ang ginagawa mo para sa mas tahimik na buhay?",
+      "tl": "Anong hakbang ang ginagawa mo patungo sa mas tahimik na buhay?",
       "tag": "dreams"
     },
     {
@@ -342,8 +342,8 @@
       "tag": "story"
     },
     {
-      "en": "What is something memorable you learned about books?",
-      "tl": "Anong hindi malilimutan na bagay ang natutunan mo tungkol sa libro?",
+      "en": "What did you learn about food that was memorable?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa pagkain na hindi malilimutan?",
       "tag": "taste"
     },
     {
@@ -352,8 +352,8 @@
       "tag": "values"
     },
     {
-      "en": "What is a big lesson you learned in high school?",
-      "tl": "Ano ang isang malaki na aral na natutunan mo noong high school?",
+      "en": "What is a lesson from your first job that felt gentle?",
+      "tl": "Anong aral ang natutunan mo noong first job na mahinahon?",
       "tag": "story"
     },
     {
@@ -362,8 +362,8 @@
       "tag": "taste"
     },
     {
-      "en": "What is a big lesson your barkada taught you?",
-      "tl": "Ano ang isang malaki na aral na itinuro ng barkada mo?",
+      "en": "What is a lesson your neighborhood taught you that was simple?",
+      "tl": "Anong aral ang itinuro sa iyo ng kapitbahayan mo na simple?",
       "tag": "values"
     },
     {
@@ -397,23 +397,23 @@
       "tag": "story"
     },
     {
-      "en": "What is something crowded about a busy market?",
-      "tl": "Anong masikip na bagay ang masasabi mo tungkol sa palengke?",
+      "en": "What about your grandmother's house feels strange to you?",
+      "tl": "Anong bagay tungkol sa bahay ng lola mo ang kakaiba para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is a freeing lesson your church taught you?",
-      "tl": "Ano ang isang nakakalaya na aral na itinuro ng simbahan mo?",
+      "en": "What is a lesson your class taught you that was simple?",
+      "tl": "Anong aral ang itinuro sa iyo ng klase mo na simple?",
       "tag": "values"
     },
     {
-      "en": "What is a gentle lesson your class taught you?",
-      "tl": "Ano ang isang mahinahon na aral na itinuro ng klase mo?",
+      "en": "What is a lesson your church taught you that was simple?",
+      "tl": "Anong aral ang itinuro sa iyo ng simbahan mo na simple?",
       "tag": "values"
     },
     {
-      "en": "What is something painful you learned about games?",
-      "tl": "Anong masakit na bagay ang natutunan mo tungkol sa laro?",
+      "en": "What did you learn about movies that was important?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa movies na importante?",
       "tag": "taste"
     },
     {
@@ -443,7 +443,7 @@
     },
     {
       "en": "What is a truthful trait you inherited from your sibling?",
-      "tl": "Anong tapat na trait ang namana mo sa kapatid mo?",
+      "tl": "Anong katangiang tapat ang namana mo sa kapatid mo?",
       "tag": "story"
     },
     {
@@ -463,7 +463,7 @@
     },
     {
       "en": "What is one step you are taking toward more travel?",
-      "tl": "Anong hakbang ang ginagawa mo para sa mas madalas na travel?",
+      "tl": "Anong hakbang ang ginagawa mo patungo sa mas madalas na travel?",
       "tag": "dreams"
     },
     {
@@ -493,7 +493,7 @@
     },
     {
       "en": "What is a creative trait you inherited from your aunt?",
-      "tl": "Anong creative na trait ang namana mo sa tita mo?",
+      "tl": "Anong katangiang creative ang namana mo sa tita mo?",
       "tag": "story"
     },
     {
@@ -502,8 +502,8 @@
       "tag": "self"
     },
     {
-      "en": "What is something beautiful about the beach?",
-      "tl": "Anong maganda na bagay ang masasabi mo tungkol sa beach?",
+      "en": "What about your hometown feels crowded to you?",
+      "tl": "Anong bagay tungkol sa probinsya mo ang masikip para sa iyo?",
       "tag": "taste"
     },
     {
@@ -522,8 +522,8 @@
       "tag": "dreams"
     },
     {
-      "en": "What is something important you learned about sports?",
-      "tl": "Anong importante na bagay ang natutunan mo tungkol sa sports?",
+      "en": "What did you learn about sports that was memorable?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa sports na hindi malilimutan?",
       "tag": "taste"
     },
     {
@@ -533,12 +533,12 @@
     },
     {
       "en": "What is a curious trait you inherited from your father?",
-      "tl": "Anong curious na trait ang namana mo sa tatay mo?",
+      "tl": "Anong katangiang curious ang namana mo sa tatay mo?",
       "tag": "story"
     },
     {
-      "en": "What is a memorable lesson your neighborhood taught you?",
-      "tl": "Ano ang isang hindi malilimutan na aral na itinuro ng kapitbahayan mo?",
+      "en": "What is a lesson your family taught you that was freeing?",
+      "tl": "Anong aral ang itinuro sa iyo ng pamilya mo na nakakalaya?",
       "tag": "values"
     },
     {
@@ -552,8 +552,8 @@
       "tag": "values"
     },
     {
-      "en": "What is a funny lesson your workplace taught you?",
-      "tl": "Ano ang isang nakakatawa na aral na itinuro ng trabaho mo?",
+      "en": "What is a lesson your barkada taught you that was big?",
+      "tl": "Anong aral ang itinuro sa iyo ng barkada mo na malaki?",
       "tag": "values"
     },
     {
@@ -562,23 +562,23 @@
       "tag": "values"
     },
     {
-      "en": "What is a big lesson you learned in college?",
-      "tl": "Ano ang isang malaki na aral na natutunan mo noong college?",
+      "en": "What is a lesson from the past year that felt memorable?",
+      "tl": "Anong aral ang natutunan mo noong nakaraang taon na hindi malilimutan?",
       "tag": "story"
     },
     {
-      "en": "What is a big lesson your class taught you?",
-      "tl": "Ano ang isang malaki na aral na itinuro ng klase mo?",
+      "en": "What is a lesson your neighborhood taught you that was gentle?",
+      "tl": "Anong aral ang itinuro sa iyo ng kapitbahayan mo na mahinahon?",
       "tag": "values"
     },
     {
       "en": "What is a truthful trait you inherited from your aunt?",
-      "tl": "Anong tapat na trait ang namana mo sa tita mo?",
+      "tl": "Anong katangiang tapat ang namana mo sa tita mo?",
       "tag": "story"
     },
     {
-      "en": "What is a gentle lesson you learned in your first job?",
-      "tl": "Ano ang isang mahinahon na aral na natutunan mo noong first job?",
+      "en": "What is a lesson from the past year that felt big?",
+      "tl": "Anong aral ang natutunan mo noong nakaraang taon na malaki?",
       "tag": "story"
     },
     {
@@ -602,8 +602,8 @@
       "tag": "taste"
     },
     {
-      "en": "What is something lively about your grandmother's house?",
-      "tl": "Anong masigla na bagay ang masasabi mo tungkol sa bahay ng lola mo?",
+      "en": "What about a busy market feels strange to you?",
+      "tl": "Anong bagay tungkol sa palengke ang kakaiba para sa iyo?",
       "tag": "taste"
     },
     {
@@ -622,8 +622,8 @@
       "tag": "dreams"
     },
     {
-      "en": "What is something surprising you learned about games?",
-      "tl": "Anong nakakagulat na bagay ang natutunan mo tungkol sa laro?",
+      "en": "What did you learn about music that was useful?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa musika na kapaki-pakinabang?",
       "tag": "taste"
     },
     {
@@ -638,7 +638,7 @@
     },
     {
       "en": "What is a funny trait you inherited from your mother?",
-      "tl": "Anong nakakatawa na trait ang namana mo sa nanay mo?",
+      "tl": "Anong katangiang nakakatawa ang namana mo sa nanay mo?",
       "tag": "story"
     },
     {
@@ -652,18 +652,18 @@
       "tag": "taste"
     },
     {
-      "en": "What is something memorable you learned about sports?",
-      "tl": "Anong hindi malilimutan na bagay ang natutunan mo tungkol sa sports?",
+      "en": "What did you learn about food that was painful?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa pagkain na masakit?",
       "tag": "taste"
     },
     {
-      "en": "What is a funny lesson you learned in childhood?",
-      "tl": "Ano ang isang nakakatawa na aral na natutunan mo noong pagkabata?",
+      "en": "What is a lesson from high school that felt funny?",
+      "tl": "Anong aral ang natutunan mo noong high school na nakakatawa?",
       "tag": "story"
     },
     {
-      "en": "What is something funny you learned about music?",
-      "tl": "Anong nakakatawa na bagay ang natutunan mo tungkol sa musika?",
+      "en": "What did you learn about food that was useful?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa pagkain na kapaki-pakinabang?",
       "tag": "taste"
     },
     {
@@ -683,7 +683,7 @@
     },
     {
       "en": "What is a kind trait your teacher has?",
-      "tl": "Anong mabait na trait ang mayroon ang teacher mo?",
+      "tl": "Anong katangiang mabait ang mayroon ang teacher mo?",
       "tag": "values"
     },
     {
@@ -707,13 +707,13 @@
       "tag": "values"
     },
     {
-      "en": "What is something ordinary you learned about food?",
-      "tl": "Anong ordinaryo na bagay ang natutunan mo tungkol sa pagkain?",
+      "en": "What did you learn about books that was strange?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa libro na kakaiba?",
       "tag": "taste"
     },
     {
       "en": "What is a truthful thing someone did for you recently?",
-      "tl": "Anong tapat na bagay ang ginawa sa iyo ng isang tao kamakailan?",
+      "tl": "Anong bagay ang ginawa sa iyo ng isang tao kamakailan na tapat?",
       "tag": "values"
     },
     {
@@ -742,13 +742,13 @@
       "tag": "values"
     },
     {
-      "en": "What is a surprising lesson your workplace taught you?",
-      "tl": "Ano ang isang nakakagulat na aral na itinuro ng trabaho mo?",
+      "en": "What is a lesson your barkada taught you that was memorable?",
+      "tl": "Anong aral ang itinuro sa iyo ng barkada mo na hindi malilimutan?",
       "tag": "values"
     },
     {
       "en": "What is a calm trait you inherited from your grandmother?",
-      "tl": "Anong kalmado na trait ang namana mo sa lola mo?",
+      "tl": "Anong katangiang kalmado ang namana mo sa lola mo?",
       "tag": "story"
     },
     {
@@ -757,8 +757,8 @@
       "tag": "self"
     },
     {
-      "en": "What is something ordinary you learned about games?",
-      "tl": "Anong ordinaryo na bagay ang natutunan mo tungkol sa laro?",
+      "en": "What did you learn about games that was funny?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa laro na nakakatawa?",
       "tag": "taste"
     },
     {
@@ -767,38 +767,38 @@
       "tag": "values"
     },
     {
-      "en": "What is something crowded about your grandmother's house?",
-      "tl": "Anong masikip na bagay ang masasabi mo tungkol sa bahay ng lola mo?",
+      "en": "What about your grandmother's house feels lively to you?",
+      "tl": "Anong bagay tungkol sa bahay ng lola mo ang masigla para sa iyo?",
       "tag": "taste"
     },
     {
       "en": "What is a truthful trait your sibling has?",
-      "tl": "Anong tapat na trait ang mayroon ang kapatid mo?",
+      "tl": "Anong katangiang tapat ang mayroon ang kapatid mo?",
       "tag": "values"
     },
     {
-      "en": "What is something beautiful about a favorite cafe?",
-      "tl": "Anong maganda na bagay ang masasabi mo tungkol sa paboritong cafe?",
+      "en": "What about your hometown feels lively to you?",
+      "tl": "Anong bagay tungkol sa probinsya mo ang masigla para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is something lively about a busy market?",
-      "tl": "Anong masigla na bagay ang masasabi mo tungkol sa palengke?",
+      "en": "What about your old school feels peaceful to you?",
+      "tl": "Anong bagay tungkol sa dating school mo ang payapa para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is something familiar about a busy market?",
-      "tl": "Anong pamilyar na bagay ang masasabi mo tungkol sa palengke?",
+      "en": "What about your old school feels strange to you?",
+      "tl": "Anong bagay tungkol sa dating school mo ang kakaiba para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is something nostalgic about a busy market?",
-      "tl": "Anong nostalgic na bagay ang masasabi mo tungkol sa palengke?",
+      "en": "What about the beach feels lively to you?",
+      "tl": "Anong bagay tungkol sa beach ang masigla para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is a funny lesson you learned in college?",
-      "tl": "Ano ang isang nakakatawa na aral na natutunan mo noong college?",
+      "en": "What is a lesson from high school that felt freeing?",
+      "tl": "Anong aral ang natutunan mo noong high school na nakakalaya?",
       "tag": "story"
     },
     {
@@ -817,8 +817,8 @@
       "tag": "story"
     },
     {
-      "en": "What is a painful lesson you learned in college?",
-      "tl": "Ano ang isang masakit na aral na natutunan mo noong college?",
+      "en": "What is a lesson from college that felt surprising?",
+      "tl": "Anong aral ang natutunan mo noong college na nakakagulat?",
       "tag": "story"
     },
     {
@@ -832,33 +832,33 @@
       "tag": "story"
     },
     {
-      "en": "What is something strange you learned about music?",
-      "tl": "Anong kakaiba na bagay ang natutunan mo tungkol sa musika?",
+      "en": "What did you learn about sports that was funny?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa sports na nakakatawa?",
       "tag": "taste"
     },
     {
       "en": "What is a kind thing someone did for you recently?",
-      "tl": "Anong mabait na bagay ang ginawa sa iyo ng isang tao kamakailan?",
+      "tl": "Anong bagay ang ginawa sa iyo ng isang tao kamakailan na mabait?",
       "tag": "values"
     },
     {
       "en": "What is a funny trait you inherited from your sibling?",
-      "tl": "Anong nakakatawa na trait ang namana mo sa kapatid mo?",
+      "tl": "Anong katangiang nakakatawa ang namana mo sa kapatid mo?",
       "tag": "story"
     },
     {
-      "en": "What is something nostalgic about a favorite cafe?",
-      "tl": "Anong nostalgic na bagay ang masasabi mo tungkol sa paboritong cafe?",
+      "en": "What about the beach feels strange to you?",
+      "tl": "Anong bagay tungkol sa beach ang kakaiba para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is a simple lesson you learned in your first job?",
-      "tl": "Ano ang isang simple na aral na natutunan mo noong first job?",
+      "en": "What is a lesson from your first job that felt freeing?",
+      "tl": "Anong aral ang natutunan mo noong first job na nakakalaya?",
       "tag": "story"
     },
     {
-      "en": "What is something strange about your old school?",
-      "tl": "Anong kakaiba na bagay ang masasabi mo tungkol sa dating school mo?",
+      "en": "What about a favorite cafe feels familiar to you?",
+      "tl": "Anong bagay tungkol sa paboritong cafe ang pamilyar para sa iyo?",
       "tag": "taste"
     },
     {
@@ -867,8 +867,8 @@
       "tag": "taste"
     },
     {
-      "en": "What is something quiet about a busy market?",
-      "tl": "Anong tahimik na bagay ang masasabi mo tungkol sa palengke?",
+      "en": "What about a busy market feels nostalgic to you?",
+      "tl": "Anong bagay tungkol sa palengke ang nostalgic para sa iyo?",
       "tag": "taste"
     },
     {
@@ -882,13 +882,13 @@
       "tag": "story"
     },
     {
-      "en": "What is a memorable lesson you learned in your first job?",
-      "tl": "Ano ang isang hindi malilimutan na aral na natutunan mo noong first job?",
+      "en": "What is a lesson from childhood that felt painful?",
+      "tl": "Anong aral ang natutunan mo noong pagkabata na masakit?",
       "tag": "story"
     },
     {
-      "en": "What is a surprising lesson you learned in the past year?",
-      "tl": "Ano ang isang nakakagulat na aral na natutunan mo noong nakaraang taon?",
+      "en": "What is a lesson from high school that felt surprising?",
+      "tl": "Anong aral ang natutunan mo noong high school na nakakagulat?",
       "tag": "story"
     },
     {
@@ -903,7 +903,7 @@
     },
     {
       "en": "What is a funny trait you inherited from your grandfather?",
-      "tl": "Anong nakakatawa na trait ang namana mo sa lolo mo?",
+      "tl": "Anong katangiang nakakatawa ang namana mo sa lolo mo?",
       "tag": "story"
     },
     {
@@ -912,8 +912,8 @@
       "tag": "story"
     },
     {
-      "en": "What is something crowded about your old school?",
-      "tl": "Anong masikip na bagay ang masasabi mo tungkol sa dating school mo?",
+      "en": "What about the beach feels beautiful to you?",
+      "tl": "Anong bagay tungkol sa beach ang maganda para sa iyo?",
       "tag": "taste"
     },
     {
@@ -922,18 +922,18 @@
       "tag": "values"
     },
     {
-      "en": "What is a surprising lesson you learned in high school?",
-      "tl": "Ano ang isang nakakagulat na aral na natutunan mo noong high school?",
+      "en": "What is a lesson from childhood that felt big?",
+      "tl": "Anong aral ang natutunan mo noong pagkabata na malaki?",
       "tag": "story"
     },
     {
       "en": "What is a kind trait you inherited from your mother?",
-      "tl": "Anong mabait na trait ang namana mo sa nanay mo?",
+      "tl": "Anong katangiang mabait ang namana mo sa nanay mo?",
       "tag": "story"
     },
     {
-      "en": "What is a big lesson your workplace taught you?",
-      "tl": "Ano ang isang malaki na aral na itinuro ng trabaho mo?",
+      "en": "What is a lesson your neighborhood taught you that was big?",
+      "tl": "Anong aral ang itinuro sa iyo ng kapitbahayan mo na malaki?",
       "tag": "values"
     },
     {
@@ -953,7 +953,7 @@
     },
     {
       "en": "What is a creative trait you inherited from your grandmother?",
-      "tl": "Anong creative na trait ang namana mo sa lola mo?",
+      "tl": "Anong katangiang creative ang namana mo sa lola mo?",
       "tag": "story"
     },
     {
@@ -983,7 +983,7 @@
     },
     {
       "en": "What is a calm trait you inherited from your aunt?",
-      "tl": "Anong kalmado na trait ang namana mo sa tita mo?",
+      "tl": "Anong katangiang kalmado ang namana mo sa tita mo?",
       "tag": "story"
     },
     {
@@ -992,8 +992,8 @@
       "tag": "taste"
     },
     {
-      "en": "What is a big lesson your church taught you?",
-      "tl": "Ano ang isang malaki na aral na itinuro ng simbahan mo?",
+      "en": "What is a lesson your church taught you that was surprising?",
+      "tl": "Anong aral ang itinuro sa iyo ng simbahan mo na nakakagulat?",
       "tag": "values"
     },
     {
@@ -1002,8 +1002,8 @@
       "tag": "taste"
     },
     {
-      "en": "What is a painful lesson your church taught you?",
-      "tl": "Ano ang isang masakit na aral na itinuro ng simbahan mo?",
+      "en": "What is a lesson your workplace taught you that was gentle?",
+      "tl": "Anong aral ang itinuro sa iyo ng trabaho mo na mahinahon?",
       "tag": "values"
     },
     {
@@ -1018,7 +1018,7 @@
     },
     {
       "en": "What is a calm trait your father has?",
-      "tl": "Anong kalmado na trait ang mayroon ang tatay mo?",
+      "tl": "Anong katangiang kalmado ang mayroon ang tatay mo?",
       "tag": "values"
     },
     {
@@ -1032,8 +1032,8 @@
       "tag": "values"
     },
     {
-      "en": "What is something strange about a busy market?",
-      "tl": "Anong kakaiba na bagay ang masasabi mo tungkol sa palengke?",
+      "en": "What about a favorite cafe feels lively to you?",
+      "tl": "Anong bagay tungkol sa paboritong cafe ang masigla para sa iyo?",
       "tag": "taste"
     },
     {
@@ -1048,17 +1048,17 @@
     },
     {
       "en": "What is a thoughtful thing someone did for you recently?",
-      "tl": "Anong maalalahanin na bagay ang ginawa sa iyo ng isang tao kamakailan?",
+      "tl": "Anong bagay ang ginawa sa iyo ng isang tao kamakailan na maalalahanin?",
       "tag": "values"
     },
     {
       "en": "What is a calm trait your teacher has?",
-      "tl": "Anong kalmado na trait ang mayroon ang teacher mo?",
+      "tl": "Anong katangiang kalmado ang mayroon ang teacher mo?",
       "tag": "values"
     },
     {
       "en": "What is a brave trait your father has?",
-      "tl": "Anong matapang na trait ang mayroon ang tatay mo?",
+      "tl": "Anong katangiang matapang ang mayroon ang tatay mo?",
       "tag": "values"
     },
     {
@@ -1083,12 +1083,12 @@
     },
     {
       "en": "What is a creative trait you inherited from your father?",
-      "tl": "Anong creative na trait ang namana mo sa tatay mo?",
+      "tl": "Anong katangiang creative ang namana mo sa tatay mo?",
       "tag": "story"
     },
     {
-      "en": "What is something familiar about a favorite cafe?",
-      "tl": "Anong pamilyar na bagay ang masasabi mo tungkol sa paboritong cafe?",
+      "en": "What about a favorite cafe feels peaceful to you?",
+      "tl": "Anong bagay tungkol sa paboritong cafe ang payapa para sa iyo?",
       "tag": "taste"
     },
     {
@@ -1098,7 +1098,7 @@
     },
     {
       "en": "What is one step you are taking toward your own business?",
-      "tl": "Anong hakbang ang ginagawa mo para sa sariling negosyo?",
+      "tl": "Anong hakbang ang ginagawa mo patungo sa sariling negosyo?",
       "tag": "dreams"
     },
     {
@@ -1107,13 +1107,13 @@
       "tag": "values"
     },
     {
-      "en": "What is something useful you learned about sports?",
-      "tl": "Anong kapaki-pakinabang na bagay ang natutunan mo tungkol sa sports?",
+      "en": "What did you learn about books that was ordinary?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa libro na ordinaryo?",
       "tag": "taste"
     },
     {
-      "en": "What is a funny lesson your barkada taught you?",
-      "tl": "Ano ang isang nakakatawa na aral na itinuro ng barkada mo?",
+      "en": "What is a lesson your barkada taught you that was simple?",
+      "tl": "Anong aral ang itinuro sa iyo ng barkada mo na simple?",
       "tag": "values"
     },
     {
@@ -1138,7 +1138,7 @@
     },
     {
       "en": "What is a creative trait you inherited from your grandfather?",
-      "tl": "Anong creative na trait ang namana mo sa lolo mo?",
+      "tl": "Anong katangiang creative ang namana mo sa lolo mo?",
       "tag": "story"
     },
     {
@@ -1148,7 +1148,7 @@
     },
     {
       "en": "What is a sweet thing someone did for you recently?",
-      "tl": "Anong sweet na bagay ang ginawa sa iyo ng isang tao kamakailan?",
+      "tl": "Anong bagay ang ginawa sa iyo ng isang tao kamakailan na sweet?",
       "tag": "values"
     },
     {
@@ -1172,8 +1172,8 @@
       "tag": "taste"
     },
     {
-      "en": "What is a surprising lesson you learned in college?",
-      "tl": "Ano ang isang nakakagulat na aral na natutunan mo noong college?",
+      "en": "What is a lesson from childhood that felt gentle?",
+      "tl": "Anong aral ang natutunan mo noong pagkabata na mahinahon?",
       "tag": "story"
     },
     {
@@ -1183,7 +1183,7 @@
     },
     {
       "en": "What is a calm trait your sibling has?",
-      "tl": "Anong kalmado na trait ang mayroon ang kapatid mo?",
+      "tl": "Anong katangiang kalmado ang mayroon ang kapatid mo?",
       "tag": "values"
     },
     {
@@ -1202,8 +1202,8 @@
       "tag": "story"
     },
     {
-      "en": "What is a gentle lesson you learned in childhood?",
-      "tl": "Ano ang isang mahinahon na aral na natutunan mo noong pagkabata?",
+      "en": "What is a lesson from the past year that felt painful?",
+      "tl": "Anong aral ang natutunan mo noong nakaraang taon na masakit?",
       "tag": "story"
     },
     {
@@ -1223,7 +1223,7 @@
     },
     {
       "en": "What is a kind trait your best friend has?",
-      "tl": "Anong mabait na trait ang mayroon ang best friend mo?",
+      "tl": "Anong katangiang mabait ang mayroon ang best friend mo?",
       "tag": "values"
     },
     {
@@ -1232,13 +1232,13 @@
       "tag": "taste"
     },
     {
-      "en": "What is something surprising you learned about books?",
-      "tl": "Anong nakakagulat na bagay ang natutunan mo tungkol sa libro?",
+      "en": "What did you learn about music that was painful?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa musika na masakit?",
       "tag": "taste"
     },
     {
-      "en": "What is something quiet about the beach?",
-      "tl": "Anong tahimik na bagay ang masasabi mo tungkol sa beach?",
+      "en": "What about a busy market feels crowded to you?",
+      "tl": "Anong bagay tungkol sa palengke ang masikip para sa iyo?",
       "tag": "taste"
     },
     {
@@ -1248,7 +1248,7 @@
     },
     {
       "en": "What is a brave trait your sibling has?",
-      "tl": "Anong matapang na trait ang mayroon ang kapatid mo?",
+      "tl": "Anong katangiang matapang ang mayroon ang kapatid mo?",
       "tag": "values"
     },
     {
@@ -1262,8 +1262,8 @@
       "tag": "story"
     },
     {
-      "en": "What is something surprising you learned about sports?",
-      "tl": "Anong nakakagulat na bagay ang natutunan mo tungkol sa sports?",
+      "en": "What did you learn about music that was ordinary?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa musika na ordinaryo?",
       "tag": "taste"
     },
     {
@@ -1272,8 +1272,8 @@
       "tag": "values"
     },
     {
-      "en": "What is a funny lesson your family taught you?",
-      "tl": "Ano ang isang nakakatawa na aral na itinuro ng pamilya mo?",
+      "en": "What is a lesson your barkada taught you that was freeing?",
+      "tl": "Anong aral ang itinuro sa iyo ng barkada mo na nakakalaya?",
       "tag": "values"
     },
     {
@@ -1288,17 +1288,17 @@
     },
     {
       "en": "What is a sight you would miss the most?",
-      "tl": "Anong tanawin ang pinakamamimiss mo?",
+      "tl": "Anong tanawin ang pinakamimiss mo?",
       "tag": "self"
     },
     {
       "en": "What is a surprising thing someone did for you recently?",
-      "tl": "Anong nakakagulat na bagay ang ginawa sa iyo ng isang tao kamakailan?",
+      "tl": "Anong bagay ang ginawa sa iyo ng isang tao kamakailan na nakakagulat?",
       "tag": "values"
     },
     {
-      "en": "What is something lively about your old school?",
-      "tl": "Anong masigla na bagay ang masasabi mo tungkol sa dating school mo?",
+      "en": "What about your old school feels crowded to you?",
+      "tl": "Anong bagay tungkol sa dating school mo ang masikip para sa iyo?",
       "tag": "taste"
     },
     {
@@ -1312,28 +1312,28 @@
       "tag": "values"
     },
     {
-      "en": "What is a simple lesson your church taught you?",
-      "tl": "Ano ang isang simple na aral na itinuro ng simbahan mo?",
+      "en": "What is a lesson your neighborhood taught you that was painful?",
+      "tl": "Anong aral ang itinuro sa iyo ng kapitbahayan mo na masakit?",
       "tag": "values"
     },
     {
-      "en": "What is something lively about the beach?",
-      "tl": "Anong masigla na bagay ang masasabi mo tungkol sa beach?",
+      "en": "What about your old school feels beautiful to you?",
+      "tl": "Anong bagay tungkol sa dating school mo ang maganda para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is a funny lesson your church taught you?",
-      "tl": "Ano ang isang nakakatawa na aral na itinuro ng simbahan mo?",
+      "en": "What is a lesson your workplace taught you that was surprising?",
+      "tl": "Anong aral ang itinuro sa iyo ng trabaho mo na nakakagulat?",
       "tag": "values"
     },
     {
       "en": "What is a loyal trait your mother has?",
-      "tl": "Anong loyal na trait ang mayroon ang nanay mo?",
+      "tl": "Anong katangiang loyal ang mayroon ang nanay mo?",
       "tag": "values"
     },
     {
-      "en": "What is a freeing lesson you learned in the past year?",
-      "tl": "Ano ang isang nakakalaya na aral na natutunan mo noong nakaraang taon?",
+      "en": "What is a lesson from your first job that felt memorable?",
+      "tl": "Anong aral ang natutunan mo noong first job na hindi malilimutan?",
       "tag": "story"
     },
     {
@@ -1342,8 +1342,8 @@
       "tag": "values"
     },
     {
-      "en": "What is a painful lesson your family taught you?",
-      "tl": "Ano ang isang masakit na aral na itinuro ng pamilya mo?",
+      "en": "What is a lesson your workplace taught you that was funny?",
+      "tl": "Anong aral ang itinuro sa iyo ng trabaho mo na nakakatawa?",
       "tag": "values"
     },
     {
@@ -1353,7 +1353,7 @@
     },
     {
       "en": "What is a taste you would miss the most?",
-      "tl": "Anong lasa ang pinakamamimiss mo?",
+      "tl": "Anong lasa ang pinakamimiss mo?",
       "tag": "self"
     },
     {
@@ -1368,12 +1368,12 @@
     },
     {
       "en": "What is a curious trait your partner has?",
-      "tl": "Anong curious na trait ang mayroon ang partner mo?",
+      "tl": "Anong katangiang curious ang mayroon ang partner mo?",
       "tag": "values"
     },
     {
-      "en": "What is a memorable lesson you learned in college?",
-      "tl": "Ano ang isang hindi malilimutan na aral na natutunan mo noong college?",
+      "en": "What is a lesson from childhood that felt funny?",
+      "tl": "Anong aral ang natutunan mo noong pagkabata na nakakatawa?",
       "tag": "story"
     },
     {
@@ -1382,8 +1382,8 @@
       "tag": "story"
     },
     {
-      "en": "What is something quiet about your hometown?",
-      "tl": "Anong tahimik na bagay ang masasabi mo tungkol sa probinsya mo?",
+      "en": "What about a busy market feels beautiful to you?",
+      "tl": "Anong bagay tungkol sa palengke ang maganda para sa iyo?",
       "tag": "taste"
     },
     {
@@ -1398,12 +1398,12 @@
     },
     {
       "en": "What is a curious trait your father has?",
-      "tl": "Anong curious na trait ang mayroon ang tatay mo?",
+      "tl": "Anong katangiang curious ang mayroon ang tatay mo?",
       "tag": "values"
     },
     {
       "en": "What is one step you are taking toward a family?",
-      "tl": "Anong hakbang ang ginagawa mo para sa pamilya?",
+      "tl": "Anong hakbang ang ginagawa mo patungo sa pamilya?",
       "tag": "dreams"
     },
     {
@@ -1412,8 +1412,8 @@
       "tag": "dreams"
     },
     {
-      "en": "What is a painful lesson your class taught you?",
-      "tl": "Ano ang isang masakit na aral na itinuro ng klase mo?",
+      "en": "What is a lesson your workplace taught you that was simple?",
+      "tl": "Anong aral ang itinuro sa iyo ng trabaho mo na simple?",
       "tag": "values"
     },
     {
@@ -1427,8 +1427,8 @@
       "tag": "story"
     },
     {
-      "en": "What is a surprising lesson your family taught you?",
-      "tl": "Ano ang isang nakakagulat na aral na itinuro ng pamilya mo?",
+      "en": "What is a lesson your family taught you that was big?",
+      "tl": "Anong aral ang itinuro sa iyo ng pamilya mo na malaki?",
       "tag": "values"
     },
     {
@@ -1438,7 +1438,7 @@
     },
     {
       "en": "What is a brave thing someone did for you recently?",
-      "tl": "Anong matapang na bagay ang ginawa sa iyo ng isang tao kamakailan?",
+      "tl": "Anong bagay ang ginawa sa iyo ng isang tao kamakailan na matapang?",
       "tag": "values"
     },
     {
@@ -1448,7 +1448,7 @@
     },
     {
       "en": "What is a funny trait your mother has?",
-      "tl": "Anong nakakatawa na trait ang mayroon ang nanay mo?",
+      "tl": "Anong katangiang nakakatawa ang mayroon ang nanay mo?",
       "tag": "values"
     },
     {
@@ -1493,17 +1493,17 @@
     },
     {
       "en": "What is a kind trait your mother has?",
-      "tl": "Anong mabait na trait ang mayroon ang nanay mo?",
+      "tl": "Anong katangiang mabait ang mayroon ang nanay mo?",
       "tag": "values"
     },
     {
       "en": "What is a brave trait you inherited from your sibling?",
-      "tl": "Anong matapang na trait ang namana mo sa kapatid mo?",
+      "tl": "Anong katangiang matapang ang namana mo sa kapatid mo?",
       "tag": "story"
     },
     {
-      "en": "What is something memorable you learned about music?",
-      "tl": "Anong hindi malilimutan na bagay ang natutunan mo tungkol sa musika?",
+      "en": "What did you learn about music that was important?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa musika na importante?",
       "tag": "taste"
     },
     {
@@ -1532,8 +1532,8 @@
       "tag": "story"
     },
     {
-      "en": "What is something strange you learned about sports?",
-      "tl": "Anong kakaiba na bagay ang natutunan mo tungkol sa sports?",
+      "en": "What did you learn about sports that was strange?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa sports na kakaiba?",
       "tag": "taste"
     },
     {
@@ -1557,8 +1557,8 @@
       "tag": "story"
     },
     {
-      "en": "What is a surprising lesson your church taught you?",
-      "tl": "Ano ang isang nakakagulat na aral na itinuro ng simbahan mo?",
+      "en": "What is a lesson your barkada taught you that was painful?",
+      "tl": "Anong aral ang itinuro sa iyo ng barkada mo na masakit?",
       "tag": "values"
     },
     {
@@ -1573,12 +1573,12 @@
     },
     {
       "en": "What is a creative trait you inherited from your mother?",
-      "tl": "Anong creative na trait ang namana mo sa nanay mo?",
+      "tl": "Anong katangiang creative ang namana mo sa nanay mo?",
       "tag": "story"
     },
     {
       "en": "What is a funny trait your partner has?",
-      "tl": "Anong nakakatawa na trait ang mayroon ang partner mo?",
+      "tl": "Anong katangiang nakakatawa ang mayroon ang partner mo?",
       "tag": "values"
     },
     {
@@ -1597,8 +1597,8 @@
       "tag": "story"
     },
     {
-      "en": "What is a memorable lesson your class taught you?",
-      "tl": "Ano ang isang hindi malilimutan na aral na itinuro ng klase mo?",
+      "en": "What is a lesson your family taught you that was painful?",
+      "tl": "Anong aral ang itinuro sa iyo ng pamilya mo na masakit?",
       "tag": "values"
     },
     {
@@ -1617,18 +1617,18 @@
       "tag": "values"
     },
     {
-      "en": "What is something strange about your grandmother's house?",
-      "tl": "Anong kakaiba na bagay ang masasabi mo tungkol sa bahay ng lola mo?",
+      "en": "What about a favorite cafe feels nostalgic to you?",
+      "tl": "Anong bagay tungkol sa paboritong cafe ang nostalgic para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is something strange you learned about games?",
-      "tl": "Anong kakaiba na bagay ang natutunan mo tungkol sa laro?",
+      "en": "What did you learn about sports that was important?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa sports na importante?",
       "tag": "taste"
     },
     {
       "en": "What is a creative trait your sibling has?",
-      "tl": "Anong creative na trait ang mayroon ang kapatid mo?",
+      "tl": "Anong katangiang creative ang mayroon ang kapatid mo?",
       "tag": "values"
     },
     {
@@ -1648,7 +1648,7 @@
     },
     {
       "en": "What is a funny thing someone did for you recently?",
-      "tl": "Anong nakakatawa na bagay ang ginawa sa iyo ng isang tao kamakailan?",
+      "tl": "Anong bagay ang ginawa sa iyo ng isang tao kamakailan na nakakatawa?",
       "tag": "values"
     },
     {
@@ -1662,18 +1662,18 @@
       "tag": "story"
     },
     {
-      "en": "What is something strange about a favorite cafe?",
-      "tl": "Anong kakaiba na bagay ang masasabi mo tungkol sa paboritong cafe?",
+      "en": "What about a favorite cafe feels strange to you?",
+      "tl": "Anong bagay tungkol sa paboritong cafe ang kakaiba para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is something important you learned about music?",
-      "tl": "Anong importante na bagay ang natutunan mo tungkol sa musika?",
+      "en": "What did you learn about games that was useful?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa laro na kapaki-pakinabang?",
       "tag": "taste"
     },
     {
-      "en": "What is a funny lesson you learned in your first job?",
-      "tl": "Ano ang isang nakakatawa na aral na natutunan mo noong first job?",
+      "en": "What is a lesson from high school that felt simple?",
+      "tl": "Anong aral ang natutunan mo noong high school na simple?",
       "tag": "story"
     },
     {
@@ -1687,8 +1687,8 @@
       "tag": "dreams"
     },
     {
-      "en": "What is something useful you learned about food?",
-      "tl": "Anong kapaki-pakinabang na bagay ang natutunan mo tungkol sa pagkain?",
+      "en": "What did you learn about books that was memorable?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa libro na hindi malilimutan?",
       "tag": "taste"
     },
     {
@@ -1703,7 +1703,7 @@
     },
     {
       "en": "What is a truthful trait your father has?",
-      "tl": "Anong tapat na trait ang mayroon ang tatay mo?",
+      "tl": "Anong katangiang tapat ang mayroon ang tatay mo?",
       "tag": "values"
     },
     {
@@ -1717,8 +1717,8 @@
       "tag": "story"
     },
     {
-      "en": "What is something familiar about your hometown?",
-      "tl": "Anong pamilyar na bagay ang masasabi mo tungkol sa probinsya mo?",
+      "en": "What about your old school feels quiet to you?",
+      "tl": "Anong bagay tungkol sa dating school mo ang tahimik para sa iyo?",
       "tag": "taste"
     },
     {
@@ -1742,28 +1742,28 @@
       "tag": "dreams"
     },
     {
-      "en": "What is something surprising you learned about food?",
-      "tl": "Anong nakakagulat na bagay ang natutunan mo tungkol sa pagkain?",
+      "en": "What did you learn about music that was memorable?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa musika na hindi malilimutan?",
       "tag": "taste"
     },
     {
-      "en": "What is a memorable lesson your family taught you?",
-      "tl": "Ano ang isang hindi malilimutan na aral na itinuro ng pamilya mo?",
+      "en": "What is a lesson your family taught you that was memorable?",
+      "tl": "Anong aral ang itinuro sa iyo ng pamilya mo na hindi malilimutan?",
       "tag": "values"
     },
     {
       "en": "What is a creative trait your best friend has?",
-      "tl": "Anong creative na trait ang mayroon ang best friend mo?",
+      "tl": "Anong katangiang creative ang mayroon ang best friend mo?",
       "tag": "values"
     },
     {
-      "en": "What is a surprising lesson you learned in your first job?",
-      "tl": "Ano ang isang nakakagulat na aral na natutunan mo noong first job?",
+      "en": "What is a lesson from high school that felt memorable?",
+      "tl": "Anong aral ang natutunan mo noong high school na hindi malilimutan?",
       "tag": "story"
     },
     {
       "en": "What is a curious trait your best friend has?",
-      "tl": "Anong curious na trait ang mayroon ang best friend mo?",
+      "tl": "Anong katangiang curious ang mayroon ang best friend mo?",
       "tag": "values"
     },
     {
@@ -1782,8 +1782,8 @@
       "tag": "story"
     },
     {
-      "en": "What is something funny you learned about books?",
-      "tl": "Anong nakakatawa na bagay ang natutunan mo tungkol sa libro?",
+      "en": "What did you learn about food that was strange?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa pagkain na kakaiba?",
       "tag": "taste"
     },
     {
@@ -1792,13 +1792,13 @@
       "tag": "story"
     },
     {
-      "en": "What is something strange about your hometown?",
-      "tl": "Anong kakaiba na bagay ang masasabi mo tungkol sa probinsya mo?",
+      "en": "What about a favorite cafe feels crowded to you?",
+      "tl": "Anong bagay tungkol sa paboritong cafe ang masikip para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is something beautiful about a busy market?",
-      "tl": "Anong maganda na bagay ang masasabi mo tungkol sa palengke?",
+      "en": "What about your hometown feels nostalgic to you?",
+      "tl": "Anong bagay tungkol sa probinsya mo ang nostalgic para sa iyo?",
       "tag": "taste"
     },
     {
@@ -1837,8 +1837,8 @@
       "tag": "dreams"
     },
     {
-      "en": "What is something nostalgic about your old school?",
-      "tl": "Anong nostalgic na bagay ang masasabi mo tungkol sa dating school mo?",
+      "en": "What about the beach feels familiar to you?",
+      "tl": "Anong bagay tungkol sa beach ang pamilyar para sa iyo?",
       "tag": "taste"
     },
     {
@@ -1847,8 +1847,8 @@
       "tag": "values"
     },
     {
-      "en": "What is a gentle lesson your neighborhood taught you?",
-      "tl": "Ano ang isang mahinahon na aral na itinuro ng kapitbahayan mo?",
+      "en": "What is a lesson your church taught you that was big?",
+      "tl": "Anong aral ang itinuro sa iyo ng simbahan mo na malaki?",
       "tag": "values"
     },
     {
@@ -1863,7 +1863,7 @@
     },
     {
       "en": "What is a curious trait your mother has?",
-      "tl": "Anong curious na trait ang mayroon ang nanay mo?",
+      "tl": "Anong katangiang curious ang mayroon ang nanay mo?",
       "tag": "values"
     },
     {
@@ -1873,12 +1873,12 @@
     },
     {
       "en": "What is a truthful trait you inherited from your father?",
-      "tl": "Anong tapat na trait ang namana mo sa tatay mo?",
+      "tl": "Anong katangiang tapat ang namana mo sa tatay mo?",
       "tag": "story"
     },
     {
-      "en": "What is a memorable lesson you learned in childhood?",
-      "tl": "Ano ang isang hindi malilimutan na aral na natutunan mo noong pagkabata?",
+      "en": "What is a lesson from childhood that felt memorable?",
+      "tl": "Anong aral ang natutunan mo noong pagkabata na hindi malilimutan?",
       "tag": "story"
     },
     {
@@ -1908,7 +1908,7 @@
     },
     {
       "en": "What is a calm trait you inherited from your grandfather?",
-      "tl": "Anong kalmado na trait ang namana mo sa lolo mo?",
+      "tl": "Anong katangiang kalmado ang namana mo sa lolo mo?",
       "tag": "story"
     },
     {
@@ -1932,18 +1932,18 @@
       "tag": "story"
     },
     {
-      "en": "What is a painful lesson you learned in your first job?",
-      "tl": "Ano ang isang masakit na aral na natutunan mo noong first job?",
+      "en": "What is a lesson from college that felt funny?",
+      "tl": "Anong aral ang natutunan mo noong college na nakakatawa?",
       "tag": "story"
     },
     {
       "en": "What is a loyal trait your father has?",
-      "tl": "Anong loyal na trait ang mayroon ang tatay mo?",
+      "tl": "Anong katangiang loyal ang mayroon ang tatay mo?",
       "tag": "values"
     },
     {
       "en": "What is one step you are taking toward a creative career?",
-      "tl": "Anong hakbang ang ginagawa mo para sa creative career?",
+      "tl": "Anong hakbang ang ginagawa mo patungo sa creative career?",
       "tag": "dreams"
     },
     {
@@ -1952,18 +1952,18 @@
       "tag": "story"
     },
     {
-      "en": "What is something quiet about your grandmother's house?",
-      "tl": "Anong tahimik na bagay ang masasabi mo tungkol sa bahay ng lola mo?",
+      "en": "What about a busy market feels peaceful to you?",
+      "tl": "Anong bagay tungkol sa palengke ang payapa para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is a memorable lesson you learned in high school?",
-      "tl": "Ano ang isang hindi malilimutan na aral na natutunan mo noong high school?",
+      "en": "What is a lesson from childhood that felt surprising?",
+      "tl": "Anong aral ang natutunan mo noong pagkabata na nakakagulat?",
       "tag": "story"
     },
     {
       "en": "What is a funny trait your sibling has?",
-      "tl": "Anong nakakatawa na trait ang mayroon ang kapatid mo?",
+      "tl": "Anong katangiang nakakatawa ang mayroon ang kapatid mo?",
       "tag": "values"
     },
     {
@@ -1972,8 +1972,8 @@
       "tag": "values"
     },
     {
-      "en": "What is a painful lesson you learned in childhood?",
-      "tl": "Ano ang isang masakit na aral na natutunan mo noong pagkabata?",
+      "en": "What is a lesson from high school that felt gentle?",
+      "tl": "Anong aral ang natutunan mo noong high school na mahinahon?",
       "tag": "story"
     },
     {
@@ -1983,12 +1983,12 @@
     },
     {
       "en": "What is a generous thing someone did for you recently?",
-      "tl": "Anong mapagbigay na bagay ang ginawa sa iyo ng isang tao kamakailan?",
+      "tl": "Anong bagay ang ginawa sa iyo ng isang tao kamakailan na mapagbigay?",
       "tag": "values"
     },
     {
-      "en": "What is a gentle lesson you learned in high school?",
-      "tl": "Ano ang isang mahinahon na aral na natutunan mo noong high school?",
+      "en": "What is a lesson from the past year that felt freeing?",
+      "tl": "Anong aral ang natutunan mo noong nakaraang taon na nakakalaya?",
       "tag": "story"
     },
     {
@@ -2002,8 +2002,8 @@
       "tag": "values"
     },
     {
-      "en": "What is a painful lesson you learned in the past year?",
-      "tl": "Ano ang isang masakit na aral na natutunan mo noong nakaraang taon?",
+      "en": "What is a lesson from college that felt painful?",
+      "tl": "Anong aral ang natutunan mo noong college na masakit?",
       "tag": "story"
     },
     {
@@ -2037,13 +2037,13 @@
       "tag": "taste"
     },
     {
-      "en": "What is something crowded about the beach?",
-      "tl": "Anong masikip na bagay ang masasabi mo tungkol sa beach?",
+      "en": "What about your grandmother's house feels familiar to you?",
+      "tl": "Anong bagay tungkol sa bahay ng lola mo ang pamilyar para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is a gentle lesson you learned in the past year?",
-      "tl": "Ano ang isang mahinahon na aral na natutunan mo noong nakaraang taon?",
+      "en": "What is a lesson from the past year that felt gentle?",
+      "tl": "Anong aral ang natutunan mo noong nakaraang taon na mahinahon?",
       "tag": "story"
     },
     {
@@ -2057,18 +2057,18 @@
       "tag": "story"
     },
     {
-      "en": "What is something funny you learned about food?",
-      "tl": "Anong nakakatawa na bagay ang natutunan mo tungkol sa pagkain?",
+      "en": "What did you learn about food that was ordinary?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa pagkain na ordinaryo?",
       "tag": "taste"
     },
     {
-      "en": "What is something painful you learned about music?",
-      "tl": "Anong masakit na bagay ang natutunan mo tungkol sa musika?",
+      "en": "What did you learn about movies that was funny?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa movies na nakakatawa?",
       "tag": "taste"
     },
     {
       "en": "What is a truthful trait your partner has?",
-      "tl": "Anong tapat na trait ang mayroon ang partner mo?",
+      "tl": "Anong katangiang tapat ang mayroon ang partner mo?",
       "tag": "values"
     },
     {
@@ -2077,23 +2077,23 @@
       "tag": "story"
     },
     {
-      "en": "What is a gentle lesson your workplace taught you?",
-      "tl": "Ano ang isang mahinahon na aral na itinuro ng trabaho mo?",
+      "en": "What is a lesson your church taught you that was freeing?",
+      "tl": "Anong aral ang itinuro sa iyo ng simbahan mo na nakakalaya?",
       "tag": "values"
     },
     {
       "en": "What is one step you are taking toward a home of your own?",
-      "tl": "Anong hakbang ang ginagawa mo para sa sariling bahay?",
+      "tl": "Anong hakbang ang ginagawa mo patungo sa sariling bahay?",
       "tag": "dreams"
     },
     {
-      "en": "What is something memorable you learned about food?",
-      "tl": "Anong hindi malilimutan na bagay ang natutunan mo tungkol sa pagkain?",
+      "en": "What did you learn about music that was strange?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa musika na kakaiba?",
       "tag": "taste"
     },
     {
-      "en": "What is something funny you learned about sports?",
-      "tl": "Anong nakakatawa na bagay ang natutunan mo tungkol sa sports?",
+      "en": "What did you learn about movies that was memorable?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa movies na hindi malilimutan?",
       "tag": "taste"
     },
     {
@@ -2102,8 +2102,8 @@
       "tag": "story"
     },
     {
-      "en": "What is a painful lesson your workplace taught you?",
-      "tl": "Ano ang isang masakit na aral na itinuro ng trabaho mo?",
+      "en": "What is a lesson your workplace taught you that was freeing?",
+      "tl": "Anong aral ang itinuro sa iyo ng trabaho mo na nakakalaya?",
       "tag": "values"
     },
     {
@@ -2112,13 +2112,13 @@
       "tag": "quirks"
     },
     {
-      "en": "What is something lively about a favorite cafe?",
-      "tl": "Anong masigla na bagay ang masasabi mo tungkol sa paboritong cafe?",
+      "en": "What about your old school feels nostalgic to you?",
+      "tl": "Anong bagay tungkol sa dating school mo ang nostalgic para sa iyo?",
       "tag": "taste"
     },
     {
       "en": "What is a kind trait you inherited from your aunt?",
-      "tl": "Anong mabait na trait ang namana mo sa tita mo?",
+      "tl": "Anong katangiang mabait ang namana mo sa tita mo?",
       "tag": "story"
     },
     {
@@ -2128,7 +2128,7 @@
     },
     {
       "en": "What is a brave trait your teacher has?",
-      "tl": "Anong matapang na trait ang mayroon ang teacher mo?",
+      "tl": "Anong katangiang matapang ang mayroon ang teacher mo?",
       "tag": "values"
     },
     {
@@ -2137,13 +2137,13 @@
       "tag": "story"
     },
     {
-      "en": "What is a funny lesson your neighborhood taught you?",
-      "tl": "Ano ang isang nakakatawa na aral na itinuro ng kapitbahayan mo?",
+      "en": "What is a lesson your workplace taught you that was memorable?",
+      "tl": "Anong aral ang itinuro sa iyo ng trabaho mo na hindi malilimutan?",
       "tag": "values"
     },
     {
-      "en": "What is something familiar about the beach?",
-      "tl": "Anong pamilyar na bagay ang masasabi mo tungkol sa beach?",
+      "en": "What about your old school feels familiar to you?",
+      "tl": "Anong bagay tungkol sa dating school mo ang pamilyar para sa iyo?",
       "tag": "taste"
     },
     {
@@ -2153,22 +2153,22 @@
     },
     {
       "en": "What is a loyal trait your best friend has?",
-      "tl": "Anong loyal na trait ang mayroon ang best friend mo?",
+      "tl": "Anong katangiang loyal ang mayroon ang best friend mo?",
       "tag": "values"
     },
     {
       "en": "What is a kind trait your partner has?",
-      "tl": "Anong mabait na trait ang mayroon ang partner mo?",
+      "tl": "Anong katangiang mabait ang mayroon ang partner mo?",
       "tag": "values"
     },
     {
-      "en": "What is something useful you learned about music?",
-      "tl": "Anong kapaki-pakinabang na bagay ang natutunan mo tungkol sa musika?",
+      "en": "What did you learn about books that was surprising?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa libro na nakakagulat?",
       "tag": "taste"
     },
     {
-      "en": "What is something important you learned about movies?",
-      "tl": "Anong importante na bagay ang natutunan mo tungkol sa movies?",
+      "en": "What did you learn about games that was important?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa laro na importante?",
       "tag": "taste"
     },
     {
@@ -2187,8 +2187,8 @@
       "tag": "values"
     },
     {
-      "en": "What is something beautiful about your hometown?",
-      "tl": "Anong maganda na bagay ang masasabi mo tungkol sa probinsya mo?",
+      "en": "What about your hometown feels beautiful to you?",
+      "tl": "Anong bagay tungkol sa probinsya mo ang maganda para sa iyo?",
       "tag": "taste"
     },
     {
@@ -2197,8 +2197,8 @@
       "tag": "values"
     },
     {
-      "en": "What is something nostalgic about the beach?",
-      "tl": "Anong nostalgic na bagay ang masasabi mo tungkol sa beach?",
+      "en": "What about the beach feels quiet to you?",
+      "tl": "Anong bagay tungkol sa beach ang tahimik para sa iyo?",
       "tag": "taste"
     },
     {
@@ -2227,8 +2227,8 @@
       "tag": "story"
     },
     {
-      "en": "What is a surprising lesson your barkada taught you?",
-      "tl": "Ano ang isang nakakagulat na aral na itinuro ng barkada mo?",
+      "en": "What is a lesson your family taught you that was gentle?",
+      "tl": "Anong aral ang itinuro sa iyo ng pamilya mo na mahinahon?",
       "tag": "values"
     },
     {
@@ -2243,7 +2243,7 @@
     },
     {
       "en": "What is a curious trait you inherited from your grandfather?",
-      "tl": "Anong curious na trait ang namana mo sa lolo mo?",
+      "tl": "Anong katangiang curious ang namana mo sa lolo mo?",
       "tag": "story"
     },
     {
@@ -2258,7 +2258,7 @@
     },
     {
       "en": "What is a loyal trait you inherited from your aunt?",
-      "tl": "Anong loyal na trait ang namana mo sa tita mo?",
+      "tl": "Anong katangiang loyal ang namana mo sa tita mo?",
       "tag": "story"
     },
     {
@@ -2267,18 +2267,18 @@
       "tag": "quirks"
     },
     {
-      "en": "What is something peaceful about a busy market?",
-      "tl": "Anong payapa na bagay ang masasabi mo tungkol sa palengke?",
+      "en": "What about your grandmother's house feels peaceful to you?",
+      "tl": "Anong bagay tungkol sa bahay ng lola mo ang payapa para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is a funny lesson your class taught you?",
-      "tl": "Ano ang isang nakakatawa na aral na itinuro ng klase mo?",
+      "en": "What is a lesson your barkada taught you that was gentle?",
+      "tl": "Anong aral ang itinuro sa iyo ng barkada mo na mahinahon?",
       "tag": "values"
     },
     {
       "en": "What is a creative trait your mother has?",
-      "tl": "Anong creative na trait ang mayroon ang nanay mo?",
+      "tl": "Anong katangiang creative ang mayroon ang nanay mo?",
       "tag": "values"
     },
     {
@@ -2308,22 +2308,22 @@
     },
     {
       "en": "What is a creative trait your partner has?",
-      "tl": "Anong creative na trait ang mayroon ang partner mo?",
+      "tl": "Anong katangiang creative ang mayroon ang partner mo?",
       "tag": "values"
     },
     {
-      "en": "What is something beautiful about your grandmother's house?",
-      "tl": "Anong maganda na bagay ang masasabi mo tungkol sa bahay ng lola mo?",
+      "en": "What about your hometown feels peaceful to you?",
+      "tl": "Anong bagay tungkol sa probinsya mo ang payapa para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is a gentle lesson you learned in college?",
-      "tl": "Ano ang isang mahinahon na aral na natutunan mo noong college?",
+      "en": "What is a lesson from the past year that felt simple?",
+      "tl": "Anong aral ang natutunan mo noong nakaraang taon na simple?",
       "tag": "story"
     },
     {
-      "en": "What is a big lesson you learned in the past year?",
-      "tl": "Ano ang isang malaki na aral na natutunan mo noong nakaraang taon?",
+      "en": "What is a lesson from the past year that felt funny?",
+      "tl": "Anong aral ang natutunan mo noong nakaraang taon na nakakatawa?",
       "tag": "story"
     },
     {
@@ -2348,12 +2348,12 @@
     },
     {
       "en": "What is a kind trait you inherited from your sibling?",
-      "tl": "Anong mabait na trait ang namana mo sa kapatid mo?",
+      "tl": "Anong katangiang mabait ang namana mo sa kapatid mo?",
       "tag": "story"
     },
     {
-      "en": "What is something strange you learned about movies?",
-      "tl": "Anong kakaiba na bagay ang natutunan mo tungkol sa movies?",
+      "en": "What did you learn about sports that was useful?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa sports na kapaki-pakinabang?",
       "tag": "taste"
     },
     {
@@ -2362,8 +2362,8 @@
       "tag": "values"
     },
     {
-      "en": "What is a simple lesson your family taught you?",
-      "tl": "Ano ang isang simple na aral na itinuro ng pamilya mo?",
+      "en": "What is a lesson your class taught you that was big?",
+      "tl": "Anong aral ang itinuro sa iyo ng klase mo na malaki?",
       "tag": "values"
     },
     {
@@ -2372,18 +2372,18 @@
       "tag": "values"
     },
     {
-      "en": "What is a simple lesson your barkada taught you?",
-      "tl": "Ano ang isang simple na aral na itinuro ng barkada mo?",
+      "en": "What is a lesson your class taught you that was gentle?",
+      "tl": "Anong aral ang itinuro sa iyo ng klase mo na mahinahon?",
       "tag": "values"
     },
     {
-      "en": "What is something nostalgic about your hometown?",
-      "tl": "Anong nostalgic na bagay ang masasabi mo tungkol sa probinsya mo?",
+      "en": "What about the beach feels crowded to you?",
+      "tl": "Anong bagay tungkol sa beach ang masikip para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is a funny lesson you learned in the past year?",
-      "tl": "Ano ang isang nakakatawa na aral na natutunan mo noong nakaraang taon?",
+      "en": "What is a lesson from high school that felt big?",
+      "tl": "Anong aral ang natutunan mo noong high school na malaki?",
       "tag": "story"
     },
     {
@@ -2407,18 +2407,18 @@
       "tag": "values"
     },
     {
-      "en": "What is a painful lesson you learned in high school?",
-      "tl": "Ano ang isang masakit na aral na natutunan mo noong high school?",
+      "en": "What is a lesson from college that felt memorable?",
+      "tl": "Anong aral ang natutunan mo noong college na hindi malilimutan?",
       "tag": "story"
     },
     {
-      "en": "What is a surprising lesson your neighborhood taught you?",
-      "tl": "Ano ang isang nakakagulat na aral na itinuro ng kapitbahayan mo?",
+      "en": "What is a lesson your barkada taught you that was funny?",
+      "tl": "Anong aral ang itinuro sa iyo ng barkada mo na nakakatawa?",
       "tag": "values"
     },
     {
-      "en": "What is a freeing lesson your family taught you?",
-      "tl": "Ano ang isang nakakalaya na aral na itinuro ng pamilya mo?",
+      "en": "What is a lesson your class taught you that was memorable?",
+      "tl": "Anong aral ang itinuro sa iyo ng klase mo na hindi malilimutan?",
       "tag": "values"
     },
     {
@@ -2442,13 +2442,13 @@
       "tag": "dreams"
     },
     {
-      "en": "What is a simple lesson your neighborhood taught you?",
-      "tl": "Ano ang isang simple na aral na itinuro ng kapitbahayan mo?",
+      "en": "What is a lesson your neighborhood taught you that was funny?",
+      "tl": "Anong aral ang itinuro sa iyo ng kapitbahayan mo na nakakatawa?",
       "tag": "values"
     },
     {
-      "en": "What is something strange you learned about food?",
-      "tl": "Anong kakaiba na bagay ang natutunan mo tungkol sa pagkain?",
+      "en": "What did you learn about sports that was painful?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa sports na masakit?",
       "tag": "taste"
     },
     {
@@ -2467,23 +2467,23 @@
       "tag": "story"
     },
     {
-      "en": "What is a big lesson your neighborhood taught you?",
-      "tl": "Ano ang isang malaki na aral na itinuro ng kapitbahayan mo?",
+      "en": "What is a lesson your church taught you that was memorable?",
+      "tl": "Anong aral ang itinuro sa iyo ng simbahan mo na hindi malilimutan?",
       "tag": "values"
     },
     {
       "en": "What is a funny trait you inherited from your grandmother?",
-      "tl": "Anong nakakatawa na trait ang namana mo sa lola mo?",
+      "tl": "Anong katangiang nakakatawa ang namana mo sa lola mo?",
       "tag": "story"
     },
     {
-      "en": "What is something peaceful about a favorite cafe?",
-      "tl": "Anong payapa na bagay ang masasabi mo tungkol sa paboritong cafe?",
+      "en": "What about your grandmother's house feels nostalgic to you?",
+      "tl": "Anong bagay tungkol sa bahay ng lola mo ang nostalgic para sa iyo?",
       "tag": "taste"
     },
     {
       "en": "What is a funny trait you inherited from your father?",
-      "tl": "Anong nakakatawa na trait ang namana mo sa tatay mo?",
+      "tl": "Anong katangiang nakakatawa ang namana mo sa tatay mo?",
       "tag": "story"
     },
     {
@@ -2528,7 +2528,7 @@
     },
     {
       "en": "What is a truthful trait your mother has?",
-      "tl": "Anong tapat na trait ang mayroon ang nanay mo?",
+      "tl": "Anong katangiang tapat ang mayroon ang nanay mo?",
       "tag": "values"
     },
     {
@@ -2542,23 +2542,23 @@
       "tag": "story"
     },
     {
-      "en": "What is something important you learned about food?",
-      "tl": "Anong importante na bagay ang natutunan mo tungkol sa pagkain?",
+      "en": "What did you learn about games that was ordinary?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa laro na ordinaryo?",
       "tag": "taste"
     },
     {
-      "en": "What is something strange about the beach?",
-      "tl": "Anong kakaiba na bagay ang masasabi mo tungkol sa beach?",
+      "en": "What about a favorite cafe feels quiet to you?",
+      "tl": "Anong bagay tungkol sa paboritong cafe ang tahimik para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is something surprising you learned about music?",
-      "tl": "Anong nakakagulat na bagay ang natutunan mo tungkol sa musika?",
+      "en": "What did you learn about music that was surprising?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa musika na nakakagulat?",
       "tag": "taste"
     },
     {
       "en": "What is a brave trait your mother has?",
-      "tl": "Anong matapang na trait ang mayroon ang nanay mo?",
+      "tl": "Anong katangiang matapang ang mayroon ang nanay mo?",
       "tag": "values"
     },
     {
@@ -2572,13 +2572,13 @@
       "tag": "self"
     },
     {
-      "en": "What is a freeing lesson your neighborhood taught you?",
-      "tl": "Ano ang isang nakakalaya na aral na itinuro ng kapitbahayan mo?",
+      "en": "What is a lesson your class taught you that was freeing?",
+      "tl": "Anong aral ang itinuro sa iyo ng klase mo na nakakalaya?",
       "tag": "values"
     },
     {
-      "en": "What is a freeing lesson you learned in college?",
-      "tl": "Ano ang isang nakakalaya na aral na natutunan mo noong college?",
+      "en": "What is a lesson from college that felt big?",
+      "tl": "Anong aral ang natutunan mo noong college na malaki?",
       "tag": "story"
     },
     {
@@ -2588,7 +2588,7 @@
     },
     {
       "en": "What is a kind trait you inherited from your father?",
-      "tl": "Anong mabait na trait ang namana mo sa tatay mo?",
+      "tl": "Anong katangiang mabait ang namana mo sa tatay mo?",
       "tag": "story"
     },
     {
@@ -2608,7 +2608,7 @@
     },
     {
       "en": "What is a brave trait you inherited from your father?",
-      "tl": "Anong matapang na trait ang namana mo sa tatay mo?",
+      "tl": "Anong katangiang matapang ang namana mo sa tatay mo?",
       "tag": "story"
     },
     {
@@ -2623,7 +2623,7 @@
     },
     {
       "en": "What is a truthful trait you inherited from your grandfather?",
-      "tl": "Anong tapat na trait ang namana mo sa lolo mo?",
+      "tl": "Anong katangiang tapat ang namana mo sa lolo mo?",
       "tag": "story"
     },
     {
@@ -2647,8 +2647,8 @@
       "tag": "story"
     },
     {
-      "en": "What is something surprising you learned about movies?",
-      "tl": "Anong nakakagulat na bagay ang natutunan mo tungkol sa movies?",
+      "en": "What did you learn about music that was funny?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa musika na nakakatawa?",
       "tag": "taste"
     },
     {
@@ -2657,23 +2657,23 @@
       "tag": "values"
     },
     {
-      "en": "What is something beautiful about your old school?",
-      "tl": "Anong maganda na bagay ang masasabi mo tungkol sa dating school mo?",
+      "en": "What about your hometown feels quiet to you?",
+      "tl": "Anong bagay tungkol sa probinsya mo ang tahimik para sa iyo?",
       "tag": "taste"
     },
     {
       "en": "What is a calm trait your best friend has?",
-      "tl": "Anong kalmado na trait ang mayroon ang best friend mo?",
+      "tl": "Anong katangiang kalmado ang mayroon ang best friend mo?",
       "tag": "values"
     },
     {
-      "en": "What is a painful lesson your barkada taught you?",
-      "tl": "Ano ang isang masakit na aral na itinuro ng barkada mo?",
+      "en": "What is a lesson your workplace taught you that was painful?",
+      "tl": "Anong aral ang itinuro sa iyo ng trabaho mo na masakit?",
       "tag": "values"
     },
     {
       "en": "What is a texture you would miss the most?",
-      "tl": "Anong texture ang pinakamamimiss mo?",
+      "tl": "Anong texture ang pinakamimiss mo?",
       "tag": "self"
     },
     {
@@ -2737,8 +2737,8 @@
       "tag": "story"
     },
     {
-      "en": "What is a freeing lesson you learned in high school?",
-      "tl": "Ano ang isang nakakalaya na aral na natutunan mo noong high school?",
+      "en": "What is a lesson from college that felt simple?",
+      "tl": "Anong aral ang natutunan mo noong college na simple?",
       "tag": "story"
     },
     {
@@ -2768,17 +2768,17 @@
     },
     {
       "en": "What is a loyal trait you inherited from your father?",
-      "tl": "Anong loyal na trait ang namana mo sa tatay mo?",
+      "tl": "Anong katangiang loyal ang namana mo sa tatay mo?",
       "tag": "story"
     },
     {
       "en": "What is a curious trait you inherited from your aunt?",
-      "tl": "Anong curious na trait ang namana mo sa tita mo?",
+      "tl": "Anong katangiang curious ang namana mo sa tita mo?",
       "tag": "story"
     },
     {
-      "en": "What is something ordinary you learned about books?",
-      "tl": "Anong ordinaryo na bagay ang natutunan mo tungkol sa libro?",
+      "en": "What did you learn about games that was memorable?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa laro na hindi malilimutan?",
       "tag": "taste"
     },
     {
@@ -2787,8 +2787,8 @@
       "tag": "story"
     },
     {
-      "en": "What is something strange you learned about books?",
-      "tl": "Anong kakaiba na bagay ang natutunan mo tungkol sa libro?",
+      "en": "What did you learn about sports that was ordinary?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa sports na ordinaryo?",
       "tag": "taste"
     },
     {
@@ -2807,13 +2807,13 @@
       "tag": "values"
     },
     {
-      "en": "What is something ordinary you learned about music?",
-      "tl": "Anong ordinaryo na bagay ang natutunan mo tungkol sa musika?",
+      "en": "What did you learn about books that was important?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa libro na importante?",
       "tag": "taste"
     },
     {
-      "en": "What is something quiet about a favorite cafe?",
-      "tl": "Anong tahimik na bagay ang masasabi mo tungkol sa paboritong cafe?",
+      "en": "What about a busy market feels lively to you?",
+      "tl": "Anong bagay tungkol sa palengke ang masigla para sa iyo?",
       "tag": "taste"
     },
     {
@@ -2862,13 +2862,13 @@
       "tag": "self"
     },
     {
-      "en": "What is something painful you learned about sports?",
-      "tl": "Anong masakit na bagay ang natutunan mo tungkol sa sports?",
+      "en": "What did you learn about movies that was strange?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa movies na kakaiba?",
       "tag": "taste"
     },
     {
       "en": "What is a truthful trait you inherited from your grandmother?",
-      "tl": "Anong tapat na trait ang namana mo sa lola mo?",
+      "tl": "Anong katangiang tapat ang namana mo sa lola mo?",
       "tag": "story"
     },
     {
@@ -2923,22 +2923,22 @@
     },
     {
       "en": "What is a curious trait your sibling has?",
-      "tl": "Anong curious na trait ang mayroon ang kapatid mo?",
+      "tl": "Anong katangiang curious ang mayroon ang kapatid mo?",
       "tag": "values"
     },
     {
       "en": "What is a creative trait you inherited from your sibling?",
-      "tl": "Anong creative na trait ang namana mo sa kapatid mo?",
+      "tl": "Anong katangiang creative ang namana mo sa kapatid mo?",
       "tag": "story"
     },
     {
-      "en": "What is a gentle lesson your church taught you?",
-      "tl": "Ano ang isang mahinahon na aral na itinuro ng simbahan mo?",
+      "en": "What is a lesson your church taught you that was gentle?",
+      "tl": "Anong aral ang itinuro sa iyo ng simbahan mo na mahinahon?",
       "tag": "values"
     },
     {
-      "en": "What is a memorable lesson your barkada taught you?",
-      "tl": "Ano ang isang hindi malilimutan na aral na itinuro ng barkada mo?",
+      "en": "What is a lesson your family taught you that was surprising?",
+      "tl": "Anong aral ang itinuro sa iyo ng pamilya mo na nakakagulat?",
       "tag": "values"
     },
     {
@@ -2962,13 +2962,13 @@
       "tag": "story"
     },
     {
-      "en": "What is something peaceful about your grandmother's house?",
-      "tl": "Anong payapa na bagay ang masasabi mo tungkol sa bahay ng lola mo?",
+      "en": "What about your hometown feels strange to you?",
+      "tl": "Anong bagay tungkol sa probinsya mo ang kakaiba para sa iyo?",
       "tag": "taste"
     },
     {
       "en": "What is a calm trait your partner has?",
-      "tl": "Anong kalmado na trait ang mayroon ang partner mo?",
+      "tl": "Anong katangiang kalmado ang mayroon ang partner mo?",
       "tag": "values"
     },
     {
@@ -2977,28 +2977,28 @@
       "tag": "story"
     },
     {
-      "en": "What is a freeing lesson you learned in your first job?",
-      "tl": "Ano ang isang nakakalaya na aral na natutunan mo noong first job?",
+      "en": "What is a lesson from college that felt gentle?",
+      "tl": "Anong aral ang natutunan mo noong college na mahinahon?",
       "tag": "story"
     },
     {
-      "en": "What is a big lesson you learned in your first job?",
-      "tl": "Ano ang isang malaki na aral na natutunan mo noong first job?",
+      "en": "What is a lesson from the past year that felt surprising?",
+      "tl": "Anong aral ang natutunan mo noong nakaraang taon na nakakagulat?",
       "tag": "story"
     },
     {
       "en": "What is a brave trait you inherited from your grandmother?",
-      "tl": "Anong matapang na trait ang namana mo sa lola mo?",
+      "tl": "Anong katangiang matapang ang namana mo sa lola mo?",
       "tag": "story"
     },
     {
       "en": "What is a loyal trait your sibling has?",
-      "tl": "Anong loyal na trait ang mayroon ang kapatid mo?",
+      "tl": "Anong katangiang loyal ang mayroon ang kapatid mo?",
       "tag": "values"
     },
     {
       "en": "What is a creative trait your teacher has?",
-      "tl": "Anong creative na trait ang mayroon ang teacher mo?",
+      "tl": "Anong katangiang creative ang mayroon ang teacher mo?",
       "tag": "values"
     },
     {
@@ -3012,8 +3012,8 @@
       "tag": "story"
     },
     {
-      "en": "What is something ordinary you learned about sports?",
-      "tl": "Anong ordinaryo na bagay ang natutunan mo tungkol sa sports?",
+      "en": "What did you learn about games that was painful?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa laro na masakit?",
       "tag": "taste"
     },
     {
@@ -3022,13 +3022,13 @@
       "tag": "taste"
     },
     {
-      "en": "What is something ordinary you learned about movies?",
-      "tl": "Anong ordinaryo na bagay ang natutunan mo tungkol sa movies?",
+      "en": "What did you learn about games that was surprising?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa laro na nakakagulat?",
       "tag": "taste"
     },
     {
-      "en": "What is something familiar about your old school?",
-      "tl": "Anong pamilyar na bagay ang masasabi mo tungkol sa dating school mo?",
+      "en": "What about a favorite cafe feels beautiful to you?",
+      "tl": "Anong bagay tungkol sa paboritong cafe ang maganda para sa iyo?",
       "tag": "taste"
     },
     {
@@ -3037,18 +3037,18 @@
       "tag": "dreams"
     },
     {
-      "en": "What is something peaceful about the beach?",
-      "tl": "Anong payapa na bagay ang masasabi mo tungkol sa beach?",
+      "en": "What about your grandmother's house feels beautiful to you?",
+      "tl": "Anong bagay tungkol sa bahay ng lola mo ang maganda para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is something peaceful about your hometown?",
-      "tl": "Anong payapa na bagay ang masasabi mo tungkol sa probinsya mo?",
+      "en": "What about your hometown feels familiar to you?",
+      "tl": "Anong bagay tungkol sa probinsya mo ang pamilyar para sa iyo?",
       "tag": "taste"
     },
     {
       "en": "What is a brave trait you inherited from your grandfather?",
-      "tl": "Anong matapang na trait ang namana mo sa lolo mo?",
+      "tl": "Anong katangiang matapang ang namana mo sa lolo mo?",
       "tag": "story"
     },
     {
@@ -3057,8 +3057,8 @@
       "tag": "story"
     },
     {
-      "en": "What is something nostalgic about your grandmother's house?",
-      "tl": "Anong nostalgic na bagay ang masasabi mo tungkol sa bahay ng lola mo?",
+      "en": "What about the beach feels nostalgic to you?",
+      "tl": "Anong bagay tungkol sa beach ang nostalgic para sa iyo?",
       "tag": "taste"
     },
     {
@@ -3082,18 +3082,18 @@
       "tag": "dreams"
     },
     {
-      "en": "What is something crowded about a favorite cafe?",
-      "tl": "Anong masikip na bagay ang masasabi mo tungkol sa paboritong cafe?",
+      "en": "What about the beach feels peaceful to you?",
+      "tl": "Anong bagay tungkol sa beach ang payapa para sa iyo?",
       "tag": "taste"
     },
     {
-      "en": "What is something important you learned about books?",
-      "tl": "Anong importante na bagay ang natutunan mo tungkol sa libro?",
+      "en": "What did you learn about games that was strange?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa laro na kakaiba?",
       "tag": "taste"
     },
     {
       "en": "What is a truthful trait your teacher has?",
-      "tl": "Anong tapat na trait ang mayroon ang teacher mo?",
+      "tl": "Anong katangiang tapat ang mayroon ang teacher mo?",
       "tag": "values"
     },
     {
@@ -3113,7 +3113,7 @@
     },
     {
       "en": "What is a loyal trait you inherited from your grandfather?",
-      "tl": "Anong loyal na trait ang namana mo sa lolo mo?",
+      "tl": "Anong katangiang loyal ang namana mo sa lolo mo?",
       "tag": "story"
     },
     {
@@ -3122,8 +3122,8 @@
       "tag": "taste"
     },
     {
-      "en": "What is something painful you learned about movies?",
-      "tl": "Anong masakit na bagay ang natutunan mo tungkol sa movies?",
+      "en": "What did you learn about movies that was useful?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa movies na kapaki-pakinabang?",
       "tag": "taste"
     },
     {
@@ -3132,8 +3132,8 @@
       "tag": "taste"
     },
     {
-      "en": "What is a gentle lesson your family taught you?",
-      "tl": "Ano ang isang mahinahon na aral na itinuro ng pamilya mo?",
+      "en": "What is a lesson your church taught you that was funny?",
+      "tl": "Anong aral ang itinuro sa iyo ng simbahan mo na nakakatawa?",
       "tag": "values"
     },
     {
@@ -3143,7 +3143,7 @@
     },
     {
       "en": "What is a loyal trait your teacher has?",
-      "tl": "Anong loyal na trait ang mayroon ang teacher mo?",
+      "tl": "Anong katangiang loyal ang mayroon ang teacher mo?",
       "tag": "values"
     },
     {
@@ -3182,8 +3182,8 @@
       "tag": "dreams"
     },
     {
-      "en": "What is something painful you learned about food?",
-      "tl": "Anong masakit na bagay ang natutunan mo tungkol sa pagkain?",
+      "en": "What did you learn about movies that was painful?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa movies na masakit?",
       "tag": "taste"
     },
     {
@@ -3197,13 +3197,13 @@
       "tag": "taste"
     },
     {
-      "en": "What is a memorable lesson your workplace taught you?",
-      "tl": "Ano ang isang hindi malilimutan na aral na itinuro ng trabaho mo?",
+      "en": "What is a lesson your family taught you that was funny?",
+      "tl": "Anong aral ang itinuro sa iyo ng pamilya mo na nakakatawa?",
       "tag": "values"
     },
     {
-      "en": "What is a simple lesson you learned in high school?",
-      "tl": "Ano ang isang simple na aral na natutunan mo noong high school?",
+      "en": "What is a lesson from your first job that felt funny?",
+      "tl": "Anong aral ang natutunan mo noong first job na nakakatawa?",
       "tag": "story"
     },
     {
@@ -3212,8 +3212,8 @@
       "tag": "story"
     },
     {
-      "en": "What is something memorable you learned about games?",
-      "tl": "Anong hindi malilimutan na bagay ang natutunan mo tungkol sa laro?",
+      "en": "What did you learn about food that was funny?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa pagkain na nakakatawa?",
       "tag": "taste"
     },
     {
@@ -3222,13 +3222,13 @@
       "tag": "quirks"
     },
     {
-      "en": "What is a simple lesson your workplace taught you?",
-      "tl": "Ano ang isang simple na aral na itinuro ng trabaho mo?",
+      "en": "What is a lesson your neighborhood taught you that was memorable?",
+      "tl": "Anong aral ang itinuro sa iyo ng kapitbahayan mo na hindi malilimutan?",
       "tag": "values"
     },
     {
-      "en": "What is something crowded about your hometown?",
-      "tl": "Anong masikip na bagay ang masasabi mo tungkol sa probinsya mo?",
+      "en": "What about your grandmother's house feels quiet to you?",
+      "tl": "Anong bagay tungkol sa bahay ng lola mo ang tahimik para sa iyo?",
       "tag": "taste"
     },
     {
@@ -3238,12 +3238,12 @@
     },
     {
       "en": "What is a funny trait your father has?",
-      "tl": "Anong nakakatawa na trait ang mayroon ang tatay mo?",
+      "tl": "Anong katangiang nakakatawa ang mayroon ang tatay mo?",
       "tag": "values"
     },
     {
       "en": "What is a loyal trait your partner has?",
-      "tl": "Anong loyal na trait ang mayroon ang partner mo?",
+      "tl": "Anong katangiang loyal ang mayroon ang partner mo?",
       "tag": "values"
     },
     {
@@ -3277,8 +3277,8 @@
       "tag": "story"
     },
     {
-      "en": "What is a big lesson you learned in childhood?",
-      "tl": "Ano ang isang malaki na aral na natutunan mo noong pagkabata?",
+      "en": "What is a lesson from your first job that felt big?",
+      "tl": "Anong aral ang natutunan mo noong first job na malaki?",
       "tag": "story"
     },
     {
@@ -3288,17 +3288,17 @@
     },
     {
       "en": "What is a calm trait your mother has?",
-      "tl": "Anong kalmado na trait ang mayroon ang nanay mo?",
+      "tl": "Anong katangiang kalmado ang mayroon ang nanay mo?",
       "tag": "values"
     },
     {
-      "en": "What is something funny you learned about movies?",
-      "tl": "Anong nakakatawa na bagay ang natutunan mo tungkol sa movies?",
+      "en": "What did you learn about food that was important?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa pagkain na importante?",
       "tag": "taste"
     },
     {
-      "en": "What is something peaceful about your old school?",
-      "tl": "Anong payapa na bagay ang masasabi mo tungkol sa dating school mo?",
+      "en": "What about your grandmother's house feels crowded to you?",
+      "tl": "Anong bagay tungkol sa bahay ng lola mo ang masikip para sa iyo?",
       "tag": "taste"
     },
     {
@@ -3307,8 +3307,8 @@
       "tag": "values"
     },
     {
-      "en": "What is a surprising lesson you learned in childhood?",
-      "tl": "Ano ang isang nakakagulat na aral na natutunan mo noong pagkabata?",
+      "en": "What is a lesson from childhood that felt simple?",
+      "tl": "Anong aral ang natutunan mo noong pagkabata na simple?",
       "tag": "story"
     },
     {
@@ -3318,12 +3318,12 @@
     },
     {
       "en": "What is a brave trait your best friend has?",
-      "tl": "Anong matapang na trait ang mayroon ang best friend mo?",
+      "tl": "Anong katangiang matapang ang mayroon ang best friend mo?",
       "tag": "values"
     },
     {
       "en": "What is a funny trait you inherited from your aunt?",
-      "tl": "Anong nakakatawa na trait ang namana mo sa tita mo?",
+      "tl": "Anong katangiang nakakatawa ang namana mo sa tita mo?",
       "tag": "story"
     },
     {
@@ -3338,7 +3338,7 @@
     },
     {
       "en": "What is a calm trait you inherited from your sibling?",
-      "tl": "Anong kalmado na trait ang namana mo sa kapatid mo?",
+      "tl": "Anong katangiang kalmado ang namana mo sa kapatid mo?",
       "tag": "story"
     },
     {
@@ -3348,7 +3348,7 @@
     },
     {
       "en": "What is a funny trait your teacher has?",
-      "tl": "Anong nakakatawa na trait ang mayroon ang teacher mo?",
+      "tl": "Anong katangiang nakakatawa ang mayroon ang teacher mo?",
       "tag": "values"
     },
     {
@@ -3362,8 +3362,8 @@
       "tag": "story"
     },
     {
-      "en": "What is a memorable lesson you learned in the past year?",
-      "tl": "Ano ang isang hindi malilimutan na aral na natutunan mo noong nakaraang taon?",
+      "en": "What is a lesson from childhood that felt freeing?",
+      "tl": "Anong aral ang natutunan mo noong pagkabata na nakakalaya?",
       "tag": "story"
     },
     {
@@ -3373,7 +3373,7 @@
     },
     {
       "en": "What is a creative trait your father has?",
-      "tl": "Anong creative na trait ang mayroon ang tatay mo?",
+      "tl": "Anong katangiang creative ang mayroon ang tatay mo?",
       "tag": "values"
     },
     {
@@ -3387,8 +3387,8 @@
       "tag": "values"
     },
     {
-      "en": "What is something familiar about your grandmother's house?",
-      "tl": "Anong pamilyar na bagay ang masasabi mo tungkol sa bahay ng lola mo?",
+      "en": "What about your old school feels lively to you?",
+      "tl": "Anong bagay tungkol sa dating school mo ang masigla para sa iyo?",
       "tag": "taste"
     },
     {
@@ -3398,7 +3398,7 @@
     },
     {
       "en": "What is a curious trait you inherited from your sibling?",
-      "tl": "Anong curious na trait ang namana mo sa kapatid mo?",
+      "tl": "Anong katangiang curious ang namana mo sa kapatid mo?",
       "tag": "story"
     },
     {
@@ -3412,8 +3412,8 @@
       "tag": "values"
     },
     {
-      "en": "What is a painful lesson your neighborhood taught you?",
-      "tl": "Ano ang isang masakit na aral na itinuro ng kapitbahayan mo?",
+      "en": "What is a lesson your workplace taught you that was big?",
+      "tl": "Anong aral ang itinuro sa iyo ng trabaho mo na malaki?",
       "tag": "values"
     },
     {
@@ -3428,7 +3428,7 @@
     },
     {
       "en": "What is a truthful trait you inherited from your mother?",
-      "tl": "Anong tapat na trait ang namana mo sa nanay mo?",
+      "tl": "Anong katangiang tapat ang namana mo sa nanay mo?",
       "tag": "story"
     },
     {
@@ -3468,7 +3468,7 @@
     },
     {
       "en": "What is a calm trait you inherited from your mother?",
-      "tl": "Anong kalmado na trait ang namana mo sa nanay mo?",
+      "tl": "Anong katangiang kalmado ang namana mo sa nanay mo?",
       "tag": "story"
     },
     {
@@ -3477,13 +3477,13 @@
       "tag": "taste"
     },
     {
-      "en": "What is something quiet about your old school?",
-      "tl": "Anong tahimik na bagay ang masasabi mo tungkol sa dating school mo?",
+      "en": "What about a busy market feels quiet to you?",
+      "tl": "Anong bagay tungkol sa palengke ang tahimik para sa iyo?",
       "tag": "taste"
     },
     {
       "en": "What is a smell you would miss the most?",
-      "tl": "Anong amoy ang pinakamamimiss mo?",
+      "tl": "Anong amoy ang pinakamimiss mo?",
       "tag": "self"
     },
     {
@@ -3492,8 +3492,8 @@
       "tag": "taste"
     },
     {
-      "en": "What is a surprising lesson your class taught you?",
-      "tl": "Ano ang isang nakakagulat na aral na itinuro ng klase mo?",
+      "en": "What is a lesson your barkada taught you that was surprising?",
+      "tl": "Anong aral ang itinuro sa iyo ng barkada mo na nakakagulat?",
       "tag": "values"
     },
     {
@@ -3512,13 +3512,13 @@
       "tag": "values"
     },
     {
-      "en": "What is a simple lesson you learned in the past year?",
-      "tl": "Ano ang isang simple na aral na natutunan mo noong nakaraang taon?",
+      "en": "What is a lesson from your first job that felt simple?",
+      "tl": "Anong aral ang natutunan mo noong first job na simple?",
       "tag": "story"
     },
     {
       "en": "What is a kind trait you inherited from your grandmother?",
-      "tl": "Anong mabait na trait ang namana mo sa lola mo?",
+      "tl": "Anong katangiang mabait ang namana mo sa lola mo?",
       "tag": "story"
     },
     {
@@ -3547,13 +3547,13 @@
       "tag": "self"
     },
     {
-      "en": "What is a simple lesson you learned in childhood?",
-      "tl": "Ano ang isang simple na aral na natutunan mo noong pagkabata?",
+      "en": "What is a lesson from your first job that felt surprising?",
+      "tl": "Anong aral ang natutunan mo noong first job na nakakagulat?",
       "tag": "story"
     },
     {
-      "en": "What is something useful you learned about movies?",
-      "tl": "Anong kapaki-pakinabang na bagay ang natutunan mo tungkol sa movies?",
+      "en": "What did you learn about books that was funny?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa libro na nakakatawa?",
       "tag": "taste"
     },
     {
@@ -3562,8 +3562,8 @@
       "tag": "story"
     },
     {
-      "en": "What is something useful you learned about games?",
-      "tl": "Anong kapaki-pakinabang na bagay ang natutunan mo tungkol sa laro?",
+      "en": "What did you learn about books that was useful?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa libro na kapaki-pakinabang?",
       "tag": "taste"
     },
     {
@@ -3573,12 +3573,12 @@
     },
     {
       "en": "What is a brave trait your partner has?",
-      "tl": "Anong matapang na trait ang mayroon ang partner mo?",
+      "tl": "Anong katangiang matapang ang mayroon ang partner mo?",
       "tag": "values"
     },
     {
       "en": "What is a loyal trait you inherited from your grandmother?",
-      "tl": "Anong loyal na trait ang namana mo sa lola mo?",
+      "tl": "Anong katangiang loyal ang namana mo sa lola mo?",
       "tag": "story"
     }
   ]

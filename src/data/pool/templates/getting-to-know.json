@@ -108,7 +108,7 @@
     {
       "tag": "dreams",
       "en": "What is one step you are taking toward {goal}?",
-      "tl": "Anong hakbang ang ginagawa mo para sa {goal}?"
+      "tl": "Anong hakbang ang ginagawa mo patungo sa {goal}?"
     },
     {
       "tag": "story",
@@ -148,12 +148,12 @@
     {
       "tag": "values",
       "en": "What is a {kindness} thing someone did for you recently?",
-      "tl": "Anong {kindness} na bagay ang ginawa sa iyo ng isang tao kamakailan?"
+      "tl": "Anong bagay ang ginawa sa iyo ng isang tao kamakailan na {kindness}?"
     },
     {
       "tag": "self",
       "en": "What is a {sense} you would miss the most?",
-      "tl": "Anong {sense} ang pinakamamimiss mo?"
+      "tl": "Anong {sense} ang pinakamimiss mo?"
     },
     {
       "tag": "values",
@@ -163,7 +163,7 @@
     {
       "tag": "story",
       "en": "What is a {quality} trait you inherited from your {relative}?",
-      "tl": "Anong {quality} na trait ang namana mo sa {relative} mo?"
+      "tl": "Anong katangiang {quality} ang namana mo sa {relative} mo?"
     },
     {
       "tag": "taste",
@@ -173,7 +173,7 @@
     {
       "tag": "values",
       "en": "What is a {quality} trait your {person} has?",
-      "tl": "Anong {quality} na trait ang mayroon ang {person} mo?"
+      "tl": "Anong katangiang {quality} ang mayroon ang {person} mo?"
     },
     {
       "tag": "story",
@@ -217,8 +217,8 @@
     },
     {
       "tag": "taste",
-      "en": "What is something {placeAdj} about {place}?",
-      "tl": "Anong {placeAdj} na bagay ang masasabi mo tungkol sa {place}?"
+      "en": "What about {place} feels {placeAdj} to you?",
+      "tl": "Anong bagay tungkol sa {place} ang {placeAdj} para sa iyo?"
     },
     {
       "tag": "taste",
@@ -232,13 +232,13 @@
     },
     {
       "tag": "story",
-      "en": "What is a {lessonAdj} lesson you learned in {era}?",
-      "tl": "Ano ang isang {lessonAdj} na aral na natutunan mo noong {era}?"
+      "en": "What is a lesson from {era} that felt {lessonAdj}?",
+      "tl": "Anong aral ang natutunan mo noong {era} na {lessonAdj}?"
     },
     {
       "tag": "taste",
-      "en": "What is something {thingAdj} you learned about {topic}?",
-      "tl": "Anong {thingAdj} na bagay ang natutunan mo tungkol sa {topic}?"
+      "en": "What did you learn about {topic} that was {thingAdj}?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa {topic} na {thingAdj}?"
     },
     {
       "tag": "story",
@@ -252,8 +252,8 @@
     },
     {
       "tag": "values",
-      "en": "What is a {lessonAdj} lesson your {group} taught you?",
-      "tl": "Ano ang isang {lessonAdj} na aral na itinuro ng {group} mo?"
+      "en": "What is a lesson your {group} taught you that was {lessonAdj}?",
+      "tl": "Anong aral ang itinuro sa iyo ng {group} mo na {lessonAdj}?"
     }
   ]
 }

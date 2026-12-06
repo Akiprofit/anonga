@@ -98,14 +98,14 @@
     {
       "tag": "values",
       "tagBy": "topic",
-      "en": "What is the most {adj} thing about {topic}?",
-      "tl": "Ano ang pinaka-{adj} na bagay tungkol sa {topic}?"
+      "en": "What is something really {adj} about {topic}?",
+      "tl": "Ano ang isang bagay na talagang {adj} tungkol sa {topic}?"
     },
     {
       "tag": "growth",
       "tagBy": "topic",
-      "en": "What is the most {adj} thing you have learned about {topic}?",
-      "tl": "Ano ang pinaka-{adj} na natutunan mo tungkol sa {topic}?"
+      "en": "What have you learned about {topic} that was really {adj}?",
+      "tl": "Ano ang natutunan mo tungkol sa {topic} na talagang {adj}?"
     },
     {
       "tag": "love",
@@ -134,8 +134,8 @@
     {
       "tag": "growth",
       "tagBy": "person",
-      "en": "What is the most {adj} advice your {person} ever gave you?",
-      "tl": "Ano ang pinaka-{adj} na payong ibinigay sa iyo ng {person}?"
+      "en": "What advice did your {person} give you that was really {adj}?",
+      "tl": "Ano ang payong ibinigay sa iyo ng {person} na talagang {adj}?"
     },
     {
       "tag": "love",
@@ -167,7 +167,7 @@
     {
       "tag": "self",
       "en": "What is a {subject} you think about more than you admit to your {confidant}?",
-      "tl": "Anong {subject} ang mas madalas mong iniisip kaysa inaamin mo sa {confidant}?"
+      "tl": "Anong {subject} ang mas madalas mong iniisip kaysa sa inaamin mo sa {confidant}?"
     },
     {
       "tag": "self",
@@ -183,7 +183,7 @@
     {
       "tag": "self",
       "en": "What is the most {adj} part of being {role}?",
-      "tl": "Ano ang pinaka-{adj} na bahagi ng pagiging {role}?"
+      "tl": "Ano ang talagang {adj} sa pagiging {role}?"
     },
     {
       "tag": "past",
@@ -203,8 +203,8 @@
     },
     {
       "tag": "growth",
-      "en": "What is the {adj} thing about this season of your life?",
-      "tl": "Ano ang pinaka-{adj} na bagay sa season na ito ng buhay mo?"
+      "en": "What is something really {adj} about this season of your life?",
+      "tl": "Ano ang isang bagay sa season na ito ng buhay mo na talagang {adj}?"
     }
   ]
 }

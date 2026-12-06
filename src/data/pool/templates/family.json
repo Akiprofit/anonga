@@ -66,7 +66,7 @@
     {
       "tag": "conflict",
       "en": "What is a disagreement your family handles well?",
-      "tl": "Anong hindi pagkakasundo ang maayos na hinaharap ng pamilya mo?"
+      "tl": "Anong hindi pagkakasundo ang kayang ayusin ng pamilya mo?"
     },
     {
       "tag": "home",
@@ -111,7 +111,7 @@
     {
       "tag": "parents",
       "en": "What is a story you want to ask your {relative} about?",
-      "tl": "Anong kwento ang gusto mong itanong sa {relative} mo?"
+      "tl": "Anong kuwento ang gusto mong itanong tungkol sa {relative} mo?"
     },
     {
       "tag": "siblings",

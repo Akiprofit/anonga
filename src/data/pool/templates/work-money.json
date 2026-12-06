@@ -91,7 +91,7 @@
     {
       "tag": "failure",
       "en": "What is a risk you are glad you took?",
-      "tl": "Anong risk ang natutuwa kang tinanggap mo?"
+      "tl": "Anong risk ang tinanggap mo na hindi mo pinagsisisihan?"
     },
     {
       "tag": "balance",
@@ -101,7 +101,7 @@
     {
       "tag": "growth",
       "en": "What is the best advice you got from a {person}?",
-      "tl": "Ano ang pinakamagandang payong natanggap mo mula sa {person}?"
+      "tl": "Ano ang pinakamagandang payo na natanggap mo mula sa {person}?"
     },
     {
       "tag": "dream",
@@ -181,7 +181,7 @@
     {
       "tag": "growth",
       "en": "What are you better at than last year?",
-      "tl": "Sa ano ka mas magaling ngayon kaysa noong nakaraang taon?"
+      "tl": "Sa aling bagay ka mas magaling ngayon kaysa noong nakaraang taon?"
     },
     {
       "tag": "dream",

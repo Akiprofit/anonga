@@ -35,13 +35,13 @@
     },
     {
       "tag": "loyalty",
-      "en": "What is something really {trait} a friend can do?",
-      "tl": "Anong bagay ang talagang {trait} na pwedeng gawin ng kaibigan?"
+      "en": "What is something a friend does that is really {trait}?",
+      "tl": "Anong bagay ang ginagawa ng isang kaibigan na talagang {trait}?"
     },
     {
       "tag": "history",
       "en": "What is one {memoryAdj} memory you have with your friends?",
-      "tl": "Anong {memoryAdj} na alaala ang naaalala mo kasama ng mga kaibigan mo?"
+      "tl": "Anong alaala kasama ng mga kaibigan mo ang {memoryAdj}?"
     },
     {
       "tag": "distance",
@@ -161,7 +161,7 @@
     {
       "tag": "history",
       "en": "What is one {memoryAdj} story you always tell?",
-      "tl": "Anong {memoryAdj} na kwento ang lagi mong ikinukwento?"
+      "tl": "Anong kuwento ang lagi mong ikinukuwento na {memoryAdj}?"
     },
     {
       "tag": "distance",

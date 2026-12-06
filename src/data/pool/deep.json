@@ -22,7 +22,7 @@
     },
     {
       "en": "What is the most freeing part of being a sibling?",
-      "tl": "Ano ang pinaka-nakakalaya na bahagi ng pagiging kapatid?",
+      "tl": "Ano ang talagang nakakalaya sa pagiging kapatid?",
       "tag": "self"
     },
     {
@@ -31,14 +31,14 @@
       "tag": "self"
     },
     {
-      "en": "What is the most unexpected thing you have learned about growing up?",
-      "tl": "Ano ang pinaka-hindi inaasahan na natutunan mo tungkol sa paglaki?",
-      "tag": "growth"
+      "en": "What have you learned about money that was really difficult?",
+      "tl": "Ano ang natutunan mo tungkol sa pera na talagang mahirap?",
+      "tag": "values"
     },
     {
-      "en": "What is the most beautiful thing you have learned about forgiveness?",
-      "tl": "Ano ang pinaka-maganda na natutunan mo tungkol sa kapatawaran?",
-      "tag": "growth"
+      "en": "What have you learned about yourself that was really comforting?",
+      "tl": "Ano ang natutunan mo tungkol sa sarili mo na talagang nakakagaan?",
+      "tag": "self"
     },
     {
       "en": "What kind of love shows up when you think about love?",
@@ -51,8 +51,8 @@
       "tag": "love"
     },
     {
-      "en": "What is the most surprising thing about growing up?",
-      "tl": "Ano ang pinaka-nakakagulat na bagay tungkol sa paglaki?",
+      "en": "What is something really surprising about growing up?",
+      "tl": "Ano ang isang bagay na talagang nakakagulat tungkol sa paglaki?",
       "tag": "growth"
     },
     {
@@ -61,9 +61,9 @@
       "tag": "past"
     },
     {
-      "en": "What is the most surprising advice your partner ever gave you?",
-      "tl": "Ano ang pinaka-nakakagulat na payong ibinigay sa iyo ng partner mo?",
-      "tag": "love"
+      "en": "What advice did your mother give you that was really difficult?",
+      "tl": "Ano ang payong ibinigay sa iyo ng nanay mo na talagang mahirap?",
+      "tag": "family"
     },
     {
       "en": "How do you know when you are most yourself around your father?",
@@ -111,8 +111,8 @@
       "tag": "self"
     },
     {
-      "en": "What is the most surprising thing you have learned about love?",
-      "tl": "Ano ang pinaka-nakakagulat na natutunan mo tungkol sa pag-ibig?",
+      "en": "What have you learned about love that was really surprising?",
+      "tl": "Ano ang natutunan mo tungkol sa pag-ibig na talagang nakakagulat?",
       "tag": "love"
     },
     {
@@ -131,8 +131,8 @@
       "tag": "growth"
     },
     {
-      "en": "What is the most beautiful advice your partner ever gave you?",
-      "tl": "Ano ang pinaka-maganda na payong ibinigay sa iyo ng partner mo?",
+      "en": "What advice did your best friend give you that was really unexpected?",
+      "tl": "Ano ang payong ibinigay sa iyo ng best friend mo na talagang hindi inaasahan?",
       "tag": "love"
     },
     {
@@ -177,7 +177,7 @@
     },
     {
       "en": "What is a dream you think about more than you admit to your best friend?",
-      "tl": "Anong pangarap ang mas madalas mong iniisip kaysa inaamin mo sa best friend mo?",
+      "tl": "Anong pangarap ang mas madalas mong iniisip kaysa sa inaamin mo sa best friend mo?",
       "tag": "self"
     },
     {
@@ -187,7 +187,7 @@
     },
     {
       "en": "What is a fear you think about more than you admit to your best friend?",
-      "tl": "Anong takot ang mas madalas mong iniisip kaysa inaamin mo sa best friend mo?",
+      "tl": "Anong takot ang mas madalas mong iniisip kaysa sa inaamin mo sa best friend mo?",
       "tag": "self"
     },
     {
@@ -211,18 +211,18 @@
       "tag": "family"
     },
     {
-      "en": "What is the difficult thing about this season of your life?",
-      "tl": "Ano ang pinaka-mahirap na bagay sa season na ito ng buhay mo?",
+      "en": "What is something really difficult about this season of your life?",
+      "tl": "Ano ang isang bagay sa season na ito ng buhay mo na talagang mahirap?",
       "tag": "growth"
     },
     {
       "en": "What is a worry you think about more than you admit to your sibling?",
-      "tl": "Anong pag-aalala ang mas madalas mong iniisip kaysa inaamin mo sa kapatid mo?",
+      "tl": "Anong pag-aalala ang mas madalas mong iniisip kaysa sa inaamin mo sa kapatid mo?",
       "tag": "self"
     },
     {
-      "en": "What is the most surprising advice your sibling ever gave you?",
-      "tl": "Ano ang pinaka-nakakagulat na payong ibinigay sa iyo ng kapatid mo?",
+      "en": "What advice did your mother give you that was really unforgettable?",
+      "tl": "Ano ang payong ibinigay sa iyo ng nanay mo na talagang hindi malilimutan?",
       "tag": "family"
     },
     {
@@ -242,12 +242,12 @@
     },
     {
       "en": "What is a regret you think about more than you admit to your partner?",
-      "tl": "Anong pagsisisi ang mas madalas mong iniisip kaysa inaamin mo sa partner mo?",
+      "tl": "Anong pagsisisi ang mas madalas mong iniisip kaysa sa inaamin mo sa partner mo?",
       "tag": "self"
     },
     {
       "en": "What is the most unforgettable part of being a sibling?",
-      "tl": "Ano ang pinaka-hindi malilimutan na bahagi ng pagiging kapatid?",
+      "tl": "Ano ang talagang hindi malilimutan sa pagiging kapatid?",
       "tag": "self"
     },
     {
@@ -256,28 +256,28 @@
       "tag": "family"
     },
     {
-      "en": "What is the most surprising thing you have learned about yourself?",
-      "tl": "Ano ang pinaka-nakakagulat na natutunan mo tungkol sa sarili mo?",
-      "tag": "self"
+      "en": "What have you learned about love that was really beautiful?",
+      "tl": "Ano ang natutunan mo tungkol sa pag-ibig na talagang maganda?",
+      "tag": "love"
     },
     {
       "en": "What is the most difficult part of being a partner?",
-      "tl": "Ano ang pinaka-mahirap na bahagi ng pagiging partner?",
+      "tl": "Ano ang talagang mahirap sa pagiging partner?",
       "tag": "self"
     },
     {
       "en": "What is the most surprising part of being a friend?",
-      "tl": "Ano ang pinaka-nakakagulat na bahagi ng pagiging kaibigan?",
+      "tl": "Ano ang talagang nakakagulat sa pagiging kaibigan?",
       "tag": "self"
     },
     {
-      "en": "What is the most difficult thing about growing up?",
-      "tl": "Ano ang pinaka-mahirap na bagay tungkol sa paglaki?",
+      "en": "What is something really difficult about growing up?",
+      "tl": "Ano ang isang bagay na talagang mahirap tungkol sa paglaki?",
       "tag": "growth"
     },
     {
       "en": "What is the most difficult part of being a friend?",
-      "tl": "Ano ang pinaka-mahirap na bahagi ng pagiging kaibigan?",
+      "tl": "Ano ang talagang mahirap sa pagiging kaibigan?",
       "tag": "self"
     },
     {
@@ -287,7 +287,7 @@
     },
     {
       "en": "What is a dream you think about more than you admit to your mother?",
-      "tl": "Anong pangarap ang mas madalas mong iniisip kaysa inaamin mo sa nanay mo?",
+      "tl": "Anong pangarap ang mas madalas mong iniisip kaysa sa inaamin mo sa nanay mo?",
       "tag": "self"
     },
     {
@@ -352,7 +352,7 @@
     },
     {
       "en": "What is the most comforting part of being a partner?",
-      "tl": "Ano ang pinaka-nakakagaan na bahagi ng pagiging partner?",
+      "tl": "Ano ang talagang nakakagaan sa pagiging partner?",
       "tag": "self"
     },
     {
@@ -371,8 +371,8 @@
       "tag": "family"
     },
     {
-      "en": "What is the most painful thing about yourself?",
-      "tl": "Ano ang pinaka-masakit na bagay tungkol sa sarili mo?",
+      "en": "What is something really painful about yourself?",
+      "tl": "Ano ang isang bagay na talagang masakit tungkol sa sarili mo?",
       "tag": "self"
     },
     {
@@ -401,13 +401,13 @@
       "tag": "growth"
     },
     {
-      "en": "What is the most unforgettable thing you have learned about friendship?",
-      "tl": "Ano ang pinaka-hindi malilimutan na natutunan mo tungkol sa pagkakaibigan?",
-      "tag": "love"
+      "en": "What have you learned about faith that was really painful?",
+      "tl": "Ano ang natutunan mo tungkol sa pananampalataya na talagang masakit?",
+      "tag": "values"
     },
     {
       "en": "What is a secret you think about more than you admit to your father?",
-      "tl": "Anong lihim ang mas madalas mong iniisip kaysa inaamin mo sa tatay mo?",
+      "tl": "Anong lihim ang mas madalas mong iniisip kaysa sa inaamin mo sa tatay mo?",
       "tag": "self"
     },
     {
@@ -436,28 +436,28 @@
       "tag": "past"
     },
     {
-      "en": "What is the painful thing about this season of your life?",
-      "tl": "Ano ang pinaka-masakit na bagay sa season na ito ng buhay mo?",
+      "en": "What is something really painful about this season of your life?",
+      "tl": "Ano ang isang bagay sa season na ito ng buhay mo na talagang masakit?",
       "tag": "growth"
     },
     {
       "en": "What is a dream you think about more than you admit to your partner?",
-      "tl": "Anong pangarap ang mas madalas mong iniisip kaysa inaamin mo sa partner mo?",
+      "tl": "Anong pangarap ang mas madalas mong iniisip kaysa sa inaamin mo sa partner mo?",
       "tag": "self"
     },
     {
-      "en": "What is the most painful advice your sibling ever gave you?",
-      "tl": "Ano ang pinaka-masakit na payong ibinigay sa iyo ng kapatid mo?",
+      "en": "What advice did your father give you that was really beautiful?",
+      "tl": "Ano ang payong ibinigay sa iyo ng tatay mo na talagang maganda?",
       "tag": "family"
     },
     {
       "en": "What is the most painful part of being a sibling?",
-      "tl": "Ano ang pinaka-masakit na bahagi ng pagiging kapatid?",
+      "tl": "Ano ang talagang masakit sa pagiging kapatid?",
       "tag": "self"
     },
     {
-      "en": "What is the most beautiful thing about family?",
-      "tl": "Ano ang pinaka-maganda na bagay tungkol sa pamilya?",
+      "en": "What is something really beautiful about family?",
+      "tl": "Ano ang isang bagay na talagang maganda tungkol sa pamilya?",
       "tag": "family"
     },
     {
@@ -467,7 +467,7 @@
     },
     {
       "en": "What is a worry you think about more than you admit to your best friend?",
-      "tl": "Anong pag-aalala ang mas madalas mong iniisip kaysa inaamin mo sa best friend mo?",
+      "tl": "Anong pag-aalala ang mas madalas mong iniisip kaysa sa inaamin mo sa best friend mo?",
       "tag": "self"
     },
     {
@@ -476,8 +476,8 @@
       "tag": "self"
     },
     {
-      "en": "What is the most unforgettable thing about money?",
-      "tl": "Ano ang pinaka-hindi malilimutan na bagay tungkol sa pera?",
+      "en": "What is something really unforgettable about money?",
+      "tl": "Ano ang isang bagay na talagang hindi malilimutan tungkol sa pera?",
       "tag": "values"
     },
     {
@@ -491,13 +491,13 @@
       "tag": "growth"
     },
     {
-      "en": "What is the most unexpected thing about yourself?",
-      "tl": "Ano ang pinaka-hindi inaasahan na bagay tungkol sa sarili mo?",
+      "en": "What is something really unexpected about yourself?",
+      "tl": "Ano ang isang bagay na talagang hindi inaasahan tungkol sa sarili mo?",
       "tag": "self"
     },
     {
       "en": "What is a hope you think about more than you admit to your best friend?",
-      "tl": "Anong pag-asa ang mas madalas mong iniisip kaysa inaamin mo sa best friend mo?",
+      "tl": "Anong pag-asa ang mas madalas mong iniisip kaysa sa inaamin mo sa best friend mo?",
       "tag": "self"
     },
     {
@@ -511,9 +511,9 @@
       "tag": "family"
     },
     {
-      "en": "What is the most painful advice your partner ever gave you?",
-      "tl": "Ano ang pinaka-masakit na payong ibinigay sa iyo ng partner mo?",
-      "tag": "love"
+      "en": "What advice did your father give you that was really freeing?",
+      "tl": "Ano ang payong ibinigay sa iyo ng tatay mo na talagang nakakalaya?",
+      "tag": "family"
     },
     {
       "en": "What do you wish you could tell your best friend about faith?",
@@ -536,9 +536,9 @@
       "tag": "growth"
     },
     {
-      "en": "What is the most beautiful advice your mother ever gave you?",
-      "tl": "Ano ang pinaka-maganda na payong ibinigay sa iyo ng nanay mo?",
-      "tag": "family"
+      "en": "What advice did your best friend give you that was really freeing?",
+      "tl": "Ano ang payong ibinigay sa iyo ng best friend mo na talagang nakakalaya?",
+      "tag": "love"
     },
     {
       "en": "What is something about family you wish you had asked your best friend sooner?",
@@ -556,9 +556,9 @@
       "tag": "family"
     },
     {
-      "en": "What is the most surprising thing you have learned about money?",
-      "tl": "Ano ang pinaka-nakakagulat na natutunan mo tungkol sa pera?",
-      "tag": "values"
+      "en": "What have you learned about love that was really unexpected?",
+      "tl": "Ano ang natutunan mo tungkol sa pag-ibig na talagang hindi inaasahan?",
+      "tag": "love"
     },
     {
       "en": "What would your mother say you need to hear about growing up?",
@@ -577,7 +577,7 @@
     },
     {
       "en": "What is a memory you think about more than you admit to your best friend?",
-      "tl": "Anong alaala ang mas madalas mong iniisip kaysa inaamin mo sa best friend mo?",
+      "tl": "Anong alaala ang mas madalas mong iniisip kaysa sa inaamin mo sa best friend mo?",
       "tag": "self"
     },
     {
@@ -586,18 +586,18 @@
       "tag": "past"
     },
     {
-      "en": "What is the most unforgettable thing you have learned about money?",
-      "tl": "Ano ang pinaka-hindi malilimutan na natutunan mo tungkol sa pera?",
+      "en": "What have you learned about faith that was really unexpected?",
+      "tl": "Ano ang natutunan mo tungkol sa pananampalataya na talagang hindi inaasahan?",
       "tag": "values"
     },
     {
-      "en": "What is the most difficult thing about love?",
-      "tl": "Ano ang pinaka-mahirap na bagay tungkol sa pag-ibig?",
+      "en": "What is something really difficult about love?",
+      "tl": "Ano ang isang bagay na talagang mahirap tungkol sa pag-ibig?",
       "tag": "love"
     },
     {
-      "en": "What is the most unexpected thing about forgiveness?",
-      "tl": "Ano ang pinaka-hindi inaasahan na bagay tungkol sa kapatawaran?",
+      "en": "What is something really unexpected about forgiveness?",
+      "tl": "Ano ang isang bagay na talagang hindi inaasahan tungkol sa kapatawaran?",
       "tag": "growth"
     },
     {
@@ -622,7 +622,7 @@
     },
     {
       "en": "What is the most unexpected part of being an adult?",
-      "tl": "Ano ang pinaka-hindi inaasahan na bahagi ng pagiging adult?",
+      "tl": "Ano ang talagang hindi inaasahan sa pagiging adult?",
       "tag": "self"
     },
     {
@@ -646,13 +646,13 @@
       "tag": "past"
     },
     {
-      "en": "What is the most comforting thing about family?",
-      "tl": "Ano ang pinaka-nakakagaan na bagay tungkol sa pamilya?",
+      "en": "What is something really comforting about family?",
+      "tl": "Ano ang isang bagay na talagang nakakagaan tungkol sa pamilya?",
       "tag": "family"
     },
     {
       "en": "What is the most unexpected part of being a sibling?",
-      "tl": "Ano ang pinaka-hindi inaasahan na bahagi ng pagiging kapatid?",
+      "tl": "Ano ang talagang hindi inaasahan sa pagiging kapatid?",
       "tag": "self"
     },
     {
@@ -666,9 +666,9 @@
       "tag": "love"
     },
     {
-      "en": "What is the most difficult advice your sibling ever gave you?",
-      "tl": "Ano ang pinaka-mahirap na payong ibinigay sa iyo ng kapatid mo?",
-      "tag": "family"
+      "en": "What advice did your younger self give you that was really unforgettable?",
+      "tl": "Ano ang payong ibinigay sa iyo ng batang ikaw na talagang hindi malilimutan?",
+      "tag": "self"
     },
     {
       "en": "What makes forgiving someone easier for you?",
@@ -696,9 +696,9 @@
       "tag": "values"
     },
     {
-      "en": "What is the most beautiful thing you have learned about friendship?",
-      "tl": "Ano ang pinaka-maganda na natutunan mo tungkol sa pagkakaibigan?",
-      "tag": "love"
+      "en": "What have you learned about yourself that was really painful?",
+      "tl": "Ano ang natutunan mo tungkol sa sarili mo na talagang masakit?",
+      "tag": "self"
     },
     {
       "en": "What do you wish you had said sooner?",
@@ -711,8 +711,8 @@
       "tag": "past"
     },
     {
-      "en": "What is the most painful thing about growing up?",
-      "tl": "Ano ang pinaka-masakit na bagay tungkol sa paglaki?",
+      "en": "What is something really painful about growing up?",
+      "tl": "Ano ang isang bagay na talagang masakit tungkol sa paglaki?",
       "tag": "growth"
     },
     {
@@ -731,8 +731,8 @@
       "tag": "family"
     },
     {
-      "en": "What is the most freeing advice your partner ever gave you?",
-      "tl": "Ano ang pinaka-nakakalaya na payong ibinigay sa iyo ng partner mo?",
+      "en": "What advice did your best friend give you that was really surprising?",
+      "tl": "Ano ang payong ibinigay sa iyo ng best friend mo na talagang nakakagulat?",
       "tag": "love"
     },
     {
@@ -747,12 +747,12 @@
     },
     {
       "en": "What is a fear you think about more than you admit to your partner?",
-      "tl": "Anong takot ang mas madalas mong iniisip kaysa inaamin mo sa partner mo?",
+      "tl": "Anong takot ang mas madalas mong iniisip kaysa sa inaamin mo sa partner mo?",
       "tag": "self"
     },
     {
       "en": "What is the most difficult part of being an adult?",
-      "tl": "Ano ang pinaka-mahirap na bahagi ng pagiging adult?",
+      "tl": "Ano ang talagang mahirap sa pagiging adult?",
       "tag": "self"
     },
     {
@@ -797,7 +797,7 @@
     },
     {
       "en": "What is a dream you think about more than you admit to your sibling?",
-      "tl": "Anong pangarap ang mas madalas mong iniisip kaysa inaamin mo sa kapatid mo?",
+      "tl": "Anong pangarap ang mas madalas mong iniisip kaysa sa inaamin mo sa kapatid mo?",
       "tag": "self"
     },
     {
@@ -847,17 +847,17 @@
     },
     {
       "en": "What is a worry you think about more than you admit to your father?",
-      "tl": "Anong pag-aalala ang mas madalas mong iniisip kaysa inaamin mo sa tatay mo?",
+      "tl": "Anong pag-aalala ang mas madalas mong iniisip kaysa sa inaamin mo sa tatay mo?",
       "tag": "self"
     },
     {
-      "en": "What is the most comforting thing you have learned about forgiveness?",
-      "tl": "Ano ang pinaka-nakakagaan na natutunan mo tungkol sa kapatawaran?",
+      "en": "What have you learned about forgiveness that was really comforting?",
+      "tl": "Ano ang natutunan mo tungkol sa kapatawaran na talagang nakakagaan?",
       "tag": "growth"
     },
     {
-      "en": "What is the most unforgettable thing about love?",
-      "tl": "Ano ang pinaka-hindi malilimutan na bagay tungkol sa pag-ibig?",
+      "en": "What is something really unforgettable about love?",
+      "tl": "Ano ang isang bagay na talagang hindi malilimutan tungkol sa pag-ibig?",
       "tag": "love"
     },
     {
@@ -866,8 +866,8 @@
       "tag": "love"
     },
     {
-      "en": "What is the most beautiful thing about faith?",
-      "tl": "Ano ang pinaka-maganda na bagay tungkol sa pananampalataya?",
+      "en": "What is something really beautiful about faith?",
+      "tl": "Ano ang isang bagay na talagang maganda tungkol sa pananampalataya?",
       "tag": "values"
     },
     {
@@ -886,8 +886,8 @@
       "tag": "growth"
     },
     {
-      "en": "What is the most beautiful thing about growing up?",
-      "tl": "Ano ang pinaka-maganda na bagay tungkol sa paglaki?",
+      "en": "What is something really beautiful about growing up?",
+      "tl": "Ano ang isang bagay na talagang maganda tungkol sa paglaki?",
       "tag": "growth"
     },
     {
@@ -931,8 +931,8 @@
       "tag": "love"
     },
     {
-      "en": "What is the most comforting thing about faith?",
-      "tl": "Ano ang pinaka-nakakagaan na bagay tungkol sa pananampalataya?",
+      "en": "What is something really comforting about faith?",
+      "tl": "Ano ang isang bagay na talagang nakakagaan tungkol sa pananampalataya?",
       "tag": "values"
     },
     {
@@ -941,9 +941,9 @@
       "tag": "growth"
     },
     {
-      "en": "What is the most painful thing you have learned about forgiveness?",
-      "tl": "Ano ang pinaka-masakit na natutunan mo tungkol sa kapatawaran?",
-      "tag": "growth"
+      "en": "What have you learned about friendship that was really comforting?",
+      "tl": "Ano ang natutunan mo tungkol sa pagkakaibigan na talagang nakakagaan?",
+      "tag": "love"
     },
     {
       "en": "What do you wish you could tell your sibling about friendship?",
@@ -957,7 +957,7 @@
     },
     {
       "en": "What is the most surprising part of being a leader?",
-      "tl": "Ano ang pinaka-nakakagulat na bahagi ng pagiging leader?",
+      "tl": "Ano ang talagang nakakagulat sa pagiging leader?",
       "tag": "self"
     },
     {
@@ -971,19 +971,19 @@
       "tag": "growth"
     },
     {
-      "en": "What is the most painful advice your mother ever gave you?",
-      "tl": "Ano ang pinaka-masakit na payong ibinigay sa iyo ng nanay mo?",
+      "en": "What advice did your mother give you that was really unexpected?",
+      "tl": "Ano ang payong ibinigay sa iyo ng nanay mo na talagang hindi inaasahan?",
       "tag": "family"
     },
     {
       "en": "What is a secret you think about more than you admit to your mother?",
-      "tl": "Anong lihim ang mas madalas mong iniisip kaysa inaamin mo sa nanay mo?",
+      "tl": "Anong lihim ang mas madalas mong iniisip kaysa sa inaamin mo sa nanay mo?",
       "tag": "self"
     },
     {
-      "en": "What is the most difficult advice your partner ever gave you?",
-      "tl": "Ano ang pinaka-mahirap na payong ibinigay sa iyo ng partner mo?",
-      "tag": "love"
+      "en": "What advice did your younger self give you that was really difficult?",
+      "tl": "Ano ang payong ibinigay sa iyo ng batang ikaw na talagang mahirap?",
+      "tag": "self"
     },
     {
       "en": "What do you wish your younger self understood about money?",
@@ -992,7 +992,7 @@
     },
     {
       "en": "What is the most unforgettable part of being an adult?",
-      "tl": "Ano ang pinaka-hindi malilimutan na bahagi ng pagiging adult?",
+      "tl": "Ano ang talagang hindi malilimutan sa pagiging adult?",
       "tag": "self"
     },
     {
@@ -1046,9 +1046,9 @@
       "tag": "self"
     },
     {
-      "en": "What is the most unexpected thing you have learned about forgiveness?",
-      "tl": "Ano ang pinaka-hindi inaasahan na natutunan mo tungkol sa kapatawaran?",
-      "tag": "growth"
+      "en": "What have you learned about money that was really comforting?",
+      "tl": "Ano ang natutunan mo tungkol sa pera na talagang nakakagaan?",
+      "tag": "values"
     },
     {
       "en": "What do you wish your partner understood about family?",
@@ -1096,8 +1096,8 @@
       "tag": "fear"
     },
     {
-      "en": "What is the most painful thing about friendship?",
-      "tl": "Ano ang pinaka-masakit na bagay tungkol sa pagkakaibigan?",
+      "en": "What is something really painful about friendship?",
+      "tl": "Ano ang isang bagay na talagang masakit tungkol sa pagkakaibigan?",
       "tag": "love"
     },
     {
@@ -1107,7 +1107,7 @@
     },
     {
       "en": "What is a regret you think about more than you admit to your sibling?",
-      "tl": "Anong pagsisisi ang mas madalas mong iniisip kaysa inaamin mo sa kapatid mo?",
+      "tl": "Anong pagsisisi ang mas madalas mong iniisip kaysa sa inaamin mo sa kapatid mo?",
       "tag": "self"
     },
     {
@@ -1116,8 +1116,8 @@
       "tag": "past"
     },
     {
-      "en": "What is the most freeing advice your father ever gave you?",
-      "tl": "Ano ang pinaka-nakakalaya na payong ibinigay sa iyo ng tatay mo?",
+      "en": "What advice did your father give you that was really unforgettable?",
+      "tl": "Ano ang payong ibinigay sa iyo ng tatay mo na talagang hindi malilimutan?",
       "tag": "family"
     },
     {
@@ -1126,8 +1126,8 @@
       "tag": "family"
     },
     {
-      "en": "What is the most painful thing about money?",
-      "tl": "Ano ang pinaka-masakit na bagay tungkol sa pera?",
+      "en": "What is something really painful about money?",
+      "tl": "Ano ang isang bagay na talagang masakit tungkol sa pera?",
       "tag": "values"
     },
     {
@@ -1136,13 +1136,13 @@
       "tag": "love"
     },
     {
-      "en": "What is the most unforgettable advice your best friend ever gave you?",
-      "tl": "Ano ang pinaka-hindi malilimutan na payong ibinigay sa iyo ng best friend mo?",
+      "en": "What advice did your partner give you that was really surprising?",
+      "tl": "Ano ang payong ibinigay sa iyo ng partner mo na talagang nakakagulat?",
       "tag": "love"
     },
     {
       "en": "What is a fear you think about more than you admit to your father?",
-      "tl": "Anong takot ang mas madalas mong iniisip kaysa inaamin mo sa tatay mo?",
+      "tl": "Anong takot ang mas madalas mong iniisip kaysa sa inaamin mo sa tatay mo?",
       "tag": "self"
     },
     {
@@ -1151,8 +1151,8 @@
       "tag": "love"
     },
     {
-      "en": "What is the most surprising thing you have learned about friendship?",
-      "tl": "Ano ang pinaka-nakakagulat na natutunan mo tungkol sa pagkakaibigan?",
+      "en": "What have you learned about love that was really painful?",
+      "tl": "Ano ang natutunan mo tungkol sa pag-ibig na talagang masakit?",
       "tag": "love"
     },
     {
@@ -1201,8 +1201,8 @@
       "tag": "love"
     },
     {
-      "en": "What is the most difficult thing you have learned about growing up?",
-      "tl": "Ano ang pinaka-mahirap na natutunan mo tungkol sa paglaki?",
+      "en": "What have you learned about growing up that was really difficult?",
+      "tl": "Ano ang natutunan mo tungkol sa paglaki na talagang mahirap?",
       "tag": "growth"
     },
     {
@@ -1247,13 +1247,13 @@
     },
     {
       "en": "What is a regret you think about more than you admit to your best friend?",
-      "tl": "Anong pagsisisi ang mas madalas mong iniisip kaysa inaamin mo sa best friend mo?",
+      "tl": "Anong pagsisisi ang mas madalas mong iniisip kaysa sa inaamin mo sa best friend mo?",
       "tag": "self"
     },
     {
-      "en": "What is the most comforting thing you have learned about family?",
-      "tl": "Ano ang pinaka-nakakagaan na natutunan mo tungkol sa pamilya?",
-      "tag": "family"
+      "en": "What have you learned about forgiveness that was really freeing?",
+      "tl": "Ano ang natutunan mo tungkol sa kapatawaran na talagang nakakalaya?",
+      "tag": "growth"
     },
     {
       "en": "How do you know when you are honest around your partner?",
@@ -1266,8 +1266,8 @@
       "tag": "love"
     },
     {
-      "en": "What is the most unforgettable thing about forgiveness?",
-      "tl": "Ano ang pinaka-hindi malilimutan na bagay tungkol sa kapatawaran?",
+      "en": "What is something really unforgettable about forgiveness?",
+      "tl": "Ano ang isang bagay na talagang hindi malilimutan tungkol sa kapatawaran?",
       "tag": "growth"
     },
     {
@@ -1276,13 +1276,13 @@
       "tag": "values"
     },
     {
-      "en": "What is the most painful thing about love?",
-      "tl": "Ano ang pinaka-masakit na bagay tungkol sa pag-ibig?",
+      "en": "What is something really painful about love?",
+      "tl": "Ano ang isang bagay na talagang masakit tungkol sa pag-ibig?",
       "tag": "love"
     },
     {
       "en": "What is the most unforgettable part of being a leader?",
-      "tl": "Ano ang pinaka-hindi malilimutan na bahagi ng pagiging leader?",
+      "tl": "Ano ang talagang hindi malilimutan sa pagiging leader?",
       "tag": "self"
     },
     {
@@ -1317,7 +1317,7 @@
     },
     {
       "en": "What is a worry you think about more than you admit to your partner?",
-      "tl": "Anong pag-aalala ang mas madalas mong iniisip kaysa inaamin mo sa partner mo?",
+      "tl": "Anong pag-aalala ang mas madalas mong iniisip kaysa sa inaamin mo sa partner mo?",
       "tag": "self"
     },
     {
@@ -1351,13 +1351,13 @@
       "tag": "growth"
     },
     {
-      "en": "What is the most painful advice your best friend ever gave you?",
-      "tl": "Ano ang pinaka-masakit na payong ibinigay sa iyo ng best friend mo?",
-      "tag": "love"
+      "en": "What advice did your father give you that was really surprising?",
+      "tl": "Ano ang payong ibinigay sa iyo ng tatay mo na talagang nakakagulat?",
+      "tag": "family"
     },
     {
-      "en": "What is the unforgettable thing about this season of your life?",
-      "tl": "Ano ang pinaka-hindi malilimutan na bagay sa season na ito ng buhay mo?",
+      "en": "What is something really unforgettable about this season of your life?",
+      "tl": "Ano ang isang bagay sa season na ito ng buhay mo na talagang hindi malilimutan?",
       "tag": "growth"
     },
     {
@@ -1367,7 +1367,7 @@
     },
     {
       "en": "What is the most beautiful part of being a sibling?",
-      "tl": "Ano ang pinaka-maganda na bahagi ng pagiging kapatid?",
+      "tl": "Ano ang talagang maganda sa pagiging kapatid?",
       "tag": "self"
     },
     {
@@ -1377,7 +1377,7 @@
     },
     {
       "en": "What is a fear you think about more than you admit to your sibling?",
-      "tl": "Anong takot ang mas madalas mong iniisip kaysa inaamin mo sa kapatid mo?",
+      "tl": "Anong takot ang mas madalas mong iniisip kaysa sa inaamin mo sa kapatid mo?",
       "tag": "self"
     },
     {
@@ -1386,13 +1386,13 @@
       "tag": "values"
     },
     {
-      "en": "What is the most difficult thing you have learned about love?",
-      "tl": "Ano ang pinaka-mahirap na natutunan mo tungkol sa pag-ibig?",
-      "tag": "love"
+      "en": "What have you learned about growing up that was really surprising?",
+      "tl": "Ano ang natutunan mo tungkol sa paglaki na talagang nakakagulat?",
+      "tag": "growth"
     },
     {
-      "en": "What is the most unforgettable thing about friendship?",
-      "tl": "Ano ang pinaka-hindi malilimutan na bagay tungkol sa pagkakaibigan?",
+      "en": "What is something really unforgettable about friendship?",
+      "tl": "Ano ang isang bagay na talagang hindi malilimutan tungkol sa pagkakaibigan?",
       "tag": "love"
     },
     {
@@ -1406,8 +1406,8 @@
       "tag": "past"
     },
     {
-      "en": "What is the most freeing thing about money?",
-      "tl": "Ano ang pinaka-nakakalaya na bagay tungkol sa pera?",
+      "en": "What is something really freeing about money?",
+      "tl": "Ano ang isang bagay na talagang nakakalaya tungkol sa pera?",
       "tag": "values"
     },
     {
@@ -1421,9 +1421,9 @@
       "tag": "love"
     },
     {
-      "en": "What is the most unexpected thing you have learned about friendship?",
-      "tl": "Ano ang pinaka-hindi inaasahan na natutunan mo tungkol sa pagkakaibigan?",
-      "tag": "love"
+      "en": "What have you learned about money that was really painful?",
+      "tl": "Ano ang natutunan mo tungkol sa pera na talagang masakit?",
+      "tag": "values"
     },
     {
       "en": "What did losing someone teach you about growing up?",
@@ -1471,8 +1471,8 @@
       "tag": "past"
     },
     {
-      "en": "What is the beautiful thing about this season of your life?",
-      "tl": "Ano ang pinaka-maganda na bagay sa season na ito ng buhay mo?",
+      "en": "What is something really beautiful about this season of your life?",
+      "tl": "Ano ang isang bagay sa season na ito ng buhay mo na talagang maganda?",
       "tag": "growth"
     },
     {
@@ -1486,9 +1486,9 @@
       "tag": "family"
     },
     {
-      "en": "What is the most comforting advice your best friend ever gave you?",
-      "tl": "Ano ang pinaka-nakakagaan na payong ibinigay sa iyo ng best friend mo?",
-      "tag": "love"
+      "en": "What advice did your sibling give you that was really difficult?",
+      "tl": "Ano ang payong ibinigay sa iyo ng kapatid mo na talagang mahirap?",
+      "tag": "family"
     },
     {
       "en": "What did a long wait teach you about money?",
@@ -1511,8 +1511,8 @@
       "tag": "love"
     },
     {
-      "en": "What is the most painful thing you have learned about friendship?",
-      "tl": "Ano ang pinaka-masakit na natutunan mo tungkol sa pagkakaibigan?",
+      "en": "What have you learned about friendship that was really painful?",
+      "tl": "Ano ang natutunan mo tungkol sa pagkakaibigan na talagang masakit?",
       "tag": "love"
     },
     {
@@ -1526,18 +1526,18 @@
       "tag": "fear"
     },
     {
-      "en": "What is the most freeing thing you have learned about yourself?",
-      "tl": "Ano ang pinaka-nakakalaya na natutunan mo tungkol sa sarili mo?",
-      "tag": "self"
+      "en": "What have you learned about family that was really beautiful?",
+      "tl": "Ano ang natutunan mo tungkol sa pamilya na talagang maganda?",
+      "tag": "family"
     },
     {
       "en": "What is the most beautiful part of being a child?",
-      "tl": "Ano ang pinaka-maganda na bahagi ng pagiging anak?",
+      "tl": "Ano ang talagang maganda sa pagiging anak?",
       "tag": "self"
     },
     {
-      "en": "What is the most unexpected thing you have learned about faith?",
-      "tl": "Ano ang pinaka-hindi inaasahan na natutunan mo tungkol sa pananampalataya?",
+      "en": "What have you learned about money that was really unforgettable?",
+      "tl": "Ano ang natutunan mo tungkol sa pera na talagang hindi malilimutan?",
       "tag": "values"
     },
     {
@@ -1567,12 +1567,12 @@
     },
     {
       "en": "What is a secret you think about more than you admit to your sibling?",
-      "tl": "Anong lihim ang mas madalas mong iniisip kaysa inaamin mo sa kapatid mo?",
+      "tl": "Anong lihim ang mas madalas mong iniisip kaysa sa inaamin mo sa kapatid mo?",
       "tag": "self"
     },
     {
       "en": "What is the most difficult part of being a sibling?",
-      "tl": "Ano ang pinaka-mahirap na bahagi ng pagiging kapatid?",
+      "tl": "Ano ang talagang mahirap sa pagiging kapatid?",
       "tag": "self"
     },
     {
@@ -1581,9 +1581,9 @@
       "tag": "values"
     },
     {
-      "en": "What is the most painful thing you have learned about faith?",
-      "tl": "Ano ang pinaka-masakit na natutunan mo tungkol sa pananampalataya?",
-      "tag": "values"
+      "en": "What have you learned about friendship that was really unforgettable?",
+      "tl": "Ano ang natutunan mo tungkol sa pagkakaibigan na talagang hindi malilimutan?",
+      "tag": "love"
     },
     {
       "en": "What is a regret you carry but rarely say out loud?",
@@ -1591,8 +1591,8 @@
       "tag": "self"
     },
     {
-      "en": "What is the most comforting thing about growing up?",
-      "tl": "Ano ang pinaka-nakakagaan na bagay tungkol sa paglaki?",
+      "en": "What is something really comforting about growing up?",
+      "tl": "Ano ang isang bagay na talagang nakakagaan tungkol sa paglaki?",
       "tag": "growth"
     },
     {
@@ -1611,13 +1611,13 @@
       "tag": "growth"
     },
     {
-      "en": "What is the most unexpected thing you have learned about yourself?",
-      "tl": "Ano ang pinaka-hindi inaasahan na natutunan mo tungkol sa sarili mo?",
-      "tag": "self"
+      "en": "What have you learned about money that was really beautiful?",
+      "tl": "Ano ang natutunan mo tungkol sa pera na talagang maganda?",
+      "tag": "values"
     },
     {
       "en": "What is the most surprising part of being an adult?",
-      "tl": "Ano ang pinaka-nakakagulat na bahagi ng pagiging adult?",
+      "tl": "Ano ang talagang nakakagulat sa pagiging adult?",
       "tag": "self"
     },
     {
@@ -1631,14 +1631,14 @@
       "tag": "love"
     },
     {
-      "en": "What is the most difficult advice your best friend ever gave you?",
-      "tl": "Ano ang pinaka-mahirap na payong ibinigay sa iyo ng best friend mo?",
-      "tag": "love"
+      "en": "What advice did your younger self give you that was really freeing?",
+      "tl": "Ano ang payong ibinigay sa iyo ng batang ikaw na talagang nakakalaya?",
+      "tag": "self"
     },
     {
-      "en": "What is the most unforgettable advice your father ever gave you?",
-      "tl": "Ano ang pinaka-hindi malilimutan na payong ibinigay sa iyo ng tatay mo?",
-      "tag": "family"
+      "en": "What advice did your younger self give you that was really comforting?",
+      "tl": "Ano ang payong ibinigay sa iyo ng batang ikaw na talagang nakakagaan?",
+      "tag": "self"
     },
     {
       "en": "What is something you forgave yourself for?",
@@ -1651,19 +1651,19 @@
       "tag": "past"
     },
     {
-      "en": "What is the most freeing thing about growing up?",
-      "tl": "Ano ang pinaka-nakakalaya na bagay tungkol sa paglaki?",
+      "en": "What is something really freeing about growing up?",
+      "tl": "Ano ang isang bagay na talagang nakakalaya tungkol sa paglaki?",
       "tag": "growth"
     },
     {
       "en": "What is the most comforting part of being a sibling?",
-      "tl": "Ano ang pinaka-nakakagaan na bahagi ng pagiging kapatid?",
+      "tl": "Ano ang talagang nakakagaan sa pagiging kapatid?",
       "tag": "self"
     },
     {
-      "en": "What is the most difficult thing you have learned about family?",
-      "tl": "Ano ang pinaka-mahirap na natutunan mo tungkol sa pamilya?",
-      "tag": "family"
+      "en": "What have you learned about growing up that was really freeing?",
+      "tl": "Ano ang natutunan mo tungkol sa paglaki na talagang nakakalaya?",
+      "tag": "growth"
     },
     {
       "en": "What do you want to be remembered for by the people you love?",
@@ -1672,7 +1672,7 @@
     },
     {
       "en": "What is a question you think about more than you admit to your sibling?",
-      "tl": "Anong tanong ang mas madalas mong iniisip kaysa inaamin mo sa kapatid mo?",
+      "tl": "Anong tanong ang mas madalas mong iniisip kaysa sa inaamin mo sa kapatid mo?",
       "tag": "self"
     },
     {
@@ -1711,8 +1711,8 @@
       "tag": "self"
     },
     {
-      "en": "What is the most freeing thing about family?",
-      "tl": "Ano ang pinaka-nakakalaya na bagay tungkol sa pamilya?",
+      "en": "What is something really freeing about family?",
+      "tl": "Ano ang isang bagay na talagang nakakalaya tungkol sa pamilya?",
       "tag": "family"
     },
     {
@@ -1736,8 +1736,8 @@
       "tag": "family"
     },
     {
-      "en": "What is the most difficult thing about friendship?",
-      "tl": "Ano ang pinaka-mahirap na bagay tungkol sa pagkakaibigan?",
+      "en": "What is something really difficult about friendship?",
+      "tl": "Ano ang isang bagay na talagang mahirap tungkol sa pagkakaibigan?",
       "tag": "love"
     },
     {
@@ -1767,7 +1767,7 @@
     },
     {
       "en": "What is the most freeing part of being a partner?",
-      "tl": "Ano ang pinaka-nakakalaya na bahagi ng pagiging partner?",
+      "tl": "Ano ang talagang nakakalaya sa pagiging partner?",
       "tag": "self"
     },
     {
@@ -1792,7 +1792,7 @@
     },
     {
       "en": "What is the most comforting part of being a leader?",
-      "tl": "Ano ang pinaka-nakakagaan na bahagi ng pagiging leader?",
+      "tl": "Ano ang talagang nakakagaan sa pagiging leader?",
       "tag": "self"
     },
     {
@@ -1806,8 +1806,8 @@
       "tag": "family"
     },
     {
-      "en": "What is the most unexpected thing about money?",
-      "tl": "Ano ang pinaka-hindi inaasahan na bagay tungkol sa pera?",
+      "en": "What is something really unexpected about money?",
+      "tl": "Ano ang isang bagay na talagang hindi inaasahan tungkol sa pera?",
       "tag": "values"
     },
     {
@@ -1821,8 +1821,8 @@
       "tag": "family"
     },
     {
-      "en": "What is the most beautiful thing about love?",
-      "tl": "Ano ang pinaka-maganda na bagay tungkol sa pag-ibig?",
+      "en": "What is something really beautiful about love?",
+      "tl": "Ano ang isang bagay na talagang maganda tungkol sa pag-ibig?",
       "tag": "love"
     },
     {
@@ -1841,19 +1841,19 @@
       "tag": "self"
     },
     {
-      "en": "What is the most comforting thing you have learned about friendship?",
-      "tl": "Ano ang pinaka-nakakagaan na natutunan mo tungkol sa pagkakaibigan?",
-      "tag": "love"
+      "en": "What have you learned about forgiveness that was really painful?",
+      "tl": "Ano ang natutunan mo tungkol sa kapatawaran na talagang masakit?",
+      "tag": "growth"
     },
     {
       "en": "What is a question you think about more than you admit to your partner?",
-      "tl": "Anong tanong ang mas madalas mong iniisip kaysa inaamin mo sa partner mo?",
+      "tl": "Anong tanong ang mas madalas mong iniisip kaysa sa inaamin mo sa partner mo?",
       "tag": "self"
     },
     {
-      "en": "What is the most freeing thing you have learned about forgiveness?",
-      "tl": "Ano ang pinaka-nakakalaya na natutunan mo tungkol sa kapatawaran?",
-      "tag": "growth"
+      "en": "What have you learned about family that was really comforting?",
+      "tl": "Ano ang natutunan mo tungkol sa pamilya na talagang nakakagaan?",
+      "tag": "family"
     },
     {
       "en": "What does patience look like in your friendships?",
@@ -1861,8 +1861,8 @@
       "tag": "values"
     },
     {
-      "en": "What is the most comforting thing about love?",
-      "tl": "Ano ang pinaka-nakakagaan na bagay tungkol sa pag-ibig?",
+      "en": "What is something really comforting about love?",
+      "tl": "Ano ang isang bagay na talagang nakakagaan tungkol sa pag-ibig?",
       "tag": "love"
     },
     {
@@ -1877,7 +1877,7 @@
     },
     {
       "en": "What is a question you think about more than you admit to your best friend?",
-      "tl": "Anong tanong ang mas madalas mong iniisip kaysa inaamin mo sa best friend mo?",
+      "tl": "Anong tanong ang mas madalas mong iniisip kaysa sa inaamin mo sa best friend mo?",
       "tag": "self"
     },
     {
@@ -1897,12 +1897,12 @@
     },
     {
       "en": "What is a hope you think about more than you admit to your father?",
-      "tl": "Anong pag-asa ang mas madalas mong iniisip kaysa inaamin mo sa tatay mo?",
+      "tl": "Anong pag-asa ang mas madalas mong iniisip kaysa sa inaamin mo sa tatay mo?",
       "tag": "self"
     },
     {
-      "en": "What is the most beautiful thing about yourself?",
-      "tl": "Ano ang pinaka-maganda na bagay tungkol sa sarili mo?",
+      "en": "What is something really beautiful about yourself?",
+      "tl": "Ano ang isang bagay na talagang maganda tungkol sa sarili mo?",
       "tag": "self"
     },
     {
@@ -1912,7 +1912,7 @@
     },
     {
       "en": "What is the most comforting part of being an adult?",
-      "tl": "Ano ang pinaka-nakakagaan na bahagi ng pagiging adult?",
+      "tl": "Ano ang talagang nakakagaan sa pagiging adult?",
       "tag": "self"
     },
     {
@@ -1921,9 +1921,9 @@
       "tag": "love"
     },
     {
-      "en": "What is the most beautiful thing you have learned about love?",
-      "tl": "Ano ang pinaka-maganda na natutunan mo tungkol sa pag-ibig?",
-      "tag": "love"
+      "en": "What have you learned about yourself that was really surprising?",
+      "tl": "Ano ang natutunan mo tungkol sa sarili mo na talagang nakakagulat?",
+      "tag": "self"
     },
     {
       "en": "What did a quiet ending teach you about money?",
@@ -1931,9 +1931,9 @@
       "tag": "past"
     },
     {
-      "en": "What is the most difficult advice your mother ever gave you?",
-      "tl": "Ano ang pinaka-mahirap na payong ibinigay sa iyo ng nanay mo?",
-      "tag": "family"
+      "en": "What advice did your younger self give you that was really surprising?",
+      "tl": "Ano ang payong ibinigay sa iyo ng batang ikaw na talagang nakakagulat?",
+      "tag": "self"
     },
     {
       "en": "What is a part of you that few people know?",
@@ -1941,13 +1941,13 @@
       "tag": "self"
     },
     {
-      "en": "What is the most freeing thing about friendship?",
-      "tl": "Ano ang pinaka-nakakalaya na bagay tungkol sa pagkakaibigan?",
+      "en": "What is something really freeing about friendship?",
+      "tl": "Ano ang isang bagay na talagang nakakalaya tungkol sa pagkakaibigan?",
       "tag": "love"
     },
     {
       "en": "What is a memory you think about more than you admit to your sibling?",
-      "tl": "Anong alaala ang mas madalas mong iniisip kaysa inaamin mo sa kapatid mo?",
+      "tl": "Anong alaala ang mas madalas mong iniisip kaysa sa inaamin mo sa kapatid mo?",
       "tag": "self"
     },
     {
@@ -1967,7 +1967,7 @@
     },
     {
       "en": "What is the most surprising part of being a partner?",
-      "tl": "Ano ang pinaka-nakakagulat na bahagi ng pagiging partner?",
+      "tl": "Ano ang talagang nakakagulat sa pagiging partner?",
       "tag": "self"
     },
     {
@@ -1981,9 +1981,9 @@
       "tag": "love"
     },
     {
-      "en": "What is the most comforting thing you have learned about faith?",
-      "tl": "Ano ang pinaka-nakakagaan na natutunan mo tungkol sa pananampalataya?",
-      "tag": "values"
+      "en": "What have you learned about forgiveness that was really unforgettable?",
+      "tl": "Ano ang natutunan mo tungkol sa kapatawaran na talagang hindi malilimutan?",
+      "tag": "growth"
     },
     {
       "en": "How do you know when you are most yourself around your sibling?",
@@ -1996,14 +1996,14 @@
       "tag": "love"
     },
     {
-      "en": "What is the most difficult advice your younger self ever gave you?",
-      "tl": "Ano ang pinaka-mahirap na payong ibinigay sa iyo ng batang ikaw?",
+      "en": "What advice did your younger self give you that was really beautiful?",
+      "tl": "Ano ang payong ibinigay sa iyo ng batang ikaw na talagang maganda?",
       "tag": "self"
     },
     {
-      "en": "What is the most surprising thing you have learned about family?",
-      "tl": "Ano ang pinaka-nakakagulat na natutunan mo tungkol sa pamilya?",
-      "tag": "family"
+      "en": "What have you learned about love that was really freeing?",
+      "tl": "Ano ang natutunan mo tungkol sa pag-ibig na talagang nakakalaya?",
+      "tag": "love"
     },
     {
       "en": "What is a question you carry but rarely say out loud?",
@@ -2022,12 +2022,12 @@
     },
     {
       "en": "What is a fear you think about more than you admit to your mother?",
-      "tl": "Anong takot ang mas madalas mong iniisip kaysa inaamin mo sa nanay mo?",
+      "tl": "Anong takot ang mas madalas mong iniisip kaysa sa inaamin mo sa nanay mo?",
       "tag": "self"
     },
     {
       "en": "What is the most surprising part of being a sibling?",
-      "tl": "Ano ang pinaka-nakakagulat na bahagi ng pagiging kapatid?",
+      "tl": "Ano ang talagang nakakagulat sa pagiging kapatid?",
       "tag": "self"
     },
     {
@@ -2036,8 +2036,8 @@
       "tag": "family"
     },
     {
-      "en": "What is the most comforting thing about yourself?",
-      "tl": "Ano ang pinaka-nakakagaan na bagay tungkol sa sarili mo?",
+      "en": "What is something really comforting about yourself?",
+      "tl": "Ano ang isang bagay na talagang nakakagaan tungkol sa sarili mo?",
       "tag": "self"
     },
     {
@@ -2066,19 +2066,19 @@
       "tag": "family"
     },
     {
-      "en": "What is the most freeing thing about faith?",
-      "tl": "Ano ang pinaka-nakakalaya na bagay tungkol sa pananampalataya?",
+      "en": "What is something really freeing about faith?",
+      "tl": "Ano ang isang bagay na talagang nakakalaya tungkol sa pananampalataya?",
       "tag": "values"
     },
     {
       "en": "What is the most unexpected part of being a leader?",
-      "tl": "Ano ang pinaka-hindi inaasahan na bahagi ng pagiging leader?",
+      "tl": "Ano ang talagang hindi inaasahan sa pagiging leader?",
       "tag": "self"
     },
     {
-      "en": "What is the most unforgettable thing you have learned about yourself?",
-      "tl": "Ano ang pinaka-hindi malilimutan na natutunan mo tungkol sa sarili mo?",
-      "tag": "self"
+      "en": "What have you learned about faith that was really beautiful?",
+      "tl": "Ano ang natutunan mo tungkol sa pananampalataya na talagang maganda?",
+      "tag": "values"
     },
     {
       "en": "What would your partner say you need to hear about faith?",
@@ -2111,14 +2111,14 @@
       "tag": "values"
     },
     {
-      "en": "What is the most freeing thing you have learned about faith?",
-      "tl": "Ano ang pinaka-nakakalaya na natutunan mo tungkol sa pananampalataya?",
-      "tag": "values"
+      "en": "What have you learned about family that was really unforgettable?",
+      "tl": "Ano ang natutunan mo tungkol sa pamilya na talagang hindi malilimutan?",
+      "tag": "family"
     },
     {
-      "en": "What is the most unforgettable thing you have learned about forgiveness?",
-      "tl": "Ano ang pinaka-hindi malilimutan na natutunan mo tungkol sa kapatawaran?",
-      "tag": "growth"
+      "en": "What have you learned about faith that was really comforting?",
+      "tl": "Ano ang natutunan mo tungkol sa pananampalataya na talagang nakakagaan?",
+      "tag": "values"
     },
     {
       "en": "What is something about love you wish you had asked your best friend sooner?",
@@ -2161,9 +2161,9 @@
       "tag": "family"
     },
     {
-      "en": "What is the most difficult thing you have learned about money?",
-      "tl": "Ano ang pinaka-mahirap na natutunan mo tungkol sa pera?",
-      "tag": "values"
+      "en": "What have you learned about growing up that was really unexpected?",
+      "tl": "Ano ang natutunan mo tungkol sa paglaki na talagang hindi inaasahan?",
+      "tag": "growth"
     },
     {
       "en": "What do you wish your best friend understood about friendship?",
@@ -2171,19 +2171,19 @@
       "tag": "love"
     },
     {
-      "en": "What is the most comforting thing about forgiveness?",
-      "tl": "Ano ang pinaka-nakakagaan na bagay tungkol sa kapatawaran?",
+      "en": "What is something really comforting about forgiveness?",
+      "tl": "Ano ang isang bagay na talagang nakakagaan tungkol sa kapatawaran?",
       "tag": "growth"
     },
     {
-      "en": "What is the most painful advice your father ever gave you?",
-      "tl": "Ano ang pinaka-masakit na payong ibinigay sa iyo ng tatay mo?",
+      "en": "What advice did your mother give you that was really comforting?",
+      "tl": "Ano ang payong ibinigay sa iyo ng nanay mo na talagang nakakagaan?",
       "tag": "family"
     },
     {
-      "en": "What is the most beautiful thing you have learned about growing up?",
-      "tl": "Ano ang pinaka-maganda na natutunan mo tungkol sa paglaki?",
-      "tag": "growth"
+      "en": "What have you learned about yourself that was really difficult?",
+      "tl": "Ano ang natutunan mo tungkol sa sarili mo na talagang mahirap?",
+      "tag": "self"
     },
     {
       "en": "What kind of sadness shows up when you think about money?",
@@ -2222,7 +2222,7 @@
     },
     {
       "en": "What is a memory you think about more than you admit to your partner?",
-      "tl": "Anong alaala ang mas madalas mong iniisip kaysa inaamin mo sa partner mo?",
+      "tl": "Anong alaala ang mas madalas mong iniisip kaysa sa inaamin mo sa partner mo?",
       "tag": "self"
     },
     {
@@ -2241,9 +2241,9 @@
       "tag": "love"
     },
     {
-      "en": "What is the most painful thing you have learned about family?",
-      "tl": "Ano ang pinaka-masakit na natutunan mo tungkol sa pamilya?",
-      "tag": "family"
+      "en": "What have you learned about friendship that was really freeing?",
+      "tl": "Ano ang natutunan mo tungkol sa pagkakaibigan na talagang nakakalaya?",
+      "tag": "love"
     },
     {
       "en": "What would change in your work if you stopped overthinking?",
@@ -2266,9 +2266,9 @@
       "tag": "love"
     },
     {
-      "en": "What is the most surprising thing you have learned about faith?",
-      "tl": "Ano ang pinaka-nakakagulat na natutunan mo tungkol sa pananampalataya?",
-      "tag": "values"
+      "en": "What have you learned about love that was really unforgettable?",
+      "tl": "Ano ang natutunan mo tungkol sa pag-ibig na talagang hindi malilimutan?",
+      "tag": "love"
     },
     {
       "en": "What kind of gratitude shows up when you think about love?",
@@ -2276,13 +2276,13 @@
       "tag": "love"
     },
     {
-      "en": "What is the most unforgettable advice your mother ever gave you?",
-      "tl": "Ano ang pinaka-hindi malilimutan na payong ibinigay sa iyo ng nanay mo?",
-      "tag": "family"
+      "en": "What advice did your younger self give you that was really unexpected?",
+      "tl": "Ano ang payong ibinigay sa iyo ng batang ikaw na talagang hindi inaasahan?",
+      "tag": "self"
     },
     {
-      "en": "What is the most comforting advice your father ever gave you?",
-      "tl": "Ano ang pinaka-nakakagaan na payong ibinigay sa iyo ng tatay mo?",
+      "en": "What advice did your sibling give you that was really beautiful?",
+      "tl": "Ano ang payong ibinigay sa iyo ng kapatid mo na talagang maganda?",
       "tag": "family"
     },
     {
@@ -2311,8 +2311,8 @@
       "tag": "past"
     },
     {
-      "en": "What is the most surprising thing about money?",
-      "tl": "Ano ang pinaka-nakakagulat na bagay tungkol sa pera?",
+      "en": "What is something really surprising about money?",
+      "tl": "Ano ang isang bagay na talagang nakakagulat tungkol sa pera?",
       "tag": "values"
     },
     {
@@ -2332,32 +2332,32 @@
     },
     {
       "en": "What is the most comforting part of being a child?",
-      "tl": "Ano ang pinaka-nakakagaan na bahagi ng pagiging anak?",
+      "tl": "Ano ang talagang nakakagaan sa pagiging anak?",
       "tag": "self"
     },
     {
-      "en": "What is the most difficult thing you have learned about faith?",
-      "tl": "Ano ang pinaka-mahirap na natutunan mo tungkol sa pananampalataya?",
-      "tag": "values"
+      "en": "What have you learned about growing up that was really unforgettable?",
+      "tl": "Ano ang natutunan mo tungkol sa paglaki na talagang hindi malilimutan?",
+      "tag": "growth"
     },
     {
-      "en": "What is the most difficult thing you have learned about yourself?",
-      "tl": "Ano ang pinaka-mahirap na natutunan mo tungkol sa sarili mo?",
-      "tag": "self"
+      "en": "What have you learned about growing up that was really beautiful?",
+      "tl": "Ano ang natutunan mo tungkol sa paglaki na talagang maganda?",
+      "tag": "growth"
     },
     {
-      "en": "What is the most freeing thing you have learned about friendship?",
-      "tl": "Ano ang pinaka-nakakalaya na natutunan mo tungkol sa pagkakaibigan?",
+      "en": "What have you learned about family that was really painful?",
+      "tl": "Ano ang natutunan mo tungkol sa pamilya na talagang masakit?",
+      "tag": "family"
+    },
+    {
+      "en": "What is something really surprising about friendship?",
+      "tl": "Ano ang isang bagay na talagang nakakagulat tungkol sa pagkakaibigan?",
       "tag": "love"
     },
     {
-      "en": "What is the most surprising thing about friendship?",
-      "tl": "Ano ang pinaka-nakakagulat na bagay tungkol sa pagkakaibigan?",
-      "tag": "love"
-    },
-    {
-      "en": "What is the most difficult thing about family?",
-      "tl": "Ano ang pinaka-mahirap na bagay tungkol sa pamilya?",
+      "en": "What is something really difficult about family?",
+      "tl": "Ano ang isang bagay na talagang mahirap tungkol sa pamilya?",
       "tag": "family"
     },
     {
@@ -2392,7 +2392,7 @@
     },
     {
       "en": "What is a regret you think about more than you admit to your father?",
-      "tl": "Anong pagsisisi ang mas madalas mong iniisip kaysa inaamin mo sa tatay mo?",
+      "tl": "Anong pagsisisi ang mas madalas mong iniisip kaysa sa inaamin mo sa tatay mo?",
       "tag": "self"
     },
     {
@@ -2401,8 +2401,8 @@
       "tag": "family"
     },
     {
-      "en": "What is the most painful thing about forgiveness?",
-      "tl": "Ano ang pinaka-masakit na bagay tungkol sa kapatawaran?",
+      "en": "What is something really painful about forgiveness?",
+      "tl": "Ano ang isang bagay na talagang masakit tungkol sa kapatawaran?",
       "tag": "growth"
     },
     {
@@ -2417,7 +2417,7 @@
     },
     {
       "en": "What is the most painful part of being a partner?",
-      "tl": "Ano ang pinaka-masakit na bahagi ng pagiging partner?",
+      "tl": "Ano ang talagang masakit sa pagiging partner?",
       "tag": "self"
     },
     {
@@ -2442,13 +2442,13 @@
     },
     {
       "en": "What is a memory you think about more than you admit to your father?",
-      "tl": "Anong alaala ang mas madalas mong iniisip kaysa inaamin mo sa tatay mo?",
+      "tl": "Anong alaala ang mas madalas mong iniisip kaysa sa inaamin mo sa tatay mo?",
       "tag": "self"
     },
     {
-      "en": "What is the most unexpected advice your mother ever gave you?",
-      "tl": "Ano ang pinaka-hindi inaasahan na payong ibinigay sa iyo ng nanay mo?",
-      "tag": "family"
+      "en": "What advice did your partner give you that was really difficult?",
+      "tl": "Ano ang payong ibinigay sa iyo ng partner mo na talagang mahirap?",
+      "tag": "love"
     },
     {
       "en": "What would change in your friendships if you stopped hiding your feelings?",
@@ -2466,8 +2466,8 @@
       "tag": "love"
     },
     {
-      "en": "What is the most surprising advice your mother ever gave you?",
-      "tl": "Ano ang pinaka-nakakagulat na payong ibinigay sa iyo ng nanay mo?",
+      "en": "What advice did your mother give you that was really surprising?",
+      "tl": "Ano ang payong ibinigay sa iyo ng nanay mo na talagang nakakagulat?",
       "tag": "family"
     },
     {
@@ -2502,7 +2502,7 @@
     },
     {
       "en": "What is a hope you think about more than you admit to your sibling?",
-      "tl": "Anong pag-asa ang mas madalas mong iniisip kaysa inaamin mo sa kapatid mo?",
+      "tl": "Anong pag-asa ang mas madalas mong iniisip kaysa sa inaamin mo sa kapatid mo?",
       "tag": "self"
     },
     {
@@ -2516,9 +2516,9 @@
       "tag": "love"
     },
     {
-      "en": "What is the most beautiful thing you have learned about family?",
-      "tl": "Ano ang pinaka-maganda na natutunan mo tungkol sa pamilya?",
-      "tag": "family"
+      "en": "What have you learned about yourself that was really freeing?",
+      "tl": "Ano ang natutunan mo tungkol sa sarili mo na talagang nakakalaya?",
+      "tag": "self"
     },
     {
       "en": "What do you wish you could tell your younger self about money?",
@@ -2536,8 +2536,8 @@
       "tag": "values"
     },
     {
-      "en": "What is the most difficult thing about faith?",
-      "tl": "Ano ang pinaka-mahirap na bagay tungkol sa pananampalataya?",
+      "en": "What is something really difficult about faith?",
+      "tl": "Ano ang isang bagay na talagang mahirap tungkol sa pananampalataya?",
       "tag": "values"
     },
     {
@@ -2551,8 +2551,8 @@
       "tag": "family"
     },
     {
-      "en": "What is the most unexpected thing about love?",
-      "tl": "Ano ang pinaka-hindi inaasahan na bagay tungkol sa pag-ibig?",
+      "en": "What is something really unexpected about love?",
+      "tl": "Ano ang isang bagay na talagang hindi inaasahan tungkol sa pag-ibig?",
       "tag": "love"
     },
     {
@@ -2561,14 +2561,14 @@
       "tag": "love"
     },
     {
-      "en": "What is the most painful advice your younger self ever gave you?",
-      "tl": "Ano ang pinaka-masakit na payong ibinigay sa iyo ng batang ikaw?",
-      "tag": "self"
+      "en": "What advice did your father give you that was really painful?",
+      "tl": "Ano ang payong ibinigay sa iyo ng tatay mo na talagang masakit?",
+      "tag": "family"
     },
     {
-      "en": "What is the most freeing thing you have learned about growing up?",
-      "tl": "Ano ang pinaka-nakakalaya na natutunan mo tungkol sa paglaki?",
-      "tag": "growth"
+      "en": "What have you learned about family that was really difficult?",
+      "tl": "Ano ang natutunan mo tungkol sa pamilya na talagang mahirap?",
+      "tag": "family"
     },
     {
       "en": "What is something about faith you wish you had asked your best friend sooner?",
@@ -2577,12 +2577,12 @@
     },
     {
       "en": "What is a question you think about more than you admit to your father?",
-      "tl": "Anong tanong ang mas madalas mong iniisip kaysa inaamin mo sa tatay mo?",
+      "tl": "Anong tanong ang mas madalas mong iniisip kaysa sa inaamin mo sa tatay mo?",
       "tag": "self"
     },
     {
-      "en": "What is the most freeing thing about yourself?",
-      "tl": "Ano ang pinaka-nakakalaya na bagay tungkol sa sarili mo?",
+      "en": "What is something really freeing about yourself?",
+      "tl": "Ano ang isang bagay na talagang nakakalaya tungkol sa sarili mo?",
       "tag": "self"
     },
     {
@@ -2596,9 +2596,9 @@
       "tag": "past"
     },
     {
-      "en": "What is the most painful thing you have learned about yourself?",
-      "tl": "Ano ang pinaka-masakit na natutunan mo tungkol sa sarili mo?",
-      "tag": "self"
+      "en": "What have you learned about friendship that was really beautiful?",
+      "tl": "Ano ang natutunan mo tungkol sa pagkakaibigan na talagang maganda?",
+      "tag": "love"
     },
     {
       "en": "What does honesty look like in your daily life?",
@@ -2617,7 +2617,7 @@
     },
     {
       "en": "What is the most surprising part of being a child?",
-      "tl": "Ano ang pinaka-nakakagulat na bahagi ng pagiging anak?",
+      "tl": "Ano ang talagang nakakagulat sa pagiging anak?",
       "tag": "self"
     },
     {
@@ -2631,13 +2631,13 @@
       "tag": "family"
     },
     {
-      "en": "What is the most freeing thing about love?",
-      "tl": "Ano ang pinaka-nakakalaya na bagay tungkol sa pag-ibig?",
+      "en": "What is something really freeing about love?",
+      "tl": "Ano ang isang bagay na talagang nakakalaya tungkol sa pag-ibig?",
       "tag": "love"
     },
     {
       "en": "What is the most beautiful part of being an adult?",
-      "tl": "Ano ang pinaka-maganda na bahagi ng pagiging adult?",
+      "tl": "Ano ang talagang maganda sa pagiging adult?",
       "tag": "self"
     },
     {
@@ -2657,7 +2657,7 @@
     },
     {
       "en": "What is a secret you think about more than you admit to your partner?",
-      "tl": "Anong lihim ang mas madalas mong iniisip kaysa inaamin mo sa partner mo?",
+      "tl": "Anong lihim ang mas madalas mong iniisip kaysa sa inaamin mo sa partner mo?",
       "tag": "self"
     },
     {
@@ -2666,8 +2666,8 @@
       "tag": "growth"
     },
     {
-      "en": "What is the most unexpected thing about friendship?",
-      "tl": "Ano ang pinaka-hindi inaasahan na bagay tungkol sa pagkakaibigan?",
+      "en": "What is something really unexpected about friendship?",
+      "tl": "Ano ang isang bagay na talagang hindi inaasahan tungkol sa pagkakaibigan?",
       "tag": "love"
     },
     {
@@ -2681,8 +2681,8 @@
       "tag": "love"
     },
     {
-      "en": "What is the most unexpected thing about growing up?",
-      "tl": "Ano ang pinaka-hindi inaasahan na bagay tungkol sa paglaki?",
+      "en": "What is something really unexpected about growing up?",
+      "tl": "Ano ang isang bagay na talagang hindi inaasahan tungkol sa paglaki?",
       "tag": "growth"
     },
     {
@@ -2711,9 +2711,9 @@
       "tag": "values"
     },
     {
-      "en": "What is the most unexpected thing you have learned about family?",
-      "tl": "Ano ang pinaka-hindi inaasahan na natutunan mo tungkol sa pamilya?",
-      "tag": "family"
+      "en": "What have you learned about money that was really freeing?",
+      "tl": "Ano ang natutunan mo tungkol sa pera na talagang nakakalaya?",
+      "tag": "values"
     },
     {
       "en": "What did a big fight teach you about growing up?",
@@ -2726,9 +2726,9 @@
       "tag": "love"
     },
     {
-      "en": "What is the most comforting advice your partner ever gave you?",
-      "tl": "Ano ang pinaka-nakakagaan na payong ibinigay sa iyo ng partner mo?",
-      "tag": "love"
+      "en": "What advice did your sibling give you that was really unexpected?",
+      "tl": "Ano ang payong ibinigay sa iyo ng kapatid mo na talagang hindi inaasahan?",
+      "tag": "family"
     },
     {
       "en": "What do you wish your sibling understood about family?",
@@ -2751,19 +2751,19 @@
       "tag": "family"
     },
     {
-      "en": "What is the most beautiful thing you have learned about money?",
-      "tl": "Ano ang pinaka-maganda na natutunan mo tungkol sa pera?",
-      "tag": "values"
+      "en": "What have you learned about yourself that was really unexpected?",
+      "tl": "Ano ang natutunan mo tungkol sa sarili mo na talagang hindi inaasahan?",
+      "tag": "self"
     },
     {
       "en": "What is a memory you think about more than you admit to your mother?",
-      "tl": "Anong alaala ang mas madalas mong iniisip kaysa inaamin mo sa nanay mo?",
+      "tl": "Anong alaala ang mas madalas mong iniisip kaysa sa inaamin mo sa nanay mo?",
       "tag": "self"
     },
     {
-      "en": "What is the most beautiful advice your younger self ever gave you?",
-      "tl": "Ano ang pinaka-maganda na payong ibinigay sa iyo ng batang ikaw?",
-      "tag": "self"
+      "en": "What advice did your best friend give you that was really unforgettable?",
+      "tl": "Ano ang payong ibinigay sa iyo ng best friend mo na talagang hindi malilimutan?",
+      "tag": "love"
     },
     {
       "en": "What kind of nervousness shows up when you think about growing up?",
@@ -2776,8 +2776,8 @@
       "tag": "family"
     },
     {
-      "en": "What is the most comforting advice your sibling ever gave you?",
-      "tl": "Ano ang pinaka-nakakagaan na payong ibinigay sa iyo ng kapatid mo?",
+      "en": "What advice did your sibling give you that was really comforting?",
+      "tl": "Ano ang payong ibinigay sa iyo ng kapatid mo na talagang nakakagaan?",
       "tag": "family"
     },
     {
@@ -2802,12 +2802,12 @@
     },
     {
       "en": "What is the most painful part of being a child?",
-      "tl": "Ano ang pinaka-masakit na bahagi ng pagiging anak?",
+      "tl": "Ano ang talagang masakit sa pagiging anak?",
       "tag": "self"
     },
     {
-      "en": "What is the most beautiful thing you have learned about yourself?",
-      "tl": "Ano ang pinaka-maganda na natutunan mo tungkol sa sarili mo?",
+      "en": "What have you learned about yourself that was really beautiful?",
+      "tl": "Ano ang natutunan mo tungkol sa sarili mo na talagang maganda?",
       "tag": "self"
     },
     {
@@ -2816,13 +2816,13 @@
       "tag": "past"
     },
     {
-      "en": "What is the most surprising thing about yourself?",
-      "tl": "Ano ang pinaka-nakakagulat na bagay tungkol sa sarili mo?",
+      "en": "What is something really surprising about yourself?",
+      "tl": "Ano ang isang bagay na talagang nakakagulat tungkol sa sarili mo?",
       "tag": "self"
     },
     {
       "en": "What is the most unexpected part of being a friend?",
-      "tl": "Ano ang pinaka-hindi inaasahan na bahagi ng pagiging kaibigan?",
+      "tl": "Ano ang talagang hindi inaasahan sa pagiging kaibigan?",
       "tag": "self"
     },
     {
@@ -2832,7 +2832,7 @@
     },
     {
       "en": "What is the most comforting part of being a friend?",
-      "tl": "Ano ang pinaka-nakakagaan na bahagi ng pagiging kaibigan?",
+      "tl": "Ano ang talagang nakakagaan sa pagiging kaibigan?",
       "tag": "self"
     },
     {
@@ -2851,8 +2851,8 @@
       "tag": "family"
     },
     {
-      "en": "What is the most unexpected thing about family?",
-      "tl": "Ano ang pinaka-hindi inaasahan na bagay tungkol sa pamilya?",
+      "en": "What is something really unexpected about family?",
+      "tl": "Ano ang isang bagay na talagang hindi inaasahan tungkol sa pamilya?",
       "tag": "family"
     },
     {
@@ -2862,7 +2862,7 @@
     },
     {
       "en": "What is the most difficult part of being a child?",
-      "tl": "Ano ang pinaka-mahirap na bahagi ng pagiging anak?",
+      "tl": "Ano ang talagang mahirap sa pagiging anak?",
       "tag": "self"
     },
     {
@@ -2887,7 +2887,7 @@
     },
     {
       "en": "What is the most beautiful part of being a partner?",
-      "tl": "Ano ang pinaka-maganda na bahagi ng pagiging partner?",
+      "tl": "Ano ang talagang maganda sa pagiging partner?",
       "tag": "self"
     },
     {
@@ -2912,18 +2912,18 @@
     },
     {
       "en": "What is a regret you think about more than you admit to your mother?",
-      "tl": "Anong pagsisisi ang mas madalas mong iniisip kaysa inaamin mo sa nanay mo?",
+      "tl": "Anong pagsisisi ang mas madalas mong iniisip kaysa sa inaamin mo sa nanay mo?",
       "tag": "self"
     },
     {
-      "en": "What is the most painful thing about family?",
-      "tl": "Ano ang pinaka-masakit na bagay tungkol sa pamilya?",
+      "en": "What is something really painful about family?",
+      "tl": "Ano ang isang bagay na talagang masakit tungkol sa pamilya?",
       "tag": "family"
     },
     {
-      "en": "What is the most painful thing you have learned about growing up?",
-      "tl": "Ano ang pinaka-masakit na natutunan mo tungkol sa paglaki?",
-      "tag": "growth"
+      "en": "What have you learned about friendship that was really difficult?",
+      "tl": "Ano ang natutunan mo tungkol sa pagkakaibigan na talagang mahirap?",
+      "tag": "love"
     },
     {
       "en": "What is a question you are afraid to answer?",
@@ -2946,9 +2946,9 @@
       "tag": "love"
     },
     {
-      "en": "What is the most painful thing you have learned about money?",
-      "tl": "Ano ang pinaka-masakit na natutunan mo tungkol sa pera?",
-      "tag": "values"
+      "en": "What have you learned about friendship that was really unexpected?",
+      "tl": "Ano ang natutunan mo tungkol sa pagkakaibigan na talagang hindi inaasahan?",
+      "tag": "love"
     },
     {
       "en": "What did losing someone teach you about money?",
@@ -2971,9 +2971,9 @@
       "tag": "values"
     },
     {
-      "en": "What is the most freeing advice your sibling ever gave you?",
-      "tl": "Ano ang pinaka-nakakalaya na payong ibinigay sa iyo ng kapatid mo?",
-      "tag": "family"
+      "en": "What advice did your best friend give you that was really painful?",
+      "tl": "Ano ang payong ibinigay sa iyo ng best friend mo na talagang masakit?",
+      "tag": "love"
     },
     {
       "en": "What would change in your friendships if you stopped saying yes to everything?",
@@ -2986,13 +2986,13 @@
       "tag": "past"
     },
     {
-      "en": "What is the most unforgettable thing about family?",
-      "tl": "Ano ang pinaka-hindi malilimutan na bagay tungkol sa pamilya?",
+      "en": "What is something really unforgettable about family?",
+      "tl": "Ano ang isang bagay na talagang hindi malilimutan tungkol sa pamilya?",
       "tag": "family"
     },
     {
-      "en": "What is the most unforgettable thing about faith?",
-      "tl": "Ano ang pinaka-hindi malilimutan na bagay tungkol sa pananampalataya?",
+      "en": "What is something really unforgettable about faith?",
+      "tl": "Ano ang isang bagay na talagang hindi malilimutan tungkol sa pananampalataya?",
       "tag": "values"
     },
     {
@@ -3011,8 +3011,8 @@
       "tag": "family"
     },
     {
-      "en": "What is the most unexpected advice your sibling ever gave you?",
-      "tl": "Ano ang pinaka-hindi inaasahan na payong ibinigay sa iyo ng kapatid mo?",
+      "en": "What advice did your sibling give you that was really painful?",
+      "tl": "Ano ang payong ibinigay sa iyo ng kapatid mo na talagang masakit?",
       "tag": "family"
     },
     {
@@ -3021,9 +3021,9 @@
       "tag": "growth"
     },
     {
-      "en": "What is the most surprising advice your best friend ever gave you?",
-      "tl": "Ano ang pinaka-nakakagulat na payong ibinigay sa iyo ng best friend mo?",
-      "tag": "love"
+      "en": "What advice did your mother give you that was really freeing?",
+      "tl": "Ano ang payong ibinigay sa iyo ng nanay mo na talagang nakakalaya?",
+      "tag": "family"
     },
     {
       "en": "What kind of nervousness shows up when you think about friendship?",
@@ -3062,7 +3062,7 @@
     },
     {
       "en": "What is a dream you think about more than you admit to your father?",
-      "tl": "Anong pangarap ang mas madalas mong iniisip kaysa inaamin mo sa tatay mo?",
+      "tl": "Anong pangarap ang mas madalas mong iniisip kaysa sa inaamin mo sa tatay mo?",
       "tag": "self"
     },
     {
@@ -3071,8 +3071,8 @@
       "tag": "family"
     },
     {
-      "en": "What is the most surprising thing about forgiveness?",
-      "tl": "Ano ang pinaka-nakakagulat na bagay tungkol sa kapatawaran?",
+      "en": "What is something really surprising about forgiveness?",
+      "tl": "Ano ang isang bagay na talagang nakakagulat tungkol sa kapatawaran?",
       "tag": "growth"
     },
     {
@@ -3081,9 +3081,9 @@
       "tag": "self"
     },
     {
-      "en": "What is the most comforting thing you have learned about love?",
-      "tl": "Ano ang pinaka-nakakagaan na natutunan mo tungkol sa pag-ibig?",
-      "tag": "love"
+      "en": "What have you learned about forgiveness that was really surprising?",
+      "tl": "Ano ang natutunan mo tungkol sa kapatawaran na talagang nakakagulat?",
+      "tag": "growth"
     },
     {
       "en": "What would change in your family if you stopped chasing approval?",
@@ -3127,7 +3127,7 @@
     },
     {
       "en": "What is a hope you think about more than you admit to your mother?",
-      "tl": "Anong pag-asa ang mas madalas mong iniisip kaysa inaamin mo sa nanay mo?",
+      "tl": "Anong pag-asa ang mas madalas mong iniisip kaysa sa inaamin mo sa nanay mo?",
       "tag": "self"
     },
     {
@@ -3137,7 +3137,7 @@
     },
     {
       "en": "What is a secret you think about more than you admit to your best friend?",
-      "tl": "Anong lihim ang mas madalas mong iniisip kaysa inaamin mo sa best friend mo?",
+      "tl": "Anong lihim ang mas madalas mong iniisip kaysa sa inaamin mo sa best friend mo?",
       "tag": "self"
     },
     {
@@ -3171,8 +3171,8 @@
       "tag": "growth"
     },
     {
-      "en": "What is the most comforting thing about money?",
-      "tl": "Ano ang pinaka-nakakagaan na bagay tungkol sa pera?",
+      "en": "What is something really comforting about money?",
+      "tl": "Ano ang isang bagay na talagang nakakagaan tungkol sa pera?",
       "tag": "values"
     },
     {
@@ -3196,8 +3196,8 @@
       "tag": "family"
     },
     {
-      "en": "What is the surprising thing about this season of your life?",
-      "tl": "Ano ang pinaka-nakakagulat na bagay sa season na ito ng buhay mo?",
+      "en": "What is something really surprising about this season of your life?",
+      "tl": "Ano ang isang bagay sa season na ito ng buhay mo na talagang nakakagulat?",
       "tag": "growth"
     },
     {
@@ -3236,9 +3236,9 @@
       "tag": "family"
     },
     {
-      "en": "What is the most beautiful thing you have learned about faith?",
-      "tl": "Ano ang pinaka-maganda na natutunan mo tungkol sa pananampalataya?",
-      "tag": "values"
+      "en": "What have you learned about yourself that was really unforgettable?",
+      "tl": "Ano ang natutunan mo tungkol sa sarili mo na talagang hindi malilimutan?",
+      "tag": "self"
     },
     {
       "en": "What did a quiet ending teach you about family?",
@@ -3251,18 +3251,18 @@
       "tag": "love"
     },
     {
-      "en": "What is the most beautiful thing about friendship?",
-      "tl": "Ano ang pinaka-maganda na bagay tungkol sa pagkakaibigan?",
+      "en": "What is something really beautiful about friendship?",
+      "tl": "Ano ang isang bagay na talagang maganda tungkol sa pagkakaibigan?",
       "tag": "love"
     },
     {
       "en": "What is the most unforgettable part of being a child?",
-      "tl": "Ano ang pinaka-hindi malilimutan na bahagi ng pagiging anak?",
+      "tl": "Ano ang talagang hindi malilimutan sa pagiging anak?",
       "tag": "self"
     },
     {
-      "en": "What is the most freeing advice your mother ever gave you?",
-      "tl": "Ano ang pinaka-nakakalaya na payong ibinigay sa iyo ng nanay mo?",
+      "en": "What advice did your father give you that was really difficult?",
+      "tl": "Ano ang payong ibinigay sa iyo ng tatay mo na talagang mahirap?",
       "tag": "family"
     },
     {
@@ -3271,8 +3271,8 @@
       "tag": "love"
     },
     {
-      "en": "What is the comforting thing about this season of your life?",
-      "tl": "Ano ang pinaka-nakakagaan na bagay sa season na ito ng buhay mo?",
+      "en": "What is something really comforting about this season of your life?",
+      "tl": "Ano ang isang bagay sa season na ito ng buhay mo na talagang nakakagaan?",
       "tag": "growth"
     },
     {
@@ -3291,9 +3291,9 @@
       "tag": "family"
     },
     {
-      "en": "What is the most freeing thing you have learned about money?",
-      "tl": "Ano ang pinaka-nakakalaya na natutunan mo tungkol sa pera?",
-      "tag": "values"
+      "en": "What have you learned about family that was really unexpected?",
+      "tl": "Ano ang natutunan mo tungkol sa pamilya na talagang hindi inaasahan?",
+      "tag": "family"
     },
     {
       "en": "What did heartbreak teach you about friendship?",
@@ -3302,7 +3302,7 @@
     },
     {
       "en": "What is the most beautiful part of being a friend?",
-      "tl": "Ano ang pinaka-maganda na bahagi ng pagiging kaibigan?",
+      "tl": "Ano ang talagang maganda sa pagiging kaibigan?",
       "tag": "self"
     },
     {
@@ -3312,7 +3312,7 @@
     },
     {
       "en": "What is a worry you think about more than you admit to your mother?",
-      "tl": "Anong pag-aalala ang mas madalas mong iniisip kaysa inaamin mo sa nanay mo?",
+      "tl": "Anong pag-aalala ang mas madalas mong iniisip kaysa sa inaamin mo sa nanay mo?",
       "tag": "self"
     },
     {
@@ -3321,8 +3321,8 @@
       "tag": "love"
     },
     {
-      "en": "What is the most unexpected advice your best friend ever gave you?",
-      "tl": "Ano ang pinaka-hindi inaasahan na payong ibinigay sa iyo ng best friend mo?",
+      "en": "What advice did your partner give you that was really unexpected?",
+      "tl": "Ano ang payong ibinigay sa iyo ng partner mo na talagang hindi inaasahan?",
       "tag": "love"
     },
     {
@@ -3336,9 +3336,9 @@
       "tag": "family"
     },
     {
-      "en": "What is the most surprising thing you have learned about growing up?",
-      "tl": "Ano ang pinaka-nakakagulat na natutunan mo tungkol sa paglaki?",
-      "tag": "growth"
+      "en": "What have you learned about love that was really difficult?",
+      "tl": "Ano ang natutunan mo tungkol sa pag-ibig na talagang mahirap?",
+      "tag": "love"
     },
     {
       "en": "What kind of love shows up when you think about growing up?",
@@ -3346,14 +3346,14 @@
       "tag": "growth"
     },
     {
-      "en": "What is the most difficult thing about money?",
-      "tl": "Ano ang pinaka-mahirap na bagay tungkol sa pera?",
+      "en": "What is something really difficult about money?",
+      "tl": "Ano ang isang bagay na talagang mahirap tungkol sa pera?",
       "tag": "values"
     },
     {
-      "en": "What is the most difficult advice your father ever gave you?",
-      "tl": "Ano ang pinaka-mahirap na payong ibinigay sa iyo ng tatay mo?",
-      "tag": "family"
+      "en": "What advice did your younger self give you that was really painful?",
+      "tl": "Ano ang payong ibinigay sa iyo ng batang ikaw na talagang masakit?",
+      "tag": "self"
     },
     {
       "en": "What would you say to your younger self if you had one hour?",
@@ -3371,18 +3371,18 @@
       "tag": "family"
     },
     {
-      "en": "What is the most painful thing about faith?",
-      "tl": "Ano ang pinaka-masakit na bagay tungkol sa pananampalataya?",
+      "en": "What is something really painful about faith?",
+      "tl": "Ano ang isang bagay na talagang masakit tungkol sa pananampalataya?",
       "tag": "values"
     },
     {
-      "en": "What is the most surprising advice your father ever gave you?",
-      "tl": "Ano ang pinaka-nakakagulat na payong ibinigay sa iyo ng tatay mo?",
+      "en": "What advice did your mother give you that was really painful?",
+      "tl": "Ano ang payong ibinigay sa iyo ng nanay mo na talagang masakit?",
       "tag": "family"
     },
     {
-      "en": "What is the most comforting thing about friendship?",
-      "tl": "Ano ang pinaka-nakakagaan na bagay tungkol sa pagkakaibigan?",
+      "en": "What is something really comforting about friendship?",
+      "tl": "Ano ang isang bagay na talagang nakakagaan tungkol sa pagkakaibigan?",
       "tag": "love"
     },
     {
@@ -3396,8 +3396,8 @@
       "tag": "past"
     },
     {
-      "en": "What is the most difficult thing about forgiveness?",
-      "tl": "Ano ang pinaka-mahirap na bagay tungkol sa kapatawaran?",
+      "en": "What is something really difficult about forgiveness?",
+      "tl": "Ano ang isang bagay na talagang mahirap tungkol sa kapatawaran?",
       "tag": "growth"
     },
     {
@@ -3426,9 +3426,9 @@
       "tag": "past"
     },
     {
-      "en": "What is the most surprising advice your younger self ever gave you?",
-      "tl": "Ano ang pinaka-nakakagulat na payong ibinigay sa iyo ng batang ikaw?",
-      "tag": "self"
+      "en": "What advice did your mother give you that was really beautiful?",
+      "tl": "Ano ang payong ibinigay sa iyo ng nanay mo na talagang maganda?",
+      "tag": "family"
     },
     {
       "en": "What do you want your life to feel like in five years?",
@@ -3451,8 +3451,8 @@
       "tag": "growth"
     },
     {
-      "en": "What is the most beautiful thing about forgiveness?",
-      "tl": "Ano ang pinaka-maganda na bagay tungkol sa kapatawaran?",
+      "en": "What is something really beautiful about forgiveness?",
+      "tl": "Ano ang isang bagay na talagang maganda tungkol sa kapatawaran?",
       "tag": "growth"
     },
     {
@@ -3476,9 +3476,9 @@
       "tag": "love"
     },
     {
-      "en": "What is the most unforgettable advice your younger self ever gave you?",
-      "tl": "Ano ang pinaka-hindi malilimutan na payong ibinigay sa iyo ng batang ikaw?",
-      "tag": "self"
+      "en": "What advice did your partner give you that was really painful?",
+      "tl": "Ano ang payong ibinigay sa iyo ng partner mo na talagang masakit?",
+      "tag": "love"
     },
     {
       "en": "What do you wish you could tell your partner about friendship?",
@@ -3546,18 +3546,18 @@
       "tag": "family"
     },
     {
-      "en": "What is the most unforgettable thing you have learned about family?",
-      "tl": "Ano ang pinaka-hindi malilimutan na natutunan mo tungkol sa pamilya?",
+      "en": "What have you learned about faith that was really freeing?",
+      "tl": "Ano ang natutunan mo tungkol sa pananampalataya na talagang nakakalaya?",
+      "tag": "values"
+    },
+    {
+      "en": "What advice did your father give you that was really unexpected?",
+      "tl": "Ano ang payong ibinigay sa iyo ng tatay mo na talagang hindi inaasahan?",
       "tag": "family"
     },
     {
-      "en": "What is the most freeing advice your best friend ever gave you?",
-      "tl": "Ano ang pinaka-nakakalaya na payong ibinigay sa iyo ng best friend mo?",
-      "tag": "love"
-    },
-    {
       "en": "What is the most painful part of being a leader?",
-      "tl": "Ano ang pinaka-masakit na bahagi ng pagiging leader?",
+      "tl": "Ano ang talagang masakit sa pagiging leader?",
       "tag": "self"
     },
     {
@@ -3567,7 +3567,7 @@
     },
     {
       "en": "What is the most freeing part of being a child?",
-      "tl": "Ano ang pinaka-nakakalaya na bahagi ng pagiging anak?",
+      "tl": "Ano ang talagang nakakalaya sa pagiging anak?",
       "tag": "self"
     },
     {
@@ -3587,18 +3587,18 @@
     },
     {
       "en": "What is the most freeing part of being a leader?",
-      "tl": "Ano ang pinaka-nakakalaya na bahagi ng pagiging leader?",
+      "tl": "Ano ang talagang nakakalaya sa pagiging leader?",
       "tag": "self"
     },
     {
-      "en": "What is the unexpected thing about this season of your life?",
-      "tl": "Ano ang pinaka-hindi inaasahan na bagay sa season na ito ng buhay mo?",
+      "en": "What is something really unexpected about this season of your life?",
+      "tl": "Ano ang isang bagay sa season na ito ng buhay mo na talagang hindi inaasahan?",
       "tag": "growth"
     },
     {
-      "en": "What is the most difficult thing you have learned about friendship?",
-      "tl": "Ano ang pinaka-mahirap na natutunan mo tungkol sa pagkakaibigan?",
-      "tag": "love"
+      "en": "What have you learned about growing up that was really painful?",
+      "tl": "Ano ang natutunan mo tungkol sa paglaki na talagang masakit?",
+      "tag": "growth"
     },
     {
       "en": "What do you wish you could tell your younger self about friendship?",
@@ -3611,14 +3611,14 @@
       "tag": "family"
     },
     {
-      "en": "What is the most beautiful advice your best friend ever gave you?",
-      "tl": "Ano ang pinaka-maganda na payong ibinigay sa iyo ng best friend mo?",
+      "en": "What advice did your best friend give you that was really difficult?",
+      "tl": "Ano ang payong ibinigay sa iyo ng best friend mo na talagang mahirap?",
       "tag": "love"
     },
     {
-      "en": "What is the most unforgettable thing you have learned about love?",
-      "tl": "Ano ang pinaka-hindi malilimutan na natutunan mo tungkol sa pag-ibig?",
-      "tag": "love"
+      "en": "What have you learned about faith that was really surprising?",
+      "tl": "Ano ang natutunan mo tungkol sa pananampalataya na talagang nakakagulat?",
+      "tag": "values"
     },
     {
       "en": "What kind of hope shows up when you think about faith?",
@@ -3636,9 +3636,9 @@
       "tag": "growth"
     },
     {
-      "en": "What is the most beautiful advice your sibling ever gave you?",
-      "tl": "Ano ang pinaka-maganda na payong ibinigay sa iyo ng kapatid mo?",
-      "tag": "family"
+      "en": "What advice did your best friend give you that was really comforting?",
+      "tl": "Ano ang payong ibinigay sa iyo ng best friend mo na talagang nakakagaan?",
+      "tag": "love"
     },
     {
       "en": "What would your best friend say you need to hear about friendship?",
@@ -3657,17 +3657,17 @@
     },
     {
       "en": "What is the most freeing part of being an adult?",
-      "tl": "Ano ang pinaka-nakakalaya na bahagi ng pagiging adult?",
+      "tl": "Ano ang talagang nakakalaya sa pagiging adult?",
       "tag": "self"
     },
     {
-      "en": "What is the most unexpected thing you have learned about money?",
-      "tl": "Ano ang pinaka-hindi inaasahan na natutunan mo tungkol sa pera?",
+      "en": "What have you learned about money that was really unexpected?",
+      "tl": "Ano ang natutunan mo tungkol sa pera na talagang hindi inaasahan?",
       "tag": "values"
     },
     {
       "en": "What is the most painful part of being an adult?",
-      "tl": "Ano ang pinaka-masakit na bahagi ng pagiging adult?",
+      "tl": "Ano ang talagang masakit sa pagiging adult?",
       "tag": "self"
     },
     {
@@ -3676,28 +3676,28 @@
       "tag": "past"
     },
     {
-      "en": "What is the most beautiful advice your father ever gave you?",
-      "tl": "Ano ang pinaka-maganda na payong ibinigay sa iyo ng tatay mo?",
-      "tag": "family"
-    },
-    {
-      "en": "What is the most unexpected part of being a partner?",
-      "tl": "Ano ang pinaka-hindi inaasahan na bahagi ng pagiging partner?",
-      "tag": "self"
-    },
-    {
-      "en": "What is the most comforting advice your mother ever gave you?",
-      "tl": "Ano ang pinaka-nakakagaan na payong ibinigay sa iyo ng nanay mo?",
-      "tag": "family"
-    },
-    {
-      "en": "What is the most freeing thing you have learned about love?",
-      "tl": "Ano ang pinaka-nakakalaya na natutunan mo tungkol sa pag-ibig?",
+      "en": "What advice did your best friend give you that was really beautiful?",
+      "tl": "Ano ang payong ibinigay sa iyo ng best friend mo na talagang maganda?",
       "tag": "love"
     },
     {
-      "en": "What is the most freeing thing about forgiveness?",
-      "tl": "Ano ang pinaka-nakakalaya na bagay tungkol sa kapatawaran?",
+      "en": "What is the most unexpected part of being a partner?",
+      "tl": "Ano ang talagang hindi inaasahan sa pagiging partner?",
+      "tag": "self"
+    },
+    {
+      "en": "What advice did your sibling give you that was really freeing?",
+      "tl": "Ano ang payong ibinigay sa iyo ng kapatid mo na talagang nakakalaya?",
+      "tag": "family"
+    },
+    {
+      "en": "What have you learned about family that was really surprising?",
+      "tl": "Ano ang natutunan mo tungkol sa pamilya na talagang nakakagulat?",
+      "tag": "family"
+    },
+    {
+      "en": "What is something really freeing about forgiveness?",
+      "tl": "Ano ang isang bagay na talagang nakakalaya tungkol sa kapatawaran?",
       "tag": "growth"
     },
     {
@@ -3741,8 +3741,8 @@
       "tag": "values"
     },
     {
-      "en": "What is the most unforgettable thing about yourself?",
-      "tl": "Ano ang pinaka-hindi malilimutan na bagay tungkol sa sarili mo?",
+      "en": "What is something really unforgettable about yourself?",
+      "tl": "Ano ang isang bagay na talagang hindi malilimutan tungkol sa sarili mo?",
       "tag": "self"
     },
     {
@@ -3751,13 +3751,13 @@
       "tag": "growth"
     },
     {
-      "en": "What is the most unforgettable thing you have learned about faith?",
-      "tl": "Ano ang pinaka-hindi malilimutan na natutunan mo tungkol sa pananampalataya?",
+      "en": "What have you learned about faith that was really unforgettable?",
+      "tl": "Ano ang natutunan mo tungkol sa pananampalataya na talagang hindi malilimutan?",
       "tag": "values"
     },
     {
       "en": "What is the most unexpected part of being a child?",
-      "tl": "Ano ang pinaka-hindi inaasahan na bahagi ng pagiging anak?",
+      "tl": "Ano ang talagang hindi inaasahan sa pagiging anak?",
       "tag": "self"
     },
     {
@@ -3766,18 +3766,18 @@
       "tag": "love"
     },
     {
-      "en": "What is the most beautiful thing about money?",
-      "tl": "Ano ang pinaka-maganda na bagay tungkol sa pera?",
+      "en": "What is something really beautiful about money?",
+      "tl": "Ano ang isang bagay na talagang maganda tungkol sa pera?",
       "tag": "values"
     },
     {
-      "en": "What is the most unforgettable thing about growing up?",
-      "tl": "Ano ang pinaka-hindi malilimutan na bagay tungkol sa paglaki?",
+      "en": "What is something really unforgettable about growing up?",
+      "tl": "Ano ang isang bagay na talagang hindi malilimutan tungkol sa paglaki?",
       "tag": "growth"
     },
     {
       "en": "What is the most unforgettable part of being a partner?",
-      "tl": "Ano ang pinaka-hindi malilimutan na bahagi ng pagiging partner?",
+      "tl": "Ano ang talagang hindi malilimutan sa pagiging partner?",
       "tag": "self"
     },
     {
@@ -3806,9 +3806,9 @@
       "tag": "family"
     },
     {
-      "en": "What is the most freeing advice your younger self ever gave you?",
-      "tl": "Ano ang pinaka-nakakalaya na payong ibinigay sa iyo ng batang ikaw?",
-      "tag": "self"
+      "en": "What advice did your father give you that was really comforting?",
+      "tl": "Ano ang payong ibinigay sa iyo ng tatay mo na talagang nakakagaan?",
+      "tag": "family"
     },
     {
       "en": "What does honesty look like in your family?",
@@ -3822,18 +3822,18 @@
     },
     {
       "en": "What is the most difficult part of being a leader?",
-      "tl": "Ano ang pinaka-mahirap na bahagi ng pagiging leader?",
+      "tl": "Ano ang talagang mahirap sa pagiging leader?",
       "tag": "self"
     },
     {
-      "en": "What is the most difficult thing you have learned about forgiveness?",
-      "tl": "Ano ang pinaka-mahirap na natutunan mo tungkol sa kapatawaran?",
+      "en": "What have you learned about growing up that was really comforting?",
+      "tl": "Ano ang natutunan mo tungkol sa paglaki na talagang nakakagaan?",
       "tag": "growth"
     },
     {
-      "en": "What is the most surprising thing you have learned about forgiveness?",
-      "tl": "Ano ang pinaka-nakakagulat na natutunan mo tungkol sa kapatawaran?",
-      "tag": "growth"
+      "en": "What have you learned about love that was really comforting?",
+      "tl": "Ano ang natutunan mo tungkol sa pag-ibig na talagang nakakagaan?",
+      "tag": "love"
     },
     {
       "en": "What does honesty look like in your quiet time?",
@@ -3841,9 +3841,9 @@
       "tag": "values"
     },
     {
-      "en": "What is the most unexpected advice your father ever gave you?",
-      "tl": "Ano ang pinaka-hindi inaasahan na payong ibinigay sa iyo ng tatay mo?",
-      "tag": "family"
+      "en": "What advice did your partner give you that was really unforgettable?",
+      "tl": "Ano ang payong ibinigay sa iyo ng partner mo na talagang hindi malilimutan?",
+      "tag": "love"
     },
     {
       "en": "What did failure teach you about money?",
@@ -3876,9 +3876,9 @@
       "tag": "family"
     },
     {
-      "en": "What is the most comforting thing you have learned about money?",
-      "tl": "Ano ang pinaka-nakakagaan na natutunan mo tungkol sa pera?",
-      "tag": "values"
+      "en": "What have you learned about forgiveness that was really unexpected?",
+      "tl": "Ano ang natutunan mo tungkol sa kapatawaran na talagang hindi inaasahan?",
+      "tag": "growth"
     },
     {
       "en": "When did you last feel genuinely seen because of your father?",
@@ -3891,23 +3891,23 @@
       "tag": "love"
     },
     {
-      "en": "What is the most unexpected advice your younger self ever gave you?",
-      "tl": "Ano ang pinaka-hindi inaasahan na payong ibinigay sa iyo ng batang ikaw?",
-      "tag": "self"
+      "en": "What advice did your partner give you that was really comforting?",
+      "tl": "Ano ang payong ibinigay sa iyo ng partner mo na talagang nakakagaan?",
+      "tag": "love"
     },
     {
-      "en": "What is the most unexpected thing about faith?",
-      "tl": "Ano ang pinaka-hindi inaasahan na bagay tungkol sa pananampalataya?",
+      "en": "What is something really unexpected about faith?",
+      "tl": "Ano ang isang bagay na talagang hindi inaasahan tungkol sa pananampalataya?",
       "tag": "values"
     },
     {
       "en": "What is a hope you think about more than you admit to your partner?",
-      "tl": "Anong pag-asa ang mas madalas mong iniisip kaysa inaamin mo sa partner mo?",
+      "tl": "Anong pag-asa ang mas madalas mong iniisip kaysa sa inaamin mo sa partner mo?",
       "tag": "self"
     },
     {
-      "en": "What is the most painful thing you have learned about love?",
-      "tl": "Ano ang pinaka-masakit na natutunan mo tungkol sa pag-ibig?",
+      "en": "What have you learned about friendship that was really surprising?",
+      "tl": "Ano ang natutunan mo tungkol sa pagkakaibigan na talagang nakakagulat?",
       "tag": "love"
     },
     {
@@ -3926,9 +3926,9 @@
       "tag": "love"
     },
     {
-      "en": "What is the most unforgettable thing you have learned about growing up?",
-      "tl": "Ano ang pinaka-hindi malilimutan na natutunan mo tungkol sa paglaki?",
-      "tag": "growth"
+      "en": "What have you learned about faith that was really difficult?",
+      "tl": "Ano ang natutunan mo tungkol sa pananampalataya na talagang mahirap?",
+      "tag": "values"
     },
     {
       "en": "What does faith look like in your work?",
@@ -3941,13 +3941,13 @@
       "tag": "family"
     },
     {
-      "en": "What is the most surprising thing about love?",
-      "tl": "Ano ang pinaka-nakakagulat na bagay tungkol sa pag-ibig?",
+      "en": "What is something really surprising about love?",
+      "tl": "Ano ang isang bagay na talagang nakakagulat tungkol sa pag-ibig?",
       "tag": "love"
     },
     {
-      "en": "What is the most surprising thing about family?",
-      "tl": "Ano ang pinaka-nakakagulat na bagay tungkol sa pamilya?",
+      "en": "What is something really surprising about family?",
+      "tl": "Ano ang isang bagay na talagang nakakagulat tungkol sa pamilya?",
       "tag": "family"
     },
     {
@@ -3981,8 +3981,8 @@
       "tag": "love"
     },
     {
-      "en": "What is the most difficult thing about yourself?",
-      "tl": "Ano ang pinaka-mahirap na bagay tungkol sa sarili mo?",
+      "en": "What is something really difficult about yourself?",
+      "tl": "Ano ang isang bagay na talagang mahirap tungkol sa sarili mo?",
       "tag": "self"
     },
     {
@@ -3991,18 +3991,18 @@
       "tag": "past"
     },
     {
-      "en": "What is the most unforgettable advice your partner ever gave you?",
-      "tl": "Ano ang pinaka-hindi malilimutan na payong ibinigay sa iyo ng partner mo?",
+      "en": "What advice did your partner give you that was really freeing?",
+      "tl": "Ano ang payong ibinigay sa iyo ng partner mo na talagang nakakalaya?",
       "tag": "love"
     },
     {
-      "en": "What is the freeing thing about this season of your life?",
-      "tl": "Ano ang pinaka-nakakalaya na bagay sa season na ito ng buhay mo?",
+      "en": "What is something really freeing about this season of your life?",
+      "tl": "Ano ang isang bagay sa season na ito ng buhay mo na talagang nakakalaya?",
       "tag": "growth"
     },
     {
       "en": "What is the most unforgettable part of being a friend?",
-      "tl": "Ano ang pinaka-hindi malilimutan na bahagi ng pagiging kaibigan?",
+      "tl": "Ano ang talagang hindi malilimutan sa pagiging kaibigan?",
       "tag": "self"
     },
     {
@@ -4026,9 +4026,9 @@
       "tag": "love"
     },
     {
-      "en": "What is the most unexpected advice your partner ever gave you?",
-      "tl": "Ano ang pinaka-hindi inaasahan na payong ibinigay sa iyo ng partner mo?",
-      "tag": "love"
+      "en": "What advice did your sibling give you that was really surprising?",
+      "tl": "Ano ang payong ibinigay sa iyo ng kapatid mo na talagang nakakagulat?",
+      "tag": "family"
     },
     {
       "en": "What is a memory you carry but rarely say out loud?",
@@ -4036,9 +4036,9 @@
       "tag": "self"
     },
     {
-      "en": "What is the most unforgettable advice your sibling ever gave you?",
-      "tl": "Ano ang pinaka-hindi malilimutan na payong ibinigay sa iyo ng kapatid mo?",
-      "tag": "family"
+      "en": "What advice did your partner give you that was really beautiful?",
+      "tl": "Ano ang payong ibinigay sa iyo ng partner mo na talagang maganda?",
+      "tag": "love"
     },
     {
       "en": "What do you wish you could tell your younger self about faith?",
@@ -4092,7 +4092,7 @@
     },
     {
       "en": "What is the most freeing part of being a friend?",
-      "tl": "Ano ang pinaka-nakakalaya na bahagi ng pagiging kaibigan?",
+      "tl": "Ano ang talagang nakakalaya sa pagiging kaibigan?",
       "tag": "self"
     },
     {
@@ -4127,7 +4127,7 @@
     },
     {
       "en": "What is the most beautiful part of being a leader?",
-      "tl": "Ano ang pinaka-maganda na bahagi ng pagiging leader?",
+      "tl": "Ano ang talagang maganda sa pagiging leader?",
       "tag": "self"
     },
     {
@@ -4142,7 +4142,7 @@
     },
     {
       "en": "What is the most painful part of being a friend?",
-      "tl": "Ano ang pinaka-masakit na bahagi ng pagiging kaibigan?",
+      "tl": "Ano ang talagang masakit sa pagiging kaibigan?",
       "tag": "self"
     },
     {
@@ -4166,8 +4166,8 @@
       "tag": "values"
     },
     {
-      "en": "What is the most surprising thing about faith?",
-      "tl": "Ano ang pinaka-nakakagulat na bagay tungkol sa pananampalataya?",
+      "en": "What is something really surprising about faith?",
+      "tl": "Ano ang isang bagay na talagang nakakagulat tungkol sa pananampalataya?",
       "tag": "values"
     },
     {
@@ -4191,8 +4191,8 @@
       "tag": "family"
     },
     {
-      "en": "What is the most comforting thing you have learned about growing up?",
-      "tl": "Ano ang pinaka-nakakagaan na natutunan mo tungkol sa paglaki?",
+      "en": "What have you learned about forgiveness that was really difficult?",
+      "tl": "Ano ang natutunan mo tungkol sa kapatawaran na talagang mahirap?",
       "tag": "growth"
     },
     {
@@ -4201,8 +4201,8 @@
       "tag": "family"
     },
     {
-      "en": "What is the most freeing thing you have learned about family?",
-      "tl": "Ano ang pinaka-nakakalaya na natutunan mo tungkol sa pamilya?",
+      "en": "What have you learned about family that was really freeing?",
+      "tl": "Ano ang natutunan mo tungkol sa pamilya na talagang nakakalaya?",
       "tag": "family"
     },
     {
@@ -4251,9 +4251,9 @@
       "tag": "family"
     },
     {
-      "en": "What is the most comforting advice your younger self ever gave you?",
-      "tl": "Ano ang pinaka-nakakagaan na payong ibinigay sa iyo ng batang ikaw?",
-      "tag": "self"
+      "en": "What advice did your sibling give you that was really unforgettable?",
+      "tl": "Ano ang payong ibinigay sa iyo ng kapatid mo na talagang hindi malilimutan?",
+      "tag": "family"
     },
     {
       "en": "When did you last feel exhausted because of your mother?",
@@ -4281,14 +4281,14 @@
       "tag": "self"
     },
     {
-      "en": "What is the most comforting thing you have learned about yourself?",
-      "tl": "Ano ang pinaka-nakakagaan na natutunan mo tungkol sa sarili mo?",
-      "tag": "self"
+      "en": "What have you learned about forgiveness that was really beautiful?",
+      "tl": "Ano ang natutunan mo tungkol sa kapatawaran na talagang maganda?",
+      "tag": "growth"
     },
     {
-      "en": "What is the most unexpected thing you have learned about love?",
-      "tl": "Ano ang pinaka-hindi inaasahan na natutunan mo tungkol sa pag-ibig?",
-      "tag": "love"
+      "en": "What have you learned about money that was really surprising?",
+      "tl": "Ano ang natutunan mo tungkol sa pera na talagang nakakagulat?",
+      "tag": "values"
     },
     {
       "en": "What does loyalty look like in your family?",
@@ -4317,7 +4317,7 @@
     },
     {
       "en": "What is a question you think about more than you admit to your mother?",
-      "tl": "Anong tanong ang mas madalas mong iniisip kaysa inaamin mo sa nanay mo?",
+      "tl": "Anong tanong ang mas madalas mong iniisip kaysa sa inaamin mo sa nanay mo?",
       "tag": "self"
     },
     {
