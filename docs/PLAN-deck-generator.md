@@ -195,6 +195,9 @@ multiplies against the existing slot pools.
   v1.14.0 installed over v1.13.7 on the same phone: `versionCode 23` / `1.14.0`,
   no crash, autosave still held 4 decks / 201 questions, `en`, and the
   `dark-cherry` deck theme.
+  The pool draw was checked on the same build: a throwaway Everything / 50 /
+  Both / Solo deck generated, flipped, and drew new questions with no
+  `Why?` line; deleting it returned autosave to 4 decks / 201 questions.
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions
