@@ -5,12 +5,12 @@
     {
       "tag": "friendship",
       "en": "What makes someone a real friend?",
-      "tl": "Ano ang nagpaparamdam na totoong kaibigan ang isang tao?"
+      "tl": "Ano ang nagpaparamdam sa iyo na totoong kaibigan ang isang tao?"
     },
     {
       "tag": "loyalty",
       "en": "What is a small act of loyalty you still remember?",
-      "tl": "Anong maliit na loyal na gawa ang naaalala mo pa rin?"
+      "tl": "Anong maliit na gawa ng katapatan ang naaalala mo pa rin?"
     },
     {
       "tag": "history",
@@ -25,7 +25,7 @@
     {
       "tag": "support",
       "en": "How do you want a friend to show up when you are struggling?",
-      "tl": "Paano mo gusto dumating ang kaibigan mo kapag nahihirapan ka?"
+      "tl": "Paano mo gusto magpakita ang kaibigan mo kapag nahihirapan ka?"
     },
     {
       "tag": "honesty",
@@ -35,7 +35,7 @@
     {
       "tag": "fun",
       "en": "What is the funniest thing your barkada has done?",
-      "tl": "Ano ang pinakamakatawang ginawa ng barkada mo?"
+      "tl": "Ano ang pinakanakakatawang ginawa ng barkada mo?"
     },
     {
       "tag": "growth",
@@ -50,7 +50,7 @@
     {
       "tag": "loyalty",
       "en": "What would you never say about a friend behind their back?",
-      "tl": "Anong bagay ang hindi mo sasabihin tungkol sa kaibigan mo sa likod nila?"
+      "tl": "Anong bagay ang hindi mo sasabihin tungkol sa kaibigan mo sa likod niya?"
     },
     {
       "tag": "history",
@@ -85,7 +85,7 @@
     {
       "tag": "friendship",
       "en": "What does a good listener do?",
-      "tl": "Ano ang ginagawa ng magaling makinig?"
+      "tl": "Ano ang ginagawa ng isang mabuting tagapakinig?"
     },
     {
       "tag": "loyalty",
@@ -110,27 +110,27 @@
     {
       "tag": "honesty",
       "en": "How do you tell a friend they are wrong?",
-      "tl": "Paano mo sinasabi sa kaibigan mo na mali sila?"
+      "tl": "Paano mo sinasabi sa kaibigan mo na mali siya?"
     },
     {
       "tag": "fun",
       "en": "What is a trip you want to take with your friends?",
-      "tl": "Anong trip ang gusto mong gawin kasama ng mga kaibigan mo?"
+      "tl": "Anong biyahe ang gusto mong gawin kasama ng mga kaibigan mo?"
     },
     {
       "tag": "growth",
       "en": "What is a friendship that made you braver?",
-      "tl": "Anong pagkakaibigan ang nagparamdam sa iyong mas matapang?"
+      "tl": "Anong pagkakaibigan ang nagparamdam sa iyo na mas matapang ka?"
     },
     {
       "tag": "friendship",
       "en": "What is something a friend does that instantly annoys you?",
-      "tl": "Anong bagay ang ginagawa ng kaibigan mo na agad naiinis ka?"
+      "tl": "Anong bagay ang ginagawa ng kaibigan mo na agad kang naiinis?"
     },
     {
       "tag": "loyalty",
       "en": "What does loyalty look like when no one is watching?",
-      "tl": "Ano ang itsura ng loyalty kapag walang nakatingin?"
+      "tl": "Ano ang hitsura ng loyalty kapag walang nakatingin?"
     },
     {
       "tag": "history",
@@ -155,7 +155,7 @@
     {
       "tag": "fun",
       "en": "What is a song that belongs to your barkada?",
-      "tl": "Anong kanta ang pag-aari ng barkada mo?"
+      "tl": "Anong kanta ang para sa barkada mo?"
     },
     {
       "tag": "growth",
@@ -190,7 +190,7 @@
     {
       "tag": "fun",
       "en": "What is the best night out you have had with friends?",
-      "tl": "Ano ang pinakamagandang gabi na kasama mo ang mga kaibigan mo?"
+      "tl": "Ano ang pinakamagandang gabing kasama mo ang mga kaibigan mo?"
     },
     {
       "tag": "growth",
@@ -200,7 +200,7 @@
     {
       "tag": "friendship",
       "en": "What makes you feel chosen by a friend?",
-      "tl": "Ano ang nagpaparamdam sa iyong pinili ka ng kaibigan mo?"
+      "tl": "Ano ang nagpaparamdam sa iyo na pinili ka ng kaibigan mo?"
     },
     {
       "tag": "friendship",
@@ -210,12 +210,12 @@
     {
       "tag": "loyalty",
       "en": "What is a quiet way you show up for a friend?",
-      "tl": "Anong tahimik na paraan ng pagdamay mo sa kaibigan?"
+      "tl": "Anong tahimik na paraan ng pagdamay ang ginagawa mo sa kaibigan?"
     },
     {
       "tag": "history",
       "en": "What is an inside joke that still makes you smile?",
-      "tl": "Anong inside joke ang nakakapagpangiti pa rin sa iyo?"
+      "tl": "Anong inside joke ang nakakapangiti pa rin sa iyo?"
     },
     {
       "tag": "distance",
@@ -225,12 +225,12 @@
     {
       "tag": "support",
       "en": "What is the difference between helping and hovering?",
-      "tl": "Ano ang pagkakaiba ng tumutulong at nangingialam?"
+      "tl": "Ano ang pagkakaiba ng pagtulong at pakikialam?"
     },
     {
       "tag": "honesty",
       "en": "What is a kind way to say a hard truth?",
-      "tl": "Anong magandang paraan ng pagsabi ng mahirap na katotohanan?"
+      "tl": "Anong magandang paraan ng pagsasabi ng mahirap na katotohanan?"
     },
     {
       "tag": "fun",
@@ -239,8 +239,8 @@
     },
     {
       "tag": "growth",
-      "en": "What is a friend who makes you want to be better?",
-      "tl": "Anong kaibigan ang nagpaparamdam na gusto mong maging mas mabuti?"
+      "en": "What kind of friend makes you want to be better?",
+      "tl": "Anong klaseng kaibigan ang nagpaparamdam na gusto mong maging mas mabuti?"
     }
   ]
 }

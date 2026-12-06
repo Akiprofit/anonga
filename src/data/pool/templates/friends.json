@@ -31,7 +31,7 @@
     {
       "tag": "friendship",
       "en": "What makes a friend feel like family?",
-      "tl": "Ano ang nagpaparamdam na pamilya ang isang kaibigan?"
+      "tl": "Ano ang nagpaparamdam sa iyo na parang pamilya ang isang kaibigan?"
     },
     {
       "tag": "loyalty",
@@ -56,7 +56,7 @@
     {
       "tag": "honesty",
       "en": "How honest should a friend be about {problem}?",
-      "tl": "Gaano katapat dapat ang kaibigan mo tungkol sa {problem}?"
+      "tl": "Gaano dapat katapat ang kaibigan mo tungkol sa {problem}?"
     },
     {
       "tag": "fun",
@@ -71,7 +71,7 @@
     {
       "tag": "friendship",
       "en": "What is the hardest part of a {friendshipStage}?",
-      "tl": "Ano ang pinakamahirap na parte ng {friendshipStage}?"
+      "tl": "Ano ang pinakamahirap na bahagi ng {friendshipStage}?"
     },
     {
       "tag": "loyalty",
@@ -141,7 +141,7 @@
     {
       "tag": "fun",
       "en": "What is the best group chat you are in?",
-      "tl": "Ano ang pinakamagandang group chat na kasama ka?"
+      "tl": "Ano ang pinakamagandang group chat na sinasalihan mo?"
     },
     {
       "tag": "growth",
@@ -156,7 +156,7 @@
     {
       "tag": "loyalty",
       "en": "How do you show up for a friend in {problem}?",
-      "tl": "Paano ka dumadating para sa kaibigan mo sa {problem}?"
+      "tl": "Paano mo pinapakita ang suporta mo sa kaibigan mo kapag may {problem}?"
     },
     {
       "tag": "history",
@@ -181,7 +181,7 @@
     {
       "tag": "fun",
       "en": "What is a joke that never gets old with your friends?",
-      "tl": "Anong joke ang hindi tumatanda sa mga kaibigan mo?"
+      "tl": "Anong joke ang hindi nakakasawa sa mga kaibigan mo?"
     },
     {
       "tag": "growth",

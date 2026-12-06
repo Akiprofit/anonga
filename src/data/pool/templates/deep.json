@@ -20,11 +20,11 @@
     },
     "state": {
       "en": ["really happy", "at peace", "most yourself", "truly free", "fully seen", "safe", "honest", "relaxed"],
-      "tl": ["tunay na masaya", "payapa", "pinaka-ikaw", "tunay na malaya", "ramdam na ramdam", "ligtas", "tapat", "relaks"]
+      "tl": ["tunay na masaya", "payapa", "pinaka-ikaw", "tunay na malaya", "buong-buo", "ligtas", "tapat", "relaks"]
     },
     "behavior": {
       "en": ["overthinking", "pleasing everyone", "comparing yourself", "hiding your feelings", "saying yes to everything", "apologizing too much", "checking your phone", "chasing approval"],
-      "tl": ["overthinking", "pagpaplease sa lahat", "pagkumpara sa sarili mo", "pagtatago ng feelings", "pagsasabi ng yes sa lahat", "sobrang pag-sorry", "pagcheck ng phone", "paghabol ng approval"]
+      "tl": ["overthinking", "pagbibigay-kasiyahan sa lahat", "pagkukumpara sa sarili mo", "pagtatago ng feelings", "pagsasabi ng yes sa lahat", "sobrang paghingi ng tawad", "pagtingin sa phone", "paghabol ng approval"]
     },
     "context": {
       "en": ["daily life", "work", "family", "friendships", "quiet time"],
@@ -56,7 +56,7 @@
     },
     "subject": {
       "en": ["dream", "fear", "worry", "memory", "hope", "regret", "question", "secret"],
-      "tl": ["pangarap", "takot", "alala", "alaala", "pag-asa", "pagsisisi", "tanong", "lihim"]
+      "tl": ["pangarap", "takot", "pag-aalala", "alaala", "pag-asa", "pagsisisi", "tanong", "lihim"]
     },
     "confidant": {
       "en": ["mother", "father", "best friend", "partner", "sibling"],
@@ -135,7 +135,7 @@
       "tag": "growth",
       "tagBy": "person",
       "en": "What is the most {adj} advice your {person} ever gave you?",
-      "tl": "Ano ang pinaka-{adj} na payo na binigay sa iyo ng {person}?"
+      "tl": "Ano ang pinaka-{adj} na payong ibinigay sa iyo ng {person}?"
     },
     {
       "tag": "love",
@@ -146,7 +146,7 @@
     {
       "tag": "values",
       "en": "What does {value} look like in your {context}?",
-      "tl": "Ano ang itsura ng {value} sa {context} mo?"
+      "tl": "Ano ang hitsura ng {value} sa {context} mo?"
     },
     {
       "tag": "growth",
@@ -178,12 +178,12 @@
     {
       "tag": "growth",
       "en": "What is the hardest part of {verb} for you?",
-      "tl": "Ano ang pinakamahirap na parte ng {verb} para sa iyo?"
+      "tl": "Ano ang pinakamahirap na bahagi ng {verb} para sa iyo?"
     },
     {
       "tag": "self",
       "en": "What is the most {adj} part of being {role}?",
-      "tl": "Ano ang pinaka-{adj} na parte ng pagiging {role}?"
+      "tl": "Ano ang pinaka-{adj} na bahagi ng pagiging {role}?"
     },
     {
       "tag": "past",

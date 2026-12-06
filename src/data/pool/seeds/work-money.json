@@ -20,7 +20,7 @@
     {
       "tag": "success",
       "en": "What does success look like to you?",
-      "tl": "Ano ang itsura ng success para sa iyo?"
+      "tl": "Ano ang hitsura ng tagumpay para sa iyo?"
     },
     {
       "tag": "failure",
@@ -45,7 +45,7 @@
     {
       "tag": "work",
       "en": "What is the best job you have had?",
-      "tl": "Ano ang pinakamagandang trabaho na naging sa iyo?"
+      "tl": "Ano ang pinakamagandang trabahong napasukan mo?"
     },
     {
       "tag": "money",
@@ -65,7 +65,7 @@
     {
       "tag": "failure",
       "en": "What is a risk you are glad you took?",
-      "tl": "Anong risk ang pinasasalamatan mong tinanggap mo?"
+      "tl": "Anong risk ang natutuwa kang tinanggap mo?"
     },
     {
       "tag": "balance",
@@ -75,7 +75,7 @@
     {
       "tag": "growth",
       "en": "What is the best advice you got at work?",
-      "tl": "Ano ang pinakamagandang payo na natanggap mo sa trabaho?"
+      "tl": "Ano ang pinakamagandang payong natanggap mo sa trabaho?"
     },
     {
       "tag": "dream",
@@ -90,7 +90,7 @@
     {
       "tag": "money",
       "en": "What is a purchase you regret?",
-      "tl": "Anong binili mo ang pinagsisisihan mo?"
+      "tl": "Anong binili mo na pinagsisisihan mo?"
     },
     {
       "tag": "ambition",
@@ -105,7 +105,7 @@
     {
       "tag": "failure",
       "en": "What is something you quit and do not regret?",
-      "tl": "Anong bagay ang tinigil mo at hindi mo pinagsisisihan?"
+      "tl": "Anong bagay ang itinigil mo at hindi mo pinagsisisihan?"
     },
     {
       "tag": "balance",
@@ -125,7 +125,7 @@
     {
       "tag": "work",
       "en": "What is the hardest part of your job?",
-      "tl": "Ano ang pinakamahirap na parte ng trabaho mo?"
+      "tl": "Ano ang pinakamahirap na bahagi ng trabaho mo?"
     },
     {
       "tag": "money",
@@ -135,7 +135,7 @@
     {
       "tag": "ambition",
       "en": "What is a fear you have about the future?",
-      "tl": "Anong takot ang meron ka tungkol sa future?"
+      "tl": "Anong takot ang mayroon ka tungkol sa future?"
     },
     {
       "tag": "success",
@@ -155,7 +155,7 @@
     {
       "tag": "growth",
       "en": "What are you better at than last year?",
-      "tl": "Ano ang mas magaling ka ngayon kaysa noong nakaraang taon?"
+      "tl": "Sa ano ka mas magaling ngayon kaysa noong nakaraang taon?"
     },
     {
       "tag": "dream",
@@ -175,7 +175,7 @@
     {
       "tag": "ambition",
       "en": "What is a dream you gave up on?",
-      "tl": "Anong pangarap ang tinigil mo na?"
+      "tl": "Anong pangarap ang itinigil mo na?"
     },
     {
       "tag": "success",
@@ -215,12 +215,12 @@
     {
       "tag": "money",
       "en": "What is the best thing you ever saved for?",
-      "tl": "Ano ang pinakamagandang bagay na inipunan mo?"
+      "tl": "Ano ang pinakamagandang bagay na ipinag-ipon mo?"
     },
     {
       "tag": "success",
       "en": "What is a success nobody saw?",
-      "tl": "Anong tagumpay ang walang nakakita?"
+      "tl": "Anong tagumpay ang hindi nakita ng iba?"
     },
     {
       "tag": "failure",
@@ -240,7 +240,7 @@
     {
       "tag": "dream",
       "en": "What is a simple life you would be happy with?",
-      "tl": "Anong simpleng buhay ang masaya ka na?"
+      "tl": "Anong simpleng buhay ang makapagpapasaya sa iyo?"
     }
   ]
 }

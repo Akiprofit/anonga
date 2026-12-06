@@ -5,8 +5,9 @@ UI, nine themes, and the chrome polish. v1.13.0 passed the on-device checks on a
 Samsung SM-A366B (Android 17): generate 50, play/flip, favorite, backup, restore,
 counts, and the original four collections and 201 questions survived the upgrade.
 v1.13.1, a content-only refresh to 2,583 questions, installed over v1.13.0 with
-the same four collections, 201 questions, `en`, and `dark-cherry` intact. The
-headless browser flow also passes.
+the same four collections, 201 questions, `en`, and `dark-cherry` intact. v1.13.2
+is a grammar-only pass over the built-in deck and the pool sources; the generated
+pool is now 2,584 questions. The headless browser flow also passes.
 
 ## Goal
 
@@ -85,7 +86,7 @@ src/features/deckGenerator.js          modal form, preview, save
 - The main bundle stays at ~152 KB; pools ship as separate chunks, largest 92 KB
   gzipped to 11 KB.
 
-Current output (2,583 cards):
+Current output (2,584 cards):
 
 | Theme | Cards | Tags |
 | --- | --- | --- |
@@ -97,7 +98,7 @@ Current output (2,583 cards):
 | Faith & life | 124 | faith, purpose, gratitude, doubt, hope, meaning, practice, values |
 | Fun & games | 137 | playful, games, challenge, silly, imagination, competition, nostalgia |
 | Family & home | 217 | family, home, parents, siblings, childhood, tradition, care, conflict, values |
-| Work & money | 118 | work, ambition, money, success, failure, balance, growth, dream |
+| Work & money | 119 | work, ambition, money, success, failure, balance, growth, dream |
 
 Every theme covers a 50-card deck with no repeats. Each new template frame
 multiplies against the existing slot pools.
@@ -152,7 +153,7 @@ multiplies against the existing slot pools.
 | 1 | Pool pipeline, themes, seeds, templates, builder, tests | done for 3 themes |
 | 2 | Loader + sampler + recent history + deck signature | done |
 | 3 | Generator modal + preview + save + play-card "Why?" | done |
-| 4 | Remaining themes, more templates | done for 9 themes (2,583 cards) |
+| 4 | Remaining themes, more templates | done for 9 themes (2,584 cards) |
 | 5 | Unslop polish pass on existing chrome (labels, gradients, duplicate language control) | done |
 
 ## Testing
@@ -170,6 +171,7 @@ multiplies against the existing slot pools.
   4 collections / 201 questions, `en`, and `dark-cherry` survived the upgrade.
   v1.13.1 passed the install-over smoke check on the same phone: launched
   clean, no crash, autosave still held the same 4 / 201 / `en` / `dark-cherry`.
+  v1.13.2 is a content-only grammar pass; the full test suite and web build pass.
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions

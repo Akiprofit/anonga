@@ -5,12 +5,12 @@
     {
       "tag": "playful",
       "en": "What is the silliest thing you laughed at recently?",
-      "tl": "Ano ang pinaka-kalokohang bagay na pinagtawanan mo recently?"
+      "tl": "Ano ang pinakanakakatawang bagay na pinagtawanan mo recently?"
     },
     {
       "tag": "games",
       "en": "What game do you always win?",
-      "tl": "Anong laro ang lagi mong panalo?"
+      "tl": "Anong laro ang lagi kang nananalo?"
     },
     {
       "tag": "challenge",
@@ -20,7 +20,7 @@
     {
       "tag": "silly",
       "en": "What is a silly fear you have?",
-      "tl": "Anong kalokohang takot ang meron ka?"
+      "tl": "Anong kalokohang takot ang mayroon ka?"
     },
     {
       "tag": "imagination",
@@ -55,7 +55,7 @@
     {
       "tag": "silly",
       "en": "What is your most useless skill?",
-      "tl": "Ano ang pinaka-walang silbing skill mo?"
+      "tl": "Ano ang pinakawalang-silbing skill mo?"
     },
     {
       "tag": "imagination",
@@ -70,12 +70,12 @@
     {
       "tag": "nostalgia",
       "en": "What is a toy you wish you still had?",
-      "tl": "Anong laruan ang wish mong meron ka pa rin?"
+      "tl": "Anong laruan ang gusto mong mayroon ka pa rin?"
     },
     {
       "tag": "playful",
       "en": "What is the funniest sound you can make?",
-      "tl": "Ano ang pinakamakatawang tunog na kaya mong gawin?"
+      "tl": "Ano ang pinakanakakatawang tunog na kaya mong gawin?"
     },
     {
       "tag": "games",
@@ -115,7 +115,7 @@
     {
       "tag": "games",
       "en": "What is a game you would invent?",
-      "tl": "Anong laro ang imbento mo?"
+      "tl": "Anong laro ang iimbentuhin mo?"
     },
     {
       "tag": "challenge",
@@ -165,12 +165,12 @@
     {
       "tag": "imagination",
       "en": "What would your dream house have?",
-      "tl": "Anong meron ang dream house mo?"
+      "tl": "Anong mayroon ang dream house mo?"
     },
     {
       "tag": "competition",
       "en": "What is a game you take too seriously?",
-      "tl": "Anong laro ang seryoso ka masyado?"
+      "tl": "Anong laro ang masyado kang seryoso?"
     },
     {
       "tag": "nostalgia",
@@ -185,7 +185,7 @@
     {
       "tag": "games",
       "en": "What game do you always lose but still play?",
-      "tl": "Anong laro ang lagi mong talo pero nilalaro mo pa rin?"
+      "tl": "Anong laro ang lagi kang natatalo pero nilalaro mo pa rin?"
     },
     {
       "tag": "challenge",
@@ -195,7 +195,7 @@
     {
       "tag": "silly",
       "en": "What is a completely useless fact you know?",
-      "tl": "Anong walang kwentang fact ang alam mo?"
+      "tl": "Anong walang-kwentang fact ang alam mo?"
     },
     {
       "tag": "imagination",
@@ -205,7 +205,7 @@
     {
       "tag": "competition",
       "en": "What is a silly thing you want to win at?",
-      "tl": "Anong kalokohang bagay ang gusto mong panaluan?"
+      "tl": "Anong kalokohang bagay ang gusto mong panalunan?"
     },
     {
       "tag": "nostalgia",
@@ -215,7 +215,7 @@
     {
       "tag": "playful",
       "en": "What is the best thing to do on a rainy day?",
-      "tl": "Ano ang pinakamasarap gawin kapag umuulan?"
+      "tl": "Ano ang pinakamasarap na gawin kapag umuulan?"
     }
   ]
 }

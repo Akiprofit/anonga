@@ -31,12 +31,12 @@
     {
       "tag": "work",
       "en": "What does a good day at work look like?",
-      "tl": "Ano ang itsura ng magandang araw sa trabaho?"
+      "tl": "Ano ang hitsura ng isang magandang araw sa trabaho?"
     },
     {
       "tag": "ambition",
       "en": "What is a goal you have not told anyone?",
-      "tl": "Anong goal ang hindi mo pa sinasabi kahit kanino?"
+      "tl": "Anong layunin ang hindi mo pa nasasabi kahit kanino?"
     },
     {
       "tag": "money",
@@ -46,12 +46,12 @@
     {
       "tag": "success",
       "en": "What does success look like at your age?",
-      "tl": "Ano ang itsura ng success sa edad mo?"
+      "tl": "Ano ang hitsura ng tagumpay sa edad mo?"
     },
     {
       "tag": "failure",
       "en": "What is a failure you are grateful for?",
-      "tl": "Anong failure ang pinasasalamatan mo?"
+      "tl": "Anong kabiguan ang pinagpapasalamatan mo?"
     },
     {
       "tag": "balance",
@@ -71,7 +71,7 @@
     {
       "tag": "work",
       "en": "What is the best part of your {job}?",
-      "tl": "Ano ang pinakamagandang parte ng {job} mo?"
+      "tl": "Ano ang pinakamagandang bahagi ng {job} mo?"
     },
     {
       "tag": "money",
@@ -91,7 +91,7 @@
     {
       "tag": "failure",
       "en": "What is a risk you are glad you took?",
-      "tl": "Anong risk ang pinasasalamatan mong tinanggap mo?"
+      "tl": "Anong risk ang natutuwa kang tinanggap mo?"
     },
     {
       "tag": "balance",
@@ -101,7 +101,7 @@
     {
       "tag": "growth",
       "en": "What is the best advice you got from a {person}?",
-      "tl": "Ano ang pinakamagandang payo na natanggap mo sa {person}?"
+      "tl": "Ano ang pinakamagandang payong natanggap mo mula sa {person}?"
     },
     {
       "tag": "dream",
@@ -116,12 +116,12 @@
     {
       "tag": "money",
       "en": "What is a purchase you regret?",
-      "tl": "Anong binili mo ang pinagsisisihan mo?"
+      "tl": "Anong binili mo na pinagsisisihan mo?"
     },
     {
       "tag": "ambition",
       "en": "What is a goal you have for {goal}?",
-      "tl": "Anong goal ang meron ka para sa {goal}?"
+      "tl": "Anong layunin ang mayroon ka para sa {goal}?"
     },
     {
       "tag": "success",
@@ -131,12 +131,12 @@
     {
       "tag": "failure",
       "en": "What is something you quit and do not regret?",
-      "tl": "Anong bagay ang tinigil mo at hindi mo pinagsisisihan?"
+      "tl": "Anong bagay ang itinigil mo at hindi mo pinagsisisihan?"
     },
     {
       "tag": "growth",
       "en": "How do you practice {value} at work?",
-      "tl": "Paano mo sinasanay ang {value} sa trabaho?"
+      "tl": "Paano mo pinapraktis ang {value} sa trabaho?"
     },
     {
       "tag": "growth",
@@ -151,7 +151,7 @@
     {
       "tag": "work",
       "en": "What is the hardest part of your {job}?",
-      "tl": "Ano ang pinakamahirap na parte ng {job} mo?"
+      "tl": "Ano ang pinakamahirap na bahagi ng {job} mo?"
     },
     {
       "tag": "money",
@@ -161,7 +161,7 @@
     {
       "tag": "ambition",
       "en": "What is a fear you have about {goal}?",
-      "tl": "Anong takot ang meron ka tungkol sa {goal}?"
+      "tl": "Anong takot ang mayroon ka tungkol sa {goal}?"
     },
     {
       "tag": "success",
@@ -181,7 +181,7 @@
     {
       "tag": "growth",
       "en": "What are you better at than last year?",
-      "tl": "Ano ang mas magaling ka ngayon kaysa noong nakaraang taon?"
+      "tl": "Sa ano ka mas magaling ngayon kaysa noong nakaraang taon?"
     },
     {
       "tag": "dream",
@@ -196,12 +196,12 @@
     {
       "tag": "money",
       "en": "What is a goal for your {moneyThing}?",
-      "tl": "Anong goal mo para sa {moneyThing}?"
+      "tl": "Anong layunin ang mayroon ka para sa iyong {moneyThing}?"
     },
     {
       "tag": "ambition",
       "en": "What is a dream you gave up on?",
-      "tl": "Anong pangarap ang tinigil mo na?"
+      "tl": "Anong pangarap ang binitawan mo na?"
     }
   ]
 }

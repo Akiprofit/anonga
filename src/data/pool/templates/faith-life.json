@@ -36,7 +36,7 @@
     {
       "tag": "purpose",
       "en": "How do you practice {value}?",
-      "tl": "Paano mo sinasanay ang {value}?"
+      "tl": "Paano mo pinapraktis ang {value}?"
     },
     {
       "tag": "gratitude",
@@ -56,7 +56,7 @@
     {
       "tag": "meaning",
       "en": "What makes {place} feel sacred to you?",
-      "tl": "Ano ang nagpaparamdam ng sagrado sa iyo sa {place}?"
+      "tl": "Ano ang nagpaparamdam na sagrado ang {place} para sa iyo?"
     },
     {
       "tag": "practice",
@@ -121,7 +121,7 @@
     {
       "tag": "gratitude",
       "en": "What is a memory you are thankful for?",
-      "tl": "Anong alaala ang pinasasalamatan mo?"
+      "tl": "Anong alaala ang pinagpapasalamatan mo?"
     },
     {
       "tag": "doubt",
@@ -131,7 +131,7 @@
     {
       "tag": "hope",
       "en": "What keeps you going on the hardest days?",
-      "tl": "Ano ang nagpapatuloy sa iyo sa pinakamahirap na araw?"
+      "tl": "Ano ang nagbibigay sa iyo ng lakas na magpatuloy sa pinakamahirap na araw?"
     },
     {
       "tag": "meaning",
@@ -171,7 +171,7 @@
     {
       "tag": "hope",
       "en": "Who reminds you that things can get better?",
-      "tl": "Sino ang nagpapaalala sa iyong pwedeng gumanda ang mga bagay?"
+      "tl": "Sino ang nagpapaalala sa iyo na pwedeng gumanda ang mga bagay?"
     },
     {
       "tag": "meaning",
@@ -191,12 +191,12 @@
     {
       "tag": "faith",
       "en": "What is a mystery you are okay not solving?",
-      "tl": "Anong misteryo ang okay lang sa iyong hindi sagutin?"
+      "tl": "Anong misteryo ang okay lang sa iyo na huwag sagutin?"
     },
     {
       "tag": "purpose",
       "en": "What is a gift you did not know you had?",
-      "tl": "Anong regalo ang hindi mo alam na meron ka?"
+      "tl": "Anong regalo ang hindi mo alam na taglay mo?"
     },
     {
       "tag": "gratitude",

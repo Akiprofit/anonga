@@ -8,11 +8,11 @@
     },
     "behavior": {
       "en": ["lying", "gossiping", "being late", "canceling plans", "bragging", "talking over people", "playing the victim", "giving unsolicited advice"],
-      "tl": ["pagsisinungaling", "tsismis", "pagiging late", "pag-cancel ng plano", "pagyayabang", "pagsingit sa usapan", "pagpapavictim", "pagbibigay ng advice na hindi hinihingi"]
+      "tl": ["pagsisinungaling", "tsismis", "pagiging late", "pag-cancel ng plano", "pagyayabang", "pagsingit sa usapan", "pagpapakita ng pagiging biktima", "pagbibigay ng advice na hindi hinihingi"]
     },
     "feeling": {
       "en": ["being ignored", "being taken for granted", "being lied to", "being left out", "being misunderstood", "being rushed", "being judged", "being forgotten"],
-      "tl": ["pagiging ignored", "pagiging taken for granted", "pagsisinungaling sa iyo", "pagiging left out", "hindi pagkaintindi", "pagmamadali", "paghusga", "pagkakalimutan"]
+      "tl": ["pagiging hindi pinapansin", "pagiging binabalewala", "pagsisinungaling sa iyo", "pagiging naiiwan", "hindi pagkakaintindi", "pagmamadali", "paghusga", "pagkalimot"]
     },
     "situation": {
       "en": ["a first date", "a family reunion", "a group project", "a job interview", "a long commute", "a party where you know no one"],
@@ -20,11 +20,11 @@
     },
     "trait": {
       "en": ["being fake", "being late", "being a know-it-all", "being too negative", "being indecisive", "being rude to staff", "being glued to the phone", "being a gossip"],
-      "tl": ["pagiging fake", "pagiging late", "pagiging know-it-all", "sobrang negativity", "pagiging indecisive", "pagiging bastos sa staff", "laging nakatutok sa phone", "pagiging tsismoso"]
+      "tl": ["pagiging fake", "pagiging late", "pagiging know-it-all", "sobrang negativity", "pagiging hindi makapagdesisyon", "pagiging bastos sa staff", "laging nakatutok sa phone", "pagiging tsismoso"]
     },
     "traitNoun": {
       "en": ["habit of being late", "need to be right", "negative outlook", "habit of indecision", "rudeness to staff", "phone habit", "gossip habit", "fake persona"],
-      "tl": ["ugali ng pagiging late", "pangangailangang laging tama", "negatibong pananaw", "ugali ng pagiging indecisive", "pagiging bastos sa staff", "ugali sa phone", "ugali ng tsismis", "pagiging fake"]
+      "tl": ["ugali ng pagiging late", "pangangailangang laging tama", "negatibong pananaw", "ugali ng pagiging hindi makapagdesisyon", "pagiging bastos sa staff", "ugali sa phone", "ugali ng tsismis", "pagiging fake"]
     },
     "remarkAdj": {
       "en": ["condescending", "dismissive", "hurtful", "passive-aggressive", "disrespectful", "fake", "entitled", "careless"],
@@ -39,7 +39,7 @@
     {
       "tag": "trait",
       "en": "What is the most {adj} trait a person can have?",
-      "tl": "Ano ang pinaka-{adj} na trait na pwedeng meron ang isang tao?"
+      "tl": "Ano ang pinaka-{adj} na trait na pwedeng magkaroon ang isang tao?"
     },
     {
       "tag": "behavior",
@@ -59,7 +59,7 @@
     {
       "tag": "trait",
       "en": "What is the worst part of {trait}?",
-      "tl": "Ano ang pinakamasamang parte ng {trait}?"
+      "tl": "Ano ang pinakamasamang bahagi ng {trait}?"
     },
     {
       "tag": "situation",
@@ -89,7 +89,7 @@
     {
       "tag": "trait",
       "en": "What do you want to change about your {traitNoun}?",
-      "tl": "Ano ang gusto mong baguhin sa {traitNoun} mo?"
+      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa {traitNoun}?"
     },
     {
       "tag": "trait",
@@ -99,7 +99,7 @@
     {
       "tag": "behavior",
       "en": "Why do people think {behavior} is okay?",
-      "tl": "Bakit tingin ng mga tao okay lang ang {behavior}?"
+      "tl": "Bakit tingin ng mga tao na okay lang ang {behavior}?"
     },
     {
       "tag": "situation",

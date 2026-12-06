@@ -31,7 +31,7 @@
     {
       "tag": "playful",
       "en": "What is the funniest thing you have seen this week?",
-      "tl": "Ano ang pinakamakatawang nakita mo this week?"
+      "tl": "Ano ang pinakanakakatawang nakita mo this week?"
     },
     {
       "tag": "games",
@@ -56,7 +56,7 @@
     {
       "tag": "competition",
       "en": "What is a game you always lose at?",
-      "tl": "Anong laro ang lagi mong talo?"
+      "tl": "Anong laro ang lagi kang natatalo?"
     },
     {
       "tag": "nostalgia",
@@ -66,7 +66,7 @@
     {
       "tag": "playful",
       "en": "What is the silliest thing in your bag right now?",
-      "tl": "Ano ang pinaka-kalokohang bagay sa bag mo ngayon?"
+      "tl": "Ano ang pinakanakakatawang bagay sa bag mo ngayon?"
     },
     {
       "tag": "games",
@@ -161,7 +161,7 @@
     {
       "tag": "competition",
       "en": "What is a game you would bet money on?",
-      "tl": "Anong laro ang pustahan mo ng pera?"
+      "tl": "Anong laro ang ipupusta mo ng pera?"
     },
     {
       "tag": "nostalgia",
@@ -171,17 +171,17 @@
     {
       "tag": "playful",
       "en": "What is the funniest thing a {animal} has done?",
-      "tl": "Ano ang pinakamakatawang ginawa ng {animal}?"
+      "tl": "Ano ang pinakanakakatawang ginawa ng {animal}?"
     },
     {
       "tag": "games",
       "en": "What is a game you are secretly bad at?",
-      "tl": "Anong laro ang tahimik kang hindi magaling?"
+      "tl": "Anong laro ang hindi ka magaling pero ayaw mong aminin?"
     },
     {
       "tag": "challenge",
       "en": "What is the most useless world record you could set?",
-      "tl": "Ano ang pinaka-walang silbing world record na kaya mong gawin?"
+      "tl": "Ano ang pinakawalang-silbing world record na kaya mong gawin?"
     },
     {
       "tag": "silly",
@@ -191,7 +191,7 @@
     {
       "tag": "imagination",
       "en": "What would your perfect day in {place} look like?",
-      "tl": "Ano ang itsura ng perpektong araw mo sa {place}?"
+      "tl": "Ano ang hitsura ng perpektong araw mo sa {place}?"
     },
     {
       "tag": "competition",

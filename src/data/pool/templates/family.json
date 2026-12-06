@@ -16,7 +16,7 @@
     },
     "feeling": {
       "en": ["safe", "annoyed", "grateful", "guilty", "proud", "understood"],
-      "tl": ["kaligtasan", "inis", "pasasalamat", "pagkakasala", "pagmamalaki", "pagkaintindi"]
+      "tl": ["kaligtasan", "inis", "pasasalamat", "pagkakasala", "pagmamalaki", "pagkakaintindi"]
     },
     "value": {
       "en": ["respect", "honesty", "generosity", "patience", "faith", "hard work"],
@@ -66,7 +66,7 @@
     {
       "tag": "conflict",
       "en": "What is a disagreement your family handles well?",
-      "tl": "Anong hindi pagkakasundo ang maganda ang paghawak ng pamilya mo?"
+      "tl": "Anong hindi pagkakasundo ang maayos na hinaharap ng pamilya mo?"
     },
     {
       "tag": "home",
@@ -136,7 +136,7 @@
     {
       "tag": "home",
       "en": "Who makes {homePlace} feel like home?",
-      "tl": "Sino ang nagpaparamdam na bahay ang {homePlace}?"
+      "tl": "Sino ang nagpaparamdam sa iyo na parang bahay ang {homePlace}?"
     },
     {
       "tag": "conflict",
@@ -161,7 +161,7 @@
     {
       "tag": "childhood",
       "en": "What is a song from your childhood?",
-      "tl": "Anong kanta ang mula sa pagkabata mo?"
+      "tl": "Anong kanta mula sa pagkabata mo ang naaalala mo?"
     },
     {
       "tag": "tradition",
@@ -171,7 +171,7 @@
     {
       "tag": "home",
       "en": "What is your favorite corner of {homePlace}?",
-      "tl": "Anong paboritong sulok mo sa {homePlace}?"
+      "tl": "Anong paborito mong sulok sa {homePlace}?"
     },
     {
       "tag": "care",
@@ -181,7 +181,7 @@
     {
       "tag": "conflict",
       "en": "What is a topic your family disagrees about?",
-      "tl": "Anong paksa ang hindi pinagkasunduan ng pamilya mo?"
+      "tl": "Anong paksa ang hindi pinagkakasunduan ng pamilya mo?"
     },
     {
       "tag": "family",
@@ -201,7 +201,7 @@
     {
       "tag": "tradition",
       "en": "What is a {trad} memory you keep?",
-      "tl": "Anong alaala sa {trad} ang itinatago mo?"
+      "tl": "Anong alaala sa {trad} ang iniingatan mo?"
     }
   ]
 }

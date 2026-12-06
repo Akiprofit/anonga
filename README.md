@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.13.1" src="https://img.shields.io/badge/version-1.13.1-C9846F?style=for-the-badge" />
+  <img alt="Version 1.13.2" src="https://img.shields.io/badge/version-1.13.2-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -20,7 +20,7 @@
 moments with yourself. It comes with **300 built-in questions** in **English and
 Taglish**, arranged into five decks and three conversation moods: **Solo**,
 **Together**, and **Friends**. You can also generate a new deck from an offline
-pool of **2,583 original questions**.
+pool of **2,584 original questions**.
 
 No account. No ads. No tracking. Your decks, favorites, and custom questions stay
 on your device.
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.13.1.apk` from the latest release.
+1. Download `AnoNga-1.13.2.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -76,7 +76,7 @@ focus, a size (20, 50, 100, or 200), a language, and a category.
 
 - **Deep talk**, **Pinaka-ayaw**, **Getting to know**, **Relationship**,
   **Friends**, **Faith & life**, **Fun & games**, **Family & home**, and **Work &
-  money** themes, with 2,583 original questions between them
+  money** themes, with 2,584 original questions between them
 - **Why?** / **Bakit?** under every card, so the answer needs a reason
 - Preview the whole deck before saving and remove any card you don't want
 - **Regenerate** draws a fresh set and avoids cards you just used
@@ -324,6 +324,11 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.13.2** — Grammar pass. Every question in the built-in deck and the generated
+pool now uses corrected Taglish linkers, verb focus, and word order. No new
+questions were added; the pool holds **2,584 original questions**. Your existing
+decks, favorites, language, theme, and backups are untouched.
 
 **v1.13.1** — More questions. Each of the nine themes gains eight new bilingual
 cards, bringing the pool to **2,583 original questions**. Every card still asks

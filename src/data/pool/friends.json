@@ -20,7 +20,7 @@
     },
     {
       "en": "What is the best group chat you are in?",
-      "tl": "Ano ang pinakamagandang group chat na kasama ka?",
+      "tl": "Ano ang pinakamagandang group chat na sinasalihan mo?",
       "tag": "fun"
     },
     {
@@ -50,12 +50,12 @@
     },
     {
       "en": "What is a song that belongs to your barkada?",
-      "tl": "Anong kanta ang pag-aari ng barkada mo?",
+      "tl": "Anong kanta ang para sa barkada mo?",
       "tag": "fun"
     },
     {
       "en": "What is a joke that never gets old with your friends?",
-      "tl": "Anong joke ang hindi tumatanda sa mga kaibigan mo?",
+      "tl": "Anong joke ang hindi nakakasawa sa mga kaibigan mo?",
       "tag": "fun"
     },
     {
@@ -70,7 +70,7 @@
     },
     {
       "en": "How honest should a friend be about a family problem?",
-      "tl": "Gaano katapat dapat ang kaibigan mo tungkol sa problema sa pamilya?",
+      "tl": "Gaano dapat katapat ang kaibigan mo tungkol sa problema sa pamilya?",
       "tag": "honesty"
     },
     {
@@ -90,12 +90,12 @@
     },
     {
       "en": "What is a kind way to say a hard truth?",
-      "tl": "Anong magandang paraan ng pagsabi ng mahirap na katotohanan?",
+      "tl": "Anong magandang paraan ng pagsasabi ng mahirap na katotohanan?",
       "tag": "honesty"
     },
     {
       "en": "How honest should a friend be about a bad week?",
-      "tl": "Gaano katapat dapat ang kaibigan mo tungkol sa mahirap na linggo?",
+      "tl": "Gaano dapat katapat ang kaibigan mo tungkol sa mahirap na linggo?",
       "tag": "honesty"
     },
     {
@@ -105,7 +105,7 @@
     },
     {
       "en": "How do you show up for a friend in a money problem?",
-      "tl": "Paano ka dumadating para sa kaibigan mo sa problema sa pera?",
+      "tl": "Paano mo pinapakita ang suporta mo sa kaibigan mo kapag may problema sa pera?",
       "tag": "loyalty"
     },
     {
@@ -135,7 +135,7 @@
     },
     {
       "en": "What is something a friend does that instantly annoys you?",
-      "tl": "Anong bagay ang ginagawa ng kaibigan mo na agad naiinis ka?",
+      "tl": "Anong bagay ang ginagawa ng kaibigan mo na agad kang naiinis?",
       "tag": "friendship"
     },
     {
@@ -145,7 +145,7 @@
     },
     {
       "en": "What is the best night out you have had with friends?",
-      "tl": "Ano ang pinakamagandang gabi na kasama mo ang mga kaibigan mo?",
+      "tl": "Ano ang pinakamagandang gabing kasama mo ang mga kaibigan mo?",
       "tag": "fun"
     },
     {
@@ -165,7 +165,7 @@
     },
     {
       "en": "What is the hardest part of a work friendship?",
-      "tl": "Ano ang pinakamahirap na parte ng pagkakaibigan sa trabaho?",
+      "tl": "Ano ang pinakamahirap na bahagi ng pagkakaibigan sa trabaho?",
       "tag": "friendship"
     },
     {
@@ -200,7 +200,7 @@
     },
     {
       "en": "How do you show up for a friend in a work problem?",
-      "tl": "Paano ka dumadating para sa kaibigan mo sa problema sa trabaho?",
+      "tl": "Paano mo pinapakita ang suporta mo sa kaibigan mo kapag may problema sa trabaho?",
       "tag": "loyalty"
     },
     {
@@ -210,7 +210,7 @@
     },
     {
       "en": "What is a quiet way you show up for a friend?",
-      "tl": "Anong tahimik na paraan ng pagdamay mo sa kaibigan?",
+      "tl": "Anong tahimik na paraan ng pagdamay ang ginagawa mo sa kaibigan?",
       "tag": "loyalty"
     },
     {
@@ -220,7 +220,7 @@
     },
     {
       "en": "What is the hardest part of a new friendship?",
-      "tl": "Ano ang pinakamahirap na parte ng bagong pagkakaibigan?",
+      "tl": "Ano ang pinakamahirap na bahagi ng bagong pagkakaibigan?",
       "tag": "friendship"
     },
     {
@@ -230,7 +230,7 @@
     },
     {
       "en": "What is the hardest part of a college friendship?",
-      "tl": "Ano ang pinakamahirap na parte ng pagkakaibigan noong college?",
+      "tl": "Ano ang pinakamahirap na bahagi ng pagkakaibigan noong college?",
       "tag": "friendship"
     },
     {
@@ -240,7 +240,7 @@
     },
     {
       "en": "What does a good listener do?",
-      "tl": "Ano ang ginagawa ng magaling makinig?",
+      "tl": "Ano ang ginagawa ng isang mabuting tagapakinig?",
       "tag": "friendship"
     },
     {
@@ -270,7 +270,7 @@
     },
     {
       "en": "How do you show up for a friend in a breakup?",
-      "tl": "Paano ka dumadating para sa kaibigan mo sa breakup?",
+      "tl": "Paano mo pinapakita ang suporta mo sa kaibigan mo kapag may breakup?",
       "tag": "loyalty"
     },
     {
@@ -300,22 +300,22 @@
     },
     {
       "en": "How do you show up for a friend in a family problem?",
-      "tl": "Paano ka dumadating para sa kaibigan mo sa problema sa pamilya?",
+      "tl": "Paano mo pinapakita ang suporta mo sa kaibigan mo kapag may problema sa pamilya?",
       "tag": "loyalty"
     },
     {
       "en": "What is the hardest part of a high school friendship?",
-      "tl": "Ano ang pinakamahirap na parte ng pagkakaibigan noong high school?",
+      "tl": "Ano ang pinakamahirap na bahagi ng pagkakaibigan noong high school?",
       "tag": "friendship"
     },
     {
       "en": "How honest should a friend be about a work problem?",
-      "tl": "Gaano katapat dapat ang kaibigan mo tungkol sa problema sa trabaho?",
+      "tl": "Gaano dapat katapat ang kaibigan mo tungkol sa problema sa trabaho?",
       "tag": "honesty"
     },
     {
       "en": "What is a small act of loyalty you still remember?",
-      "tl": "Anong maliit na loyal na gawa ang naaalala mo pa rin?",
+      "tl": "Anong maliit na gawa ng katapatan ang naaalala mo pa rin?",
       "tag": "loyalty"
     },
     {
@@ -325,7 +325,7 @@
     },
     {
       "en": "What makes someone a real friend?",
-      "tl": "Ano ang nagpaparamdam na totoong kaibigan ang isang tao?",
+      "tl": "Ano ang nagpaparamdam sa iyo na totoong kaibigan ang isang tao?",
       "tag": "friendship"
     },
     {
@@ -350,7 +350,7 @@
     },
     {
       "en": "How honest should a friend be about a money problem?",
-      "tl": "Gaano katapat dapat ang kaibigan mo tungkol sa problema sa pera?",
+      "tl": "Gaano dapat katapat ang kaibigan mo tungkol sa problema sa pera?",
       "tag": "honesty"
     },
     {
@@ -390,7 +390,7 @@
     },
     {
       "en": "What is the difference between helping and hovering?",
-      "tl": "Ano ang pagkakaiba ng tumutulong at nangingialam?",
+      "tl": "Ano ang pagkakaiba ng pagtulong at pakikialam?",
       "tag": "support"
     },
     {
@@ -410,7 +410,7 @@
     },
     {
       "en": "How do you tell a friend they are wrong?",
-      "tl": "Paano mo sinasabi sa kaibigan mo na mali sila?",
+      "tl": "Paano mo sinasabi sa kaibigan mo na mali siya?",
       "tag": "honesty"
     },
     {
@@ -435,7 +435,7 @@
     },
     {
       "en": "How do you want a friend to show up when you are struggling?",
-      "tl": "Paano mo gusto dumating ang kaibigan mo kapag nahihirapan ka?",
+      "tl": "Paano mo gusto magpakita ang kaibigan mo kapag nahihirapan ka?",
       "tag": "support"
     },
     {
@@ -475,7 +475,7 @@
     },
     {
       "en": "How honest should a friend be about a breakup?",
-      "tl": "Gaano katapat dapat ang kaibigan mo tungkol sa breakup?",
+      "tl": "Gaano dapat katapat ang kaibigan mo tungkol sa breakup?",
       "tag": "honesty"
     },
     {
@@ -495,7 +495,7 @@
     },
     {
       "en": "What would you never say about a friend behind their back?",
-      "tl": "Anong bagay ang hindi mo sasabihin tungkol sa kaibigan mo sa likod nila?",
+      "tl": "Anong bagay ang hindi mo sasabihin tungkol sa kaibigan mo sa likod niya?",
       "tag": "loyalty"
     },
     {
@@ -515,7 +515,7 @@
     },
     {
       "en": "What is a friendship that made you braver?",
-      "tl": "Anong pagkakaibigan ang nagparamdam sa iyong mas matapang?",
+      "tl": "Anong pagkakaibigan ang nagparamdam sa iyo na mas matapang ka?",
       "tag": "growth"
     },
     {
@@ -555,12 +555,12 @@
     },
     {
       "en": "What is the hardest part of a long-distance friendship?",
-      "tl": "Ano ang pinakamahirap na parte ng long-distance na pagkakaibigan?",
+      "tl": "Ano ang pinakamahirap na bahagi ng long-distance na pagkakaibigan?",
       "tag": "friendship"
     },
     {
       "en": "What is the funniest thing your barkada has done?",
-      "tl": "Ano ang pinakamakatawang ginawa ng barkada mo?",
+      "tl": "Ano ang pinakanakakatawang ginawa ng barkada mo?",
       "tag": "fun"
     },
     {
@@ -569,8 +569,8 @@
       "tag": "history"
     },
     {
-      "en": "What is a friend who makes you want to be better?",
-      "tl": "Anong kaibigan ang nagpaparamdam na gusto mong maging mas mabuti?",
+      "en": "What kind of friend makes you want to be better?",
+      "tl": "Anong klaseng kaibigan ang nagpaparamdam na gusto mong maging mas mabuti?",
       "tag": "growth"
     },
     {
@@ -585,7 +585,7 @@
     },
     {
       "en": "What makes you feel chosen by a friend?",
-      "tl": "Ano ang nagpaparamdam sa iyong pinili ka ng kaibigan mo?",
+      "tl": "Ano ang nagpaparamdam sa iyo na pinili ka ng kaibigan mo?",
       "tag": "friendship"
     },
     {
@@ -595,7 +595,7 @@
     },
     {
       "en": "How do you show up for a friend in a bad week?",
-      "tl": "Paano ka dumadating para sa kaibigan mo sa mahirap na linggo?",
+      "tl": "Paano mo pinapakita ang suporta mo sa kaibigan mo kapag may mahirap na linggo?",
       "tag": "loyalty"
     },
     {
@@ -615,7 +615,7 @@
     },
     {
       "en": "What makes a friend feel like family?",
-      "tl": "Ano ang nagpaparamdam na pamilya ang isang kaibigan?",
+      "tl": "Ano ang nagpaparamdam sa iyo na parang pamilya ang isang kaibigan?",
       "tag": "friendship"
     },
     {
@@ -625,12 +625,12 @@
     },
     {
       "en": "What is a trip you want to take with your friends?",
-      "tl": "Anong trip ang gusto mong gawin kasama ng mga kaibigan mo?",
+      "tl": "Anong biyahe ang gusto mong gawin kasama ng mga kaibigan mo?",
       "tag": "fun"
     },
     {
       "en": "What is an inside joke that still makes you smile?",
-      "tl": "Anong inside joke ang nakakapagpangiti pa rin sa iyo?",
+      "tl": "Anong inside joke ang nakakapangiti pa rin sa iyo?",
       "tag": "history"
     },
     {
@@ -650,7 +650,7 @@
     },
     {
       "en": "What does loyalty look like when no one is watching?",
-      "tl": "Ano ang itsura ng loyalty kapag walang nakatingin?",
+      "tl": "Ano ang hitsura ng loyalty kapag walang nakatingin?",
       "tag": "loyalty"
     },
     {

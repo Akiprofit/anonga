@@ -11,7 +11,7 @@
   "cards": [
     {
       "en": "What makes you feel small?",
-      "tl": "Ano ang nagpaparamdam sa iyong maliit ka?",
+      "tl": "Ano ang nagpaparamdam sa iyo na maliit ka?",
       "tag": "feeling"
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "en": "What do you want to change about your gossip habit?",
-      "tl": "Ano ang gusto mong baguhin sa ugali ng tsismis mo?",
+      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa ugali ng tsismis?",
       "tag": "trait"
     },
     {
@@ -31,12 +31,12 @@
     },
     {
       "en": "What do you hate most about playing the victim?",
-      "tl": "Ano ang pinaka-ayaw mo sa pagpapavictim?",
+      "tl": "Ano ang pinaka-ayaw mo sa pagpapakita ng pagiging biktima?",
       "tag": "behavior"
     },
     {
       "en": "How do you avoid being ignored?",
-      "tl": "Paano mo iniiwasan ang pagiging ignored?",
+      "tl": "Paano mo iniiwasan ang pagiging hindi pinapansin?",
       "tag": "feeling"
     },
     {
@@ -81,7 +81,7 @@
     },
     {
       "en": "What is the most dismissive trait a person can have?",
-      "tl": "Ano ang pinaka-dismissive na trait na pwedeng meron ang isang tao?",
+      "tl": "Ano ang pinaka-dismissive na trait na pwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
@@ -96,12 +96,12 @@
     },
     {
       "en": "What is the most two-faced trait a person can have?",
-      "tl": "Ano ang pinaka-two-faced na trait na pwedeng meron ang isang tao?",
+      "tl": "Ano ang pinaka-two-faced na trait na pwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
       "en": "What is the worst part of being glued to the phone?",
-      "tl": "Ano ang pinakamasamang parte ng laging nakatutok sa phone?",
+      "tl": "Ano ang pinakamasamang bahagi ng laging nakatutok sa phone?",
       "tag": "trait"
     },
     {
@@ -126,12 +126,12 @@
     },
     {
       "en": "Why do people think bragging is okay?",
-      "tl": "Bakit tingin ng mga tao okay lang ang pagyayabang?",
+      "tl": "Bakit tingin ng mga tao na okay lang ang pagyayabang?",
       "tag": "behavior"
     },
     {
       "en": "What makes being taken for granted so hard?",
-      "tl": "Ano ang nagpapahirap sa pagiging taken for granted?",
+      "tl": "Ano ang nagpapahirap sa pagiging binabalewala?",
       "tag": "feeling"
     },
     {
@@ -141,7 +141,7 @@
     },
     {
       "en": "What is the most annoying trait a person can have?",
-      "tl": "Ano ang pinaka-nakakainis na trait na pwedeng meron ang isang tao?",
+      "tl": "Ano ang pinaka-nakakainis na trait na pwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
@@ -161,17 +161,17 @@
     },
     {
       "en": "How do you avoid being taken for granted?",
-      "tl": "Paano mo iniiwasan ang pagiging taken for granted?",
+      "tl": "Paano mo iniiwasan ang pagiging binabalewala?",
       "tag": "feeling"
     },
     {
       "en": "What do people do that makes you stop listening?",
-      "tl": "Ano ang ginagawa ng mga tao na nagpapahinto sa iyo sa pakikinig?",
+      "tl": "Ano ang ginagawa ng mga tao na nagpapawala ng gana mong makinig?",
       "tag": "behavior"
     },
     {
       "en": "What is the worst part of a long commute?",
-      "tl": "Ano ang pinakamasamang parte ng mahabang byahe?",
+      "tl": "Ano ang pinakamasamang bahagi ng mahabang byahe?",
       "tag": "situation"
     },
     {
@@ -181,7 +181,7 @@
     },
     {
       "en": "What makes being misunderstood so hard?",
-      "tl": "Ano ang nagpapahirap sa hindi pagkaintindi?",
+      "tl": "Ano ang nagpapahirap sa hindi pagkakaintindi?",
       "tag": "feeling"
     },
     {
@@ -191,7 +191,7 @@
     },
     {
       "en": "Why do people think playing the victim is okay?",
-      "tl": "Bakit tingin ng mga tao okay lang ang pagpapavictim?",
+      "tl": "Bakit tingin ng mga tao na okay lang ang pagpapakita ng pagiging biktima?",
       "tag": "behavior"
     },
     {
@@ -206,7 +206,7 @@
     },
     {
       "en": "What is the most annoying habit someone can have?",
-      "tl": "Ano ang pinaka-nakakainis na ugali na pwedeng meron ang isang tao?",
+      "tl": "Ano ang pinaka-nakakainis na ugali na pwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
@@ -231,12 +231,12 @@
     },
     {
       "en": "Why do people tolerate playing the victim?",
-      "tl": "Bakit tinotolerate ng mga tao ang pagpapavictim?",
+      "tl": "Bakit tinotolerate ng mga tao ang pagpapakita ng pagiging biktima?",
       "tag": "behavior"
     },
     {
       "en": "What do you want to change about your rudeness to staff?",
-      "tl": "Ano ang gusto mong baguhin sa pagiging bastos sa staff mo?",
+      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa pagiging bastos sa staff?",
       "tag": "trait"
     },
     {
@@ -246,7 +246,7 @@
     },
     {
       "en": "What do you wish people stopped asking you?",
-      "tl": "Ano ang gusto mong tigilan nang itanong sa iyo ng mga tao?",
+      "tl": "Ano ang ayaw mong itanong pa sa iyo ng mga tao?",
       "tag": "behavior"
     },
     {
@@ -261,7 +261,7 @@
     },
     {
       "en": "What do you hate seeing people do in public?",
-      "tl": "Ano ang ayaw mong makitang ginagawa ng mga tao sa public?",
+      "tl": "Ano ang ayaw mong makitang ginagawa ng mga tao sa publiko?",
       "tag": "behavior"
     },
     {
@@ -271,7 +271,7 @@
     },
     {
       "en": "What do you want to change about your negative outlook?",
-      "tl": "Ano ang gusto mong baguhin sa negatibong pananaw mo?",
+      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa negatibong pananaw?",
       "tag": "trait"
     },
     {
@@ -286,7 +286,7 @@
     },
     {
       "en": "Why do people think canceling plans is okay?",
-      "tl": "Bakit tingin ng mga tao okay lang ang pag-cancel ng plano?",
+      "tl": "Bakit tingin ng mga tao na okay lang ang pag-cancel ng plano?",
       "tag": "behavior"
     },
     {
@@ -296,17 +296,17 @@
     },
     {
       "en": "How do you avoid being forgotten?",
-      "tl": "Paano mo iniiwasan ang pagkakalimutan?",
+      "tl": "Paano mo iniiwasan ang pagkalimot?",
       "tag": "feeling"
     },
     {
       "en": "What do you want to change about your phone habit?",
-      "tl": "Ano ang gusto mong baguhin sa ugali sa phone mo?",
+      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa ugali sa phone?",
       "tag": "trait"
     },
     {
       "en": "How does being indecisive affect your trust?",
-      "tl": "Paano naaapektuhan ng pagiging indecisive ang tiwala mo?",
+      "tl": "Paano naaapektuhan ng pagiging hindi makapagdesisyon ang tiwala mo?",
       "tag": "trait"
     },
     {
@@ -321,17 +321,17 @@
     },
     {
       "en": "Why do people think giving unsolicited advice is okay?",
-      "tl": "Bakit tingin ng mga tao okay lang ang pagbibigay ng advice na hindi hinihingi?",
+      "tl": "Bakit tingin ng mga tao na okay lang ang pagbibigay ng advice na hindi hinihingi?",
       "tag": "behavior"
     },
     {
       "en": "What do you want to change about your habit of indecision?",
-      "tl": "Ano ang gusto mong baguhin sa ugali ng pagiging indecisive mo?",
+      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa ugali ng pagiging hindi makapagdesisyon?",
       "tag": "trait"
     },
     {
       "en": "What is the worst part of being too negative?",
-      "tl": "Ano ang pinakamasamang parte ng sobrang negativity?",
+      "tl": "Ano ang pinakamasamang bahagi ng sobrang negativity?",
       "tag": "trait"
     },
     {
@@ -341,12 +341,12 @@
     },
     {
       "en": "What is the worst part of being fake?",
-      "tl": "Ano ang pinakamasamang parte ng pagiging fake?",
+      "tl": "Ano ang pinakamasamang bahagi ng pagiging fake?",
       "tag": "trait"
     },
     {
       "en": "What makes being ignored so hard?",
-      "tl": "Ano ang nagpapahirap sa pagiging ignored?",
+      "tl": "Ano ang nagpapahirap sa pagiging hindi pinapansin?",
       "tag": "feeling"
     },
     {
@@ -366,7 +366,7 @@
     },
     {
       "en": "Why do people think talking over people is okay?",
-      "tl": "Bakit tingin ng mga tao okay lang ang pagsingit sa usapan?",
+      "tl": "Bakit tingin ng mga tao na okay lang ang pagsingit sa usapan?",
       "tag": "behavior"
     },
     {
@@ -381,7 +381,7 @@
     },
     {
       "en": "What do you want to change about your habit of being late?",
-      "tl": "Ano ang gusto mong baguhin sa ugali ng pagiging late mo?",
+      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa ugali ng pagiging late?",
       "tag": "trait"
     },
     {
@@ -416,12 +416,12 @@
     },
     {
       "en": "What is the most careless trait a person can have?",
-      "tl": "Ano ang pinaka-careless na trait na pwedeng meron ang isang tao?",
+      "tl": "Ano ang pinaka-careless na trait na pwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
       "en": "Why do people think being late is okay?",
-      "tl": "Bakit tingin ng mga tao okay lang ang pagiging late?",
+      "tl": "Bakit tingin ng mga tao na okay lang ang pagiging late?",
       "tag": "behavior"
     },
     {
@@ -436,7 +436,7 @@
     },
     {
       "en": "What is the most selfish trait a person can have?",
-      "tl": "Ano ang pinaka-selfish na trait na pwedeng meron ang isang tao?",
+      "tl": "Ano ang pinaka-selfish na trait na pwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
@@ -446,7 +446,7 @@
     },
     {
       "en": "What is the most fake trait a person can have?",
-      "tl": "Ano ang pinaka-fake na trait na pwedeng meron ang isang tao?",
+      "tl": "Ano ang pinaka-fake na trait na pwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
@@ -461,7 +461,7 @@
     },
     {
       "en": "Why do people think gossiping is okay?",
-      "tl": "Bakit tingin ng mga tao okay lang ang tsismis?",
+      "tl": "Bakit tingin ng mga tao na okay lang ang tsismis?",
       "tag": "behavior"
     },
     {
@@ -476,12 +476,12 @@
     },
     {
       "en": "Why do people think lying is okay?",
-      "tl": "Bakit tingin ng mga tao okay lang ang pagsisinungaling?",
+      "tl": "Bakit tingin ng mga tao na okay lang ang pagsisinungaling?",
       "tag": "behavior"
     },
     {
       "en": "How do you avoid being left out?",
-      "tl": "Paano mo iniiwasan ang pagiging left out?",
+      "tl": "Paano mo iniiwasan ang pagiging naiiwan?",
       "tag": "feeling"
     },
     {
@@ -496,7 +496,7 @@
     },
     {
       "en": "What makes being left out so hard?",
-      "tl": "Ano ang nagpapahirap sa pagiging left out?",
+      "tl": "Ano ang nagpapahirap sa pagiging naiiwan?",
       "tag": "feeling"
     },
     {
@@ -531,7 +531,7 @@
     },
     {
       "en": "What is the worst part of being indecisive?",
-      "tl": "Ano ang pinakamasamang parte ng pagiging indecisive?",
+      "tl": "Ano ang pinakamasamang bahagi ng pagiging hindi makapagdesisyon?",
       "tag": "trait"
     },
     {
@@ -561,7 +561,7 @@
     },
     {
       "en": "What do you want to change about your need to be right?",
-      "tl": "Ano ang gusto mong baguhin sa pangangailangang laging tama mo?",
+      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa pangangailangang laging tama?",
       "tag": "trait"
     },
     {
@@ -571,7 +571,7 @@
     },
     {
       "en": "What is the worst part of being a know-it-all?",
-      "tl": "Ano ang pinakamasamang parte ng pagiging know-it-all?",
+      "tl": "Ano ang pinakamasamang bahagi ng pagiging know-it-all?",
       "tag": "trait"
     },
     {
@@ -631,7 +631,7 @@
     },
     {
       "en": "What makes being forgotten so hard?",
-      "tl": "Ano ang nagpapahirap sa pagkakalimutan?",
+      "tl": "Ano ang nagpapahirap sa pagkalimot?",
       "tag": "feeling"
     },
     {
@@ -641,7 +641,7 @@
     },
     {
       "en": "What do you want to change about your fake persona?",
-      "tl": "Ano ang gusto mong baguhin sa pagiging fake mo?",
+      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa pagiging fake?",
       "tag": "trait"
     },
     {
@@ -651,7 +651,7 @@
     },
     {
       "en": "What is the most entitled trait a person can have?",
-      "tl": "Ano ang pinaka-entitled na trait na pwedeng meron ang isang tao?",
+      "tl": "Ano ang pinaka-entitled na trait na pwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
@@ -661,7 +661,7 @@
     },
     {
       "en": "What is the worst part of being rude to staff?",
-      "tl": "Ano ang pinakamasamang parte ng pagiging bastos sa staff?",
+      "tl": "Ano ang pinakamasamang bahagi ng pagiging bastos sa staff?",
       "tag": "trait"
     },
     {
@@ -671,17 +671,17 @@
     },
     {
       "en": "What kind of gathering drains you fastest?",
-      "tl": "Anong klaseng pagtitipon ang pinakamabilis makapagod sa iyo?",
+      "tl": "Anong klaseng pagtitipon ang pinakamabilis kang mapagod?",
       "tag": "situation"
     },
     {
       "en": "What trait instantly turns you off in a person?",
-      "tl": "Anong trait ang agad nagpapa-turn off sa iyo sa isang tao?",
+      "tl": "Anong trait ang agad na nagpapa-turn off sa iyo sa isang tao?",
       "tag": "trait"
     },
     {
       "en": "What is the worst part of being late?",
-      "tl": "Ano ang pinakamasamang parte ng pagiging late?",
+      "tl": "Ano ang pinakamasamang bahagi ng pagiging late?",
       "tag": "trait"
     },
     {
@@ -691,17 +691,17 @@
     },
     {
       "en": "What is the worst part of being a gossip?",
-      "tl": "Ano ang pinakamasamang parte ng pagiging tsismoso?",
+      "tl": "Ano ang pinakamasamang bahagi ng pagiging tsismoso?",
       "tag": "trait"
     },
     {
       "en": "What is the feeling you hide the most?",
-      "tl": "Ano ang pakiramdam na pinakatinatago mo?",
+      "tl": "Ano ang pakiramdam na pinakamadalas mong itago?",
       "tag": "feeling"
     },
     {
       "en": "What situation makes you want to disappear?",
-      "tl": "Anong sitwasyon ang gusto mong maglaho na lang?",
+      "tl": "Anong sitwasyon ang nagtutulak sa iyong maglaho na lang?",
       "tag": "situation"
     },
     {
@@ -726,7 +726,7 @@
     },
     {
       "en": "What is the most disrespectful trait a person can have?",
-      "tl": "Ano ang pinaka-bastos na trait na pwedeng meron ang isang tao?",
+      "tl": "Ano ang pinaka-bastos na trait na pwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
@@ -736,7 +736,7 @@
     },
     {
       "en": "When do you feel most invisible?",
-      "tl": "Kailan ka pinakaramdam na invisible ka?",
+      "tl": "Kailan ka pinakanakaramdam na invisible ka?",
       "tag": "feeling"
     },
     {
@@ -746,7 +746,7 @@
     },
     {
       "en": "What feeling makes you want to hide?",
-      "tl": "Anong pakiramdam ang nagpaparamdam na gusto mong magtago?",
+      "tl": "Anong pakiramdam ang nagtutulak sa iyong magtago?",
       "tag": "feeling"
     },
     {
@@ -756,7 +756,7 @@
     },
     {
       "en": "How do you avoid being misunderstood?",
-      "tl": "Paano mo iniiwasan ang hindi pagkaintindi?",
+      "tl": "Paano mo iniiwasan ang hindi pagkakaintindi?",
       "tag": "feeling"
     }
   ]

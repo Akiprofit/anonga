@@ -40,12 +40,12 @@
     {
       "tag": "values",
       "en": "What is a value you will not trade for comfort?",
-      "tl": "Anong value ang hindi mo ipagpapalit sa kaginhawahan?"
+      "tl": "Anong pagpapahalaga ang hindi mo ipagpapalit sa kaginhawaan?"
     },
     {
       "tag": "faith",
       "en": "What is a moment that felt bigger than you?",
-      "tl": "Anong sandali ang naramdaman mong mas malaki pa sa iyo?"
+      "tl": "Anong sandali ang naramdaman mong may mas malaking bagay kaysa sa iyo?"
     },
     {
       "tag": "purpose",
@@ -60,7 +60,7 @@
     {
       "tag": "doubt",
       "en": "What is a question you are not afraid to ask?",
-      "tl": "Anong tanong ang hindi ka natatakot itanong?"
+      "tl": "Anong tanong ang hindi ka natatakot na itanong?"
     },
     {
       "tag": "hope",
@@ -75,7 +75,7 @@
     {
       "tag": "practice",
       "en": "What is a habit that keeps you steady?",
-      "tl": "Anong ugali ang nagpapanatili sa iyong kalmado?"
+      "tl": "Anong ugali ang nagpapanatili sa iyo na kalmado?"
     },
     {
       "tag": "values",
@@ -90,7 +90,7 @@
     {
       "tag": "purpose",
       "en": "What is a problem you want to help solve?",
-      "tl": "Anong problema ang gusto mong tulungan solusyunan?"
+      "tl": "Anong problema ang gusto mong tulungang solusyunan?"
     },
     {
       "tag": "gratitude",
@@ -100,7 +100,7 @@
     {
       "tag": "doubt",
       "en": "How do you sit with uncertainty?",
-      "tl": "Paano ka nakikisama sa kawalan ng kasiguraduhan?"
+      "tl": "Paano ka nakikisama sa kawalan ng kasiguruhan?"
     },
     {
       "tag": "hope",
@@ -190,7 +190,7 @@
     {
       "tag": "gratitude",
       "en": "What is a small thing you want to say thank you for?",
-      "tl": "Anong maliit na bagay ang gusto mong pasalamatan?"
+      "tl": "Anong maliit na bagay ang gusto mong bigyan ng pasasalamat?"
     },
     {
       "tag": "doubt",
@@ -205,7 +205,7 @@
     {
       "tag": "meaning",
       "en": "What is a moment that made you feel part of something bigger?",
-      "tl": "Anong sandali ang naramdaman mong parte ka ng mas malaking bagay?"
+      "tl": "Anong sandali ang naramdaman mong bahagi ka ng mas malaking bagay?"
     },
     {
       "tag": "practice",

@@ -28,7 +28,7 @@
     },
     "gesture": {
       "en": ["surprise meal", "long hug", "thoughtful text", "small gift", "chore done for you", "planned date"],
-      "tl": ["surprise na pagkain", "mahabang yakap", "maalalahaning text", "maliit na regalo", "gawaing bahay na ginawa para sa iyo", "planadong date"]
+      "tl": ["surprise na pagkain", "mahabang yakap", "maalalahaning text", "maliit na regalo", "gawaing bahay na ginawa para sa iyo", "planong date"]
     },
     "issue": {
       "en": ["money", "time", "family", "chores", "phone use", "jealousy", "the future", "religion"],
@@ -51,7 +51,7 @@
     {
       "tag": "love",
       "en": "What is one small thing that makes you feel loved?",
-      "tl": "Anong maliit na bagay ang nagpaparamdam sa iyong mahal ka?"
+      "tl": "Anong maliit na bagay ang nagpaparamdam sa iyo na mahal ka?"
     },
     {
       "tag": "trust",
@@ -61,7 +61,7 @@
     {
       "tag": "communication",
       "en": "What is something you wish you could say more easily?",
-      "tl": "Anong bagay ang wish mong mas madali mong masabi?"
+      "tl": "Anong bagay ang gusto mong mas madali mong masabi?"
     },
     {
       "tag": "conflict",
@@ -76,7 +76,7 @@
     {
       "tag": "intimacy",
       "en": "What makes {place} feel romantic to you?",
-      "tl": "Ano ang nagpaparamdam ng romantiko sa iyo sa {place}?"
+      "tl": "Ano ang nagpaparamdam na romantiko ang {place} para sa iyo?"
     },
     {
       "tag": "boundaries",
@@ -101,7 +101,7 @@
     {
       "tag": "communication",
       "en": "What do you wish people understood about your silence?",
-      "tl": "Anong bagay ang wish mong maintindihan ng mga tao tungkol sa katahimikan mo?"
+      "tl": "Anong bagay ang gusto mong maintindihan ng mga tao tungkol sa katahimikan mo?"
     },
     {
       "tag": "conflict",
@@ -111,7 +111,7 @@
     {
       "tag": "future",
       "en": "What does {value} look like in a relationship?",
-      "tl": "Ano ang itsura ng {value} sa isang relasyon?"
+      "tl": "Ano ang hitsura ng {value} sa isang relasyon?"
     },
     {
       "tag": "intimacy",
@@ -151,12 +151,12 @@
     {
       "tag": "future",
       "en": "What does a perfect {daypart} together look like?",
-      "tl": "Ano ang itsura ng perpektong {daypart} ninyong dalawa?"
+      "tl": "Ano ang hitsura ng perpektong {daypart} ninyong dalawa?"
     },
     {
       "tag": "intimacy",
       "en": "What memory from {moment} still stays with you?",
-      "tl": "Anong alaala mula sa {moment} ang tumatagal sa iyo?"
+      "tl": "Anong alaala mula sa {moment} ang nananatili sa iyo?"
     },
     {
       "tag": "boundaries",
@@ -166,7 +166,7 @@
     {
       "tag": "fun",
       "en": "What is the funniest thing that happened on a date?",
-      "tl": "Ano ang pinakamakatawang nangyari sa isang date?"
+      "tl": "Ano ang pinakanakakatawang nangyari sa isang date?"
     },
     {
       "tag": "conflict",

@@ -88,12 +88,12 @@
     {
       "tag": "story",
       "en": "What is a {sense} that instantly reminds you of {place}?",
-      "tl": "Anong {sense} ang agad nagpapaalala sa iyo ng {place}?"
+      "tl": "Anong {sense} ang agad na nagpapaalala sa iyo ng {place}?"
     },
     {
       "tag": "self",
       "en": "What does your ideal {daypart} look like?",
-      "tl": "Ano ang itsura ng ideal mong {daypart}?"
+      "tl": "Ano ang hitsura ng ideal mong {daypart}?"
     },
     {
       "tag": "values",
@@ -168,12 +168,12 @@
     {
       "tag": "taste",
       "en": "What {topic} do you wish you knew more about?",
-      "tl": "Anong {topic} ang wish mong mas alam mo?"
+      "tl": "Anong {topic} ang gusto mong mas malaman?"
     },
     {
       "tag": "values",
       "en": "What is a {quality} trait your {person} has?",
-      "tl": "Anong {quality} na trait ang meron ang {person} mo?"
+      "tl": "Anong {quality} na trait ang mayroon ang {person} mo?"
     },
     {
       "tag": "story",
@@ -198,7 +198,7 @@
     {
       "tag": "self",
       "en": "Which quality do you wish you had more of?",
-      "tl": "Anong quality ang wish mong mas meron ka?"
+      "tl": "Anong katangian ang gusto mong mas taglayin?"
     },
     {
       "tag": "values",
@@ -218,7 +218,7 @@
     {
       "tag": "taste",
       "en": "What is something {placeAdj} about {place}?",
-      "tl": "Anong {placeAdj} na bagay tungkol sa {place}?"
+      "tl": "Anong {placeAdj} na bagay ang masasabi mo tungkol sa {place}?"
     },
     {
       "tag": "taste",
@@ -228,7 +228,7 @@
     {
       "tag": "dreams",
       "en": "What {dreamSense} do you think of when you imagine {dreamPlace}?",
-      "tl": "Anong {dreamSense} ang naiisip mo kapag iniimagine mo ang {dreamPlace}?"
+      "tl": "Anong {dreamSense} ang pumapasok sa isip mo kapag iniisip mo ang {dreamPlace}?"
     },
     {
       "tag": "story",
