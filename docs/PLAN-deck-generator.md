@@ -180,6 +180,10 @@ multiplies against the existing slot pools.
   all 4 decks / 201 questions, `en` was active, deck theme `dark-cherry` was
   intact, and both card faces showed the question and translation with no
   "Why?" line.
+  v1.13.4 installed over v1.13.3 on the same phone: ersionCode
+  19 / .13.4, no crash, autosave still held 4 decks / 201 questions, en,
+  and the dark-cherry deck theme. Card front and back still showed only the
+  question and translation.
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions
