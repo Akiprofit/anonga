@@ -1,8 +1,10 @@
 # Plan: In-app deck generator
 
-Status: built end to end. Phases 1-5 are done: pool, loader/sampler, UI, nine
-themes, and the chrome polish. Device verification is pending; the headless
-browser flow passes.
+Status: built end to end and verified. Phases 1-5 are done: pool, loader/sampler,
+UI, nine themes, and the chrome polish. v1.13.0 passed the on-device checks on a
+Samsung SM-A366B (Android 17): generate 50, play/flip, favorite, backup, restore,
+counts, and the original four collections and 201 questions survived the upgrade.
+The headless browser flow also passes.
 
 ## Goal
 
@@ -161,7 +163,9 @@ multiplies against the existing slot pools.
   remove → save, language mirroring, name collision guard.
 - Headless Chrome (390×844): form fits without scrolling, no horizontal
   overflow, action bar visible, 50-card preview, light and dark.
-- Device: generate 50, play, favorite, back up, restore, confirm counts.
+- Device: 50-card generate, play/flip, favorite, backup share sheet, restore
+  from file picker, and count check passed on a Samsung SM-A366B (Android 17);
+  4 collections / 201 questions, `en`, and `dark-cherry` survived the upgrade.
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions
