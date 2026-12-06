@@ -174,6 +174,11 @@ multiplies against the existing slot pools.
   v1.13.1 passed the install-over smoke check on the same phone: launched
   clean, no crash, autosave still held the same 4 / 201 / `en` / `dark-cherry`.
   v1.13.2 is a content-only grammar pass; the full test suite and web build pass.
+  v1.13.3 installed over v1.13.2 on the same phone (SM-A366B, serial
+  RFCY30E0LRT): launched clean, no crash, the collection carousel still showed
+  all 4 decks / 201 questions, `en` was active, deck theme `dark-cherry` was
+  intact, and both card faces showed the question and translation with no
+  "Why?" line.
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions
