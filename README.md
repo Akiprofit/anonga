@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.13.4" src="https://img.shields.io/badge/version-1.13.4-C9846F?style=for-the-badge" />
+  <img alt="Version 1.13.5" src="https://img.shields.io/badge/version-1.13.5-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.13.4.apk` from the latest release.
+1. Download `AnoNga-1.13.5.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -323,6 +323,16 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.13.5** — Faith deck pass. The built-in Faith & Life deck and the generated
+faith theme got the same grammar treatment: the leftover English terms
+(`spiritual dryness`, `rule`) are now Tagalog (`espirituwal na pagkatuyo`,
+`tuntunin`), the forced superlative and linker slips are fixed
+(`pinakanakadarama`, `nagninilay`, `nagpapanatili sa iyong pagiging kalmado`),
+the `Which {value} gives your life meaning?` and `{practice}` frames were
+reworded, and a near-duplicate was removed. The pool still holds
+**2,586 original questions**. Your decks, favorites, language, theme, and
+backups are untouched.
 
 **v1.13.4** — Grammar pass 2. Fixed the Tagalog linker after adjectives across
 the generated themes (`magandang bagay`, `nakakatawang alaala`, `katangiang

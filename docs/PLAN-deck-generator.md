@@ -12,6 +12,10 @@ remaining awkward Taglish phrasing, and removes the "Why? / Bakit?" follow-up
 from both card faces and the generator preview. The headless browser flow also
 passes. v1.13.4 fixes the Tagalog linker after adjectives in the generated
 frames, which also surfaced two more unique cards, so the pool is now 2,586.
+v1.13.5 tightens the Faith & Life deck and the generated faith theme: leftover
+English terms (`spiritual dryness`, `rule`) are now Tagalog, a few forced
+superlatives and linkers are fixed, and a near-duplicate was removed. The pool
+stays at 2,586.
 
 ## Goal
 
@@ -180,10 +184,10 @@ multiplies against the existing slot pools.
   all 4 decks / 201 questions, `en` was active, deck theme `dark-cherry` was
   intact, and both card faces showed the question and translation with no
   "Why?" line.
-  v1.13.4 installed over v1.13.3 on the same phone: ersionCode
-  19 / .13.4, no crash, autosave still held 4 decks / 201 questions, en,
-  and the dark-cherry deck theme. Card front and back still showed only the
-  question and translation.
+  v1.13.4 installed over v1.13.3 on the same phone: `versionCode 19` / `1.13.4`,
+  no crash, autosave still held 4 decks / 201 questions, `en`, and the
+  `dark-cherry` deck theme. Card front and back still showed only the question
+  and translation.
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions

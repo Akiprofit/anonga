@@ -19,8 +19,8 @@
       "tag": "faith"
     },
     {
-      "en": "How do you make time for quiet time?",
-      "tl": "Paano ka naglalaan ng oras para sa tahimik na oras?",
+      "en": "How do you make time for reflection?",
+      "tl": "Paano ka naglalaan ng oras para sa pagninilay?",
       "tag": "practice"
     },
     {
@@ -44,8 +44,8 @@
       "tag": "faith"
     },
     {
-      "en": "Which humility gives your life meaning?",
-      "tl": "Aling kababaang-loob ang nagbibigay saysay sa buhay mo?",
+      "en": "How does humility give your life meaning?",
+      "tl": "Paano nagbibigay ng saysay sa buhay mo ang kababaang-loob?",
       "tag": "meaning"
     },
     {
@@ -54,13 +54,13 @@
       "tag": "doubt"
     },
     {
-      "en": "What is a prayer you want to start?",
-      "tl": "Anong dasal ang gusto mong simulan?",
+      "en": "What is a prayer habit you want to start?",
+      "tl": "Anong gawi sa dasal ang gusto mong simulan?",
       "tag": "practice"
     },
     {
       "en": "How do you sit with uncertainty?",
-      "tl": "Paano ka nakikisama sa kawalan ng kasiguruhan?",
+      "tl": "Paano mo hinaharap ang kawalan ng katiyakan?",
       "tag": "doubt"
     },
     {
@@ -74,8 +74,8 @@
       "tag": "hope"
     },
     {
-      "en": "Which honesty gives your life meaning?",
-      "tl": "Aling katapatan ang nagbibigay saysay sa buhay mo?",
+      "en": "How does honesty give your life meaning?",
+      "tl": "Paano nagbibigay ng saysay sa buhay mo ang katapatan?",
       "tag": "meaning"
     },
     {
@@ -114,8 +114,8 @@
       "tag": "faith"
     },
     {
-      "en": "Which love gives your life meaning?",
-      "tl": "Aling pag-ibig ang nagbibigay saysay sa buhay mo?",
+      "en": "How does love give your life meaning?",
+      "tl": "Paano nagbibigay ng saysay sa buhay mo ang pag-ibig?",
       "tag": "meaning"
     },
     {
@@ -145,7 +145,7 @@
     },
     {
       "en": "What is a habit that keeps you steady?",
-      "tl": "Anong ugali ang nagpapanatili sa iyo na kalmado?",
+      "tl": "Anong ugali ang nagpapanatili sa iyong pagiging kalmado?",
       "tag": "practice"
     },
     {
@@ -245,7 +245,7 @@
     },
     {
       "en": "What is something you used to believe that you question now?",
-      "tl": "Anong bagay ang dati mong pinaniniwalaan na pinag-iisipan mo na ngayon?",
+      "tl": "Anong bagay ang dati mong pinaniniwalaan na kinukuwestiyon mo na ngayon?",
       "tag": "doubt"
     },
     {
@@ -264,8 +264,8 @@
       "tag": "purpose"
     },
     {
-      "en": "Which service gives your life meaning?",
-      "tl": "Aling paglilingkod ang nagbibigay saysay sa buhay mo?",
+      "en": "How does service give your life meaning?",
+      "tl": "Paano nagbibigay ng saysay sa buhay mo ang paglilingkod?",
       "tag": "meaning"
     },
     {
@@ -299,8 +299,8 @@
       "tag": "meaning"
     },
     {
-      "en": "What is a journaling you want to start?",
-      "tl": "Anong journaling ang gusto mong simulan?",
+      "en": "What is a journaling habit you want to start?",
+      "tl": "Anong gawi sa journaling ang gusto mong simulan?",
       "tag": "practice"
     },
     {
@@ -360,12 +360,12 @@
     },
     {
       "en": "Where do you feel most connected?",
-      "tl": "Saan ka pinakakonektado?",
+      "tl": "Saan ka pinakanakadarama ng koneksyon?",
       "tag": "meaning"
     },
     {
       "en": "How do you pray or reflect?",
-      "tl": "Paano ka nagdarasal o nagrereflect?",
+      "tl": "Paano ka nagdarasal o nagninilay?",
       "tag": "practice"
     },
     {
@@ -374,8 +374,8 @@
       "tag": "purpose"
     },
     {
-      "en": "Which courage gives your life meaning?",
-      "tl": "Aling tapang ang nagbibigay saysay sa buhay mo?",
+      "en": "How does courage give your life meaning?",
+      "tl": "Paano nagbibigay ng saysay sa buhay mo ang tapang?",
       "tag": "meaning"
     },
     {
@@ -400,7 +400,7 @@
     },
     {
       "en": "What is a sign that something is bigger than us?",
-      "tl": "Anong senyales na may mas malaki sa atin?",
+      "tl": "Anong senyales ang nagpapakita na may mas malaki sa atin?",
       "tag": "faith"
     },
     {
@@ -440,7 +440,7 @@
     },
     {
       "en": "What is a rule you follow even when no one sees?",
-      "tl": "Anong rule ang sinusunod mo kahit walang nakatingin?",
+      "tl": "Anong tuntunin ang sinusunod mo kahit walang nakatingin?",
       "tag": "values"
     },
     {
@@ -454,8 +454,8 @@
       "tag": "values"
     },
     {
-      "en": "What is a meditation you want to start?",
-      "tl": "Anong meditasyon ang gusto mong simulan?",
+      "en": "What is a meditation habit you want to start?",
+      "tl": "Anong gawi sa meditasyon ang gusto mong simulan?",
       "tag": "practice"
     },
     {
@@ -490,7 +490,7 @@
     },
     {
       "en": "What belief would you like to understand better?",
-      "tl": "Anong paniniwala ang gusto mong maintindihan pa?",
+      "tl": "Anong paniniwala ang gusto mong mas maintindihan?",
       "tag": "doubt"
     },
     {
@@ -529,8 +529,8 @@
       "tag": "meaning"
     },
     {
-      "en": "What is a quiet time you want to start?",
-      "tl": "Anong tahimik na oras ang gusto mong simulan?",
+      "en": "What is a reflection habit you want to start?",
+      "tl": "Anong gawi sa pagninilay ang gusto mong simulan?",
       "tag": "practice"
     },
     {
@@ -574,8 +574,8 @@
       "tag": "purpose"
     },
     {
-      "en": "Which faith gives your life meaning?",
-      "tl": "Aling pananampalataya ang nagbibigay saysay sa buhay mo?",
+      "en": "How does faith give your life meaning?",
+      "tl": "Paano nagbibigay ng saysay sa buhay mo ang pananampalataya?",
       "tag": "meaning"
     },
     {
@@ -590,7 +590,7 @@
     },
     {
       "en": "What do you do when you doubt?",
-      "tl": "Ano ang ginagawa mo kapag nagdududa ka?",
+      "tl": "Ano ang ginagawa mo kapag may duda ka?",
       "tag": "faith"
     },
     {
@@ -609,8 +609,8 @@
       "tag": "purpose"
     },
     {
-      "en": "Which patience gives your life meaning?",
-      "tl": "Aling pasensya ang nagbibigay saysay sa buhay mo?",
+      "en": "How does patience give your life meaning?",
+      "tl": "Paano nagbibigay ng saysay sa buhay mo ang pasensya?",
       "tag": "meaning"
     },
     {

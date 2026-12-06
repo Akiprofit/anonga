@@ -3,8 +3,8 @@
   "label": "Faith & life",
   "slots": {
     "practice": {
-      "en": ["prayer", "meditation", "journaling", "quiet time"],
-      "tl": ["dasal", "meditasyon", "journaling", "tahimik na oras"]
+      "en": ["prayer", "meditation", "journaling", "reflection"],
+      "tl": ["dasal", "meditasyon", "journaling", "pagninilay"]
     },
     "value": {
       "en": ["faith", "love", "service", "courage", "honesty", "patience", "humility"],
@@ -95,13 +95,13 @@
     },
     {
       "tag": "meaning",
-      "en": "Which {value} gives your life meaning?",
-      "tl": "Aling {value} ang nagbibigay saysay sa buhay mo?"
+      "en": "How does {value} give your life meaning?",
+      "tl": "Paano nagbibigay ng saysay sa buhay mo ang {value}?"
     },
     {
       "tag": "practice",
-      "en": "What is a {practice} you want to start?",
-      "tl": "Anong {practice} ang gusto mong simulan?"
+      "en": "What is a {practice} habit you want to start?",
+      "tl": "Anong gawi sa {practice} ang gusto mong simulan?"
     },
     {
       "tag": "values",
