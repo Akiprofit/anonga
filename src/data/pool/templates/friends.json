@@ -56,7 +56,7 @@
     {
       "tag": "honesty",
       "en": "How honest should a friend be about {problem}?",
-      "tl": "Gaano dapat katapat ang kaibigan mo tungkol sa {problem}?"
+      "tl": "Gaano katapat dapat ang kaibigan mo tungkol sa {problem}?"
     },
     {
       "tag": "fun",
@@ -86,7 +86,7 @@
     {
       "tag": "distance",
       "en": "Who is a friend you want to see soon?",
-      "tl": "Sino ang kaibigang gusto mong makita agad?"
+      "tl": "Sino ang kaibigang gusto mong makita sa lalong madaling panahon?"
     },
     {
       "tag": "support",
@@ -156,7 +156,7 @@
     {
       "tag": "loyalty",
       "en": "How do you show up for a friend in {problem}?",
-      "tl": "Paano mo pinapakita ang suporta mo sa kaibigan mo kapag may {problem}?"
+      "tl": "Paano mo sinusuportahan ang kaibigan mo sa {problem}?"
     },
     {
       "tag": "history",

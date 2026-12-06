@@ -20,7 +20,7 @@
     },
     "need": {
       "en": ["more reassurance", "more space", "more honesty", "more fun", "more rest", "more attention"],
-      "tl": ["mas maraming reassurance", "mas maraming space", "mas maraming honesty", "mas maraming saya", "mas maraming pahinga", "mas maraming atensyon"]
+      "tl": ["mas maraming reassurance", "mas maraming space", "mas maraming katapatan", "mas maraming saya", "mas maraming pahinga", "mas maraming atensyon"]
     },
     "value": {
       "en": ["trust", "respect", "laughter", "honesty", "freedom", "family", "faith", "effort"],
@@ -32,7 +32,7 @@
     },
     "issue": {
       "en": ["money", "time", "family", "chores", "phone use", "jealousy", "the future", "religion"],
-      "tl": ["pera", "oras", "pamilya", "gawaing bahay", "paggamit ng phone", "selos", "future", "relihiyon"]
+      "tl": ["pera", "oras", "pamilya", "gawaing bahay", "paggamit ng phone", "selos", "hinaharap", "relihiyon"]
     },
     "stage": {
       "en": ["talking stage", "first month", "first year", "long distance", "living together", "first fight"],
