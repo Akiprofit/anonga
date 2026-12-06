@@ -1,7 +1,7 @@
 {
   "theme": "dislikes",
   "label": "Pinaka-ayaw",
-  "count": 150,
+  "count": 220,
   "tags": [
     "behavior",
     "feeling",
@@ -10,24 +10,9 @@
   ],
   "cards": [
     {
-      "en": "What makes you feel small?",
-      "tl": "Ano ang nagpaparamdam sa iyo na maliit ka?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What is the most disrespectful thing a person can do?",
-      "tl": "Ano ang pinakabastos na puwedeng gawin ng isang tao?",
-      "tag": "trait"
-    },
-    {
-      "en": "What do you want to change about your gossip habit?",
-      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa ugali ng tsismis?",
-      "tag": "trait"
-    },
-    {
-      "en": "What do you hate feeling before a family reunion?",
-      "tl": "Ano ang ayaw mong maramdaman bago ang family reunion?",
-      "tag": "situation"
+      "en": "What do you hate most about giving unsolicited advice?",
+      "tl": "Ano ang pinakaayaw mo sa pagbibigay ng payo na hindi hinihingi?",
+      "tag": "behavior"
     },
     {
       "en": "What do you hate most about playing the victim?",
@@ -35,114 +20,14 @@
       "tag": "behavior"
     },
     {
-      "en": "How do you avoid being ignored?",
-      "tl": "Paano mo iniiwasan ang pagiging hindi pinapansin?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What do you never want to feel again after a long commute?",
-      "tl": "Ano ang ayaw mo nang maramdaman muli pagkatapos ng mahabang byahe?",
+      "en": "What do you dislike most about a first date?",
+      "tl": "Ano ang pinakaayaw mo sa first date?",
       "tag": "situation"
     },
     {
-      "en": "What do you never want to feel again after a job interview?",
-      "tl": "Ano ang ayaw mo nang maramdaman muli pagkatapos ng job interview?",
+      "en": "What is the most stressful part of a job interview?",
+      "tl": "Ano ang pinakanakakastress na parte ng job interview?",
       "tag": "situation"
-    },
-    {
-      "en": "What is the loneliest feeling for you?",
-      "tl": "Ano ang pinakamalungkot na pakiramdam para sa iyo?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What is one fake thing to do on a first date?",
-      "tl": "Anong fake na bagay ang pwedeng gawin sa first date?",
-      "tag": "situation"
-    },
-    {
-      "en": "What do you hate about people who are always late?",
-      "tl": "Ano ang ayaw mo sa mga taong laging late?",
-      "tag": "trait"
-    },
-    {
-      "en": "What do you never want to feel again after a group project?",
-      "tl": "Ano ang ayaw mo nang maramdaman muli pagkatapos ng group project?",
-      "tag": "situation"
-    },
-    {
-      "en": "Why do people tolerate gossiping?",
-      "tl": "Bakit tinotolerate ng mga tao ang tsismis?",
-      "tag": "behavior"
-    },
-    {
-      "en": "What is the most awkward situation you have been in?",
-      "tl": "Ano ang pinakanakakahiyang sitwasyon na napasukan mo?",
-      "tag": "situation"
-    },
-    {
-      "en": "What is one dismissive trait you cannot stand?",
-      "tl": "Anong dismissive na katangian ang hindi mo matiis?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is one careless thing someone can say to you?",
-      "tl": "Anong careless na bagay ang pwedeng sabihin sa iyo ng isang tao?",
-      "tag": "trait"
-    },
-    {
-      "en": "What do you never want to feel again after a family reunion?",
-      "tl": "Ano ang ayaw mo nang maramdaman muli pagkatapos ng family reunion?",
-      "tag": "situation"
-    },
-    {
-      "en": "What is one two-faced trait you cannot stand?",
-      "tl": "Anong two-faced na katangian ang hindi mo matiis?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is the worst part of being glued to the phone?",
-      "tl": "Ano ang pinakamasamang bahagi ng laging nakatutok sa phone?",
-      "tag": "trait"
-    },
-    {
-      "en": "How does being fake affect your trust?",
-      "tl": "Paano naaapektuhan ng pagiging fake ang tiwala mo?",
-      "tag": "trait"
-    },
-    {
-      "en": "What makes being rushed so hard?",
-      "tl": "Ano ang nagpapahirap sa pagmamadali?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What is one awkward thing to do on a first date?",
-      "tl": "Anong awkward na bagay ang pwedeng gawin sa first date?",
-      "tag": "situation"
-    },
-    {
-      "en": "What do people do that makes you shut down?",
-      "tl": "Anong ginagawa ng mga tao na nagpapatahimik sa iyo?",
-      "tag": "behavior"
-    },
-    {
-      "en": "Why do people think bragging is okay?",
-      "tl": "Bakit iniisip ng mga tao na okay lang ang pagyayabang?",
-      "tag": "behavior"
-    },
-    {
-      "en": "What makes being taken for granted so hard?",
-      "tl": "Ano ang nagpapahirap sa pagiging binabalewala?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What is one selfish thing to do on a first date?",
-      "tl": "Anong selfish na bagay ang pwedeng gawin sa first date?",
-      "tag": "situation"
-    },
-    {
-      "en": "What is one annoying trait you cannot stand?",
-      "tl": "Anong nakakainis na katangian ang hindi mo matiis?",
-      "tag": "trait"
     },
     {
       "en": "Why do people tolerate lying?",
@@ -150,108 +35,93 @@
       "tag": "behavior"
     },
     {
+      "en": "What drives you crazy at the grocery store?",
+      "tl": "Ano ang nakakabaliw sa iyo kapag namimili sa grocery?",
+      "tag": "situation"
+    },
+    {
+      "en": "What kind of person drains your energy?",
+      "tl": "Anong klaseng tao ang nagpapagod sa iyo?",
+      "tag": "trait"
+    },
+    {
       "en": "What is one dismissive thing someone can say to you?",
       "tl": "Anong mapanghamak na bagay ang pwedeng sabihin sa iyo ng isang tao?",
       "tag": "trait"
     },
     {
-      "en": "How do you avoid being lied to?",
-      "tl": "Paano mo iniiwasan ang pagsisinungaling sa iyo?",
-      "tag": "feeling"
-    },
-    {
-      "en": "How do you avoid being taken for granted?",
-      "tl": "Paano mo iniiwasan ang pagiging binabalewala?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What do people do that makes you stop listening?",
-      "tl": "Ano ang ginagawa ng mga tao na nagpapawala ng gana mong makinig?",
-      "tag": "behavior"
-    },
-    {
-      "en": "What is the worst part of a long commute?",
-      "tl": "Ano ang pinakamasamang bahagi ng mahabang byahe?",
+      "en": "What event do you never want to attend again?",
+      "tl": "Anong event ang ayaw mo nang puntahan muli?",
       "tag": "situation"
     },
     {
-      "en": "What is the worst feeling to wake up with?",
-      "tl": "Ano ang pinakamasamang pakiramdam paggising mo?",
+      "en": "When do you feel most left out in a group chat?",
+      "tl": "Kailan mo pinakaramdaman na naiwan ka sa group chat?",
       "tag": "feeling"
     },
     {
-      "en": "What makes being misunderstood so hard?",
-      "tl": "Ano ang nagpapahirap sa hindi pagkakaintindi?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What is the fastest way for someone to annoy you?",
-      "tl": "Ano ang pinakamabilis na paraan para mainis ka sa isang tao?",
-      "tag": "trait"
-    },
-    {
-      "en": "Why do people think playing the victim is okay?",
-      "tl": "Bakit iniisip ng mga tao na okay lang ang pagpapakita ng pagiging biktima?",
-      "tag": "behavior"
-    },
-    {
-      "en": "What do you hate feeling before a long commute?",
-      "tl": "Ano ang ayaw mong maramdaman bago ang mahabang byahe?",
+      "en": "What do you never want to feel again after a family reunion?",
+      "tl": "Ano ang ayaw mo nang maramdaman muli pagkatapos ng family reunion?",
       "tag": "situation"
     },
     {
-      "en": "What is one disrespectful thing someone can say to you?",
-      "tl": "Anong bastos na bagay ang pwedeng sabihin sa iyo ng isang tao?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is the most annoying habit someone can have?",
-      "tl": "Ano ang pinakanakakainis na ugali na puwedeng magkaroon ang isang tao?",
-      "tag": "trait"
-    },
-    {
-      "en": "What makes being lied to so hard?",
-      "tl": "Ano ang nagpapahirap sa pagsisinungaling sa iyo?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What do you hate feeling at work?",
-      "tl": "Ano ang ayaw mong maramdaman sa trabaho?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What do you hate about a job interview?",
-      "tl": "Ano ang ayaw mo sa job interview?",
+      "en": "What do you hate about a first date?",
+      "tl": "Ano ang ayaw mo sa first date?",
       "tag": "situation"
     },
     {
-      "en": "Why do people tolerate canceling plans?",
-      "tl": "Bakit tinotolerate ng mga tao ang pag-cancel ng plano?",
-      "tag": "behavior"
-    },
-    {
-      "en": "Why do people tolerate playing the victim?",
-      "tl": "Bakit tinotolerate ng mga tao ang pagpapakita ng pagiging biktima?",
-      "tag": "behavior"
-    },
-    {
-      "en": "What do you want to change about your rudeness to staff?",
-      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa pagiging bastos sa staff?",
-      "tag": "trait"
-    },
-    {
-      "en": "What do you hate feeling before a job interview?",
-      "tl": "Ano ang ayaw mong maramdaman bago ang job interview?",
+      "en": "What do you dislike most about a party where you know no one?",
+      "tl": "Ano ang pinakaayaw mo sa party na wala kang kilala?",
       "tag": "situation"
     },
     {
-      "en": "What do you wish people stopped asking you?",
-      "tl": "Ano ang ayaw mong itanong pa sa iyo ng mga tao?",
+      "en": "What is the feeling you hide the most?",
+      "tl": "Ano ang pakiramdam na pinakamadalas mong itago?",
+      "tag": "feeling"
+    },
+    {
+      "en": "How do you avoid being ignored?",
+      "tl": "Paano mo iniiwasan ang pagiging hindi pinapansin?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What trait do you find hard to forgive?",
+      "tl": "Anong katangian ang nahihirapan kang patawarin?",
+      "tag": "trait"
+    },
+    {
+      "en": "What kind of person do you avoid at parties?",
+      "tl": "Anong klaseng tao ang iniiwasan mo sa party?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you hate most about canceling plans?",
+      "tl": "Ano ang pinakaayaw mo sa pag-cancel ng plano?",
       "tag": "behavior"
     },
     {
-      "en": "What kind of person drains your energy?",
-      "tl": "Anong klaseng tao ang nagpapagod sa iyo?",
+      "en": "How does being indecisive affect your trust?",
+      "tl": "Paano naaapektuhan ng pagiging hindi makapagdesisyon ang tiwala mo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What is one thoughtless thing to do on a first date?",
+      "tl": "Anong walang pakialam na bagay ang pwedeng gawin sa first date?",
+      "tag": "situation"
+    },
+    {
+      "en": "What do you never want to feel again after a group project?",
+      "tl": "Ano ang ayaw mo nang maramdaman muli pagkatapos ng group project?",
+      "tag": "situation"
+    },
+    {
+      "en": "What do people do in elevators that bothers you?",
+      "tl": "Ano ang ginagawa ng mga tao sa elevator na nakakainis sa iyo?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What do you want to change about your phone habit?",
+      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa ugali sa phone?",
       "tag": "trait"
     },
     {
@@ -260,18 +130,248 @@
       "tag": "behavior"
     },
     {
-      "en": "What do you hate seeing people do in public?",
-      "tl": "Ano ang ayaw mong makitang ginagawa ng mga tao sa publiko?",
+      "en": "Why do people think being late is okay?",
+      "tl": "Bakit iniisip ng mga tao na okay lang ang pagiging late?",
       "tag": "behavior"
     },
     {
-      "en": "What do you hate about being misunderstood?",
-      "tl": "Ano ang ayaw mo sa hindi ka naiintindihan?",
+      "en": "What kind of gathering drains you fastest?",
+      "tl": "Anong klaseng pagtitipon ang pinakamabilis na nagpapagod sa iyo?",
+      "tag": "situation"
+    },
+    {
+      "en": "What makes you feel small?",
+      "tl": "Ano ang nagpaparamdam sa iyo na maliit ka?",
       "tag": "feeling"
     },
     {
-      "en": "What do you want to change about your negative outlook?",
-      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa negatibong pananaw?",
+      "en": "When do you feel most invisible?",
+      "tl": "Kailan ka pinakanakaramdam na invisible ka?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What do you hate most about gossiping?",
+      "tl": "Ano ang pinakaayaw mo sa tsismis?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What is one hurtful thing someone can say to you?",
+      "tl": "Anong nakakasakit na bagay ang pwedeng sabihin sa iyo ng isang tao?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you hate when a neighbor plays loud music at night?",
+      "tl": "Ano ang ayaw mo kapag malakas ang music ng kapitbahay sa gabi?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What do you hate feeling before a group project?",
+      "tl": "Ano ang ayaw mong maramdaman bago ang group project?",
+      "tag": "situation"
+    },
+    {
+      "en": "What do you dislike about people who always brag?",
+      "tl": "Ano ang ayaw mo sa mga taong laging nagyayabang?",
+      "tag": "trait"
+    },
+    {
+      "en": "Why do people tolerate talking over people?",
+      "tl": "Bakit tinotolerate ng mga tao ang pagsingit sa usapan?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What kind of joke do you never find funny?",
+      "tl": "Anong klaseng biro ang hindi mo talaga natatawanan?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What is the worst part of being late?",
+      "tl": "Ano ang pinakamasamang bahagi ng pagiging late?",
+      "tag": "trait"
+    },
+    {
+      "en": "Why do people tolerate canceling plans?",
+      "tl": "Bakit tinotolerate ng mga tao ang pag-cancel ng plano?",
+      "tag": "behavior"
+    },
+    {
+      "en": "How does being a gossip affect your trust?",
+      "tl": "Paano naaapektuhan ng pagiging tsismoso ang tiwala mo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you wish people stopped asking you?",
+      "tl": "Ano ang ayaw mong itanong pa sa iyo ng mga tao?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What is one annoying trait you cannot stand?",
+      "tl": "Anong nakakainis na katangian ang hindi mo matiis?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you hate feeling at work?",
+      "tl": "Ano ang ayaw mong maramdaman sa trabaho?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What is one disrespectful thing to do on a first date?",
+      "tl": "Anong bastos na bagay ang pwedeng gawin sa first date?",
+      "tag": "situation"
+    },
+    {
+      "en": "What is one disrespectful trait you cannot stand?",
+      "tl": "Anong bastos na katangian ang hindi mo matiis?",
+      "tag": "trait"
+    },
+    {
+      "en": "What is the loneliest feeling for you?",
+      "tl": "Ano ang pinakamalungkot na pakiramdam para sa iyo?",
+      "tag": "feeling"
+    },
+    {
+      "en": "How does being a know-it-all affect your trust?",
+      "tl": "Paano naaapektuhan ng pagiging know-it-all ang tiwala mo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What kind of person makes you want to leave early?",
+      "tl": "Anong klaseng tao ang nagtutulak sa iyo na umuwi nang maaga?",
+      "tag": "trait"
+    },
+    {
+      "en": "What is one careless thing someone can say to you?",
+      "tl": "Anong careless na bagay ang pwedeng sabihin sa iyo ng isang tao?",
+      "tag": "trait"
+    },
+    {
+      "en": "What is the most annoying question relatives ask at reunions?",
+      "tl": "Ano ang pinakanakakainis na tanong ng mga kamag-anak sa reunion?",
+      "tag": "situation"
+    },
+    {
+      "en": "What do you hate feeling before a first date?",
+      "tl": "Ano ang ayaw mong maramdaman bago ang first date?",
+      "tag": "situation"
+    },
+    {
+      "en": "What is one two-faced trait you cannot stand?",
+      "tl": "Anong two-faced na katangian ang hindi mo matiis?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you hate when people forget to say thank you?",
+      "tl": "Ano ang ayaw mo kapag nakalimutan ng tao magpasalamat?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What do you hate most about talking over people?",
+      "tl": "Ano ang pinakaayaw mo sa pagsingit sa usapan?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What do you dislike most about a long commute?",
+      "tl": "Ano ang pinakaayaw mo sa mahabang byahe?",
+      "tag": "situation"
+    },
+    {
+      "en": "What makes you feel embarrassed in front of strangers?",
+      "tl": "Ano ang nagpaparamdam ng hiya sa iyo sa harap ng mga estranghero?",
+      "tag": "feeling"
+    },
+    {
+      "en": "Why do people think bragging is okay?",
+      "tl": "Bakit iniisip ng mga tao na okay lang ang pagyayabang?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What do you never want to feel again after a long commute?",
+      "tl": "Ano ang ayaw mo nang maramdaman muli pagkatapos ng mahabang byahe?",
+      "tag": "situation"
+    },
+    {
+      "en": "What do drivers do in traffic that makes you furious?",
+      "tl": "Anong ginagawa ng mga driver sa traffic na nakakapagalit sa iyo?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What is the worst part of being too negative?",
+      "tl": "Ano ang pinakamasamang bahagi ng sobrang negativity?",
+      "tag": "trait"
+    },
+    {
+      "en": "What is one dismissive thing to do on a first date?",
+      "tl": "Anong dismissive na bagay ang pwedeng gawin sa first date?",
+      "tag": "situation"
+    },
+    {
+      "en": "How does being fake affect your trust?",
+      "tl": "Paano naaapektuhan ng pagiging fake ang tiwala mo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you hate about a group project?",
+      "tl": "Ano ang ayaw mo sa group project?",
+      "tag": "situation"
+    },
+    {
+      "en": "What is the worst part of taking group photos?",
+      "tl": "Ano ang pinakamasama kapag nagpapakuha ng group photo?",
+      "tag": "situation"
+    },
+    {
+      "en": "What do you hate most about paying bills?",
+      "tl": "Ano ang pinakaayaw mo sa pagbabayad ng bills?",
+      "tag": "situation"
+    },
+    {
+      "en": "What makes being lied to so hard?",
+      "tl": "Ano ang nagpapahirap sa pagsisinungaling sa iyo?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What do you dislike most about a job interview?",
+      "tl": "Ano ang pinakaayaw mo sa job interview?",
+      "tag": "situation"
+    },
+    {
+      "en": "What do you hate most about lying?",
+      "tl": "Ano ang pinakaayaw mo sa pagsisinungaling?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What is the fastest way to lose your respect?",
+      "tl": "Ano ang pinakamabilis na paraan para mawala ang respeto mo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What is one fake thing someone can say to you?",
+      "tl": "Anong fake na bagay ang pwedeng sabihin sa iyo ng isang tao?",
+      "tag": "trait"
+    },
+    {
+      "en": "What habit of yours do you wish you could stop?",
+      "tl": "Anong ugali mo ang gusto mong tigilan na?",
+      "tag": "trait"
+    },
+    {
+      "en": "What behavior makes you quietly angry?",
+      "tl": "Anong ugali ang tahimik na nagpapagalit sa iyo?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What is one condescending thing someone can say to you?",
+      "tl": "Anong mapagmataas na bagay ang pwedeng sabihin sa iyo ng isang tao?",
+      "tag": "trait"
+    },
+    {
+      "en": "How does being too negative affect your trust?",
+      "tl": "Paano naaapektuhan ng sobrang negativity ang tiwala mo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What is the most annoying habit someone can have?",
+      "tl": "Ano ang pinakanakakainis na ugali na puwedeng magkaroon ang isang tao?",
       "tag": "trait"
     },
     {
@@ -285,8 +385,23 @@
       "tag": "behavior"
     },
     {
-      "en": "Why do people think canceling plans is okay?",
-      "tl": "Bakit iniisip ng mga tao na okay lang ang pag-cancel ng plano?",
+      "en": "What is a deal breaker in a friendship?",
+      "tl": "Ano ang deal breaker sa isang pagkakaibigan?",
+      "tag": "trait"
+    },
+    {
+      "en": "What trait makes someone hard to trust?",
+      "tl": "Anong katangian ang nagpapahirap magtiwala sa isang tao?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do people do while eating that grosses you out?",
+      "tl": "Ano ang ginagawa ng mga tao habang kumakain na nakakadiri para sa iyo?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What do you hate when someone takes credit for your work?",
+      "tl": "Ano ang ayaw mo kapag inaangkin ng iba ang trabaho mo?",
       "tag": "behavior"
     },
     {
@@ -295,169 +410,14 @@
       "tag": "behavior"
     },
     {
+      "en": "What is the hardest part of moving to a new place?",
+      "tl": "Ano ang pinakamahirap na parte ng paglipat sa bagong lugar?",
+      "tag": "situation"
+    },
+    {
       "en": "How do you avoid being forgotten?",
       "tl": "Paano mo iniiwasan ang pagkalimot?",
       "tag": "feeling"
-    },
-    {
-      "en": "What do you want to change about your phone habit?",
-      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa ugali sa phone?",
-      "tag": "trait"
-    },
-    {
-      "en": "How does being indecisive affect your trust?",
-      "tl": "Paano naaapektuhan ng pagiging hindi makapagdesisyon ang tiwala mo?",
-      "tag": "trait"
-    },
-    {
-      "en": "Why do people tolerate talking over people?",
-      "tl": "Bakit tinotolerate ng mga tao ang pagsingit sa usapan?",
-      "tag": "behavior"
-    },
-    {
-      "en": "What do you hate about a group project?",
-      "tl": "Ano ang ayaw mo sa group project?",
-      "tag": "situation"
-    },
-    {
-      "en": "Why do people think giving unsolicited advice is okay?",
-      "tl": "Bakit iniisip ng mga tao na okay lang ang pagbibigay ng payo na hindi hinihingi?",
-      "tag": "behavior"
-    },
-    {
-      "en": "What do you want to change about your habit of indecision?",
-      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa ugali ng pagiging hindi makapagdesisyon?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is the worst part of being too negative?",
-      "tl": "Ano ang pinakamasamang bahagi ng sobrang negativity?",
-      "tag": "trait"
-    },
-    {
-      "en": "What do you hate most about canceling plans?",
-      "tl": "Ano ang pinakaayaw mo sa pag-cancel ng plano?",
-      "tag": "behavior"
-    },
-    {
-      "en": "What is the worst part of being fake?",
-      "tl": "Ano ang pinakamasamang bahagi ng pagiging fake?",
-      "tag": "trait"
-    },
-    {
-      "en": "What makes being ignored so hard?",
-      "tl": "Ano ang nagpapahirap sa pagiging hindi pinapansin?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What do you dislike most about a long commute?",
-      "tl": "Ano ang pinakaayaw mo sa mahabang byahe?",
-      "tag": "situation"
-    },
-    {
-      "en": "What is the worst feeling to bring into a new day?",
-      "tl": "Ano ang pinakamasamang pakiramdam na dadalhin mo sa bagong araw?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What situation makes you feel out of place?",
-      "tl": "Anong sitwasyon ang nagpaparamdam na hindi ka bagay doon?",
-      "tag": "situation"
-    },
-    {
-      "en": "Why do people think talking over people is okay?",
-      "tl": "Bakit iniisip ng mga tao na okay lang ang pagsingit sa usapan?",
-      "tag": "behavior"
-    },
-    {
-      "en": "What do you never want to feel again after a party where you know no one?",
-      "tl": "Ano ang ayaw mo nang maramdaman muli pagkatapos ng party na wala kang kilala?",
-      "tag": "situation"
-    },
-    {
-      "en": "How do you avoid being judged?",
-      "tl": "Paano mo iniiwasan ang paghusga?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What do you want to change about your habit of being late?",
-      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa ugali ng pagiging late?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is one condescending thing someone can say to you?",
-      "tl": "Anong mapagmataas na bagay ang pwedeng sabihin sa iyo ng isang tao?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is the most unattractive trait in a partner?",
-      "tl": "Anong katangian sa isang partner ang pinakaayaw mo?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is one careless thing to do on a first date?",
-      "tl": "Anong careless na bagay ang pwedeng gawin sa first date?",
-      "tag": "situation"
-    },
-    {
-      "en": "What is one passive-aggressive thing someone can say to you?",
-      "tl": "Anong passive-aggressive na bagay ang pwedeng sabihin sa iyo ng isang tao?",
-      "tag": "trait"
-    },
-    {
-      "en": "What kind of person do you avoid at parties?",
-      "tl": "Anong klaseng tao ang iniiwasan mo sa party?",
-      "tag": "trait"
-    },
-    {
-      "en": "How does being a know-it-all affect your trust?",
-      "tl": "Paano naaapektuhan ng pagiging know-it-all ang tiwala mo?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is one careless trait you cannot stand?",
-      "tl": "Anong careless na katangian ang hindi mo matiis?",
-      "tag": "trait"
-    },
-    {
-      "en": "Why do people think being late is okay?",
-      "tl": "Bakit iniisip ng mga tao na okay lang ang pagiging late?",
-      "tag": "behavior"
-    },
-    {
-      "en": "What do you hate about a first date?",
-      "tl": "Ano ang ayaw mo sa first date?",
-      "tag": "situation"
-    },
-    {
-      "en": "What do you dislike most about a party where you know no one?",
-      "tl": "Ano ang pinakaayaw mo sa party na wala kang kilala?",
-      "tag": "situation"
-    },
-    {
-      "en": "What is one selfish trait you cannot stand?",
-      "tl": "Anong selfish na katangian ang hindi mo matiis?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is a deal breaker in a friendship?",
-      "tl": "Ano ang deal breaker sa isang pagkakaibigan?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is one fake trait you cannot stand?",
-      "tl": "Anong fake na katangian ang hindi mo matiis?",
-      "tag": "trait"
-    },
-    {
-      "en": "What do you dislike most about a job interview?",
-      "tl": "Ano ang pinakaayaw mo sa job interview?",
-      "tag": "situation"
-    },
-    {
-      "en": "What do you hate most about giving unsolicited advice?",
-      "tl": "Ano ang pinakaayaw mo sa pagbibigay ng payo na hindi hinihingi?",
-      "tag": "behavior"
     },
     {
       "en": "Why do people think gossiping is okay?",
@@ -465,13 +425,348 @@
       "tag": "behavior"
     },
     {
-      "en": "What kind of compliment feels fake to you?",
-      "tl": "Anong klaseng papuri ang parang hindi tapat para sa iyo?",
+      "en": "What kind of small talk drains your energy?",
+      "tl": "Anong klaseng small talk ang nakakapagod sa iyo?",
       "tag": "trait"
     },
     {
-      "en": "What behavior makes you quietly angry?",
-      "tl": "Anong ugali ang tahimik na nagpapagalit sa iyo?",
+      "en": "What makes you not want to help someone again?",
+      "tl": "Ano ang nagpapawala ng gana mong tumulong muli sa isang tao?",
+      "tag": "behavior"
+    },
+    {
+      "en": "How do you avoid being judged?",
+      "tl": "Paano mo iniiwasan ang paghusga?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What do you want to change about your rudeness to staff?",
+      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa pagiging bastos sa staff?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you hate feeling before a job interview?",
+      "tl": "Ano ang ayaw mong maramdaman bago ang job interview?",
+      "tag": "situation"
+    },
+    {
+      "en": "What do you dread most about Sunday nights?",
+      "tl": "Ano ang pinakakinatatakutan mo kapag Linggo na ng gabi?",
+      "tag": "situation"
+    },
+    {
+      "en": "What do you want to change about your negative outlook?",
+      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa negatibong pananaw?",
+      "tag": "trait"
+    },
+    {
+      "en": "What is one passive-aggressive thing someone can say to you?",
+      "tl": "Anong passive-aggressive na bagay ang pwedeng sabihin sa iyo ng isang tao?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you want to change about your habit of being late?",
+      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa ugali ng pagiging late?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you dislike most about a group project?",
+      "tl": "Ano ang pinakaayaw mo sa group project?",
+      "tag": "situation"
+    },
+    {
+      "en": "What makes you want to leave a group chat quietly?",
+      "tl": "Ano ang nagtutulak sa iyo na tahimik na umalis sa group chat?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What do you want to change about your gossip habit?",
+      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa ugali ng tsismis?",
+      "tag": "trait"
+    },
+    {
+      "en": "What makes you nervous right before a presentation?",
+      "tl": "Ano ang nagpapakaba sa iyo bago ang presentation?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What trait do you refuse to accept in yourself?",
+      "tl": "Anong katangian ang ayaw mong tanggapin sa sarili mo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What is the most awkward situation you have been in?",
+      "tl": "Ano ang pinakanakakahiyang sitwasyon na napasukan mo?",
+      "tag": "situation"
+    },
+    {
+      "en": "What makes you feel a little old these days?",
+      "tl": "Ano ang nagpaparamdam sa iyo na medyo tumatanda ka na?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What is one entitled trait you cannot stand?",
+      "tl": "Anong entitled na katangian ang hindi mo matiis?",
+      "tag": "trait"
+    },
+    {
+      "en": "What is the worst part of being fake?",
+      "tl": "Ano ang pinakamasamang bahagi ng pagiging fake?",
+      "tag": "trait"
+    },
+    {
+      "en": "What makes you feel disrespected during a conversation?",
+      "tl": "Ano ang nagpaparamdam sa iyo na hindi ka nirerespeto sa isang usapan?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What is the worst part of rainy season in the city?",
+      "tl": "Ano ang pinakamahirap na parte ng tag-ulan sa siyudad?",
+      "tag": "situation"
+    },
+    {
+      "en": "Why do people think playing the victim is okay?",
+      "tl": "Bakit iniisip ng mga tao na okay lang ang pagpapakita ng pagiging biktima?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What is the worst feeling to wake up with?",
+      "tl": "Ano ang pinakamasamang pakiramdam paggising mo?",
+      "tag": "feeling"
+    },
+    {
+      "en": "How do you avoid being left out?",
+      "tl": "Paano mo iniiwasan ang pagiging naiiwan?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What do you hate feeling before a party where you know no one?",
+      "tl": "Ano ang ayaw mong maramdaman bago ang party na wala kang kilala?",
+      "tag": "situation"
+    },
+    {
+      "en": "How do you feel when someone reads your message and ignores it?",
+      "tl": "Ano ang nararamdaman mo kapag nabasa na ang message mo pero hindi ka nire-replyan?",
+      "tag": "feeling"
+    },
+    {
+      "en": "Which part of a long meeting bores you the most?",
+      "tl": "Aling parte ng mahabang meeting ang pinakabagot para sa iyo?",
+      "tag": "situation"
+    },
+    {
+      "en": "What do you hate about people who are always late?",
+      "tl": "Ano ang ayaw mo sa mga taong laging late?",
+      "tag": "trait"
+    },
+    {
+      "en": "What kind of person always makes everything a competition?",
+      "tl": "Anong klaseng tao ang laging ginagawang kompetisyon ang lahat?",
+      "tag": "trait"
+    },
+    {
+      "en": "What is the worst feeling to bring into a new day?",
+      "tl": "Ano ang pinakamasamang pakiramdam na dadalhin mo sa bagong araw?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What do you want to change about your need to be right?",
+      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa pangangailangang laging tama?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you dislike most about a family reunion?",
+      "tl": "Ano ang pinakaayaw mo sa family reunion?",
+      "tag": "situation"
+    },
+    {
+      "en": "What makes being ignored so hard?",
+      "tl": "Ano ang nagpapahirap sa pagiging hindi pinapansin?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What do people do at concerts that ruins your night?",
+      "tl": "Ano ang ginagawa ng mga tao sa concert na nakakasira ng gabi mo?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What driving habit on the road scares you the most?",
+      "tl": "Anong ugali sa pagmamaneho ang pinakanakakatakot para sa iyo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you never want to feel again after a job interview?",
+      "tl": "Ano ang ayaw mo nang maramdaman muli pagkatapos ng job interview?",
+      "tag": "situation"
+    },
+    {
+      "en": "What do you hate when someone cuts you off mid-sentence?",
+      "tl": "Ano ang ayaw mo kapag pinutol ng iba ang sinasabi mo?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What is one careless trait you cannot stand?",
+      "tl": "Anong careless na katangian ang hindi mo matiis?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you never want to feel again after a first date?",
+      "tl": "Ano ang ayaw mo nang maramdaman muli pagkatapos ng first date?",
+      "tag": "situation"
+    },
+    {
+      "en": "What is the worst part of being a gossip?",
+      "tl": "Ano ang pinakamasamang bahagi ng pagiging tsismoso?",
+      "tag": "trait"
+    },
+    {
+      "en": "When do you feel tired of dealing with people?",
+      "tl": "Kailan ka nakakaramdam ng pagod sa pakikisalamuha sa mga tao?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What do you hate seeing people do in public?",
+      "tl": "Ano ang ayaw mong makitang ginagawa ng mga tao sa publiko?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What is the worst part of a long commute?",
+      "tl": "Ano ang pinakamasamang bahagi ng mahabang byahe?",
+      "tag": "situation"
+    },
+    {
+      "en": "What family situation do you dread?",
+      "tl": "Anong sitwasyon sa pamilya ang kinatatakutan mo?",
+      "tag": "situation"
+    },
+    {
+      "en": "What kind of group chat member annoys you the most?",
+      "tl": "Anong klaseng miyembro ng group chat ang pinakanakakainis para sa iyo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What makes being rushed so hard?",
+      "tl": "Ano ang nagpapahirap sa pagmamadali?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What annoys you most during a long power outage?",
+      "tl": "Ano ang pinakanakakainis kapag matagal ang brownout?",
+      "tag": "situation"
+    },
+    {
+      "en": "What do you hate about a job interview?",
+      "tl": "Ano ang ayaw mo sa job interview?",
+      "tag": "situation"
+    },
+    {
+      "en": "What is one fake thing to do on a first date?",
+      "tl": "Anong fake na bagay ang pwedeng gawin sa first date?",
+      "tag": "situation"
+    },
+    {
+      "en": "What do you hate feeling before you sleep?",
+      "tl": "Ano ang ayaw mong maramdaman bago ka matulog?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What is one fake trait you cannot stand?",
+      "tl": "Anong fake na katangian ang hindi mo matiis?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you hate about being misunderstood?",
+      "tl": "Ano ang ayaw mo sa hindi ka naiintindihan?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What is the worst part of being rude to staff?",
+      "tl": "Ano ang pinakamasamang bahagi ng pagiging bastos sa staff?",
+      "tag": "trait"
+    },
+    {
+      "en": "What is the worst part of a long weekend that ends?",
+      "tl": "Ano ang pinakamalungkot na parte kapag natapos na ang long weekend?",
+      "tag": "situation"
+    },
+    {
+      "en": "What is the worst part of being glued to the phone?",
+      "tl": "Ano ang pinakamasamang bahagi ng laging nakatutok sa phone?",
+      "tag": "trait"
+    },
+    {
+      "en": "What kind of text message instantly annoys you?",
+      "tl": "Anong klaseng text message ang agad na nakakainis sa iyo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you hate about a party where you know no one?",
+      "tl": "Ano ang ayaw mo sa party na wala kang kilala?",
+      "tag": "situation"
+    },
+    {
+      "en": "What is the most awkward feeling when you forget a name?",
+      "tl": "Ano ang pinakanakakahiyang pakiramdam kapag nakalimutan mo ang pangalan niya?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What makes you feel unappreciated in your own home?",
+      "tl": "Ano ang nagpaparamdam sa iyo na hindi ka pinapahalagahan sa sarili mong bahay?",
+      "tag": "feeling"
+    },
+    {
+      "en": "How do you avoid being rushed?",
+      "tl": "Paano mo iniiwasan ang pagmamadali?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What kind of neighbor would drive you nuts?",
+      "tl": "Anong klaseng kapitbahay ang makakapagpabaliw sa iyo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you hate feeling before a long commute?",
+      "tl": "Ano ang ayaw mong maramdaman bago ang mahabang byahe?",
+      "tag": "situation"
+    },
+    {
+      "en": "What is one disrespectful thing someone can say to you?",
+      "tl": "Anong bastos na bagay ang pwedeng sabihin sa iyo ng isang tao?",
+      "tag": "trait"
+    },
+    {
+      "en": "What kind of sound can you absolutely not stand?",
+      "tl": "Anong klaseng tunog ang talagang hindi mo kayang tiisin?",
+      "tag": "situation"
+    },
+    {
+      "en": "What do people do that makes you stop listening?",
+      "tl": "Ano ang ginagawa ng mga tao na nagpapawala ng gana mong makinig?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What is one selfish thing to do on a first date?",
+      "tl": "Anong selfish na bagay ang pwedeng gawin sa first date?",
+      "tag": "situation"
+    },
+    {
+      "en": "What do you never want to feel again in a relationship?",
+      "tl": "Ano ang ayaw mo nang maramdaman muli sa isang relasyon?",
+      "tag": "feeling"
+    },
+    {
+      "en": "Why do people think canceling plans is okay?",
+      "tl": "Bakit iniisip ng mga tao na okay lang ang pag-cancel ng plano?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What is one entitled thing someone can say to you?",
+      "tl": "Anong entitled na bagay ang pwedeng sabihin sa iyo ng isang tao?",
+      "tag": "trait"
+    },
+    {
+      "en": "Why do people think talking over people is okay?",
+      "tl": "Bakit iniisip ng mga tao na okay lang ang pagsingit sa usapan?",
       "tag": "behavior"
     },
     {
@@ -480,8 +775,178 @@
       "tag": "behavior"
     },
     {
-      "en": "How do you avoid being left out?",
-      "tl": "Paano mo iniiwasan ang pagiging naiiwan?",
+      "en": "How does being late affect your trust?",
+      "tl": "Paano naaapektuhan ng pagiging late ang tiwala mo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What feeling makes you want to hide?",
+      "tl": "Anong pakiramdam ang nagtutulak sa iyong magtago?",
+      "tag": "feeling"
+    },
+    {
+      "en": "How do you avoid being taken for granted?",
+      "tl": "Paano mo iniiwasan ang pagiging binabalewala?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What do you want to change about your habit of indecision?",
+      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa ugali ng pagiging hindi makapagdesisyon?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you hate when someone leaves a mess behind?",
+      "tl": "Ano ang ayaw mo kapag may nag-iiwan ng kalat pagkatapos?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What kind of leader do you hate following?",
+      "tl": "Anong klaseng leader ang ayaw mong sundan?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you hate when people compare you to someone else?",
+      "tl": "Ano ang ayaw mo kapag ikinukumpara ka sa ibang tao?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What makes you feel judged when you go to the gym?",
+      "tl": "Ano ang nagpaparamdam sa iyo na hinuhusgahan ka kapag pumupunta ka sa gym?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What is the fastest way for someone to annoy you?",
+      "tl": "Ano ang pinakamabilis na paraan para mainis ka sa isang tao?",
+      "tag": "trait"
+    },
+    {
+      "en": "What makes being misunderstood so hard?",
+      "tl": "Ano ang nagpapahirap sa hindi pagkakaintindi?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What kind of compliment feels fake to you?",
+      "tl": "Anong klaseng papuri ang parang hindi tapat para sa iyo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What kind of attitude in service staff do you hate?",
+      "tl": "Anong klaseng asal ng staff sa service ang ayaw mo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do you hate when someone is on their phone at dinner?",
+      "tl": "Ano ang ayaw mo kapag ang kasama mo ay nasa phone lang habang kumakain?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What do you hate feeling before a family reunion?",
+      "tl": "Ano ang ayaw mong maramdaman bago ang family reunion?",
+      "tag": "situation"
+    },
+    {
+      "en": "What is one selfish trait you cannot stand?",
+      "tl": "Anong selfish na katangian ang hindi mo matiis?",
+      "tag": "trait"
+    },
+    {
+      "en": "What kind of friend is the most exhausting to keep?",
+      "tl": "Anong klaseng kaibigan ang pinakanakakapagod kasama?",
+      "tag": "trait"
+    },
+    {
+      "en": "What situation makes you feel out of place?",
+      "tl": "Anong sitwasyon ang nagpaparamdam na hindi ka bagay doon?",
+      "tag": "situation"
+    },
+    {
+      "en": "Why do people tolerate gossiping?",
+      "tl": "Bakit tinotolerate ng mga tao ang tsismis?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What is the worst part of being a know-it-all?",
+      "tl": "Ano ang pinakamasamang bahagi ng pagiging know-it-all?",
+      "tag": "trait"
+    },
+    {
+      "en": "What boss behavior do you find hard to tolerate?",
+      "tl": "Anong ugali ng boss ang mahirap mong tiisin?",
+      "tag": "trait"
+    },
+    {
+      "en": "What feeling do you never want to experience again?",
+      "tl": "Anong pakiramdam ang ayaw mo nang maranasan muli?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What makes you feel pressured during the holidays?",
+      "tl": "Ano ang nagpaparamdam ng pressure sa iyo tuwing holidays?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What do people do with their phones that irritates you?",
+      "tl": "Ano ang ginagawa ng mga tao sa phone nila na nakakainis para sa iyo?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What bugs you most about a crowded mall?",
+      "tl": "Ano ang pinakanakakainis sa isang siksikang mall?",
+      "tag": "situation"
+    },
+    {
+      "en": "What is the most unattractive trait in a partner?",
+      "tl": "Anong katangian sa isang partner ang pinakaayaw mo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What kind of excuse do you hate hearing the most?",
+      "tl": "Anong klaseng dahilan ang pinakaayaw mong marinig?",
+      "tag": "trait"
+    },
+    {
+      "en": "What is the worst part of being indecisive?",
+      "tl": "Ano ang pinakamasamang bahagi ng pagiging hindi makapagdesisyon?",
+      "tag": "trait"
+    },
+    {
+      "en": "How do you avoid being lied to?",
+      "tl": "Paano mo iniiwasan ang pagsisinungaling sa iyo?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What situation makes you want to disappear?",
+      "tl": "Anong sitwasyon ang nagtutulak sa iyo na maglaho na lang?",
+      "tag": "situation"
+    },
+    {
+      "en": "What is one dismissive trait you cannot stand?",
+      "tl": "Anong dismissive na katangian ang hindi mo matiis?",
+      "tag": "trait"
+    },
+    {
+      "en": "What makes a first date go bad for you?",
+      "tl": "Ano ang nakakasira ng first date para sa iyo?",
+      "tag": "situation"
+    },
+    {
+      "en": "What makes being taken for granted so hard?",
+      "tl": "Ano ang nagpapahirap sa pagiging binabalewala?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What do you never want to feel again after a party where you know no one?",
+      "tl": "Ano ang ayaw mo nang maramdaman muli pagkatapos ng party na wala kang kilala?",
+      "tag": "situation"
+    },
+    {
+      "en": "Why do people tolerate playing the victim?",
+      "tl": "Bakit tinotolerate ng mga tao ang pagpapakita ng pagiging biktima?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What makes you feel awkward when someone cries in front of you?",
+      "tl": "Ano ang nakakailang kapag may umiiyak sa harap mo?",
       "tag": "feeling"
     },
     {
@@ -490,139 +955,24 @@
       "tag": "situation"
     },
     {
-      "en": "What do you never want to feel again after a first date?",
-      "tl": "Ano ang ayaw mo nang maramdaman muli pagkatapos ng first date?",
+      "en": "What is one awkward thing to do on a first date?",
+      "tl": "Anong awkward na bagay ang pwedeng gawin sa first date?",
       "tag": "situation"
     },
     {
-      "en": "What makes being left out so hard?",
-      "tl": "Ano ang nagpapahirap sa pagiging naiiwan?",
+      "en": "What bothers you the most at the airport?",
+      "tl": "Ano ang pinakanakakainis sa airport?",
+      "tag": "situation"
+    },
+    {
+      "en": "How does being rude to staff affect your trust?",
+      "tl": "Paano naaapektuhan ng pagiging bastos sa staff ang tiwala mo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What makes you anxious in a place you have never been?",
+      "tl": "Ano ang nagpapakaba sa iyo sa lugar na hindi mo pa napupuntahan?",
       "tag": "feeling"
-    },
-    {
-      "en": "How does being late affect your trust?",
-      "tl": "Paano naaapektuhan ng pagiging late ang tiwala mo?",
-      "tag": "trait"
-    },
-    {
-      "en": "What do you never want to feel again in a relationship?",
-      "tl": "Ano ang ayaw mo nang maramdaman muli sa isang relasyon?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What do you dislike most about a group project?",
-      "tl": "Ano ang pinakaayaw mo sa group project?",
-      "tag": "situation"
-    },
-    {
-      "en": "What is one dismissive thing to do on a first date?",
-      "tl": "Anong dismissive na bagay ang pwedeng gawin sa first date?",
-      "tag": "situation"
-    },
-    {
-      "en": "What do you hate most about talking over people?",
-      "tl": "Ano ang pinakaayaw mo sa pagsingit sa usapan?",
-      "tag": "behavior"
-    },
-    {
-      "en": "What feeling do you never want to experience again?",
-      "tl": "Anong pakiramdam ang ayaw mo nang maranasan muli?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What is the worst part of being indecisive?",
-      "tl": "Ano ang pinakamasamang bahagi ng pagiging hindi makapagdesisyon?",
-      "tag": "trait"
-    },
-    {
-      "en": "What trait do you refuse to accept in yourself?",
-      "tl": "Anong katangian ang ayaw mong tanggapin sa sarili mo?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is one entitled thing someone can say to you?",
-      "tl": "Anong entitled na bagay ang pwedeng sabihin sa iyo ng isang tao?",
-      "tag": "trait"
-    },
-    {
-      "en": "What family situation do you dread?",
-      "tl": "Anong sitwasyon sa pamilya ang kinatatakutan mo?",
-      "tag": "situation"
-    },
-    {
-      "en": "What is the fastest way to lose your respect?",
-      "tl": "Ano ang pinakamabilis na paraan para mawala ang respeto mo?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is one thoughtless thing to do on a first date?",
-      "tl": "Anong walang pakialam na bagay ang pwedeng gawin sa first date?",
-      "tag": "situation"
-    },
-    {
-      "en": "What do you want to change about your need to be right?",
-      "tl": "Ano ang gusto mong baguhin sa sarili mo pagdating sa pangangailangang laging tama?",
-      "tag": "trait"
-    },
-    {
-      "en": "What do you hate feeling before you sleep?",
-      "tl": "Ano ang ayaw mong maramdaman bago ka matulog?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What is the worst part of being a know-it-all?",
-      "tl": "Ano ang pinakamasamang bahagi ng pagiging know-it-all?",
-      "tag": "trait"
-    },
-    {
-      "en": "How does being too negative affect your trust?",
-      "tl": "Paano naaapektuhan ng sobrang negativity ang tiwala mo?",
-      "tag": "trait"
-    },
-    {
-      "en": "What do you hate feeling before a group project?",
-      "tl": "Ano ang ayaw mong maramdaman bago ang group project?",
-      "tag": "situation"
-    },
-    {
-      "en": "What do you dislike most about a family reunion?",
-      "tl": "Ano ang pinakaayaw mo sa family reunion?",
-      "tag": "situation"
-    },
-    {
-      "en": "How do you avoid being rushed?",
-      "tl": "Paano mo iniiwasan ang pagmamadali?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What do you hate feeling before a first date?",
-      "tl": "Ano ang ayaw mong maramdaman bago ang first date?",
-      "tag": "situation"
-    },
-    {
-      "en": "What trait do you find hard to forgive?",
-      "tl": "Anong katangian ang nahihirapan kang patawarin?",
-      "tag": "trait"
-    },
-    {
-      "en": "What do you dislike most about a first date?",
-      "tl": "Ano ang pinakaayaw mo sa first date?",
-      "tag": "situation"
-    },
-    {
-      "en": "What do you hate most about gossiping?",
-      "tl": "Ano ang pinakaayaw mo sa tsismis?",
-      "tag": "behavior"
-    },
-    {
-      "en": "What behavior makes you lose respect for someone?",
-      "tl": "Anong ugali ang nagpapawala ng respeto mo sa isang tao?",
-      "tag": "behavior"
-    },
-    {
-      "en": "How does being a gossip affect your trust?",
-      "tl": "Paano naaapektuhan ng pagiging tsismoso ang tiwala mo?",
-      "tag": "trait"
     },
     {
       "en": "What makes being judged so hard?",
@@ -635,9 +985,14 @@
       "tag": "feeling"
     },
     {
-      "en": "What is one disrespectful thing to do on a first date?",
-      "tl": "Anong bastos na bagay ang pwedeng gawin sa first date?",
-      "tag": "situation"
+      "en": "What do you hate most about bragging?",
+      "tl": "Ano ang pinakaayaw mo sa pagyayabang?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What makes being left out so hard?",
+      "tl": "Ano ang nagpapahirap sa pagiging naiiwan?",
+      "tag": "feeling"
     },
     {
       "en": "What do you want to change about your fake persona?",
@@ -645,79 +1000,19 @@
       "tag": "trait"
     },
     {
-      "en": "What is one fake thing someone can say to you?",
-      "tl": "Anong fake na bagay ang pwedeng sabihin sa iyo ng isang tao?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is one entitled trait you cannot stand?",
-      "tl": "Anong entitled na katangian ang hindi mo matiis?",
-      "tag": "trait"
-    },
-    {
-      "en": "What do you hate most about lying?",
-      "tl": "Ano ang pinakaayaw mo sa pagsisinungaling?",
+      "en": "What do you hate when people post too much online?",
+      "tl": "Ano ang ayaw mo kapag sobra-sobra ang post ng isang tao sa social media?",
       "tag": "behavior"
     },
     {
-      "en": "What is the worst part of being rude to staff?",
-      "tl": "Ano ang pinakamasamang bahagi ng pagiging bastos sa staff?",
+      "en": "What kind of customer behavior annoys you the most?",
+      "tl": "Anong klaseng ugali ng customer ang pinakanakakainis para sa iyo?",
       "tag": "trait"
     },
     {
-      "en": "What do you hate about a party where you know no one?",
-      "tl": "Ano ang ayaw mo sa party na wala kang kilala?",
-      "tag": "situation"
-    },
-    {
-      "en": "What kind of gathering drains you fastest?",
-      "tl": "Anong klaseng pagtitipon ang pinakamabilis na nagpapagod sa iyo?",
-      "tag": "situation"
-    },
-    {
-      "en": "What trait instantly turns you off in a person?",
-      "tl": "Anong katangian sa isang tao ang agad na nagpapawala ng gana mo?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is the worst part of being late?",
-      "tl": "Ano ang pinakamasamang bahagi ng pagiging late?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is one hurtful thing someone can say to you?",
-      "tl": "Anong nakakasakit na bagay ang pwedeng sabihin sa iyo ng isang tao?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is the worst part of being a gossip?",
-      "tl": "Ano ang pinakamasamang bahagi ng pagiging tsismoso?",
-      "tag": "trait"
-    },
-    {
-      "en": "What is the feeling you hide the most?",
-      "tl": "Ano ang pakiramdam na pinakamadalas mong itago?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What situation makes you want to disappear?",
-      "tl": "Anong sitwasyon ang nagtutulak sa iyo na maglaho na lang?",
-      "tag": "situation"
-    },
-    {
-      "en": "How does being glued to the phone affect your trust?",
-      "tl": "Paano naaapektuhan ng laging nakatutok sa phone ang tiwala mo?",
-      "tag": "trait"
-    },
-    {
-      "en": "How does being rude to staff affect your trust?",
-      "tl": "Paano naaapektuhan ng pagiging bastos sa staff ang tiwala mo?",
-      "tag": "trait"
-    },
-    {
-      "en": "What event do you never want to attend again?",
-      "tl": "Anong event ang ayaw mo nang puntahan muli?",
-      "tag": "situation"
+      "en": "What do you hate when someone spoils a movie for you?",
+      "tl": "Ano ang ayaw mo kapag may nagsi-spoil ng movie para sa iyo?",
+      "tag": "behavior"
     },
     {
       "en": "What do you hate about a family reunion?",
@@ -725,39 +1020,94 @@
       "tag": "situation"
     },
     {
-      "en": "What is one disrespectful trait you cannot stand?",
-      "tl": "Anong bastos na katangian ang hindi mo matiis?",
-      "tag": "trait"
-    },
-    {
-      "en": "What do you hate most about bragging?",
-      "tl": "Ano ang pinakaayaw mo sa pagyayabang?",
-      "tag": "behavior"
-    },
-    {
-      "en": "When do you feel most invisible?",
-      "tl": "Kailan ka pinakanakaramdam na invisible ka?",
+      "en": "What is the most frustrating feeling when you are hungry?",
+      "tl": "Ano ang pinakainis na pakiramdam kapag gutom na gutom ka?",
       "tag": "feeling"
     },
     {
-      "en": "What trait makes someone hard to trust?",
-      "tl": "Anong katangian ang nagpapahirap magtiwala sa isang tao?",
+      "en": "What trait instantly turns you off in a person?",
+      "tl": "Anong katangian sa isang tao ang agad na nagpapawala ng gana mo?",
       "tag": "trait"
     },
     {
-      "en": "What feeling makes you want to hide?",
-      "tl": "Anong pakiramdam ang nagtutulak sa iyong magtago?",
-      "tag": "feeling"
-    },
-    {
-      "en": "What do you hate feeling before a party where you know no one?",
-      "tl": "Ano ang ayaw mong maramdaman bago ang party na wala kang kilala?",
+      "en": "What is the worst part of your first day at a new job?",
+      "tl": "Ano ang pinakamahirap na parte ng unang araw sa bagong trabaho?",
       "tag": "situation"
     },
     {
       "en": "How do you avoid being misunderstood?",
       "tl": "Paano mo iniiwasan ang hindi pagkakaintindi?",
       "tag": "feeling"
+    },
+    {
+      "en": "What makes you feel awkward at a wedding?",
+      "tl": "Ano ang nakakailang sa iyo sa isang kasal?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What kind of house guest annoys you the most?",
+      "tl": "Anong klaseng bisita sa bahay ang pinakanakakainis para sa iyo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What behavior makes you lose respect for someone?",
+      "tl": "Anong ugali ang nagpapawala ng respeto mo sa isang tao?",
+      "tag": "behavior"
+    },
+    {
+      "en": "How does being glued to the phone affect your trust?",
+      "tl": "Paano naaapektuhan ng laging nakatutok sa phone ang tiwala mo?",
+      "tag": "trait"
+    },
+    {
+      "en": "What do people do that makes you shut down?",
+      "tl": "Anong ginagawa ng mga tao na nagpapatahimik sa iyo?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What is the worst part of group projects for you?",
+      "tl": "Ano ang pinakamahirap na parte ng group project para sa iyo?",
+      "tag": "situation"
+    },
+    {
+      "en": "Why do people think giving unsolicited advice is okay?",
+      "tl": "Bakit iniisip ng mga tao na okay lang ang pagbibigay ng payo na hindi hinihingi?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What do people do during movies that ruins the experience?",
+      "tl": "Ano ang ginagawa ng mga tao habang nanonood ng movie na nakakasira ng experience?",
+      "tag": "behavior"
+    },
+    {
+      "en": "How do you feel when someone gives you an unexpected gift?",
+      "tl": "Ano ang nararamdaman mo kapag may biglang nagregalo sa iyo?",
+      "tag": "feeling"
+    },
+    {
+      "en": "What is the most disrespectful thing a person can do?",
+      "tl": "Ano ang pinakabastos na puwedeng gawin ng isang tao?",
+      "tag": "trait"
+    },
+    {
+      "en": "What is the worst part of waiting in a long line?",
+      "tl": "Ano ang pinakamasamang parte ng pagpila nang matagal?",
+      "tag": "situation"
+    },
+    {
+      "en": "What do you hate when someone borrows your things?",
+      "tl": "Ano ang ayaw mo kapag may nanghihiram ng gamit mo?",
+      "tag": "behavior"
+    },
+    {
+      "en": "What is the worst part of a birthday party for you?",
+      "tl": "Ano ang pinakamasamang parte ng birthday party para sa iyo?",
+      "tag": "situation"
+    },
+    {
+      "en": "What is one careless thing to do on a first date?",
+      "tl": "Anong careless na bagay ang pwedeng gawin sa first date?",
+      "tag": "situation"
     }
   ]
 }

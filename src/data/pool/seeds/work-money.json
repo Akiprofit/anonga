@@ -241,6 +241,406 @@
       "tag": "dream",
       "en": "What is a simple life you would be happy with?",
       "tl": "Anong simpleng buhay ang makapagpapasaya sa iyo?"
+    },
+    {
+      "tag": "work",
+      "en": "Who was the first person to believe in your work?",
+      "tl": "Sino ang unang taong nagtiwala sa trabaho mo?"
+    },
+    {
+      "tag": "work",
+      "en": "Which part of your job do you actually enjoy?",
+      "tl": "Anong part ng trabaho mo ang talagang gusto mo?"
+    },
+    {
+      "tag": "work",
+      "en": "Have you ever quit a job without a backup plan?",
+      "tl": "Naranasan mo na bang mag-quit sa trabaho kahit walang backup?"
+    },
+    {
+      "tag": "work",
+      "en": "What did it feel like to hold your first paycheck?",
+      "tl": "Ano ang naramdaman mo noong hawak mo ang unang sweldo mo?"
+    },
+    {
+      "tag": "work",
+      "en": "Who taught you how to behave at work?",
+      "tl": "Sino ang nagturo sa iyo kung paano kumilos sa trabaho?"
+    },
+    {
+      "tag": "work",
+      "en": "Is there a job you secretly wish you had?",
+      "tl": "May trabaho ka bang lihim mong pinapangarap?"
+    },
+    {
+      "tag": "work",
+      "en": "What does a really good boss do differently?",
+      "tl": "Ano ang kakaiba sa ginagawa ng isang magaling na boss?"
+    },
+    {
+      "tag": "work",
+      "en": "What part of your job would you never miss?",
+      "tl": "Anong parte ng trabaho mo ang hindi mo hahanap-hanapin?"
+    },
+    {
+      "tag": "work",
+      "en": "When did you last feel proud to say where you work?",
+      "tl": "Kailan ka huling naging proud sabihin kung saan ka nagtatrabaho?"
+    },
+    {
+      "tag": "work",
+      "en": "Which rule at your workplace makes no sense to you?",
+      "tl": "Anong patakaran sa trabaho mo ang walang saysay para sa iyo?"
+    },
+    {
+      "tag": "ambition",
+      "en": "What would you attempt if you knew you could not fail?",
+      "tl": "Ano ang susubukan mo kung alam mong hindi ka pwedeng pumalya?"
+    },
+    {
+      "tag": "ambition",
+      "en": "Who do you want to prove wrong someday?",
+      "tl": "Kanino mo gustong patunayan na nagkakamali siya?"
+    },
+    {
+      "tag": "ambition",
+      "en": "How far would you move for the right opportunity?",
+      "tl": "Gaano kalayo ang lilipatan mo para sa tamang pagkakataon?"
+    },
+    {
+      "tag": "ambition",
+      "en": "How do you want people to remember your name?",
+      "tl": "Paano mo gustong matandaan ng mga tao ang pangalan mo?"
+    },
+    {
+      "tag": "ambition",
+      "en": "Which big goal do you keep pushing to next year?",
+      "tl": "Anong malaking layunin ang paulit-ulit mong inilalagay sa susunod na taon?"
+    },
+    {
+      "tag": "ambition",
+      "en": "Whose life do you most want to change?",
+      "tl": "Kaninong buhay ang pinakagusto mong mabago?"
+    },
+    {
+      "tag": "ambition",
+      "en": "What would your younger self think of your plans?",
+      "tl": "Ano kaya ang iisipin ng mas bata mong sarili sa mga plano mo?"
+    },
+    {
+      "tag": "ambition",
+      "en": "How much are you willing to sacrifice for your goals?",
+      "tl": "Gaano kalaki ang kaya mong isakripisyo para sa mga layunin mo?"
+    },
+    {
+      "tag": "ambition",
+      "en": "Which skill would change your career the most?",
+      "tl": "Anong kasanayan ang pinakamakapagbabago ng career mo?"
+    },
+    {
+      "tag": "ambition",
+      "en": "Which version of yourself are you chasing these days?",
+      "tl": "Anong bersyon ng sarili mo ang hinahabol mo ngayon?"
+    },
+    {
+      "tag": "money",
+      "en": "How do you decide what is worth spending on?",
+      "tl": "Paano ka nagdedesisyon kung ano ang sulit gastusan?"
+    },
+    {
+      "tag": "money",
+      "en": "Who usually handles the money in your household?",
+      "tl": "Sino ang karaniwang humahawak ng pera sa bahay niyo?"
+    },
+    {
+      "tag": "money",
+      "en": "If you got a raise, what would you buy first?",
+      "tl": "Kung ma-increase ang sweldo mo, ano ang una mong bibilhin?"
+    },
+    {
+      "tag": "money",
+      "en": "Do you know how much you spend on coffee?",
+      "tl": "Alam mo ba kung magkano ang nagagastos mo sa kape?"
+    },
+    {
+      "tag": "money",
+      "en": "What do you do when a friend borrows money?",
+      "tl": "Ano ang ginagawa mo kapag may kaibigang nangungutang?"
+    },
+    {
+      "tag": "money",
+      "en": "How did you actually learn to budget your money?",
+      "tl": "Paano ka ba natutong mag-budget ng pera mo?"
+    },
+    {
+      "tag": "money",
+      "en": "Which purchase changed your life the most so far?",
+      "tl": "Anong binili mo ang pinakanagpabago ng buhay mo sa ngayon?"
+    },
+    {
+      "tag": "money",
+      "en": "Would you rather have more time or more money?",
+      "tl": "Ano ang pipiliin mo, mas maraming oras o mas maraming pera?"
+    },
+    {
+      "tag": "money",
+      "en": "What do you never feel guilty spending on?",
+      "tl": "Anong bagay ang hindi mo pinagsisisihan gastusan?"
+    },
+    {
+      "tag": "money",
+      "en": "How do you feel when you check your savings?",
+      "tl": "Ano ang nararamdaman mo kapag tinitingnan mo ang ipon mo?"
+    },
+    {
+      "tag": "success",
+      "en": "What did success look like in your family growing up?",
+      "tl": "Ano ang itsura ng tagumpay sa pamilya mo noong bata ka?"
+    },
+    {
+      "tag": "success",
+      "en": "Is there a success you never got to celebrate?",
+      "tl": "May tagumpay ka bang hindi mo naipagdiwang?"
+    },
+    {
+      "tag": "success",
+      "en": "How would your closest friends describe your success?",
+      "tl": "Paano ilalarawan ng pinakamalapit mong kaibigan ang tagumpay mo?"
+    },
+    {
+      "tag": "success",
+      "en": "What would you do after reaching your biggest goal?",
+      "tl": "Ano ang gagawin mo pagkatapos mong maabot ang pinakamalaking layunin mo?"
+    },
+    {
+      "tag": "success",
+      "en": "When did you last feel truly successful at something?",
+      "tl": "Kailan ka huling nakaramdam ng tunay na tagumpay sa isang bagay?"
+    },
+    {
+      "tag": "success",
+      "en": "Which success do you owe to someone else?",
+      "tl": "Anong tagumpay ang utang mo sa ibang tao?"
+    },
+    {
+      "tag": "success",
+      "en": "Does success feel different from what you expected?",
+      "tl": "Iba ba ang pakiramdam ng tagumpay sa inaasahan mo?"
+    },
+    {
+      "tag": "success",
+      "en": "Which success took years before it finally happened?",
+      "tl": "Anong tagumpay ang inabot ng ilang taon bago tuluyang nangyari?"
+    },
+    {
+      "tag": "success",
+      "en": "Who is the first person you call with good news?",
+      "tl": "Sino ang unang taong tinatawagan mo kapag may magandang balita?"
+    },
+    {
+      "tag": "success",
+      "en": "What does a good day at work look like?",
+      "tl": "Anong itsura ng magandang araw sa trabaho?"
+    },
+    {
+      "tag": "failure",
+      "en": "When was the last time you failed at something?",
+      "tl": "Kailan ang huling pagkakataon na nabigo ka sa isang bagay?"
+    },
+    {
+      "tag": "failure",
+      "en": "How do you talk to yourself after a mistake?",
+      "tl": "Paano ka nagsasalita sa sarili mo pagkatapos ng pagkakamali?"
+    },
+    {
+      "tag": "failure",
+      "en": "Which failure did you keep hidden from everyone?",
+      "tl": "Anong kabiguan ang itinago mo sa lahat?"
+    },
+    {
+      "tag": "failure",
+      "en": "When did a plan of yours fall apart?",
+      "tl": "Kailan bumagsak ang isang plano mo?"
+    },
+    {
+      "tag": "failure",
+      "en": "What did you learn from losing something important?",
+      "tl": "Anong natutunan mo nang mawala ang isang mahalagang bagay?"
+    },
+    {
+      "tag": "failure",
+      "en": "Have you ever failed a subject in school?",
+      "tl": "Naranasan mo na bang bumagsak sa isang subject?"
+    },
+    {
+      "tag": "failure",
+      "en": "Which failure ended up opening a new door?",
+      "tl": "Anong kabiguan ang nauwi sa pagbukas ng bagong pinto?"
+    },
+    {
+      "tag": "failure",
+      "en": "How do you recover after a bad week?",
+      "tl": "Paano ka nakakabawi pagkatapos ng malas na linggo?"
+    },
+    {
+      "tag": "failure",
+      "en": "Which big risk did you decide to walk away from?",
+      "tl": "Anong malaking risk ang pinili mong talikuran?"
+    },
+    {
+      "tag": "failure",
+      "en": "Who helped you get back up after failing?",
+      "tl": "Sino ang tumulong sa iyo para bumangon muli matapos mabigo?"
+    },
+    {
+      "tag": "balance",
+      "en": "When do you finally stop thinking about work?",
+      "tl": "Kailan ka ba tuluyang tumitigil sa pag-iisip ng trabaho?"
+    },
+    {
+      "tag": "balance",
+      "en": "How do you usually spend a free afternoon?",
+      "tl": "Paano mo karaniwang ginugugol ang libreng hapon?"
+    },
+    {
+      "tag": "balance",
+      "en": "What do you do when work follows you home?",
+      "tl": "Ano ang ginagawa mo kapag sinusundan ka ng trabaho sa bahay?"
+    },
+    {
+      "tag": "balance",
+      "en": "Do you still check work messages on weekends?",
+      "tl": "Nagche-check ka pa ba ng messages sa trabaho tuwing weekend?"
+    },
+    {
+      "tag": "balance",
+      "en": "What do you do first after clocking out?",
+      "tl": "Ano ang una mong ginagawa pagkatapos mag-out?"
+    },
+    {
+      "tag": "balance",
+      "en": "Who reminds you to slow down when you forget?",
+      "tl": "Sino ang nagpapaalala sa iyo na bumagal kapag nakakalimutan mo?"
+    },
+    {
+      "tag": "balance",
+      "en": "What makes a day feel balanced for you?",
+      "tl": "Ano ang nagpaparamdam ng balanse sa isang araw para sa iyo?"
+    },
+    {
+      "tag": "balance",
+      "en": "Have you ever said no to extra work?",
+      "tl": "Naranasan mo na bang tumanggi sa dagdag na trabaho?"
+    },
+    {
+      "tag": "balance",
+      "en": "What do you do to rest without sleeping?",
+      "tl": "Ano ang ginagawa mo para magpahinga nang hindi natutulog?"
+    },
+    {
+      "tag": "balance",
+      "en": "How many hours of sleep do you actually get?",
+      "tl": "Ilang oras ba talaga ang tulog mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "Who pushed you to grow the most this year?",
+      "tl": "Sino ang nagtulak sa iyo na umunlad nang husto ngayong taon?"
+    },
+    {
+      "tag": "growth",
+      "en": "What feedback changed the way you work the most?",
+      "tl": "Anong feedback ang pinakamalaki ang naging epekto sa paraan ng pagtatrabaho mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "Which skill are you still learning very slowly?",
+      "tl": "Anong kasanayan ang mabagal mong natututunan hanggang ngayon?"
+    },
+    {
+      "tag": "growth",
+      "en": "How do you practice a skill you are learning?",
+      "tl": "Paano mo pinagsasanay ang kasanayang natututunan mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "Have you ever asked your boss for a promotion?",
+      "tl": "Naranasan mo na bang humingi ng promotion sa boss mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "What mistake taught you the most about yourself?",
+      "tl": "Anong pagkakamali ang pinakanagturo sa iyo tungkol sa sarili mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "Where do you hope your skills will take you in five years?",
+      "tl": "Saan mo inaasahang dadalhin ka ng mga kasanayan mo sa loob ng limang taon?"
+    },
+    {
+      "tag": "growth",
+      "en": "What book or video changed your thinking lately?",
+      "tl": "Anong libro o video ang nagbago ng pananaw mo kamakailan?"
+    },
+    {
+      "tag": "growth",
+      "en": "How do you handle learning something from scratch?",
+      "tl": "Paano mo hinaharap ang pag-aaral ng isang bagay mula sa simula?"
+    },
+    {
+      "tag": "growth",
+      "en": "What compliment about your work stuck with you?",
+      "tl": "Anong papuri tungkol sa trabaho mo ang tumatak sa iyo?"
+    },
+    {
+      "tag": "dream",
+      "en": "If you started over, what would you do differently?",
+      "tl": "Kung magsisimula ka ulit, ano ang gagawin mo nang iba?"
+    },
+    {
+      "tag": "dream",
+      "en": "Which city do you dream of living in someday?",
+      "tl": "Anong lungsod ang pinapangarap mong tirahan balang araw?"
+    },
+    {
+      "tag": "dream",
+      "en": "What would you build if you had free land?",
+      "tl": "Ano ang itatayo mo kung may libre kang lupa?"
+    },
+    {
+      "tag": "dream",
+      "en": "Who would you bring with you to your dream life?",
+      "tl": "Sino ang isasama mo sa pangarap mong buhay?"
+    },
+    {
+      "tag": "dream",
+      "en": "Which hobby would you turn into a job someday?",
+      "tl": "Anong libangan ang gusto mong gawing trabaho balang araw?"
+    },
+    {
+      "tag": "dream",
+      "en": "Which trip do you keep planning but never take?",
+      "tl": "Anong biyahe ang paulit-ulit mong pinaplano pero hindi natutuloy?"
+    },
+    {
+      "tag": "dream",
+      "en": "If you could master one skill, what would it be?",
+      "tl": "Kung isang kasanayan lang ang pwede mong maging eksperto, ano iyon?"
+    },
+    {
+      "tag": "dream",
+      "en": "What would you do with a whole free year?",
+      "tl": "Ano ang gagawin mo kung may isang buong taon kang libre?"
+    },
+    {
+      "tag": "dream",
+      "en": "Which promise did you make to your future self?",
+      "tl": "Anong pangako ang ginawa mo sa hinaharap mong sarili?"
+    },
+    {
+      "tag": "dream",
+      "en": "Where would you retire if you could choose?",
+      "tl": "Saan ka magreretiro kung ikaw ang pipili?"
     }
   ]
 }

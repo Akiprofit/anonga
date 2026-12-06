@@ -341,6 +341,1306 @@
       "tag": "loss",
       "en": "What is something you miss that is not a person?",
       "tl": "Anong bagay ang namimiss mo na hindi tao?"
+    },
+    {
+      "tag": "self",
+      "en": "When did you last surprise yourself with something you did?",
+      "tl": "Kailan ka huling nagulat sa sarili mo dahil sa nagawa mo?"
+    },
+    {
+      "tag": "self",
+      "en": "Which little thing about you do people rarely notice?",
+      "tl": "Anong maliit na bagay tungkol sa iyo ang bihirang mapansin ng mga tao?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you do when no one is watching?",
+      "tl": "Ano ang ginagawa mo kapag walang nakatingin?"
+    },
+    {
+      "tag": "self",
+      "en": "How do you talk to yourself when things go wrong?",
+      "tl": "Paano mo kinakausap ang sarili mo kapag may nangyaring mali?"
+    },
+    {
+      "tag": "self",
+      "en": "What is one thing you always do your own way?",
+      "tl": "Anong isang bagay ang lagi mong ginagawa sa sarili mong paraan?"
+    },
+    {
+      "tag": "self",
+      "en": "Where do you feel most at ease being yourself?",
+      "tl": "Saan ka pinakakomportable maging sarili mo?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you wish you could tell your teenage self?",
+      "tl": "Ano ang gusto mong sabihin sa sarili mo noong teenager ka?"
+    },
+    {
+      "tag": "self",
+      "en": "Which part of your day do you protect for yourself?",
+      "tl": "Anong bahagi ng araw mo ang pinoprotektahan mo para sa sarili mo?"
+    },
+    {
+      "tag": "self",
+      "en": "How do you recharge when you have nothing left to give?",
+      "tl": "Paano ka nagre-recharge kapag wala ka nang maibigay?"
+    },
+    {
+      "tag": "self",
+      "en": "What is a side of you only your closest friend sees?",
+      "tl": "Anong side mo ang nakikita lang ng pinakamalapit mong kaibigan?"
+    },
+    {
+      "tag": "self",
+      "en": "What is a choice you made that surprised your friends?",
+      "tl": "Anong desisyon ang ginawa mo na nagulat ang mga kaibigan mo?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you actually think about when you cannot sleep?",
+      "tl": "Ano talaga ang iniisip mo kapag hindi ka makatulog?"
+    },
+    {
+      "tag": "self",
+      "en": "Which of your traits did you get from your family?",
+      "tl": "Anong katangian mo ang namana mo sa pamilya mo?"
+    },
+    {
+      "tag": "self",
+      "en": "How do you know when you are not okay?",
+      "tl": "Paano mo nalalaman na hindi ka okay?"
+    },
+    {
+      "tag": "self",
+      "en": "What is something you do better than most people think?",
+      "tl": "Anong bagay ang mas magaling kang gawin kaysa sa iniisip ng iba?"
+    },
+    {
+      "tag": "self",
+      "en": "When does your mind finally go quiet during the day?",
+      "tl": "Kailan pinakatahimik ang isip mo sa isang araw?"
+    },
+    {
+      "tag": "self",
+      "en": "What is a nickname or label you never liked?",
+      "tl": "Anong palayaw o label ang hindi mo talaga gusto?"
+    },
+    {
+      "tag": "self",
+      "en": "How do you behave when you are trying to impress someone?",
+      "tl": "Paano ka kumilos kapag sinusubukan mong magpahanga sa isang tao?"
+    },
+    {
+      "tag": "self",
+      "en": "What is something you own that says a lot about you?",
+      "tl": "Anong bagay na pag-aari mo ang maraming sinasabi tungkol sa iyo?"
+    },
+    {
+      "tag": "self",
+      "en": "Which question about yourself do you find hardest to answer?",
+      "tl": "Anong tanong tungkol sa sarili mo ang pinakamahirap sagutin?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you do differently from everyone else around you?",
+      "tl": "Ano ang ginagawa mo nang iba kaysa sa lahat ng tao sa paligid mo?"
+    },
+    {
+      "tag": "self",
+      "en": "How would your friends describe your personality in three words?",
+      "tl": "Paano ilalarawan ng mga kaibigan mo ang ugali mo sa tatlong salita?"
+    },
+    {
+      "tag": "self",
+      "en": "Which small ritual gets your morning off to a good start?",
+      "tl": "Anong maliit na ritwal ang nagpapaganda ng simula ng umaga mo?"
+    },
+    {
+      "tag": "self",
+      "en": "Do you see yourself the same way others see you?",
+      "tl": "Nakikita mo ba ang sarili mo sa parehong paraan ng pagtingin sa iyo ng iba?"
+    },
+    {
+      "tag": "self",
+      "en": "What is something you learned about yourself this year?",
+      "tl": "Anong bagay ang natutunan mo tungkol sa sarili mo ngayong taon?"
+    },
+    {
+      "tag": "self",
+      "en": "When you are stressed, what small habit shows up?",
+      "tl": "Kapag stressed ka, anong maliit na ugali ang lumalabas?"
+    },
+    {
+      "tag": "self",
+      "en": "What is a role you play that no longer fits you?",
+      "tl": "Anong papel ang ginagampanan mo na hindi na bagay sa iyo?"
+    },
+    {
+      "tag": "self",
+      "en": "How do you treat yourself when you make a mistake?",
+      "tl": "Paano mo trato ang sarili mo kapag nagkamali ka?"
+    },
+    {
+      "tag": "self",
+      "en": "What is one thing you refuse to change about yourself?",
+      "tl": "Anong isang bagay ang ayaw mong baguhin sa sarili mo?"
+    },
+    {
+      "tag": "self",
+      "en": "Which song do you feel describes you best right now?",
+      "tl": "Anong kanta ang pinakamalapit sa kung sino ka ngayon?"
+    },
+    {
+      "tag": "self",
+      "en": "What does a perfect quiet evening look like for you?",
+      "tl": "Ano ang hitsura ng perpektong tahimik na gabi para sa iyo?"
+    },
+    {
+      "tag": "self",
+      "en": "How do you show people that you care?",
+      "tl": "Paano mo ipinapakita sa mga tao na may pakialam ka?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you usually do when you feel misunderstood?",
+      "tl": "Ano ang madalas mong gawin kapag feeling mo hindi ka naiintindihan?"
+    },
+    {
+      "tag": "self",
+      "en": "Which of your habits would you like to understand better?",
+      "tl": "Anong ugali mo ang gusto mong mas maintindihan?"
+    },
+    {
+      "tag": "self",
+      "en": "What are you quietly good at that few people know?",
+      "tl": "Anong bagay ang magaling ka pero hindi mo masyadong pinapakita?"
+    },
+    {
+      "tag": "self",
+      "en": "Is there a version of you that only appears at night?",
+      "tl": "May bersyon ka ba ng sarili mo na lumalabas lang sa gabi?"
+    },
+    {
+      "tag": "self",
+      "en": "What is something you need to stop apologizing for?",
+      "tl": "Anong bagay ang kailangan mong tigilan ang paghingi ng sorry?"
+    },
+    {
+      "tag": "self",
+      "en": "How has your idea of fun changed over the years?",
+      "tl": "Paano nagbago ang idea mo ng saya sa mga nakaraang taon?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is a skill you started learning but never finished?",
+      "tl": "Anong kasanayan ang sinimulan mong pag-aralan pero hindi mo natapos?"
+    },
+    {
+      "tag": "growth",
+      "en": "When did you last step outside your comfort zone?",
+      "tl": "Kailan ka huling lumabas sa comfort zone mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is a mistake you now laugh about?",
+      "tl": "Anong pagkakamali ang tinatawanan mo na lang ngayon?"
+    },
+    {
+      "tag": "growth",
+      "en": "How do you keep going when progress feels slow?",
+      "tl": "Paano ka nagpapatuloy kapag mabagal ang progreso?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is a piece of advice you ignored and regret?",
+      "tl": "Anong payo ang binalewala mo at pinagsisisihan mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "Which old habit are you finally letting go of?",
+      "tl": "Anong lumang ugali ang sa wakas ay binibitawan mo na?"
+    },
+    {
+      "tag": "growth",
+      "en": "What are you better at doing now than a year ago?",
+      "tl": "Ano ang mas magaling kang gawin ngayon kaysa noong isang taon?"
+    },
+    {
+      "tag": "growth",
+      "en": "How did a failure change the way you work?",
+      "tl": "Paano binago ng isang pagkabigo ang paraan ng pagtatrabaho mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is something you keep practicing without results?",
+      "tl": "Anong bagay ang patuloy mong pinagsasanay kahit walang resulta?"
+    },
+    {
+      "tag": "growth",
+      "en": "When do you feel most open to learning something new?",
+      "tl": "Kailan ka pinakabukas sa pag-aaral ng bagong bagay?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is a tough truth you are grateful you heard?",
+      "tl": "Anong mahirap na katotohanan ang ipinagpapasalamat mong narinig mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "Which decision do you think helped you grow the most?",
+      "tl": "Anong desisyon ang tingin mong pinakatumulong sa paglago mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "How do you handle the gap between who you are and who you want to be?",
+      "tl": "Paano mo hinaharap ang agwat ng kung sino ka ngayon at kung sino ang gusto mong maging?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is the smallest change that made a big difference?",
+      "tl": "Anong pinakamaliit na pagbabago ang nagdulot ng malaking pagkakaiba?"
+    },
+    {
+      "tag": "growth",
+      "en": "What does discipline look like in your daily life?",
+      "tl": "Ano ang hitsura ng disiplina sa pang-araw-araw mong buhay?"
+    },
+    {
+      "tag": "growth",
+      "en": "When did you last do something for the first time?",
+      "tl": "Kailan ka huling gumawa ng isang bagay sa unang pagkakataon?"
+    },
+    {
+      "tag": "growth",
+      "en": "What do you do to become a little better each week?",
+      "tl": "Ano ang ginagawa mo para maging mas mabuti nang kaunti bawat linggo?"
+    },
+    {
+      "tag": "growth",
+      "en": "Which compliment really changed how you see yourself?",
+      "tl": "Anong papuri ang talagang nagpabago ng tingin mo sa sarili mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is something you are proud of but rarely mention?",
+      "tl": "Anong bagay ang ipinagmamalaki mo pero bihira mong banggitin?"
+    },
+    {
+      "tag": "growth",
+      "en": "How did you become more patient over time?",
+      "tl": "Paano ka naging mas matiyaga sa paglipas ng panahon?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is a fear you slowly turned into motivation?",
+      "tl": "Anong takot ang unti-unti mong ginawang motivasyon?"
+    },
+    {
+      "tag": "growth",
+      "en": "When did you start taking your own goals seriously?",
+      "tl": "Kailan ka nagsimulang seryosohin ang sarili mong mga layunin?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is a lesson you keep learning again and again?",
+      "tl": "Anong aral ang paulit-ulit mong natututuhan?"
+    },
+    {
+      "tag": "growth",
+      "en": "How do you celebrate small progress in your life?",
+      "tl": "Paano mo ipinagdiriwang ang maliliit na progreso sa buhay mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "Which part of growing up was the hardest for you?",
+      "tl": "Anong bahagi ng paglaki ang pinakamahirap para sa iyo?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is one belief about yourself you are slowly dropping?",
+      "tl": "Anong isang paniniwala tungkol sa sarili mo ang unti-unti mong binibitawan?"
+    },
+    {
+      "tag": "growth",
+      "en": "How do you stay consistent when motivation disappears?",
+      "tl": "Paano ka nananatiling consistent kapag nawawala ang motivation?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is a hard challenge that made you kinder?",
+      "tl": "Anong mahirap na hamon ang naging dahilan para maging mas mabait ka?"
+    },
+    {
+      "tag": "growth",
+      "en": "When you look back, where did you grow the most?",
+      "tl": "Pagbalik-tanaw mo, saan ka pinakamalaki ang paglago bilang tao?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is a goal you are moving toward quietly?",
+      "tl": "Anong layunin ang tahimik mong tinatrabaho ngayon?"
+    },
+    {
+      "tag": "growth",
+      "en": "How has failure shaped the person you are today?",
+      "tl": "Paano hinubog ng mga pagkabigo ang pagkatao mo ngayon?"
+    },
+    {
+      "tag": "growth",
+      "en": "What do you want to get better at before the year ends?",
+      "tl": "Ano ang gusto mong paghusayan bago matapos ang taon?"
+    },
+    {
+      "tag": "fear",
+      "en": "When do you feel most afraid of being seen?",
+      "tl": "Kailan ka pinakatakot na makita ng iba kung sino ka talaga?"
+    },
+    {
+      "tag": "fear",
+      "en": "What do you avoid because it might change everything?",
+      "tl": "Anong bagay ang iniiwasan mo kasi baka mabago ang lahat?"
+    },
+    {
+      "tag": "fear",
+      "en": "Which fear stops you from asking for what you want?",
+      "tl": "Anong takot ang pumipigil sa iyong hingin ang gusto mo?"
+    },
+    {
+      "tag": "fear",
+      "en": "What would change in your life if fear disappeared?",
+      "tl": "Ano ang magbabago sa buhay mo kung mawala ang takot?"
+    },
+    {
+      "tag": "fear",
+      "en": "When did you last hold back something you wanted to say?",
+      "tl": "Kailan ka huling nagpigil ng bagay na gusto mong sabihin?"
+    },
+    {
+      "tag": "fear",
+      "en": "What is a risk you keep talking yourself out of?",
+      "tl": "Anong risk ang paulit-ulit mong kinukumbinsi ang sarili na huwag gawin?"
+    },
+    {
+      "tag": "fear",
+      "en": "Which person are you most afraid of disappointing right now?",
+      "tl": "Sinong tao ang pinakakinatatakutan mong madismaya ngayon?"
+    },
+    {
+      "tag": "fear",
+      "en": "What does failure really mean to you these days?",
+      "tl": "Ano talaga ang ibig sabihin ng pagkabigo para sa iyo ngayon?"
+    },
+    {
+      "tag": "fear",
+      "en": "How do you usually avoid the conversations that scare you?",
+      "tl": "Paano mo karaniwang iniiwasan ang mga usapang nakakatakot sa iyo?"
+    },
+    {
+      "tag": "fear",
+      "en": "What is something you are scared to say in a group?",
+      "tl": "Anong bagay ang takot kang sabihin kapag maraming tao?"
+    },
+    {
+      "tag": "fear",
+      "en": "When do you notice yourself shrinking to keep the peace?",
+      "tl": "Kailan mo napapansin na nagpapaliit ka para lang hindi magkaaway?"
+    },
+    {
+      "tag": "fear",
+      "en": "What is a decision you keep postponing out of fear?",
+      "tl": "Anong desisyon ang paulit-ulit mong ipinagpapaliban dahil sa takot?"
+    },
+    {
+      "tag": "fear",
+      "en": "Which part of your future scares you the most?",
+      "tl": "Anong bahagi ng kinabukasan mo ang pinakanakakatakot?"
+    },
+    {
+      "tag": "fear",
+      "en": "What do you fear people think when you are quiet?",
+      "tl": "Ano ang kinatatakutan mong iniisip ng mga tao kapag tahimik ka?"
+    },
+    {
+      "tag": "fear",
+      "en": "How does fear usually show up in your body?",
+      "tl": "Paano karaniwang lumalabas ang takot sa katawan mo?"
+    },
+    {
+      "tag": "fear",
+      "en": "What is a conversation you keep rehearsing in your head?",
+      "tl": "Anong usapan ang paulit-ulit mong pinag-eensayo sa isip mo?"
+    },
+    {
+      "tag": "fear",
+      "en": "When did you last choose safety over something you wanted?",
+      "tl": "Kailan ka huling pinili ang kaligtasan kaysa sa gusto mo?"
+    },
+    {
+      "tag": "fear",
+      "en": "What is something about yourself you are scared to admit?",
+      "tl": "Anong bagay tungkol sa sarili mo ang takot kang aminin?"
+    },
+    {
+      "tag": "fear",
+      "en": "Which worry follows you around the most lately?",
+      "tl": "Anong alalahanin ang madalas sumunod-sunod sa iyo kamakailan?"
+    },
+    {
+      "tag": "fear",
+      "en": "What would you try if no one could judge you?",
+      "tl": "Anong bagay ang susubukan mo kung walang huhusga sa iyo?"
+    },
+    {
+      "tag": "fear",
+      "en": "How do you calm yourself before something scary?",
+      "tl": "Paano mo kinakalma ang sarili mo bago ang isang nakakatakot na bagay?"
+    },
+    {
+      "tag": "fear",
+      "en": "What is something you are scared to want too badly?",
+      "tl": "Anong bagay ang takot kang masyadong gustuhin?"
+    },
+    {
+      "tag": "fear",
+      "en": "When did fear talk you out of something good?",
+      "tl": "Kailan ka pinigilan ng takot sa isang magandang bagay?"
+    },
+    {
+      "tag": "fear",
+      "en": "Which old fear still shows up when you are tired?",
+      "tl": "Anong lumang takot ang lumalabas pa rin kapag pagod ka?"
+    },
+    {
+      "tag": "fear",
+      "en": "What do you pretend not to care about to stay safe?",
+      "tl": "Anong bagay ang kunwari wala kang pakialam para lang hindi ka masaktan?"
+    },
+    {
+      "tag": "fear",
+      "en": "How would your days change without your biggest fear?",
+      "tl": "Paano magbabago ang mga araw mo kung wala ang pinakamalaking takot mo?"
+    },
+    {
+      "tag": "future",
+      "en": "Where do you hope to wake up five years from now?",
+      "tl": "Saan mo gustong magising limang taon mula ngayon?"
+    },
+    {
+      "tag": "future",
+      "en": "What is one thing you want to try before you settle down?",
+      "tl": "Anong isang bagay ang gusto mong subukan bago ka mag-settle down?"
+    },
+    {
+      "tag": "future",
+      "en": "Which dream have you been putting off for too long?",
+      "tl": "Anong pangarap ang masyadong matagal mo nang ipinagpapaliban?"
+    },
+    {
+      "tag": "future",
+      "en": "What does a meaningful life look like to you?",
+      "tl": "Ano ang hitsura ng makabuluhang buhay para sa iyo?"
+    },
+    {
+      "tag": "future",
+      "en": "How do you want your ordinary weekends to feel in the future?",
+      "tl": "Paano mo gustong maramdaman ang mga ordinaryong weekend mo sa hinaharap?"
+    },
+    {
+      "tag": "future",
+      "en": "What would you do with a year of complete freedom?",
+      "tl": "Ano ang gagawin mo kung may isang taon kang ganap na malaya?"
+    },
+    {
+      "tag": "future",
+      "en": "Which person do you hope to become by next year?",
+      "tl": "Anong klaseng tao ang gusto mong maging sa susunod na taon?"
+    },
+    {
+      "tag": "future",
+      "en": "What is a place you dream of living in someday?",
+      "tl": "Anong lugar ang pangarap mong tirahan balang araw?"
+    },
+    {
+      "tag": "future",
+      "en": "How do you decide what deserves your time now?",
+      "tl": "Paano mo pinipili kung ano ang karapat-dapat sa oras mo ngayon?"
+    },
+    {
+      "tag": "future",
+      "en": "What do you want to look back on with a smile?",
+      "tl": "Anong bagay ang gusto mong balikan nang nakangiti?"
+    },
+    {
+      "tag": "future",
+      "en": "What change are you slowly preparing yourself for?",
+      "tl": "Anong pagbabago ang unti-unti mong pinaghahandaan?"
+    },
+    {
+      "tag": "future",
+      "en": "Which skill do you want to master in the next few years?",
+      "tl": "Anong kasanayan ang gusto mong mahasa sa susunod na ilang taon?"
+    },
+    {
+      "tag": "future",
+      "en": "What kind of old person do you hope to be?",
+      "tl": "Anong klaseng matanda ang gusto mong maging?"
+    },
+    {
+      "tag": "future",
+      "en": "Where do you want to put your energy this month?",
+      "tl": "Saan mo gustong ilagay ang energy mo ngayong buwan?"
+    },
+    {
+      "tag": "future",
+      "en": "What is something you want your future self to thank you for?",
+      "tl": "Anong bagay ang gusto mong pasalamatan ka ng sarili mo sa hinaharap?"
+    },
+    {
+      "tag": "future",
+      "en": "How do you want to feel when you wake up next year?",
+      "tl": "Paano mo gustong maramdaman paggising mo sa susunod na taon?"
+    },
+    {
+      "tag": "future",
+      "en": "What risk feels worth taking at this point in your life?",
+      "tl": "Anong risk ang pakiramdam mo ay sulit nang gawin sa puntong ito ng buhay mo?"
+    },
+    {
+      "tag": "future",
+      "en": "Which dream keeps coming back no matter how you ignore it?",
+      "tl": "Anong pangarap ang paulit-ulit na bumabalik kahit pinapabayaan mo?"
+    },
+    {
+      "tag": "future",
+      "en": "What do you hope your daily routine looks like in a few years?",
+      "tl": "Ano ang gusto mong itsura ng araw-araw mong routine pagkalipas ng ilang taon?"
+    },
+    {
+      "tag": "future",
+      "en": "What would you start today if you knew it would work?",
+      "tl": "Ano ang sisimulan mo ngayon kung alam mong gagana ito?"
+    },
+    {
+      "tag": "love",
+      "en": "How do you know someone really sees you?",
+      "tl": "Paano mo nalalaman na tunay kang nakikita ng isang tao?"
+    },
+    {
+      "tag": "love",
+      "en": "What is a small gesture that means love to you?",
+      "tl": "Anong maliit na kilos ang para sa iyo ay pag-ibig?"
+    },
+    {
+      "tag": "love",
+      "en": "When do you feel closest to the people you love?",
+      "tl": "Kailan ka pinakamalapit sa mga taong mahal mo?"
+    },
+    {
+      "tag": "love",
+      "en": "What do you find hardest about letting people in?",
+      "tl": "Ano ang pinakamahirap para sa iyo sa pagpapapasok ng tao sa buhay mo?"
+    },
+    {
+      "tag": "love",
+      "en": "Which person makes you feel completely at home?",
+      "tl": "Sinong tao ang nagpaparamdam sa iyo na para kang nasa bahay?"
+    },
+    {
+      "tag": "love",
+      "en": "What is something about love you rarely say out loud?",
+      "tl": "Anong bagay tungkol sa pag-ibig ang bihira mong sabihin nang malakas?"
+    },
+    {
+      "tag": "past",
+      "en": "Which childhood memory still makes you laugh out loud?",
+      "tl": "Anong alaala noong bata ka ang nakakatawa pa rin hanggang ngayon?"
+    },
+    {
+      "tag": "past",
+      "en": "What did you believe as a kid that you miss?",
+      "tl": "Anong paniniwala mo noong bata ka ang namimiss mo?"
+    },
+    {
+      "tag": "past",
+      "en": "Who from your past do you still think about?",
+      "tl": "Sinong tao sa nakaraan mo ang iniisip mo pa rin?"
+    },
+    {
+      "tag": "past",
+      "en": "What is a place from your childhood you want to visit again?",
+      "tl": "Anong lugar noong bata ka ang gusto mong puntahan muli?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "Who made a difference in your life without knowing it?",
+      "tl": "Sinong tao ang may nagawang pagbabago sa buhay mo nang hindi niya alam?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "What small comfort are you thankful for this week?",
+      "tl": "Anong maliit na ginhawa ang ipinagpapasalamat mo ngayong linggo?"
+    },
+    {
+      "tag": "loss",
+      "en": "What is something you lost that still stings a little?",
+      "tl": "Anong bagay ang nawala sa iyo na medyo masakit pa rin?"
+    },
+    {
+      "tag": "loss",
+      "en": "Who do you wish you could talk to one more time?",
+      "tl": "Sino ang gusto mong makausap muli kahit isang beses lang?"
+    },
+    {
+      "tag": "past",
+      "en": "Which song instantly takes you back to your teenage years?",
+      "tl": "Anong kanta ang agad nagpapabalik sa iyo sa panahong teenager ka?"
+    },
+    {
+      "tag": "past",
+      "en": "What is one afternoon from childhood you can still picture clearly?",
+      "tl": "Anong hapon noong bata ka pa ang malinaw pa sa alaala mo?"
+    },
+    {
+      "tag": "past",
+      "en": "What happened to the first friend you ever made?",
+      "tl": "Ano ang nangyari sa una mong kaibigan noong bata ka?"
+    },
+    {
+      "tag": "past",
+      "en": "Which teacher from school do you still think about?",
+      "tl": "Sinong teacher mo noon ang naaalala mo pa hanggang ngayon?"
+    },
+    {
+      "tag": "past",
+      "en": "What did you believe about grown-ups when you were small?",
+      "tl": "Ano ang pinaniniwalaan mo tungkol sa mga matatanda noong maliit ka pa?"
+    },
+    {
+      "tag": "past",
+      "en": "Which family story gets retold every time you all gather?",
+      "tl": "Anong kuwento ng pamilya ninyo ang paulit-ulit na ikinukuwento tuwing nagkikita kayo?"
+    },
+    {
+      "tag": "past",
+      "en": "What was the very first job that paid you?",
+      "tl": "Ano ang pinakaunang trabahong nagpasahod sa iyo?"
+    },
+    {
+      "tag": "past",
+      "en": "Where did you spend the happiest summer of your life?",
+      "tl": "Saan mo ginugol ang pinakamasayang summer ng buhay mo?"
+    },
+    {
+      "tag": "past",
+      "en": "What smell brings your grandparents' house right back?",
+      "tl": "Anong amoy ang nagpapabalik sa iyo sa bahay ng lolo at lola mo?"
+    },
+    {
+      "tag": "past",
+      "en": "Which mistake from years ago still teaches you something today?",
+      "tl": "Anong pagkakamali mula taon na ang nakalipas ang may itinuturo pa rin sa iyo ngayon?"
+    },
+    {
+      "tag": "past",
+      "en": "What did you use to do that you miss now?",
+      "tl": "Ano ang dating ginagawa mo na namimiss mo ngayon?"
+    },
+    {
+      "tag": "past",
+      "en": "Who did you look up to back in high school?",
+      "tl": "Sino ang hinahangaan mo noong high school ka?"
+    },
+    {
+      "tag": "past",
+      "en": "What was the first big decision you made on your own?",
+      "tl": "Ano ang unang malaking desisyon na mag-isa mong ginawa?"
+    },
+    {
+      "tag": "past",
+      "en": "What was the first thing you saved up to buy?",
+      "tl": "Ano ang unang bagay na inipunan mo para mabili?"
+    },
+    {
+      "tag": "past",
+      "en": "Who taught you how to ride a bike or drive?",
+      "tl": "Sino ang nagturo sa iyo mag-bike o magmaneho?"
+    },
+    {
+      "tag": "past",
+      "en": "What did your bedroom look like when you were fifteen?",
+      "tl": "Anong itsura ng kwarto mo noong kinse anyos ka?"
+    },
+    {
+      "tag": "past",
+      "en": "Which old photo of yourself still makes you smile?",
+      "tl": "Anong lumang litrato mo ang hanggang ngayon nagpapangiti sa iyo?"
+    },
+    {
+      "tag": "past",
+      "en": "What childhood tradition do you wish your family still kept?",
+      "tl": "Anong tradisyon noong bata ka ang gusto mong buhayin ulit ng pamilya ninyo?"
+    },
+    {
+      "tag": "past",
+      "en": "What do you remember about your very first heartbreak?",
+      "tl": "Ano ang natatandaan mo sa pinakauna mong heartbreak?"
+    },
+    {
+      "tag": "past",
+      "en": "Who was the neighbour you spent the most time with?",
+      "tl": "Sino ang kapitbahay na pinakamatagal mong nakasama?"
+    },
+    {
+      "tag": "past",
+      "en": "What did you expect your life to look like at this age?",
+      "tl": "Ano ang inaasahan mong itsura ng buhay mo sa edad na ito?"
+    },
+    {
+      "tag": "past",
+      "en": "Which trip from your past do you still talk about?",
+      "tl": "Anong biyahe mo noon ang hanggang ngayon kinukuwento mo pa?"
+    },
+    {
+      "tag": "past",
+      "en": "What food takes you straight back to your mother's kitchen?",
+      "tl": "Anong pagkain ang agad nagpapabalik sa iyo sa kusina ng nanay mo?"
+    },
+    {
+      "tag": "past",
+      "en": "When did you first feel like a real adult?",
+      "tl": "Kailan mo unang naramdaman na tunay na matanda ka na?"
+    },
+    {
+      "tag": "past",
+      "en": "Which year of your life would you happily live again?",
+      "tl": "Anong taon ng buhay mo ang malugod mong babalikan?"
+    },
+    {
+      "tag": "love",
+      "en": "When did you first realize you were in love?",
+      "tl": "Kailan mo unang namalayan na in love ka na?"
+    },
+    {
+      "tag": "love",
+      "en": "Which little habit of your partner makes you laugh?",
+      "tl": "Anong maliit na ugali ng partner mo ang nagpapatawa sa iyo?"
+    },
+    {
+      "tag": "love",
+      "en": "Who was the first person you told you loved them?",
+      "tl": "Sino ang unang taong sinabihan mo ng mahal kita?"
+    },
+    {
+      "tag": "love",
+      "en": "What does your family do that shows love without words?",
+      "tl": "Anong ginagawa ng pamilya mo na nagpapakita ng pagmamahal kahit walang salita?"
+    },
+    {
+      "tag": "love",
+      "en": "How do you know when someone truly cares about you?",
+      "tl": "Paano mo nalalaman na may tunay na malasakit sa iyo ang isang tao?"
+    },
+    {
+      "tag": "love",
+      "en": "What is the loneliest part of being in a relationship?",
+      "tl": "Anong pinakamalungkot na bahagi ng pagkakaroon ng relasyon?"
+    },
+    {
+      "tag": "love",
+      "en": "What do you miss about the way you loved before?",
+      "tl": "Ano ang namimiss mo sa paraan ng pagmamahal mo noon?"
+    },
+    {
+      "tag": "love",
+      "en": "What is something you only share with one person?",
+      "tl": "Anong bagay ang sa isang tao mo lang ibinabahagi?"
+    },
+    {
+      "tag": "love",
+      "en": "What is the kindest thing your partner has ever done for you?",
+      "tl": "Ano ang pinakamabait na ginawa ng partner mo para sa iyo?"
+    },
+    {
+      "tag": "love",
+      "en": "How do you show love when you are tired?",
+      "tl": "Paano ka nagpapakita ng pagmamahal kapag pagod ka?"
+    },
+    {
+      "tag": "love",
+      "en": "Which small fight made your bond with someone stronger?",
+      "tl": "Anong maliit na away ang nagpatibay ng samahan ninyong dalawa?"
+    },
+    {
+      "tag": "love",
+      "en": "Whose laugh do you miss hearing the most?",
+      "tl": "Kaninong tawa ang pinakanamimiss mong marinig?"
+    },
+    {
+      "tag": "love",
+      "en": "What do you do when you miss someone at night?",
+      "tl": "Ano ang ginagawa mo kapag namimiss mo ang isang tao sa gabi?"
+    },
+    {
+      "tag": "love",
+      "en": "How did you know your best friend was really your best friend?",
+      "tl": "Paano mo nalaman na tunay na best friend mo ang isang tao?"
+    },
+    {
+      "tag": "love",
+      "en": "What do you do when someone you love is hurting?",
+      "tl": "Ano ang ginagawa mo kapag nasasaktan ang taong mahal mo?"
+    },
+    {
+      "tag": "love",
+      "en": "What is easy for you to forgive in people you love?",
+      "tl": "Anong bagay ang madali mong mapatawad sa mga taong mahal mo?"
+    },
+    {
+      "tag": "love",
+      "en": "What is a moment with someone that you replay in your head?",
+      "tl": "Anong sandali kasama ang isang tao ang paulit-ulit mong naaalala?"
+    },
+    {
+      "tag": "love",
+      "en": "What do you wish your partner understood without you explaining it?",
+      "tl": "Ano ang gusto mong maintindihan ng partner mo nang hindi mo na ipinapaliwanag?"
+    },
+    {
+      "tag": "love",
+      "en": "How has your idea of love changed since your first relationship?",
+      "tl": "Paano nagbago ang idea mo ng pag-ibig mula noong una mong relasyon?"
+    },
+    {
+      "tag": "love",
+      "en": "What tiny thing makes you feel loved on a normal day?",
+      "tl": "Anong maliit na bagay ang nagpaparamdam na mahal ka sa ordinaryong araw?"
+    },
+    {
+      "tag": "love",
+      "en": "Who do you call first when something good happens?",
+      "tl": "Sino ang unang tinatawagan mo kapag may magandang nangyari?"
+    },
+    {
+      "tag": "love",
+      "en": "What did you learn about love from watching your grandparents?",
+      "tl": "Ano ang natutunan mo tungkol sa pag-ibig sa panonood sa lolo at lola mo?"
+    },
+    {
+      "tag": "love",
+      "en": "What do you do to keep an old friendship alive?",
+      "tl": "Ano ang ginagawa mo para manatiling buhay ang lumang pagkakaibigan?"
+    },
+    {
+      "tag": "love",
+      "en": "What makes you feel close to someone even from far away?",
+      "tl": "Ano ang nagpaparamdam na malapit ka sa isang tao kahit malayo siya?"
+    },
+    {
+      "tag": "love",
+      "en": "What kind of love do you feel is still missing?",
+      "tl": "Anong uri ng pagmamahal ang pakiramdam mo ay kulang pa?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "Who changed your life without ever knowing it?",
+      "tl": "Sino ang nagpabago ng buhay mo nang hindi niya alam?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "Which hard season are you thankful for now?",
+      "tl": "Anong mahirap na panahon ang pinasasalamatan mo na ngayon?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "Which message from someone do you still keep?",
+      "tl": "Anong mensahe mula sa isang tao ang itinatago mo pa?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "What can your body do that you are grateful for?",
+      "tl": "Anong nagagawa ng katawan mo na pinasasalamatan mo?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "Who taught you something you use every single day?",
+      "tl": "Sino ang nagturo ng bagay na ginagamit mo araw-araw?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "What small kindness did you receive just this week?",
+      "tl": "Anong maliit na kabaitan ang natanggap mo ngayong linggo lang?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "Which friend are you most thankful for right now?",
+      "tl": "Sinong kaibigan ang pinakamalaki ang pasasalamat mo ngayon?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "What gift from years ago do you still use?",
+      "tl": "Anong regalo mula taon na ang nakalipas ang ginagamit mo pa?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "Whose advice changed the way you see things?",
+      "tl": "Kaninong payo ang nagpabago ng pananaw mo?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "What is a small comfort you would hate to lose?",
+      "tl": "Anong maliit na kaginhawahan ang ayaw mong mawala?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "When did a stranger help you in a way you still remember?",
+      "tl": "Kailan tumulong ang isang estranghero sa paraang natatandaan mo pa?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "What is a place you are glad still exists?",
+      "tl": "Anong lugar ang natutuwa kang nandiyan pa rin?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "Who made you feel welcome when you were new somewhere?",
+      "tl": "Sino ang nagparamdam sa iyo na welcome ka noong bago ka sa isang lugar?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "What did you take for granted that you now treasure?",
+      "tl": "Anong bagay na dati mong binalewala ang pinapahalagahan mo na ngayon?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "Who taught you to cook something you still make?",
+      "tl": "Sino ang nagturo sa iyo magluto ng bagay na niluluto mo pa rin?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "What do you want to thank your younger self for?",
+      "tl": "Ano ang gusto mong pasalamatan sa batang ikaw?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "What sound are you glad you still get to hear?",
+      "tl": "Anong tunog ang natutuwa kang naririnig mo pa?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "Who checked on you when you went quiet?",
+      "tl": "Sino ang nagtanong ng kumusta noong natahimik ka?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "What about your home are you most thankful for?",
+      "tl": "Ano sa bahay ninyo ang pinakamalaki ang pasasalamat mo?"
+    },
+    {
+      "tag": "gratitude",
+      "en": "Which everyday person makes your life easier without noticing?",
+      "tl": "Sinong ordinaryong tao ang nagpapagaan ng buhay mo nang hindi niya namamalayan?"
+    },
+    {
+      "tag": "loss",
+      "en": "Which family member do you rarely get to see now?",
+      "tl": "Sino sa pamilya ninyo ang bihira mo nang makita?"
+    },
+    {
+      "tag": "loss",
+      "en": "Who did you lose touch with but still think about?",
+      "tl": "Sino ang nawalan ka ng contact pero naaalala mo pa rin?"
+    },
+    {
+      "tag": "loss",
+      "en": "What is a home you can never go back to?",
+      "tl": "Anong tahanan ang hindi mo na mababalikan?"
+    },
+    {
+      "tag": "loss",
+      "en": "Which dream did you quietly give up on years ago?",
+      "tl": "Anong pangarap ang tahimik mong tinalikuran taon na ang nakalipas?"
+    },
+    {
+      "tag": "loss",
+      "en": "Which pet from your childhood do you still miss?",
+      "tl": "Anong alaga mo noong bata ka ang namimiss mo pa rin?"
+    },
+    {
+      "tag": "loss",
+      "en": "What have you lost that money cannot replace?",
+      "tl": "Anong bagay ang nawala sa iyo na hindi kayang palitan ng pera?"
+    },
+    {
+      "tag": "loss",
+      "en": "Who passed away that you would love to talk to once more?",
+      "tl": "Sino ang pumanaw na gusto mong makausap ulit kahit isang beses?"
+    },
+    {
+      "tag": "loss",
+      "en": "Which friendship ended without you ever knowing the reason?",
+      "tl": "Anong pagkakaibigan ang natapos na hindi mo alam ang dahilan?"
+    },
+    {
+      "tag": "loss",
+      "en": "Which version of your old self do you miss?",
+      "tl": "Anong bersyon ng dating ikaw ang namimiss mo?"
+    },
+    {
+      "tag": "loss",
+      "en": "What place closed down that you still pass by?",
+      "tl": "Anong lugar ang nagsara na pero dinadaanan mo pa rin?"
+    },
+    {
+      "tag": "loss",
+      "en": "What did you have to leave behind when you moved away?",
+      "tl": "Ano ang kailangan mong iwanan noong lumayo ka?"
+    },
+    {
+      "tag": "loss",
+      "en": "Who is someone you drifted away from slowly?",
+      "tl": "Sino ang unti-unti mong nawalay?"
+    },
+    {
+      "tag": "loss",
+      "en": "Which chance did you let slip through your fingers?",
+      "tl": "Anong pagkakataon ang hinayaan mong dumulas sa mga kamay mo?"
+    },
+    {
+      "tag": "loss",
+      "en": "What is the hardest goodbye you have ever said?",
+      "tl": "Ano ang pinakamahirap na paalam na sinabi mo?"
+    },
+    {
+      "tag": "loss",
+      "en": "Which tradition ended when someone in your family passed away?",
+      "tl": "Anong tradisyon ang natapos noong may pumanaw sa pamilya ninyo?"
+    },
+    {
+      "tag": "loss",
+      "en": "What do you miss from before phones took over everything?",
+      "tl": "Anong bagay ang namimiss mo noong wala pang masyadong cellphone?"
+    },
+    {
+      "tag": "loss",
+      "en": "What is a song you can no longer listen to?",
+      "tl": "Anong kanta ang hindi mo na kayang pakinggan?"
+    },
+    {
+      "tag": "loss",
+      "en": "Which old friend do you still look for in crowds?",
+      "tl": "Sinong lumang kaibigan ang hinahanap-hanap mo pa sa karamihan?"
+    },
+    {
+      "tag": "loss",
+      "en": "What did you lose when you finally got what you wanted?",
+      "tl": "Ano ang nawala sa iyo noong nakuha mo na ang gusto mo?"
+    },
+    {
+      "tag": "loss",
+      "en": "Which message did you never get to send?",
+      "tl": "Anong mensahe ang hindi mo naipadala?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you do differently from almost everyone else?",
+      "tl": "Anong bagay ang ginagawa mo nang iba sa halos lahat?"
+    },
+    {
+      "tag": "self",
+      "en": "What kind of person are you when nobody is watching?",
+      "tl": "Anong klaseng tao ka kapag walang nakatingin?"
+    },
+    {
+      "tag": "self",
+      "en": "Which part of your daily routine do you actually enjoy?",
+      "tl": "Anong bahagi ng araw-araw mong gawain ang talagang kinasasayahan mo?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you believe that most people around you do not?",
+      "tl": "Anong bagay ang pinaniniwalaan mo na hindi pinaniniwalaan ng karamihan sa paligid mo?"
+    },
+    {
+      "tag": "self",
+      "en": "Which of your traits gets you into trouble often?",
+      "tl": "Anong katangian mo ang madalas nagpapasok sa iyo sa gulo?"
+    },
+    {
+      "tag": "self",
+      "en": "What rule do you live by that nobody taught you?",
+      "tl": "Anong panuntunan ang sinusunod mo na walang nagturo sa iyo?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you think about right before you fall asleep?",
+      "tl": "Ano ang iniisip mo bago ka makatulog?"
+    },
+    {
+      "tag": "self",
+      "en": "What are you better at than you usually admit?",
+      "tl": "Anong bagay ang mas magaling ka kaysa inaamin mo?"
+    },
+    {
+      "tag": "self",
+      "en": "What makes you lose track of time completely?",
+      "tl": "Ano ang nagpapalimot sa iyo sa oras?"
+    },
+    {
+      "tag": "self",
+      "en": "Which side of you only shows up when you are alone?",
+      "tl": "Anong bahagi mo ang lumalabas lang kapag mag-isa ka?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you pretend to enjoy just to fit in?",
+      "tl": "Ano ang kunwari mong gusto para lang makisama?"
+    },
+    {
+      "tag": "self",
+      "en": "What would your closest friend say is your best quality?",
+      "tl": "Ano ang sasabihin ng pinakamalapit mong kaibigan na pinakamaganda mong katangian?"
+    },
+    {
+      "tag": "growth",
+      "en": "Which fear have you slowly managed to get over?",
+      "tl": "Anong takot ang unti-unti mong nalampasan?"
+    },
+    {
+      "tag": "growth",
+      "en": "How do you celebrate when you finish something hard?",
+      "tl": "Paano ka nagdiriwang kapag natapos mo ang isang bagay na mahirap?"
+    },
+    {
+      "tag": "growth",
+      "en": "How do you handle it when you turn out wrong?",
+      "tl": "Paano mo hinaharap ang sandaling mali ka?"
+    },
+    {
+      "tag": "growth",
+      "en": "What recent change in you surprised even yourself?",
+      "tl": "Anong kamakailang pagbabago sa iyo ang nagulat kahit sa sarili mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "Who challenged you in a way that helped you grow?",
+      "tl": "Sino ang humamon sa iyo sa paraang nakatulong sa paglago mo?"
+    },
+    {
+      "tag": "growth",
+      "en": "What skill did you pick up almost by accident?",
+      "tl": "Anong kasanayan ang natutunan mo halos nang hindi sinasadya?"
+    },
+    {
+      "tag": "growth",
+      "en": "What do you do when progress feels painfully slow?",
+      "tl": "Ano ang ginagawa mo kapag pakiramdam mo napakabagal ng progreso?"
+    },
+    {
+      "tag": "growth",
+      "en": "Which belief about yourself did you have to let go?",
+      "tl": "Anong paniniwala mo tungkol sa sarili mo ang kailangan mong bitawan?"
+    },
+    {
+      "tag": "growth",
+      "en": "What is the most useful lesson you learned from failing?",
+      "tl": "Ano ang pinakamahalagang aral na natutunan mo mula sa pagkabigo?"
+    },
+    {
+      "tag": "growth",
+      "en": "How do you talk to yourself after a bad day?",
+      "tl": "Paano ka nagsasalita sa sarili mo pagkatapos ng masamang araw?"
+    },
+    {
+      "tag": "growth",
+      "en": "What are you slowly learning to accept about yourself?",
+      "tl": "Anong bagay tungkol sa sarili mo ang unti-unti mong tinatanggap?"
+    },
+    {
+      "tag": "growth",
+      "en": "What would you do differently if you started over today?",
+      "tl": "Ano ang gagawin mo nang iba kung magsisimula ka ulit ngayon?"
+    },
+    {
+      "tag": "fear",
+      "en": "What do you avoid simply because it scares you?",
+      "tl": "Anong bagay ang iniiwasan mo dahil lang natatakot ka?"
+    },
+    {
+      "tag": "fear",
+      "en": "When does your mind get the loudest at night?",
+      "tl": "Kailan pinakamaingay ang isip mo sa gabi?"
+    },
+    {
+      "tag": "fear",
+      "en": "Which part of growing up scares you the most?",
+      "tl": "Anong bahagi ng pagtanda ang pinakanakakatakot sa iyo?"
+    },
+    {
+      "tag": "fear",
+      "en": "Which conversation do you keep postponing again and again?",
+      "tl": "Anong usapan ang paulit-ulit mong pinagpapaliban?"
+    },
+    {
+      "tag": "fear",
+      "en": "What makes you nervous in a way you cannot explain?",
+      "tl": "Anong bagay ang nagpapakaba sa iyo nang hindi mo maipaliwanag?"
+    },
+    {
+      "tag": "fear",
+      "en": "What are you scared to try on your own?",
+      "tl": "Anong bagay ang natatakot kang subukan nang mag-isa?"
+    },
+    {
+      "tag": "fear",
+      "en": "When did fear stop you from saying what you felt?",
+      "tl": "Kailan pinigilan ka ng takot na sabihin ang nararamdaman mo?"
+    },
+    {
+      "tag": "fear",
+      "en": "Which worry keeps coming back late at night?",
+      "tl": "Anong alalahanin ang paulit-ulit na bumabalik sa gabi?"
+    },
+    {
+      "tag": "future",
+      "en": "What is one thing you hope never changes in your life?",
+      "tl": "Anong isang bagay ang umaasa kang hindi magbabago sa buhay mo?"
+    },
+    {
+      "tag": "future",
+      "en": "What is a skill you want to have ten years from now?",
+      "tl": "Anong kasanayan ang gusto mong taglayin sampung taon mula ngayon?"
+    },
+    {
+      "tag": "future",
+      "en": "What do you want to learn before you get much older?",
+      "tl": "Anong bagay ang gusto mong matutunan bago ka lubos na tumanda?"
+    },
+    {
+      "tag": "future",
+      "en": "Who do you hope to still be close to in old age?",
+      "tl": "Sino ang umaasa kang malapit pa rin sa iyo pagtanda mo?"
+    },
+    {
+      "tag": "future",
+      "en": "How do you want younger people to remember you?",
+      "tl": "Paano mo gustong matandaan ka ng mga mas bata sa iyo?"
+    },
+    {
+      "tag": "future",
+      "en": "Which place do you still dream of living in someday?",
+      "tl": "Anong lugar ang pinapangarap mo pang tirahan balang araw?"
+    },
+    {
+      "tag": "future",
+      "en": "What would make next year feel like a success?",
+      "tl": "Ano ang magpaparamdam sa iyo na matagumpay ang susunod na taon?"
+    },
+    {
+      "tag": "future",
+      "en": "What do you want to leave behind for the people after you?",
+      "tl": "Anong bagay ang gusto mong iwan para sa mga taong susunod sa iyo?"
     }
   ]
 }

@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.13.7" src="https://img.shields.io/badge/version-1.13.7-C9846F?style=for-the-badge" />
+  <img alt="Version 1.14.0" src="https://img.shields.io/badge/version-1.14.0-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -20,7 +20,7 @@
 moments with yourself. It comes with **300 built-in questions** in **English and
 Taglish**, arranged into five decks and three conversation moods: **Solo**,
 **Together**, and **Friends**. You can also generate a new deck from an offline
-pool of **2,586 original questions**.
+pool of **3,586 original questions**.
 
 No account. No ads. No tracking. Your decks, favorites, and custom questions stay
 on your device.
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.13.7.apk` from the latest release.
+1. Download `AnoNga-1.14.0.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -76,7 +76,7 @@ focus, a size (20, 50, 100, or 200), a language, and a category.
 
 - **Deep talk**, **Pinaka-ayaw**, **Getting to know**, **Relationship**,
   **Friends**, **Faith & life**, **Fun & games**, **Family & home**, and **Work &
-  money** themes, with 2,586 original questions between them
+  money** themes, with 3,586 original questions between them
 - Preview the whole deck before saving and remove any card you don't want
 - **Regenerate** draws a fresh set and avoids cards you just used
 - The same question may appear in different decks, but two decks can never hold
@@ -324,13 +324,19 @@ android/app/build/outputs/apk/release/app-release.apk
 
 ## Status
 
+**v1.14.0** — Bigger pool. Added **1,000 hand-written bilingual questions**
+across all nine generator themes, so the offline pool grows from 2,586 to
+**3,586 original questions**. The built-in decks stay at 60 each. The
+duplicate rules, sampling, and offline-only behaviour are unchanged, and your
+decks, favorites, language, theme, and backups are untouched.
+
 **v1.13.7** — Review pass. Caught the frames the grammar pass left behind: the
 dislikes theme now asks `What is one {adj} trait you cannot stand?` instead of
 the unidiomatic `Which … thing`, the dream-home and skill questions are
 grammatical, and a few leftover English nouns on the Tagalog side became
 `kasanayan`, `kabiguan`, `layunin`, `papuri`, `payo`, and `hinaharap`. The pool
-still holds **2,586 original questions**. Your decks, favorites, language,
-theme, and backups are untouched.
+held **2,586 original questions**. Your decks, favorites, language, theme,
+and backups were untouched.
 
 **v1.13.6** — Full grammar pass. All five built-in decks and all nine generated
 themes were read line by line: leftover English on the Tagalog side (`trait`,

@@ -241,6 +241,356 @@
       "tag": "fun",
       "en": "What is a silly thing you want to do together?",
       "tl": "Anong kalokohang bagay ang gusto mong gawin ninyo nang sabay?"
+    },
+    {
+      "tag": "love",
+      "en": "When did you last feel genuinely appreciated by someone close to you?",
+      "tl": "Kailan mo huling naramdaman na tunay kang pinapahalagahan ng isang taong malapit sa iyo?"
+    },
+    {
+      "tag": "love",
+      "en": "Which little gesture from a partner always softens your mood?",
+      "tl": "Anong maliit na kilos ng partner mo ang laging nagpapalambot ng mood mo?"
+    },
+    {
+      "tag": "love",
+      "en": "How do you show love when words feel awkward?",
+      "tl": "Paano ka nagpapakita ng pagmamahal kapag nahihirapan kang magsalita?"
+    },
+    {
+      "tag": "love",
+      "en": "What made you realize you were falling for someone?",
+      "tl": "Anong bagay ang nagpamulat sa iyo na nahuhulog ka na sa isang tao?"
+    },
+    {
+      "tag": "love",
+      "en": "When someone misses you, how do you like them to say it?",
+      "tl": "Kapag namimiss ka ng isang tao, paano mo gustong ipaalam niya ito?"
+    },
+    {
+      "tag": "love",
+      "en": "Which song reminds you of being loved by someone?",
+      "tl": "Anong kanta ang nagpapaalala sa iyo ng pagmamahal ng isang tao?"
+    },
+    {
+      "tag": "love",
+      "en": "What do you do when you miss someone but can't reach them?",
+      "tl": "Ano ang ginagawa mo kapag namimiss mo ang isang tao pero hindi mo siya makausap?"
+    },
+    {
+      "tag": "love",
+      "en": "How does it feel when someone remembers a tiny detail about you?",
+      "tl": "Anong pakiramdam kapag may nakakaalala ng maliit na detalye tungkol sa iyo?"
+    },
+    {
+      "tag": "love",
+      "en": "Who taught you the most about loving someone patiently?",
+      "tl": "Sino ang nagturo sa iyo ng pinakamarami tungkol sa pagmamahal nang may pasensya?"
+    },
+    {
+      "tag": "trust",
+      "en": "What small act makes you trust someone a little more?",
+      "tl": "Anong maliit na gawa ang nagdadagdag ng tiwala mo sa isang tao?"
+    },
+    {
+      "tag": "trust",
+      "en": "Have you ever trusted someone before they earned it?",
+      "tl": "Naranasan mo na bang magtiwala sa isang tao bago pa niya ito mapatunayan?"
+    },
+    {
+      "tag": "trust",
+      "en": "When someone breaks your trust, what helps you decide to stay?",
+      "tl": "Kapag nasira ang tiwala mo sa isang tao, ano ang tumutulong para pumili kang manatili?"
+    },
+    {
+      "tag": "trust",
+      "en": "How do you rebuild trust after a really bad week?",
+      "tl": "Paano mo muling itinatayo ang tiwala pagkatapos ng isang matinding linggo?"
+    },
+    {
+      "tag": "trust",
+      "en": "Which secret is safe with only one person you know?",
+      "tl": "Anong lihim ang ligtas lang sa iisang taong kilala mo?"
+    },
+    {
+      "tag": "trust",
+      "en": "What tells you someone will keep their word?",
+      "tl": "Ano ang senyales sa iyo na tutuparin ng isang tao ang sinabi niya?"
+    },
+    {
+      "tag": "trust",
+      "en": "What helps you open up to someone you barely know?",
+      "tl": "Ano ang tumutulong para magbukas ka sa isang taong hindi mo pa masyadong kilala?"
+    },
+    {
+      "tag": "trust",
+      "en": "How do you show someone you trust them with something important?",
+      "tl": "Paano mo ipinapakita sa isang tao na pinagkakatiwalaan mo siya sa isang mahalagang bagay?"
+    },
+    {
+      "tag": "trust",
+      "en": "What do you need to hear when trust feels shaky?",
+      "tl": "Anong kailangan mong marinig kapag nanghihina ang tiwala mo?"
+    },
+    {
+      "tag": "communication",
+      "en": "How do you bring up something awkward without starting a fight?",
+      "tl": "Paano mo sisimulan ang isang mahirap na usapan nang hindi nauuwi sa away?"
+    },
+    {
+      "tag": "communication",
+      "en": "When is silence more helpful than talking things through?",
+      "tl": "Kailan mas nakakatulong ang tahimik kaysa sa pag-uusap?"
+    },
+    {
+      "tag": "communication",
+      "en": "Which question do you wish you had asked sooner?",
+      "tl": "Anong tanong ang pinagsisisihan mong hindi mo agad naitanong?"
+    },
+    {
+      "tag": "communication",
+      "en": "How do you check in with someone without sounding nosy?",
+      "tl": "Paano mo kinukumusta ang isang tao nang hindi mukhang nakikialam?"
+    },
+    {
+      "tag": "communication",
+      "en": "How do you ask for what you need without hinting?",
+      "tl": "Paano ka humihingi ng kailangan mo nang hindi puro pahiwatig?"
+    },
+    {
+      "tag": "communication",
+      "en": "How do you tell someone bad news gently?",
+      "tl": "Paano mo sinasabi ang masamang balita sa isang tao nang mahinahon?"
+    },
+    {
+      "tag": "communication",
+      "en": "When do you prefer texting over a face-to-face conversation?",
+      "tl": "Kailan mas gusto mong mag-text kaysa mag-usap nang harapan?"
+    },
+    {
+      "tag": "communication",
+      "en": "What makes you shut down in the middle of a conversation?",
+      "tl": "Ano ang nagpapatahimik sa iyo sa gitna ng isang usapan?"
+    },
+    {
+      "tag": "communication",
+      "en": "How do you apologize when you're not sure what went wrong?",
+      "tl": "Paano ka nagso-sorry kapag hindi mo sure kung saan ka nagkamali?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What helps you stay calm when someone raises their voice?",
+      "tl": "Ano ang tumutulong para manatili kang kalmado kapag may nagtataas ng boses?"
+    },
+    {
+      "tag": "conflict",
+      "en": "How do you tell someone you need a break from arguing?",
+      "tl": "Paano mo sasabihin sa isang tao na kailangan mo muna ng pahinga sa away?"
+    },
+    {
+      "tag": "conflict",
+      "en": "Which argument taught you something useful about yourself?",
+      "tl": "Anong away ang nagturo sa iyo ng kapaki-pakinabang na bagay tungkol sa sarili mo?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What do you do when an apology feels incomplete?",
+      "tl": "Ano ang ginagawa mo kapag parang kulang ang isang paghingi ng tawad?"
+    },
+    {
+      "tag": "conflict",
+      "en": "When you disagree, how do you keep the other person's dignity?",
+      "tl": "Kapag hindi kayo magkasundo, paano mo pinapanatili ang dignidad ng kabilang panig?"
+    },
+    {
+      "tag": "conflict",
+      "en": "Who do you go to after a fight, and what do they say?",
+      "tl": "Kanino ka pumupunta pagkatapos ng away, at ano ang sinasabi nila?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What is worth arguing about, and what is not?",
+      "tl": "Anong bagay ang sulit pag-awayan, at ano ang hindi?"
+    },
+    {
+      "tag": "conflict",
+      "en": "How do you make up without pretending nothing happened?",
+      "tl": "Paano kayo nagbabati nang hindi nagpapanggap na walang nangyari?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What do you wish people understood about how you handle anger?",
+      "tl": "Anong gusto mong maintindihan ng iba tungkol sa kung paano ka nagagalit?"
+    },
+    {
+      "tag": "future",
+      "en": "What would you want to celebrate together next year?",
+      "tl": "Anong bagay ang gusto mong ipagdiwang ninyong dalawa sa susunod na taon?"
+    },
+    {
+      "tag": "future",
+      "en": "How do you know a relationship has real long-term potential?",
+      "tl": "Paano mo nalalaman na may tunay na pangmatagalang potensyal ang isang relasyon?"
+    },
+    {
+      "tag": "future",
+      "en": "What do you want to be doing together ten summers from now?",
+      "tl": "Ano ang gusto mong ginagawa ninyo pagkalipas ng sampung tag-init?"
+    },
+    {
+      "tag": "future",
+      "en": "Which dream would you share with a partner first?",
+      "tl": "Anong pangarap ang una mong i-share sa isang partner?"
+    },
+    {
+      "tag": "future",
+      "en": "What kind of home do you hope to build someday?",
+      "tl": "Anong klaseng tahanan ang pangarap mong itayo balang araw?"
+    },
+    {
+      "tag": "future",
+      "en": "How do you picture growing old with someone?",
+      "tl": "Paano mo ini-imagine ang pagtanda kasama ng isang tao?"
+    },
+    {
+      "tag": "future",
+      "en": "What plans do you keep putting off until life calms down?",
+      "tl": "Anong mga plano ang lagi mong ipinagpapaliban hanggang kumalma ang buhay?"
+    },
+    {
+      "tag": "future",
+      "en": "Which version of yourself do you want your partner to meet?",
+      "tl": "Anong bersyon ng sarili mo ang gusto mong makilala ng partner mo?"
+    },
+    {
+      "tag": "future",
+      "en": "What would you want to save for together as a couple?",
+      "tl": "Anong bagay ang gusto mong ipunin para sa inyong dalawa?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "When did you last laugh until you cried with someone?",
+      "tl": "Kailan ka huling natawa hanggang mapaluha kasama ng isang tao?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "What tiny ritual makes you feel close at the end of the day?",
+      "tl": "Anong maliit na gawi ang nagpapalapit sa iyo sa dulo ng araw?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "How do you comfort someone without saying a word?",
+      "tl": "Paano mo inaalo ang isang tao nang walang sinasabi?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "Which small thing do you notice first about someone you like?",
+      "tl": "Anong maliit na bagay ang una mong napapansin sa taong gusto mo?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "What makes a long car ride with someone feel short?",
+      "tl": "Ano ang nagpaparamdam na mabilis lang ang mahabang byahe kasama ng isang tao?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "When does a hug say more than a long talk?",
+      "tl": "Kailan mas maraming sinasabi ang isang yakap kaysa sa mahabang usapan?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "Who is the first person you call with good news?",
+      "tl": "Sino ang unang taong tinatawagan mo kapag may magandang balita?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "What do you miss about someone you don't see often?",
+      "tl": "Ano ang namimiss mo sa isang taong hindi mo madalas makita?"
+    },
+    {
+      "tag": "intimacy",
+      "en": "How do you show someone you're thinking of them today?",
+      "tl": "Paano mo ipinapakita sa isang tao na naalala mo siya ngayong araw?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "How do you protect your energy around draining people?",
+      "tl": "Paano mo pinoprotektahan ang energy mo sa mga taong nakakapagod?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "When is it okay to keep something private in a relationship?",
+      "tl": "Kailan okay lang panatilihing pribado ang isang bagay sa isang relasyon?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "What do you do when someone crosses a line you set?",
+      "tl": "Ano ang ginagawa mo kapag may tumawid sa linyang itinakda mo?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "How do you tell a friend you need space without hurting them?",
+      "tl": "Paano mo sasabihin sa kaibigan mo na kailangan mo ng space nang hindi siya nasasaktan?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "What is one favor you would rather decline politely?",
+      "tl": "Anong pabor ang mas gusto mong tanggihan nang magalang?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "What makes you uncomfortable even when everyone else is fine?",
+      "tl": "Ano ang nagpaparamdam sa iyo na hindi komportable kahit okay naman sa iba?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "How do you keep your own dreams alive inside a relationship?",
+      "tl": "Paano mo pinapanatiling buhay ang sarili mong pangarap sa loob ng isang relasyon?"
+    },
+    {
+      "tag": "boundaries",
+      "en": "What do you say when someone asks for too much of your time?",
+      "tl": "Ano ang sinasabi mo kapag may humihingi ng sobrang oras mo?"
+    },
+    {
+      "tag": "fun",
+      "en": "What would your perfect lazy afternoon together look like?",
+      "tl": "Ano ang itsura ng perpektong tamad na hapon ninyong dalawa?"
+    },
+    {
+      "tag": "fun",
+      "en": "Which snack would you two share on a long drive?",
+      "tl": "Anong meryenda ang paghahatian ninyong dalawa sa mahabang byahe?"
+    },
+    {
+      "tag": "fun",
+      "en": "What silly competition would you start with your partner?",
+      "tl": "Anong kalokohang paligsahan ang sisimulan mo kasama ng partner mo?"
+    },
+    {
+      "tag": "fun",
+      "en": "How would you describe your ideal weekend with someone you love?",
+      "tl": "Paano mo ilalarawan ang ideal na weekend kasama ng taong mahal mo?"
+    },
+    {
+      "tag": "fun",
+      "en": "Which movie would you watch again just to see them laugh?",
+      "tl": "Anong pelikula ang panonoorin mo ulit para lang makita siyang tumawa?"
+    },
+    {
+      "tag": "fun",
+      "en": "What weird habit would you happily adopt from a partner?",
+      "tl": "Anong kakaibang ugali ang gagayahin mo nang masaya sa partner mo?"
+    },
+    {
+      "tag": "fun",
+      "en": "What would you plan for a surprise day off together?",
+      "tl": "Ano ang iplaplano mo para sa sorpresang day off ninyong dalawa?"
+    },
+    {
+      "tag": "fun",
+      "en": "What harmless prank would you pull on someone you love?",
+      "tl": "Anong birong hindi nakakasakit ang gagawin mo sa taong mahal mo?"
     }
   ]
 }

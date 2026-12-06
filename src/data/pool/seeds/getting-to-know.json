@@ -241,6 +241,1106 @@
       "tag": "taste",
       "en": "What is a drink that fits your mood today?",
       "tl": "Anong inumin ang bagay sa mood mo ngayon?"
+    },
+    {
+      "tag": "self",
+      "en": "Which part of your daily routine would you refuse to give up?",
+      "tl": "Aling bahagi ng araw-araw mong routine ang ayaw mong isuko?"
+    },
+    {
+      "tag": "self",
+      "en": "How do you usually recharge after a long week?",
+      "tl": "Paano ka karaniwang nagre-recharge pagkatapos ng mahabang linggo?"
+    },
+    {
+      "tag": "self",
+      "en": "What do people usually get wrong about you at first?",
+      "tl": "Ano ang madalas na maling akala ng mga tao sa iyo sa simula?"
+    },
+    {
+      "tag": "self",
+      "en": "When was the last time you felt genuinely proud of yourself?",
+      "tl": "Kailan ka huling nakaramdam ng tunay na pagmamalaki sa sarili mo?"
+    },
+    {
+      "tag": "self",
+      "en": "Which version of yourself do you like the most?",
+      "tl": "Aling bersyon ng sarili mo ang pinakagusto mo?"
+    },
+    {
+      "tag": "self",
+      "en": "How do you handle being the newest person in a room?",
+      "tl": "Paano mo hinaharap ang pagiging bago sa isang grupo?"
+    },
+    {
+      "tag": "self",
+      "en": "What kind of compliment means the most to you?",
+      "tl": "Anong uri ng papuri ang pinakamahalaga sa iyo?"
+    },
+    {
+      "tag": "self",
+      "en": "In what situations do you talk the most?",
+      "tl": "Sa anong mga sitwasyon ka pinakamadaldal?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you do when you need to think clearly?",
+      "tl": "Ano ang ginagawa mo kapag kailangan mong mag-isip nang malinaw?"
+    },
+    {
+      "tag": "self",
+      "en": "Which household chore do you secretly enjoy doing?",
+      "tl": "Aling gawaing bahay ang tahimik mong kinagigiliwan?"
+    },
+    {
+      "tag": "self",
+      "en": "What makes you trust a new person so quickly?",
+      "tl": "Ano ang nagpapabilis ng tiwala mo sa isang bagong tao?"
+    },
+    {
+      "tag": "self",
+      "en": "How would your closest friends describe your energy?",
+      "tl": "Paano ilalarawan ng pinakamalapit mong kaibigan ang energy mo?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you notice first when you enter a new place?",
+      "tl": "Ano ang una mong napapansin kapag pumapasok ka sa bagong lugar?"
+    },
+    {
+      "tag": "self",
+      "en": "Which small win from this week are you still smiling about?",
+      "tl": "Aling maliit na tagumpay ngayong linggo ang pinapangiti ka pa rin?"
+    },
+    {
+      "tag": "self",
+      "en": "How do you act when you are nervous?",
+      "tl": "Paano ka kumikilos kapag kinakabahan ka?"
+    },
+    {
+      "tag": "self",
+      "en": "Which part of your day do you protect no matter what?",
+      "tl": "Aling bahagi ng araw mo ang pinoprotektahan mo kahit ano pa?"
+    },
+    {
+      "tag": "self",
+      "en": "Do you think better in the morning or late at night?",
+      "tl": "Mas nakakapag-isip ka ba sa umaga o sa gabi?"
+    },
+    {
+      "tag": "self",
+      "en": "Which topic turns you into a completely different person?",
+      "tl": "Anong paksa ang nagpapabago ng todo sa ugali mo?"
+    },
+    {
+      "tag": "self",
+      "en": "Which of your habits took the longest to build?",
+      "tl": "Aling ugali mo ang pinakamatagal mong binuo?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you do when a plan suddenly falls apart?",
+      "tl": "Ano ang ginagawa mo kapag biglang nasira ang plano?"
+    },
+    {
+      "tag": "self",
+      "en": "How do you show someone that you care?",
+      "tl": "Paano mo ipinapakita sa isang tao na may pakialam ka?"
+    },
+    {
+      "tag": "self",
+      "en": "When during the day do you feel the most creative?",
+      "tl": "Kailan sa isang araw ka pinakamalikhain?"
+    },
+    {
+      "tag": "self",
+      "en": "What kind of day makes you feel most accomplished?",
+      "tl": "Anong klaseng araw ang nagpaparamdam sa iyo na marami kang nagawa?"
+    },
+    {
+      "tag": "self",
+      "en": "Which part of your personality surprises new friends the most?",
+      "tl": "Aling bahagi ng personalidad mo ang pinakanakakagulat sa mga bagong kaibigan?"
+    },
+    {
+      "tag": "self",
+      "en": "What helps you calm down when your mind is loud?",
+      "tl": "Ano ang tumutulong sa iyong kumalma kapag maingay ang isip mo?"
+    },
+    {
+      "tag": "self",
+      "en": "How do you know when something is already too much for you?",
+      "tl": "Paano mo nalalaman na sobra na ang isang bagay para sa iyo?"
+    },
+    {
+      "tag": "self",
+      "en": "Which compliment do you find hardest to accept?",
+      "tl": "Aling papuri ang pinakahirap mong tanggapin?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you usually do while waiting in line?",
+      "tl": "Ano ang karaniwan mong ginagawa habang nakapila?"
+    },
+    {
+      "tag": "self",
+      "en": "Which sound instantly tells you that you are home?",
+      "tl": "Aling tunog ang agad na nagsasabi sa iyo na nasa bahay ka na?"
+    },
+    {
+      "tag": "self",
+      "en": "How do you behave when nobody is watching?",
+      "tl": "Paano ka kumikilos kapag walang nakatingin?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you keep in your bag that says a lot about you?",
+      "tl": "Ano ang laman ng bag mo na maraming sinasabi tungkol sa iyo?"
+    },
+    {
+      "tag": "self",
+      "en": "Which season brings out the best in you?",
+      "tl": "Aling panahon ang naglalabas ng pinakamagandang ikaw?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you do differently now compared to five years ago?",
+      "tl": "Ano ang iba mong ginagawa ngayon kumpara noong limang taon na ang nakalipas?"
+    },
+    {
+      "tag": "self",
+      "en": "When you are in a new city, where do you go first?",
+      "tl": "Kapag nasa bagong lungsod ka, saan ka unang pumupunta?"
+    },
+    {
+      "tag": "self",
+      "en": "Which kind of message makes you reply the fastest?",
+      "tl": "Anong uri ng mensahe ang pinakabilis mong sinasagot?"
+    },
+    {
+      "tag": "self",
+      "en": "Which part of your job or studies do you actually enjoy?",
+      "tl": "Aling bahagi ng trabaho o pag-aaral mo ang talagang kinagigiliwan mo?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a day that started badly but ended really well?",
+      "tl": "Anong araw ang nagsimulang masama pero natapos nang maayos?"
+    },
+    {
+      "tag": "story",
+      "en": "What is the most random thing that ever happened to you?",
+      "tl": "Ano ang pinaka-random na pangyayari sa buhay mo?"
+    },
+    {
+      "tag": "story",
+      "en": "Which teacher from your past still comes up in conversation?",
+      "tl": "Aling teacher mo dati ang hanggang ngayon ay nababanggit mo?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a mistake that turned out to be a blessing?",
+      "tl": "Anong pagkakamali ang naging biyaya pala?"
+    },
+    {
+      "tag": "story",
+      "en": "What is the bravest thing you have done so far?",
+      "tl": "Ano ang pinakamatapang na nagawa mo hanggang ngayon?"
+    },
+    {
+      "tag": "story",
+      "en": "How did you meet the friend you have known the longest?",
+      "tl": "Paano mo nakilala ang kaibigan mong pinakamatagal mo nang kilala?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a moment when you laughed until you cried?",
+      "tl": "Anong sandali ang natawa ka hanggang sa umiyak ka?"
+    },
+    {
+      "tag": "story",
+      "en": "What is the strangest job you have ever tried?",
+      "tl": "Ano ang pinakakakaibang trabahong nasubukan mo?"
+    },
+    {
+      "tag": "story",
+      "en": "When did you last do something for the very first time?",
+      "tl": "Kailan ka huling gumawa ng isang bagay sa unang pagkakataon?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a place from your childhood that no longer exists?",
+      "tl": "Anong lugar noong bata ka ang wala na ngayon?"
+    },
+    {
+      "tag": "story",
+      "en": "What is the best surprise anyone has ever planned for you?",
+      "tl": "Ano ang pinakamagandang sorpresa na inihanda ng iba para sa iyo?"
+    },
+    {
+      "tag": "story",
+      "en": "Which ordinary day do you wish you could live again?",
+      "tl": "Aling karaniwang araw ang gusto mong balikan?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a risk you took that changed your direction?",
+      "tl": "Anong panganib ang hinarap mo na nagbago ng direksyon mo?"
+    },
+    {
+      "tag": "story",
+      "en": "What is the funniest misunderstanding you have ever had?",
+      "tl": "Ano ang pinakanakakatawang hindi pagkakaintindihan mo?"
+    },
+    {
+      "tag": "story",
+      "en": "How did you get your very first paycheck?",
+      "tl": "Paano mo nakuha ang pinakaunang sweldo mo?"
+    },
+    {
+      "tag": "story",
+      "en": "What is something you once quit and later regretted?",
+      "tl": "Anong bagay ang tinigil mo at pinagsisihan mo?"
+    },
+    {
+      "tag": "story",
+      "en": "Which stranger from your past do you still remember?",
+      "tl": "Aling estranghero mula sa nakaraan mo ang naaalala mo pa?"
+    },
+    {
+      "tag": "story",
+      "en": "What is the longest you have ever stayed awake?",
+      "tl": "Ano ang pinakamatagal na panahon na gising ka?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a small decision that completely changed your life?",
+      "tl": "Anong maliit na desisyon ang lubos na nagbago ng buhay mo?"
+    },
+    {
+      "tag": "story",
+      "en": "Which family member taught you something without meaning to?",
+      "tl": "Aling kapamilya mo ang may itinuro sa iyo nang hindi sinasadya?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a trip that did not go as planned?",
+      "tl": "Anong biyahe ang hindi naging ayon sa plano?"
+    },
+    {
+      "tag": "story",
+      "en": "When did you last feel like a complete beginner?",
+      "tl": "Kailan ka huling nakaramdam na baguhan na baguhan ka?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a gift you received that you still use?",
+      "tl": "Anong regalong natanggap mo ang gamit mo pa rin?"
+    },
+    {
+      "tag": "story",
+      "en": "What is the most embarrassing thing you did at school?",
+      "tl": "Ano ang pinakanakakahiyang bagay na ginawa mo sa school?"
+    },
+    {
+      "tag": "story",
+      "en": "Which song brings back a very specific memory for you?",
+      "tl": "Aling kanta ang nagpapaalala sa iyo ng isang partikular na alaala?"
+    },
+    {
+      "tag": "story",
+      "en": "What is a moment when a stranger was kind to you?",
+      "tl": "Anong sandali ang naging mabait sa iyo ang isang estranghero?"
+    },
+    {
+      "tag": "story",
+      "en": "How did you celebrate your most recent birthday?",
+      "tl": "Paano mo sini-celebrate ang huling kaarawan mo?"
+    },
+    {
+      "tag": "story",
+      "en": "What is the oldest thing you still own?",
+      "tl": "Ano ang pinakamatagal nang bagay na pag-aari mo?"
+    },
+    {
+      "tag": "story",
+      "en": "What is something you did that your younger self would love?",
+      "tl": "Anong bagay ang ginawa mo na magugustuhan ng mas bata mong sarili?"
+    },
+    {
+      "tag": "story",
+      "en": "Which trip taught you the most about yourself?",
+      "tl": "Aling biyahe ang pinakamaraming itinuro sa iyo tungkol sa sarili mo?"
+    },
+    {
+      "tag": "story",
+      "en": "What is the first big purchase you ever saved up for?",
+      "tl": "Ano ang unang malaking bagay na pinag-ipunan mo?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which three songs would you play in the car right now?",
+      "tl": "Aling tatlong kanta ang papatugtugin mo sa kotse ngayon?"
+    },
+    {
+      "tag": "taste",
+      "en": "What kind of breakfast do you actually look forward to?",
+      "tl": "Anong almusal ang talagang hinihintay mo?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which street food do you always stop for?",
+      "tl": "Aling street food ang laging pinapara mo?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which show do you turn on just for the background noise?",
+      "tl": "Aling show ang binubuksan mo para lang may ingay sa likod?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which local dish do you order when you miss home?",
+      "tl": "Aling pagkain ang ino-order mo kapag namimiss mo ang bahay?"
+    },
+    {
+      "tag": "taste",
+      "en": "What kind of coffee do you make for yourself?",
+      "tl": "Anong klaseng kape ang madalas mong timplahin para sa sarili mo?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which app do you open without even thinking?",
+      "tl": "Aling app ang binubuksan mo nang walang iniisip?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which smell from your childhood kitchen can you still recall?",
+      "tl": "Aling amoy sa kusina ng bahay niyo noong bata ka ang hindi mo makalimutan?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which movie do you keep quoting in conversations?",
+      "tl": "Aling pelikula ang paulit-ulit mong sinisipi sa usapan?"
+    },
+    {
+      "tag": "taste",
+      "en": "What kind of music do you play when you clean?",
+      "tl": "Anong klaseng musika ang pinapatugtog mo kapag naglilinis ka?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which dessert do you always make room for?",
+      "tl": "Aling dessert ang lagi mong binibigyan ng espasyo?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which place do you love to eat at alone?",
+      "tl": "Aling lugar ang gustong-gusto mong kainan nang mag-isa?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which hobby of yours surprised you when you started it?",
+      "tl": "Aling hobby mo ang nakagulat sa iyo noong sinimulan mo?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which book do you bring on a long trip?",
+      "tl": "Aling libro ang dinadala mo sa mahabang biyahe?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which drink do you always associate with celebrations?",
+      "tl": "Aling inumin ang lagi mong iniuugnay sa mga selebrasyon?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is a dish you can cook without measuring anything?",
+      "tl": "Anong ulam ang kaya mong lutuin nang walang sukat?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which childhood snack do you still buy sometimes?",
+      "tl": "Aling meryenda noong bata ka ang binibili mo pa rin paminsan-minsan?"
+    },
+    {
+      "tag": "taste",
+      "en": "What kind of weather makes you want to stay in bed?",
+      "tl": "Anong klaseng panahon ang gusto mong manatili sa kama?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which artist would you love to see live someday?",
+      "tl": "Aling artist ang gustong-gusto mong mapanood nang live?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is a food you hated as a kid but love now?",
+      "tl": "Anong pagkain ang inayawan mo noong bata pero gusto mo na ngayon?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which room in your home do you spend the most time in?",
+      "tl": "Aling kwarto sa bahay niyo ang pinakamatagal kang nandoon?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which gift do you enjoy giving the most?",
+      "tl": "Aling regalo ang pinakagusto mong ibigay?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which show or movie always makes you cry?",
+      "tl": "Aling show o pelikula ang laging nagpapatulo ng luha mo?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is a simple meal you would cook for a friend?",
+      "tl": "Anong simpleng pagkain ang iluluto mo para sa kaibigan?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which local festival do you enjoy the most?",
+      "tl": "Aling pista o festival sa lugar niyo ang pinakagusto mo?"
+    },
+    {
+      "tag": "taste",
+      "en": "What is a sound you could listen to all day?",
+      "tl": "Anong tunog ang kaya mong pakinggan buong araw?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which place in your city do you take visitors first?",
+      "tl": "Aling lugar sa lungsod mo ang unang ipinapakita mo sa bisita?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which kind of sandwich do you make when you are lazy?",
+      "tl": "Aling sandwich ang ginagawa mo kapag tinatamad ka?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which board game or card game do you always win?",
+      "tl": "Aling board game o card game ang lagi mong panalo?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which pair of shoes do you wear almost every day?",
+      "tl": "Aling sapatos ang halos araw-araw mong suot?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which hobby do you enjoy more when you are alone?",
+      "tl": "Aling hobby ang mas kinagigiliwan mo kapag mag-isa ka?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which snack do you always keep at your desk?",
+      "tl": "Aling meryenda ang laging nasa mesa mo?"
+    },
+    {
+      "tag": "dreams",
+      "en": "Which ambition have you quietly kept since childhood?",
+      "tl": "Aling pangarap ang tahimik mong iningatan mula pagkabata?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What kind of business would you open if you could?",
+      "tl": "Anong klaseng negosyo ang bubuksan mo kung kaya mo?"
+    },
+    {
+      "tag": "dreams",
+      "en": "Where do you imagine living ten years from now?",
+      "tl": "Saan mo naiisip manirahan sampung taon mula ngayon?"
+    },
+    {
+      "tag": "dreams",
+      "en": "Which language would you study if time were free?",
+      "tl": "Aling wika ang pag-aaralan mo kung walang problema ang oras?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Which little thing do you always fix before leaving a room?",
+      "tl": "Aling maliit na bagay ang inaayos mo bago umalis ng kwarto?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What do you always check twice before going out?",
+      "tl": "Ano ang laging dalawang beses mong tinitignan bago lumabas?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Which word or phrase do you say way too often?",
+      "tl": "Aling salita o parirala ang sobra mong nasasabi?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What do you do when a song gets stuck in your head?",
+      "tl": "Ano ang ginagawa mo kapag may kantang stuck sa isip mo?"
+    },
+    {
+      "tag": "values",
+      "en": "Which principle do you try to teach by example?",
+      "tl": "Aling prinsipyo ang sinusubukan mong ituro sa pamamagitan ng halimbawa?"
+    },
+    {
+      "tag": "values",
+      "en": "What does a good apology sound like to you?",
+      "tl": "Ano ang dating ng isang tunay na paghingi ng tawad para sa iyo?"
+    },
+    {
+      "tag": "values",
+      "en": "Which kind of honesty matters the most to you?",
+      "tl": "Aling uri ng katapatan ang pinakamahalaga sa iyo?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What have you been putting off because the timing never feels right?",
+      "tl": "Anong bagay ang paulit-ulit mong pinagpapaliban kasi pakiramdam mo hindi pa tamang panahon?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What does your ideal ordinary Tuesday look like in five years?",
+      "tl": "Ano ang itsura ng ideal na ordinaryong Martes mo limang taon mula ngayon?"
+    },
+    {
+      "tag": "dreams",
+      "en": "Which dream would you like to start working on this month?",
+      "tl": "Anong pangarap ang gusto mong simulan ngayong buwan?"
+    },
+    {
+      "tag": "dreams",
+      "en": "If you had a free year and no obligations, how would you spend it?",
+      "tl": "Kung may isang taon kang walang obligasyon, paano mo iyon gagastusin?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What do you dream of doing together with your family someday?",
+      "tl": "Anong pangarap ang gusto mong gawin kasama ng pamilya mo balang araw?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What kind of work would you happily do even if nobody paid you?",
+      "tl": "Anong klaseng trabaho ang gagawin mo nang masaya kahit walang magbabayad sa iyo?"
+    },
+    {
+      "tag": "dreams",
+      "en": "Where would you love to celebrate your fiftieth birthday?",
+      "tl": "Saan mo gustong magdiwang ng ika-limampung kaarawan mo?"
+    },
+    {
+      "tag": "dreams",
+      "en": "Which goal would you most like to reach within five years?",
+      "tl": "Anong layunin ang pinakagusto mong maabot sa loob ng limang taon?"
+    },
+    {
+      "tag": "dreams",
+      "en": "If you could master one craft in a year, which would you pick?",
+      "tl": "Kung bibigyan ka ng isang taon para maging eksperto sa isang bagay, ano ang pipiliin mo?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What kind of home do you picture yourself living in someday?",
+      "tl": "Anong klaseng bahay ang nakikita mong tinitirhan mo balang araw?"
+    },
+    {
+      "tag": "dreams",
+      "en": "How do you want your life to look when you turn sixty?",
+      "tl": "Paano mo gustong magmukha ang buhay mo pagdating ng 60?"
+    },
+    {
+      "tag": "dreams",
+      "en": "Which place in the Philippines do you most want to visit first?",
+      "tl": "Anong lugar sa Pilipinas ang una mong gustong puntahan?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What would surprise your younger self about the person you are now?",
+      "tl": "Ano kaya ang ikagugulat ng mas bata mong sarili sa taong ikaw ngayon?"
+    },
+    {
+      "tag": "dreams",
+      "en": "Is there a dream you set aside that you would like to revisit?",
+      "tl": "May pangarap ka bang isinantabi na gusto mong balikan?"
+    },
+    {
+      "tag": "dreams",
+      "en": "Is there a business or project you would love to start someday?",
+      "tl": "May negosyo o proyekto ka bang gustong simulan balang araw?"
+    },
+    {
+      "tag": "dreams",
+      "en": "If you taught a class, what subject would you want to teach?",
+      "tl": "Kung magtuturo ka ng klase, anong subject ang gusto mong ituro?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What kind of difference do you hope to leave behind?",
+      "tl": "Anong klaseng pagbabago ang gusto mong iwan sa mundo?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What would you do if you had to start over in a new city?",
+      "tl": "Ano ang gagawin mo kung kailangan mong magsimula ulit sa isang bagong lungsod?"
+    },
+    {
+      "tag": "dreams",
+      "en": "If you could live one year in another country, where would you go?",
+      "tl": "Kung makakatira ka ng isang taon sa ibang bansa, saan ka pupunta?"
+    },
+    {
+      "tag": "dreams",
+      "en": "Which dream of yours makes you excited to get up in the morning?",
+      "tl": "Anong pangarap mo ang nagpapasigla sa iyo para bumangon tuwing umaga?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What would you grow if you had a small garden of your own?",
+      "tl": "Ano ang itatanim mo kung may sarili kang maliit na hardin?"
+    },
+    {
+      "tag": "dreams",
+      "en": "If work gave you a month off, what would you finally do?",
+      "tl": "Kung bibigyan ka ng isang buwang bakasyon sa trabaho, ano ang gagawin mo sa wakas?"
+    },
+    {
+      "tag": "dreams",
+      "en": "How would you describe a good life if money did not matter?",
+      "tl": "Paano mo ilalarawan ang magandang buhay kung hindi mahalaga ang pera?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What story or book would you like to write someday?",
+      "tl": "Anong kuwento o libro ang gusto mong isulat balang araw?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What small change would make your neighborhood a nicer place?",
+      "tl": "Anong maliit na pagbabago ang magpapaganda sa lugar ninyo?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What would you like to teach the children in your family?",
+      "tl": "Ano ang gusto mong ituro sa mga bata sa pamilya mo?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What do you hope to be doing on a random weekend ten years from now?",
+      "tl": "Ano ang gusto mong ginagawa mo sa isang ordinaryong weekend sampung taon mula ngayon?"
+    },
+    {
+      "tag": "dreams",
+      "en": "If you opened a small shop, what would you sell?",
+      "tl": "Kung magbubukas ka ng maliit na tindahan, ano ang ibebenta mo?"
+    },
+    {
+      "tag": "dreams",
+      "en": "Which language would you love to speak fluently one day?",
+      "tl": "Anong wika ang pangarap mong masalita nang matatas balang araw?"
+    },
+    {
+      "tag": "dreams",
+      "en": "What adventure do you want to have before you reach forty?",
+      "tl": "Anong adventure ang gusto mong maranasan bago ka mag-40?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What strange thing do you do when you are home alone?",
+      "tl": "Anong kakaibang ginagawa mo kapag mag-isa ka lang sa bahay?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Do you ever talk to yourself when you are thinking hard?",
+      "tl": "Kinakausap mo ba ang sarili mo kapag malalim ang iniisip mo?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What small things around you do you find yourself counting?",
+      "tl": "Anong maliliit na bagay sa paligid mo ang napapabilang mo?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Is there a smell or sound you enjoy more than you should?",
+      "tl": "May amoy o tunog ka bang mas nagugustuhan kaysa dapat?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Which fast food order do you almost never change?",
+      "tl": "Anong order mo sa fast food ang halos hindi mo binabago?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Do you have a strict way of arranging things on your desk?",
+      "tl": "May mahigpit ka bang paraan ng pag-aayos ng gamit sa mesa mo?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What do you usually do when you cannot fall asleep?",
+      "tl": "Ano ang madalas mong gawin kapag hindi ka makatulog?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What is the first thing you check when you enter a hotel room?",
+      "tl": "Ano ang unang tinitignan mo pagpasok sa hotel room?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Which food do you eat in a way other people find odd?",
+      "tl": "Anong pagkain ang kinakain mo sa paraang kakaiba para sa iba?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Which chore do you find weirdly satisfying?",
+      "tl": "Aling gawaing bahay ang kakaibang nagpapasaya sa iyo?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What do you always double-check before leaving the house?",
+      "tl": "Ano ang lagi mong sinasuri muli bago umalis ng bahay?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Do you rehearse conversations in your head before they happen?",
+      "tl": "Nag-eensayo ka ba ng usapan sa isip mo bago ito mangyari?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Which habit of yours did you clearly inherit from a parent?",
+      "tl": "Anong ugali mo ang malinaw na namana mo sa magulang mo?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Do you have a silly fear that you have never outgrown?",
+      "tl": "May kalokohang takot ka bang hanggang ngayon hindi mo pa rin nalalampasan?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What do you do with yourself while waiting in a long line?",
+      "tl": "Ano ang ginagawa mo habang nakapila nang matagal?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Do you always sit in the same spot when you get the chance?",
+      "tl": "Lagi ka bang nakaupo sa parehong lugar kapag may pagkakataon?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Which song do you sing when nobody else can hear you?",
+      "tl": "Anong kanta ang kinakanta mo kapag walang ibang nakakarinig?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Do you have a ritual before starting something important?",
+      "tl": "May ritwal ka ba bago magsimula ng isang mahalagang bagay?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What is the thing you forget most often, no matter what?",
+      "tl": "Anong bagay ang pinakamadalas mong makalimutan, kahit anong gawin mo?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Do you give names to your plants, cars, or gadgets?",
+      "tl": "Binibigyan mo ba ng pangalan ang mga halaman, kotse, o gadget mo?"
+    },
+    {
+      "tag": "quirks",
+      "en": "How do you get a song out of your head?",
+      "tl": "Paano mo pinapaalis ang kantang stuck sa isip mo?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What do you imagine right before you finally fall asleep?",
+      "tl": "Ano ang iniimagine mo bago ka tuluyang makatulog?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Do you peek at the ending of a book before finishing it?",
+      "tl": "Tinitingnan mo ba ang ending ng libro bago mo ito matapos?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Which notifications do you drop everything to open?",
+      "tl": "Anong notification ang agad mong binubuksan kahit may ginagawa ka?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Is there a habit you picked up from a close friend?",
+      "tl": "May ugali ka bang nakuha mo sa isang matalik na kaibigan?"
+    },
+    {
+      "tag": "quirks",
+      "en": "What do you do with yourself when you realize you are lost?",
+      "tl": "Ano ang ginagawa mo kapag napansin mong naliligaw ka na?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Do you have a lucky number or object that you trust?",
+      "tl": "May lucky number o bagay ka bang pinaniniwalaan?"
+    },
+    {
+      "tag": "quirks",
+      "en": "Which everyday sound do you notice more than other people?",
+      "tl": "Anong tunog sa araw-araw ang mas napapansin mo kaysa sa iba?"
+    },
+    {
+      "tag": "values",
+      "en": "What is the most important lesson work has taught you?",
+      "tl": "Ano ang pinakamahalagang aral na itinuro sa iyo ng trabaho?"
+    },
+    {
+      "tag": "values",
+      "en": "How do you decide when someone deserves your forgiveness?",
+      "tl": "Paano ka nagpapasya kung kailan dapat mong patawarin ang isang tao?"
+    },
+    {
+      "tag": "values",
+      "en": "What kind of wrong are you unable to let slide?",
+      "tl": "Anong klaseng mali ang hindi mo kayang palampasin?"
+    },
+    {
+      "tag": "values",
+      "en": "How would you like to be remembered by the people you love?",
+      "tl": "Paano mo gustong maalala ka ng mga taong mahal mo?"
+    },
+    {
+      "tag": "values",
+      "en": "What kind of kindness matters most to you in a person?",
+      "tl": "Anong klaseng kabaitan ang pinakamahalaga sa iyo sa isang tao?"
+    },
+    {
+      "tag": "values",
+      "en": "When do you think it is okay to break a promise?",
+      "tl": "Kailan mo iniisip na okay lang sumira ng pangako?"
+    },
+    {
+      "tag": "values",
+      "en": "What belief would you defend even if you stood alone?",
+      "tl": "Anong paniniwala ang ipagtatanggol mo kahit mag-isa ka lang?"
+    },
+    {
+      "tag": "values",
+      "en": "What does respect look like in ordinary, everyday moments?",
+      "tl": "Ano ang itsura ng respeto sa mga ordinaryong sandali?"
+    },
+    {
+      "tag": "values",
+      "en": "What small act of kindness do you try to do often?",
+      "tl": "Anong maliit na kabaitan ang madalas mong sinisikap gawin?"
+    },
+    {
+      "tag": "values",
+      "en": "How do you show someone you care without using words?",
+      "tl": "Paano mo ipinapakita sa isang tao na may malasakit ka nang walang salita?"
+    },
+    {
+      "tag": "values",
+      "en": "Which principle are you unwilling to trade for money?",
+      "tl": "Anong prinsipyo ang ayaw mong ipagpalit sa pera?"
+    },
+    {
+      "tag": "values",
+      "en": "What is important enough to make you cancel other plans?",
+      "tl": "Anong bagay ang sapat na mahalaga para kanselahin mo ang ibang plano?"
+    },
+    {
+      "tag": "values",
+      "en": "What kind of person earns your trust quickly?",
+      "tl": "Anong klaseng tao ang mabilis makakuha ng tiwala mo?"
+    },
+    {
+      "tag": "values",
+      "en": "When is staying quiet kinder than telling the truth?",
+      "tl": "Kailan mas mabait ang manahimik kaysa magsabi ng totoo?"
+    },
+    {
+      "tag": "values",
+      "en": "What have you learned to value more as you got older?",
+      "tl": "Anong bagay ang lalo mong natutunang pahalagahan habang tumatanda ka?"
+    },
+    {
+      "tag": "values",
+      "en": "How do you handle it when you disagree with a close friend?",
+      "tl": "Paano mo hinaharap ang hindi pagkakasundo sa isang matalik na kaibigan?"
+    },
+    {
+      "tag": "values",
+      "en": "What kind of help comes most naturally to you?",
+      "tl": "Anong klaseng tulong ang pinakamadali mong ibigay?"
+    },
+    {
+      "tag": "values",
+      "en": "How do you keep your word when things become difficult?",
+      "tl": "Paano mo tinutupad ang salita mo kapag mahirap na ang sitwasyon?"
+    },
+    {
+      "tag": "values",
+      "en": "What will you not do even if everyone around you does it?",
+      "tl": "Anong bagay ang hindi mo gagawin kahit ginagawa na ito ng lahat?"
+    },
+    {
+      "tag": "values",
+      "en": "What does a sincere apology sound like to you?",
+      "tl": "Ano ang dating ng isang taos-pusong paghingi ng tawad para sa iyo?"
+    },
+    {
+      "tag": "values",
+      "en": "Which small courtesy do people forget most often?",
+      "tl": "Anong maliit na paggalang ang pinakamadalas kalimutan ng mga tao?"
+    },
+    {
+      "tag": "values",
+      "en": "When do you choose silence instead of arguing your point?",
+      "tl": "Kailan mo pinipiling manahimik kaysa ipaglaban ang punto mo?"
+    },
+    {
+      "tag": "values",
+      "en": "When do you give someone a second chance?",
+      "tl": "Kailan ka nagbibigay ng pangalawang pagkakataon sa isang tao?"
+    },
+    {
+      "tag": "values",
+      "en": "How do you treat someone who was unkind to you first?",
+      "tl": "Paano mo tinatrato ang isang taong hindi mabait sa iyo noong una?"
+    },
+    {
+      "tag": "values",
+      "en": "What legacy would you like to leave to your family?",
+      "tl": "Anong pamana ang gusto mong iwan sa pamilya mo?"
+    },
+    {
+      "tag": "values",
+      "en": "What do you feel you owe the people who helped you?",
+      "tl": "Ano sa tingin mo ang utang na loob mo sa mga taong tumulong sa iyo?"
+    },
+    {
+      "tag": "values",
+      "en": "What are you most grateful for on an ordinary day?",
+      "tl": "Ano ang pinakamalaki mong pasasalamat sa isang ordinaryong araw?"
+    },
+    {
+      "tag": "self",
+      "en": "What makes you feel safe when everything else is noisy?",
+      "tl": "Ano ang nagpaparamdam sa iyo na ligtas ka kapag maingay ang lahat?"
+    },
+    {
+      "tag": "self",
+      "en": "What helps you feel brave even when you are scared?",
+      "tl": "Ano ang tumutulong para maging matapang ka kahit natatakot ka?"
+    },
+    {
+      "tag": "self",
+      "en": "Which part of your day do you enjoy the most?",
+      "tl": "Anong parte ng araw mo ang pinakagusto mo?"
+    },
+    {
+      "tag": "self",
+      "en": "How do you recharge after a really long week?",
+      "tl": "Paano ka nagre-recharge pagkatapos ng napakahabang linggo?"
+    },
+    {
+      "tag": "self",
+      "en": "What helps you calm down fastest when you get stressed?",
+      "tl": "Ano ang pinakamabilis na tumutulong para kumalma ka kapag na-stress ka?"
+    },
+    {
+      "tag": "self",
+      "en": "Which side of you do only your close friends get to see?",
+      "tl": "Anong side mo ang nakikita lang ng mga matalik mong kaibigan?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you usually do when you feel overwhelmed?",
+      "tl": "Ano ang madalas mong gawin kapag sobra ang bigat ng pakiramdam mo?"
+    },
+    {
+      "tag": "self",
+      "en": "What small win are you still smiling about this week?",
+      "tl": "Anong maliit na panalo mo ngayong linggo ang pinapangiti ka pa rin kapag naaalala mo?"
+    },
+    {
+      "tag": "self",
+      "en": "How do you know when you are truly comfortable with someone?",
+      "tl": "Paano mo nalalaman na komportable ka na talaga sa isang tao?"
+    },
+    {
+      "tag": "self",
+      "en": "What do you do that instantly makes you feel like yourself?",
+      "tl": "Ano ang ginagawa mo na agad nagpaparamdam na ikaw na ikaw?"
+    },
+    {
+      "tag": "story",
+      "en": "What was the biggest change in your life last year?",
+      "tl": "Ano ang pinakamalaking pagbabago sa buhay mo noong nakaraang taon?"
+    },
+    {
+      "tag": "story",
+      "en": "Has a stranger ever helped you in a surprising way?",
+      "tl": "May estranghero na bang tumulong sa iyo sa isang nakakagulat na paraan?"
+    },
+    {
+      "tag": "story",
+      "en": "Which memory of yours always makes you laugh in the end?",
+      "tl": "Anong alaala mo ang laging nagpapatawa sa iyo pagdating sa huli?"
+    },
+    {
+      "tag": "story",
+      "en": "What is the boldest decision you have ever made?",
+      "tl": "Ano ang pinakamatapang na desisyon na nagawa mo?"
+    },
+    {
+      "tag": "story",
+      "en": "Which story about yourself do you tell friends most often?",
+      "tl": "Anong kuwento tungkol sa sarili mo ang pinakamadalas mong ikuwento sa mga kaibigan?"
+    },
+    {
+      "tag": "story",
+      "en": "When was the last time you genuinely surprised yourself?",
+      "tl": "Kailan ka huling nagulat sa sarili mo nang totoo?"
+    },
+    {
+      "tag": "story",
+      "en": "Where did you eat the most memorable meal of your life?",
+      "tl": "Saan mo natikman ang pagkain na hindi mo makakalimutan sa buhay mo?"
+    },
+    {
+      "tag": "story",
+      "en": "Which choice took your life somewhere you never expected?",
+      "tl": "Anong desisyon ang nagdala sa buhay mo sa lugar na hindi mo inaasahan?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which dish always shows up at every Filipino party?",
+      "tl": "Anong ulam ang laging nandoon sa bawat handaan?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which local dish would you recommend to a first-time visitor?",
+      "tl": "Anong lokal na pagkain ang irerekomenda mo sa isang taong ngayon lang bibisita dito?"
+    },
+    {
+      "tag": "taste",
+      "en": "What kind of music do you play when you are feeling low?",
+      "tl": "Anong klaseng musika ang pinapakinggan mo kapag malungkot ka?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which show do you put on when you are too tired to think?",
+      "tl": "Anong show ang pinapanood mo kapag masyado kang pagod para mag-isip?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which eatery in your city do you keep coming back to?",
+      "tl": "Anong kainan sa city mo ang paulit-ulit mong binabalikan?"
+    },
+    {
+      "tag": "taste",
+      "en": "Are you more of a morning person or a night owl?",
+      "tl": "Mas pang-umaga ka ba o mas gising ka sa gabi?"
+    },
+    {
+      "tag": "taste",
+      "en": "Which dessert can you never say no to?",
+      "tl": "Anong dessert ang hindi mo kayang tanggihan?"
     }
   ]
 }

@@ -216,6 +216,356 @@
       "tag": "playful",
       "en": "What is the best thing to do on a rainy day?",
       "tl": "Ano ang pinakamasarap na gawin kapag umuulan?"
+    },
+    {
+      "tag": "playful",
+      "en": "Which cartoon character would make the worst roommate?",
+      "tl": "Sinong cartoon character ang pinakamahirap maging kasama sa bahay?"
+    },
+    {
+      "tag": "games",
+      "en": "Which card game could you teach in one minute?",
+      "tl": "Aling card game ang kaya mong ituro sa isang minuto?"
+    },
+    {
+      "tag": "challenge",
+      "en": "How long could you go without checking your phone?",
+      "tl": "Gaano katagal mo kayang hindi tingnan ang phone mo?"
+    },
+    {
+      "tag": "silly",
+      "en": "What noise does your stomach make during a quiet meeting?",
+      "tl": "Anong tunog ang lumalabas sa tiyan mo kapag tahimik ang meeting?"
+    },
+    {
+      "tag": "imagination",
+      "en": "If your shoes could talk, what would they complain about?",
+      "tl": "Kung marunong magsalita ang sapatos mo, ano ang irereklamo niya?"
+    },
+    {
+      "tag": "competition",
+      "en": "Who in your family turns everything into a contest?",
+      "tl": "Sino sa pamilya mo ang laging ginagawang paligsahan ang lahat?"
+    },
+    {
+      "tag": "nostalgia",
+      "en": "Which childhood commercial do you still remember word for word?",
+      "tl": "Anong commercial noong bata ka ang kabisado mo pa rin hanggang ngayon?"
+    },
+    {
+      "tag": "silly",
+      "en": "Which animal looks funniest wearing a pair of pants?",
+      "tl": "Anong hayop ang pinakanakakatawa kapag nakasuot ng pantalon?"
+    },
+    {
+      "tag": "games",
+      "en": "Which game do you pull out when guests come over?",
+      "tl": "Anong laro ang inilalabas mo kapag may bisita?"
+    },
+    {
+      "tag": "challenge",
+      "en": "How long can you hold a plank without shaking?",
+      "tl": "Gaano katagal mo kayang mag-plank nang hindi nanginginig?"
+    },
+    {
+      "tag": "silly",
+      "en": "Can you describe the strangest way you have sat on a chair?",
+      "tl": "Kaya mo bang ilarawan ang pinakakakaibang paraan ng pag-upo mo sa silya?"
+    },
+    {
+      "tag": "imagination",
+      "en": "You get to redesign one school subject, so what changes?",
+      "tl": "Kung ikaw ang magdidisenyo muli ng isang subject, ano ang babaguhin mo?"
+    },
+    {
+      "tag": "competition",
+      "en": "Would you rather win a spelling bee or an eating contest?",
+      "tl": "Mas gusto mo bang manalo sa spelling bee o sa eating contest?"
+    },
+    {
+      "tag": "nostalgia",
+      "en": "Which old phone game did you play secretly under the desk?",
+      "tl": "Anong lumang laro sa phone ang palihim mong nilalaro sa ilalim ng desk?"
+    },
+    {
+      "tag": "playful",
+      "en": "Which cheesy dance move do you still pull out at parties?",
+      "tl": "Anong cheesy dance move ang ginagawa mo pa rin sa party?"
+    },
+    {
+      "tag": "games",
+      "en": "Which party game always ends with someone sulking?",
+      "tl": "Anong party game ang laging nauuwi sa may nagtatampo?"
+    },
+    {
+      "tag": "challenge",
+      "en": "Could you eat a whole lemon without making a face?",
+      "tl": "Kaya mo bang kumain ng buong lemon nang hindi nagbabago ang mukha mo?"
+    },
+    {
+      "tag": "silly",
+      "en": "What ridiculous thing did you believe as a child?",
+      "tl": "Anong kalokohang bagay ang pinaniwalaan mo noong bata ka?"
+    },
+    {
+      "tag": "imagination",
+      "en": "If you ran a theme park, what would the weirdest ride be?",
+      "tl": "Kung may theme park ka, ano ang pinakakakaibang ride doon?"
+    },
+    {
+      "tag": "competition",
+      "en": "Which pointless record do you think you could break today?",
+      "tl": "Anong walang-kwentang record ang sa tingin mo kayang mong basagin ngayon?"
+    },
+    {
+      "tag": "nostalgia",
+      "en": "What did you spend your first allowance on?",
+      "tl": "Ano ang pinagkagastusan mo sa unang allowance mo?"
+    },
+    {
+      "tag": "playful",
+      "en": "Which imaginary friend would you bring to a party?",
+      "tl": "Sinong imaginary friend ang isasama mo sa party?"
+    },
+    {
+      "tag": "games",
+      "en": "How many moves does it take before you lose at chess?",
+      "tl": "Ilang galaw bago ka matalo sa chess?"
+    },
+    {
+      "tag": "challenge",
+      "en": "Can you name five fruits in five seconds without pausing?",
+      "tl": "Kaya mo bang magpangalan ng limang prutas sa limang segundo nang walang hinto?"
+    },
+    {
+      "tag": "silly",
+      "en": "Which odd item is sitting in your bag right now?",
+      "tl": "Anong kakaibang bagay ang nasa bag mo ngayon?"
+    },
+    {
+      "tag": "imagination",
+      "en": "A genie grants one silly wish tonight, what do you ask for?",
+      "tl": "May genie na magbibigay ng isang kalokohang wish mamayang gabi, ano ang hihingin mo?"
+    },
+    {
+      "tag": "competition",
+      "en": "Who would win in a race between you and your sibling?",
+      "tl": "Sino ang mananalo sa karera ninyo ng kapatid mo?"
+    },
+    {
+      "tag": "nostalgia",
+      "en": "Which game did you play with cousins during summer vacations?",
+      "tl": "Anong laro ang nilalaro ninyo ng mga pinsan mo tuwing summer vacation?"
+    },
+    {
+      "tag": "imagination",
+      "en": "What song would play every time you enter a room?",
+      "tl": "Anong kanta ang tutugtog tuwing papasok ka sa isang lugar?"
+    },
+    {
+      "tag": "games",
+      "en": "Which mobile game has stolen the most hours from you?",
+      "tl": "Anong mobile game ang pinakamaraming oras na inagaw sa iyo?"
+    },
+    {
+      "tag": "challenge",
+      "en": "How many push-ups can you do before giving up?",
+      "tl": "Ilang push-up ang kaya mo bago ka sumuko?"
+    },
+    {
+      "tag": "silly",
+      "en": "Which vegetable would make the worst action hero?",
+      "tl": "Anong gulay ang pinakamalabong maging action hero?"
+    },
+    {
+      "tag": "imagination",
+      "en": "If your room could rearrange itself, where would things go?",
+      "tl": "Kung kusang mag-aayos ang kwarto mo, saan mapupunta ang bawat bagay?"
+    },
+    {
+      "tag": "competition",
+      "en": "Which contest would you lose on purpose to avoid the stage?",
+      "tl": "Anong paligsahan ang sadyain mong matalo para lang hindi makasampa sa stage?"
+    },
+    {
+      "tag": "nostalgia",
+      "en": "Which nursery rhyme did you sing wrong for years?",
+      "tl": "Anong nursery rhyme ang mali ang pagkanta mo nang ilang taon?"
+    },
+    {
+      "tag": "playful",
+      "en": "How do you make a baby laugh every single time?",
+      "tl": "Paano mo napapatawa ang isang sanggol tuwing gusto mo?"
+    },
+    {
+      "tag": "games",
+      "en": "Which sport looks easy on TV but is impossible in person?",
+      "tl": "Anong sport ang mukhang madali sa TV pero napakahirap sa totoong buhay?"
+    },
+    {
+      "tag": "challenge",
+      "en": "Which strange thing have you done just to get a free shirt?",
+      "tl": "Anong kakaibang bagay ang ginawa mo para lang makakuha ng libreng t-shirt?"
+    },
+    {
+      "tag": "silly",
+      "en": "How many times have you walked into a glass door?",
+      "tl": "Ilang beses ka nang nakabangga sa glass door?"
+    },
+    {
+      "tag": "imagination",
+      "en": "Your car turns into a robot, what is its first request?",
+      "tl": "Nag-robot ang sasakyan mo, ano ang unang hihilingin niya?"
+    },
+    {
+      "tag": "competition",
+      "en": "Which family member cheats the most at cards?",
+      "tl": "Sinong kapamilya mo ang pinakamadalas mandaya sa baraha?"
+    },
+    {
+      "tag": "nostalgia",
+      "en": "What did your school canteen sell that you still crave?",
+      "tl": "Anong tinitinda sa canteen ng school ninyo ang hinahanap-hanap mo pa rin?"
+    },
+    {
+      "tag": "playful",
+      "en": "What caption would you put on a photo of your worst haircut?",
+      "tl": "Anong caption ang ilalagay mo sa litrato ng pinakapangit na gupit mo?"
+    },
+    {
+      "tag": "competition",
+      "en": "How competitive do you get during a simple game of billiards?",
+      "tl": "Gaano ka kakompetitibo kapag simpleng billiards lang ang laro?"
+    },
+    {
+      "tag": "challenge",
+      "en": "Could you stay silent for an entire hour with friends around?",
+      "tl": "Kaya mo bang manahimik nang isang buong oras habang kasama ang mga kaibigan?"
+    },
+    {
+      "tag": "silly",
+      "en": "Which everyday object would you marry if you had to?",
+      "tl": "Anong bagay sa bahay ang papakasalan mo kung kailangan talaga?"
+    },
+    {
+      "tag": "imagination",
+      "en": "If your shadow had a personality, how would it act?",
+      "tl": "Kung may sariling ugali ang anino mo, paano ito kikilos?"
+    },
+    {
+      "tag": "games",
+      "en": "Which snack could you finish the fastest in a contest?",
+      "tl": "Anong meryenda ang pinakamabilis mong maubos sa isang contest?"
+    },
+    {
+      "tag": "nostalgia",
+      "en": "Which playground equipment did you fight over at recess?",
+      "tl": "Anong kagamitan sa playground ang pinag-aagawan ninyo tuwing recess?"
+    },
+    {
+      "tag": "playful",
+      "en": "Which costume did you wear that you still regret?",
+      "tl": "Anong costume ang isinuot mo na pinagsisisihan mo pa rin?"
+    },
+    {
+      "tag": "games",
+      "en": "If board games had reality shows, which one would win?",
+      "tl": "Kung may reality show ang mga board game, alin ang mananalo?"
+    },
+    {
+      "tag": "challenge",
+      "en": "How far can you walk with a book balanced on your head?",
+      "tl": "Gaano kalayo ang kaya mong lakarin nang may libro sa ulo?"
+    },
+    {
+      "tag": "silly",
+      "en": "Which animal would be the worst driver on the highway?",
+      "tl": "Anong hayop ang pinakamalabong magmaneho sa highway?"
+    },
+    {
+      "tag": "imagination",
+      "en": "If you could shrink one chore to pocket size, which one?",
+      "tl": "Kung pwedeng gawing kasing-liit ng bulsa ang isang gawain sa bahay, alin ito?"
+    },
+    {
+      "tag": "competition",
+      "en": "What prize would make you join a silly race tomorrow?",
+      "tl": "Anong premyo ang mag-uudyok sa iyo na sumali sa kalokohang karera bukas?"
+    },
+    {
+      "tag": "nostalgia",
+      "en": "Which old arcade machine did you beg coins for?",
+      "tl": "Anong lumang arcade machine ang pinagmamakaawa mo ng barya?"
+    },
+    {
+      "tag": "playful",
+      "en": "What silly rule would you add to hide-and-seek?",
+      "tl": "Anong kalokohang patakaran ang idadagdag mo sa taguan?"
+    },
+    {
+      "tag": "games",
+      "en": "Which video game character would survive longest in real life?",
+      "tl": "Sinong video game character ang pinakamatagal mabubuhay sa totoong mundo?"
+    },
+    {
+      "tag": "challenge",
+      "en": "Would you eat a spoon of hot sauce for a free meal?",
+      "tl": "Kakainin mo ba ang isang kutsarang hot sauce kapalit ng libreng pagkain?"
+    },
+    {
+      "tag": "playful",
+      "en": "Which excuse did you invent that actually worked?",
+      "tl": "Anong dahilan ang inimbento mo na talagang naniwala sila?"
+    },
+    {
+      "tag": "imagination",
+      "en": "Aliens land in your barangay, what game do you teach first?",
+      "tl": "May alien na lumapag sa barangay ninyo, anong laro ang unang ituturo mo?"
+    },
+    {
+      "tag": "competition",
+      "en": "Who talks the biggest game before losing at anything?",
+      "tl": "Sinong pinakamalaki ang yabang bago matalo sa kahit ano?"
+    },
+    {
+      "tag": "nostalgia",
+      "en": "Which clapping game did you play with friends at school?",
+      "tl": "Anong clapping game ang nilalaro ninyo ng mga kaibigan sa school?"
+    },
+    {
+      "tag": "silly",
+      "en": "Which dance move do you only do when you're alone?",
+      "tl": "Anong dance move ang ginagawa mo lang kapag mag-isa ka?"
+    },
+    {
+      "tag": "games",
+      "en": "How quickly do you rage-quit when a game turns unfair?",
+      "tl": "Gaano kabilis ka mag-rage quit kapag naging unfair ang laro?"
+    },
+    {
+      "tag": "challenge",
+      "en": "Which household chore would you turn into an Olympic sport?",
+      "tl": "Anong gawain sa bahay ang gagawin mong Olympic sport?"
+    },
+    {
+      "tag": "silly",
+      "en": "How strange does your pet act when you leave the house?",
+      "tl": "Gaano kakaiba ang kilos ng alaga mo kapag umaalis ka ng bahay?"
+    },
+    {
+      "tag": "imagination",
+      "en": "Your pillow becomes a portal, where does it drop you?",
+      "tl": "Nagiging portal ang unan mo, saan ka nito dadalhin?"
+    },
+    {
+      "tag": "competition",
+      "en": "What is the pettiest competition you have had with a friend?",
+      "tl": "Ano ang pinakamaliit na kompetisyon na pinag-agawan ninyo ng kaibigan mo?"
+    },
+    {
+      "tag": "nostalgia",
+      "en": "Which street game did you play until the streetlights came on?",
+      "tl": "Anong laro sa kalye ang nilalaro mo hanggang magsindi ang mga ilaw sa daan?"
     }
   ]
 }

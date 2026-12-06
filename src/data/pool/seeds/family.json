@@ -241,6 +241,506 @@
       "tag": "conflict",
       "en": "What is a family argument you now understand?",
       "tl": "Anong away sa pamilya ang naiintindihan mo na ngayon?"
+    },
+    {
+      "tag": "family",
+      "en": "Who is the person in your family everyone calls when something breaks?",
+      "tl": "Sino sa pamilya mo ang tinatawagan ng lahat kapag may nasira?"
+    },
+    {
+      "tag": "home",
+      "en": "Which corner of your house do you go to when you need quiet?",
+      "tl": "Saang sulok ng bahay mo ang pinupuntahan mo kapag kailangan mo ng tahimik?"
+    },
+    {
+      "tag": "parents",
+      "en": "What did your dad teach you that you use every week?",
+      "tl": "Anong itinuro sa iyo ng tatay mo na ginagamit mo tuwing linggo?"
+    },
+    {
+      "tag": "siblings",
+      "en": "Which sibling borrowed your things without asking the most?",
+      "tl": "Sinong kapatid mo ang pinakamadalas manghiram ng gamit mo nang hindi nagtatanong?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What did your street look like when you were growing up?",
+      "tl": "Ano ang hitsura ng kalsada ninyo noong lumalaki ka?"
+    },
+    {
+      "tag": "tradition",
+      "en": "Which family tradition do you secretly find a little silly?",
+      "tl": "Anong tradisyon ng pamilya ang palihim mong iniisip na medyo katawa-tawa?"
+    },
+    {
+      "tag": "care",
+      "en": "Who in your family notices when you are unusually quiet?",
+      "tl": "Sino sa pamilya mo ang napapansin kapag tahimik ka nang kakaiba?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What do you do when two relatives refuse to talk to each other?",
+      "tl": "Ano ang ginagawa mo kapag ayaw mag-usap ng dalawang kamag-anak?"
+    },
+    {
+      "tag": "family",
+      "en": "Which relative do you only see at weddings and funerals?",
+      "tl": "Sinong kamag-anak ang nakikita mo lang sa kasal at lamay?"
+    },
+    {
+      "tag": "home",
+      "en": "What is the first thing you do when you walk into your house?",
+      "tl": "Ano ang unang ginagawa mo pagpasok mo sa bahay ninyo?"
+    },
+    {
+      "tag": "parents",
+      "en": "Whose version of how your parents met do you believe more?",
+      "tl": "Kaninong bersyon ng pagkikita ng magulang mo ang mas pinaniniwalaan mo?"
+    },
+    {
+      "tag": "siblings",
+      "en": "What is the age gap between you and your closest sibling?",
+      "tl": "Ilang taon ang agwat ninyo ng pinakamalapit mong kapatid?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What did you want to be when you were seven years old?",
+      "tl": "Ano ang gusto mong maging noong pitong taong gulang ka?"
+    },
+    {
+      "tag": "tradition",
+      "en": "Which dish do your relatives always ask you to bring?",
+      "tl": "Anong putahe ang laging hinihiling ng mga kamag-anak mong dalhin mo?"
+    },
+    {
+      "tag": "care",
+      "en": "How do you take care of your parents now that you are older?",
+      "tl": "Paano mo inaalagaan ang magulang mo ngayong mas matanda ka na?"
+    },
+    {
+      "tag": "conflict",
+      "en": "Who usually breaks the silence after a family fight?",
+      "tl": "Sino ang kadalasang bumabasag ng katahimikan pagkatapos ng away sa pamilya?"
+    },
+    {
+      "tag": "family",
+      "en": "Which family member do you call first with good news?",
+      "tl": "Sinong kapamilya ang una mong tinatawagan kapag may magandang balita?"
+    },
+    {
+      "tag": "home",
+      "en": "What part of your childhood home do you remember most clearly?",
+      "tl": "Anong parte ng bahay ninyo noong bata ka ang pinakamalinaw mong natatandaan?"
+    },
+    {
+      "tag": "parents",
+      "en": "What job did your mother have when you were small?",
+      "tl": "Anong trabaho ng nanay mo noong maliit ka pa?"
+    },
+    {
+      "tag": "siblings",
+      "en": "What did you and your sibling argue about on long car rides?",
+      "tl": "Ano ang pinag-aawayan ninyo ng kapatid mo kapag mahaba ang biyahe?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What did you love doing on rainy days when school was cancelled?",
+      "tl": "Ano ang gustong-gusto mong gawin kapag maulan at walang pasok?"
+    },
+    {
+      "tag": "tradition",
+      "en": "How does your family celebrate birthdays without spending too much?",
+      "tl": "Paano nagdiriwang ng kaarawan ang pamilya mo nang hindi magastos?"
+    },
+    {
+      "tag": "care",
+      "en": "What small favor do you always do for your family?",
+      "tl": "Anong maliit na pabor ang lagi mong ginagawa para sa pamilya mo?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What is the loudest argument you remember from your childhood?",
+      "tl": "Anong pinakamaingay na away ang natatandaan mo noong bata ka?"
+    },
+    {
+      "tag": "family",
+      "en": "Who keeps the family group chat alive with memes and updates?",
+      "tl": "Sino ang nagpapanatiling buhay sa group chat ng pamilya gamit ang memes at chika?"
+    },
+    {
+      "tag": "home",
+      "en": "What is one thing in your house that has been there forever?",
+      "tl": "Anong isang bagay sa bahay ninyo ang nandoon na simula pa noon?"
+    },
+    {
+      "tag": "parents",
+      "en": "What saying from your father do you repeat without meaning to?",
+      "tl": "Anong sinasabi ng tatay mo ang nauulit mo nang hindi sinasadya?"
+    },
+    {
+      "tag": "siblings",
+      "en": "What nickname does your sibling use that only family understands?",
+      "tl": "Anong palayaw ang ginagamit ng kapatid mo na pamilya lang ang nakakaintindi?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What did your family do on Sundays when you were young?",
+      "tl": "Ano ang ginagawa ng pamilya mo tuwing Linggo noong bata ka?"
+    },
+    {
+      "tag": "tradition",
+      "en": "Which tradition did your grandparents pass down to your parents?",
+      "tl": "Anong tradisyon ang ipinamana ng lolo't lola mo sa magulang mo?"
+    },
+    {
+      "tag": "care",
+      "en": "Who in your family always brings food when someone is sick?",
+      "tl": "Sino sa pamilya mo ang laging nagdadala ng pagkain kapag may nagkasakit?"
+    },
+    {
+      "tag": "conflict",
+      "en": "How do you deal with a relative who gives unwanted comments?",
+      "tl": "Paano mo hinaharap ang kamag-anak na laging nagbibigay ng hindi hinihinging komento?"
+    },
+    {
+      "tag": "family",
+      "en": "What is the best gift your family ever gave you?",
+      "tl": "Ano ang pinakamagandang regalo na bigay sa iyo ng pamilya mo?"
+    },
+    {
+      "tag": "home",
+      "en": "Which room in your house holds the most memories for you?",
+      "tl": "Anong kwarto sa bahay ninyo ang may pinakamaraming alaala para sa iyo?"
+    },
+    {
+      "tag": "parents",
+      "en": "What did your mother cook that nobody else can copy?",
+      "tl": "Anong luto ng nanay mo ang hindi kayang gayahin ng iba?"
+    },
+    {
+      "tag": "siblings",
+      "en": "Who is older, and who acts like the younger one?",
+      "tl": "Sino ang mas matanda sa inyong magkapatid, at sino ang parang mas bata?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What did you and your friends do after school before going home?",
+      "tl": "Ano ang ginagawa ninyo ng mga kaibigan mo pagkatapos ng klase bago umuwi?"
+    },
+    {
+      "tag": "tradition",
+      "en": "What does your family do on the night before a big event?",
+      "tl": "Ano ang ginagawa ng pamilya mo sa gabi bago ang isang malaking okasyon?"
+    },
+    {
+      "tag": "care",
+      "en": "How do you show respect to your grandparents?",
+      "tl": "Paano mo pinapakita ang paggalang sa lolo't lola mo?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What family issue finally got resolved after many years?",
+      "tl": "Anong isyu sa pamilya ang naayos din pagkatapos ng maraming taon?"
+    },
+    {
+      "tag": "family",
+      "en": "Which family story gets funnier every time it is told?",
+      "tl": "Anong kuwento ng pamilya ang lalong nakakatawa sa tuwing ikinukwento?"
+    },
+    {
+      "tag": "home",
+      "en": "What sound do you hear at night in your house?",
+      "tl": "Anong tunog ang naririnig mo sa gabi sa bahay ninyo?"
+    },
+    {
+      "tag": "parents",
+      "en": "What is something your parents still do that amuses you?",
+      "tl": "Anong bagay ang ginagawa pa rin ng magulang mo na nakakatawa para sa iyo?"
+    },
+    {
+      "tag": "siblings",
+      "en": "How did you get your sibling to do your chores for you?",
+      "tl": "Paano mo napapagawa sa kapatid mo ang mga gawain mo sa bahay?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What was the scariest thing about your old house?",
+      "tl": "Ano ang pinakanakakatakot na bagay sa lumang bahay ninyo?"
+    },
+    {
+      "tag": "tradition",
+      "en": "Which holiday meal takes the longest to prepare in your family?",
+      "tl": "Anong handaan ang pinakamatagal ihanda sa pamilya ninyo?"
+    },
+    {
+      "tag": "care",
+      "en": "What do you do when a family member needs money again?",
+      "tl": "Ano ang ginagawa mo kapag nangailangan na naman ng pera ang isang kapamilya?"
+    },
+    {
+      "tag": "conflict",
+      "en": "Who in your family refuses to apologize first?",
+      "tl": "Sino sa pamilya mo ang ayaw maunang mag-sorry?"
+    },
+    {
+      "tag": "family",
+      "en": "What did your family teach you about helping neighbors?",
+      "tl": "Anong itinuro ng pamilya mo tungkol sa pagtulong sa kapitbahay?"
+    },
+    {
+      "tag": "home",
+      "en": "What smell from the kitchen brings everyone to the table?",
+      "tl": "Anong amoy mula sa kusina ang nagpapalapit sa lahat sa hapag?"
+    },
+    {
+      "tag": "parents",
+      "en": "How do your parents spoil their grandchildren when they visit?",
+      "tl": "Paano sinuspoil ng magulang mo ang mga apo nila kapag dumadalaw?"
+    },
+    {
+      "tag": "siblings",
+      "en": "What did your sibling do that got you in trouble instead?",
+      "tl": "Anong ginawa ng kapatid mo ang ikinagalit sa iyo kahit siya ang may kasalanan?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What did you used to collect when you were a kid?",
+      "tl": "Ano ang kinokolekta mo noong bata ka?"
+    },
+    {
+      "tag": "tradition",
+      "en": "What family tradition happens only once every few years?",
+      "tl": "Anong tradisyon ng pamilya ang nangyayari lang minsan sa ilang taon?"
+    },
+    {
+      "tag": "care",
+      "en": "What do you always bring home for your family from trips?",
+      "tl": "Anong laging iniuuwi mo para sa pamilya mo galing sa biyahe?"
+    },
+    {
+      "tag": "conflict",
+      "en": "Have you ever stayed silent to keep peace at a family dinner?",
+      "tl": "Natahimik ka na ba para lang hindi mag-away sa handaan?"
+    },
+    {
+      "tag": "family",
+      "en": "What makes your family different from the families of your friends?",
+      "tl": "Ano ang kaibahan ng pamilya mo sa pamilya ng mga kaibigan mo?"
+    },
+    {
+      "tag": "home",
+      "en": "What would you change about the house you grew up in?",
+      "tl": "Ano ang babaguhin mo sa bahay kung saan ka lumaki?"
+    },
+    {
+      "tag": "parents",
+      "en": "What do your parents argue about when they think no one listens?",
+      "tl": "Ano ang pinag-aawayan ng magulang mo kapag akala nila walang nakakarinig?"
+    },
+    {
+      "tag": "siblings",
+      "en": "What do you and your sibling do that drives your parents crazy?",
+      "tl": "Ano ang ginagawa ninyo ng kapatid mo na nagpapabaliw sa magulang ninyo?"
+    },
+    {
+      "tag": "childhood",
+      "en": "Who was your first best friend, and where did you meet?",
+      "tl": "Sino ang una mong matalik na kaibigan, at saan kayo nagkakilala?"
+    },
+    {
+      "tag": "tradition",
+      "en": "What food is served at your table on the last night of the year?",
+      "tl": "Anong pagkain ang inihahain sa hapag ninyo sa huling gabi ng taon?"
+    },
+    {
+      "tag": "care",
+      "en": "How do you check on a relative who lives alone?",
+      "tl": "Paano mo kinukumusta ang kamag-anak na mag-isang nakatira?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What do you say to end a fight with your sibling?",
+      "tl": "Ano ang sinasabi mo para tapusin ang away ninyo ng kapatid mo?"
+    },
+    {
+      "tag": "family",
+      "en": "Who in the family is the favorite listener of everyone?",
+      "tl": "Sino sa pamilya ang paboritong tagapakinig ng lahat?"
+    },
+    {
+      "tag": "home",
+      "en": "What does your home look like during the holidays?",
+      "tl": "Ano ang hitsura ng bahay ninyo tuwing holiday?"
+    },
+    {
+      "tag": "parents",
+      "en": "What is one thing you and your parents disagree about?",
+      "tl": "Anong isang bagay ang hindi napagkakasunduan ninyo ng magulang mo?"
+    },
+    {
+      "tag": "siblings",
+      "en": "How do you and your sibling split taking care of your parents?",
+      "tl": "Paano ninyo pinaghahatian ng kapatid mo ang pag-aalaga sa magulang ninyo?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What did your parents do when you got bad grades?",
+      "tl": "Ano ang ginagawa ng magulang mo kapag mababa ang grado mo?"
+    },
+    {
+      "tag": "tradition",
+      "en": "Which relative always hosts the big family reunion?",
+      "tl": "Sinong kamag-anak ang laging nagho-host ng malaking reunion ng pamilya?"
+    },
+    {
+      "tag": "care",
+      "en": "How do you make a new family member feel welcome?",
+      "tl": "Paano mo pinaparamdam sa bagong miyembro ng pamilya na welcome siya?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What would make you finally walk away from a family fight?",
+      "tl": "Ano ang magpapalayo sa iyo nang tuluyan sa away ng pamilya?"
+    },
+    {
+      "tag": "family",
+      "en": "What family photo do you wish you could recreate today?",
+      "tl": "Anong litrato ng pamilya ang gusto mong maulit ngayon?"
+    },
+    {
+      "tag": "home",
+      "en": "What do you miss most about your old home?",
+      "tl": "Ano ang pinakanamimiss mo sa dati ninyong bahay?"
+    },
+    {
+      "tag": "parents",
+      "en": "How did your parents show affection when you were a teenager?",
+      "tl": "Paano ipinakita ng magulang mo ang pagmamahal noong kabataan mo?"
+    },
+    {
+      "tag": "siblings",
+      "en": "What was the hardest part of sharing a room with a sibling?",
+      "tl": "Ano ang pinakamahirap na parte ng pagsasalo ng kwarto sa kapatid mo?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What did your family listen to on long drives?",
+      "tl": "Anong pinakikinggan ng pamilya mo sa mahabang biyahe?"
+    },
+    {
+      "tag": "tradition",
+      "en": "What event does your family still celebrate the same way every year?",
+      "tl": "Anong okasyon ang ginagawa pa rin ng pamilya mo sa parehong paraan tuwing taon?"
+    },
+    {
+      "tag": "care",
+      "en": "What is one thing you do that reminds you of your lola?",
+      "tl": "Anong isang bagay ang ginagawa mo na nagpapaalala sa iyo ng lola mo?"
+    },
+    {
+      "tag": "conflict",
+      "en": "How long does it take your family to recover from a big fight?",
+      "tl": "Gaano katagal bago makabawi ang pamilya mo pagkatapos ng malaking away?"
+    },
+    {
+      "tag": "family",
+      "en": "Which family habit do you catch yourself repeating in your own home?",
+      "tl": "Anong ugali ng pamilya ang napapansin mong naulit mo rin sa bahay mo?"
+    },
+    {
+      "tag": "home",
+      "en": "Where does your family keep the things nobody wants to throw away?",
+      "tl": "Saan itinatago ng pamilya mo ang mga bagay na ayaw itapon ninuman?"
+    },
+    {
+      "tag": "parents",
+      "en": "What did your father do when you needed him most?",
+      "tl": "Ano ang ginawa ng tatay mo noong pinakakailangan mo siya?"
+    },
+    {
+      "tag": "siblings",
+      "en": "Who is the sibling you call when you need a favor?",
+      "tl": "Sinong kapatid ang tinatawagan mo kapag kailangan mo ng pabor?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What did you and your siblings fight over during summer break?",
+      "tl": "Ano ang pinag-aawayan ninyo ng mga kapatid mo tuwing bakasyon?"
+    },
+    {
+      "tag": "tradition",
+      "en": "How do you keep a tradition alive now that the elders are gone?",
+      "tl": "Paano mo pinapanatiling buhay ang tradisyon ngayong wala na ang mga matatanda?"
+    },
+    {
+      "tag": "care",
+      "en": "What do you cook when you want to make your family happy?",
+      "tl": "Ano ang niluluto mo kapag gusto mong pasayahin ang pamilya mo?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What is the one thing you will never discuss at a family dinner?",
+      "tl": "Anong bagay ang hinding-hindi mo pag-uusapan sa handaan?"
+    },
+    {
+      "tag": "family",
+      "en": "What does everyone in your family have in common?",
+      "tl": "Ano ang pagkakapareho ng lahat sa pamilya mo?"
+    },
+    {
+      "tag": "home",
+      "en": "What is your favorite spot in your house for reading or resting?",
+      "tl": "Anong paboritong sulok ng bahay mo para magbasa o magpahinga?"
+    },
+    {
+      "tag": "parents",
+      "en": "How do your parents surprise you even after all these years?",
+      "tl": "Paano ka pa rin nagugulat ng magulang mo pagkatapos ng lahat ng ito?"
+    },
+    {
+      "tag": "siblings",
+      "en": "Which skill has your sibling mastered that you are still learning?",
+      "tl": "Anong kasanayan ang natutunan na ng kapatid mo na pinag-aaralan mo pa lang?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What toy did you never want to give away?",
+      "tl": "Anong laruan ang hinding-hindi mo gustong ipamigay?"
+    },
+    {
+      "tag": "tradition",
+      "en": "What does your family do to welcome guests at home?",
+      "tl": "Ano ang ginagawa ng pamilya mo para salubungin ang bisita sa bahay?"
+    },
+    {
+      "tag": "care",
+      "en": "How do you help a family member who is going through a rough time?",
+      "tl": "Paano mo tinutulungan ang kapamilyang dumadaan sa mahirap na panahon?"
+    },
+    {
+      "tag": "conflict",
+      "en": "What would you say to your younger self about family fights?",
+      "tl": "Ano ang sasabihin mo sa dating sarili mo tungkol sa away ng pamilya?"
+    },
+    {
+      "tag": "family",
+      "en": "Who in your family is the peacemaker, and who is the troublemaker?",
+      "tl": "Sino sa pamilya mo ang tagapamagitan, at sino ang mahilig gumawa ng gulo?"
+    },
+    {
+      "tag": "home",
+      "en": "What do you hear in your house right now that feels familiar?",
+      "tl": "Anong naririnig mo ngayon sa bahay ninyo na pamilyar sa iyo?"
+    },
+    {
+      "tag": "parents",
+      "en": "What story about your birth does your family always tell guests?",
+      "tl": "Anong kuwento tungkol sa kapanganakan mo ang laging ikinukwento ng pamilya mo sa bisita?"
+    },
+    {
+      "tag": "childhood",
+      "en": "What did your family expect you to become when you grew up?",
+      "tl": "Ano ang inaasahan ng pamilya mo na maging ka paglaki mo?"
     }
   ]
 }
