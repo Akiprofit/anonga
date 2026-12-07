@@ -26,7 +26,9 @@ adds another 1,000 hand-written bilingual questions, bringing the pool to
 4,586. v1.15.2 is a second grammar pass on the same set, also at 4,586. The
 third pass was prepared but folded into v1.15.4, which is the fourth pass,
 also at 4,586. v1.15.5 is a fifth pass, also at 4,586. v1.15.6 is a sixth
-pass, also at 4,586.
+pass, also at 4,586. v1.15.7 fixes the card text layout: the card back uses the
+bundled Fraunces italic face, and a small fit check avoids a lone punctuation
+mark on the last line when balanced wrapping is unavailable.
 
 ## Goal
 
@@ -220,6 +222,8 @@ multiplies against the existing slot pools.
   the fifth grammar pass and was built, signed (`versionCode 30` / `1.15.5`),
   and published the same way. v1.15.6 applies the sixth grammar pass and was
   built, signed (`versionCode 31` / `1.15.6`), and published the same way.
+  v1.15.7 fixes the card text layout and was built, signed (`versionCode 32` /
+  `1.15.7`), and published the same way.
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions

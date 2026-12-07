@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.15.6" src="https://img.shields.io/badge/version-1.15.6-C9846F?style=for-the-badge" />
+  <img alt="Version 1.15.7" src="https://img.shields.io/badge/version-1.15.7-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.15.6.apk` from the latest release.
+1. Download `AnoNga-1.15.7.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -323,6 +323,12 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.15.7** — Card text layout fix. The card back now uses the bundled Fraunces
+italic face instead of a wider fallback, so long Tagalog translations wrap in
+balanced lines instead of leaving a lone `?` or a single short word on the last
+line. A small fit check also protects older WebViews that ignore balanced text
+wrapping. The pool stays at **4,586 original questions**; nothing else changed.
 
 **v1.15.6** — Sixth grammar pass over the 1,000 questions added in v1.15.0.
 Fixes 15 more Taglish and English wordings across seven themes (missing actor
