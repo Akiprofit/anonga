@@ -2581,6 +2581,19 @@ function setText(id, value) {
 // Shrink card question text only as much as needed so the full question fits.
 // Short questions keep the large CSS size; long questions scale down instead of
 // being clipped or scrolled out of view.
+function hasShortLastLine(element) {
+  const range = document.createRange();
+  range.selectNodeContents(element);
+  const rects = Array.from(range.getClientRects()).filter((rect) => rect.width > 0.5 && rect.height > 0.5);
+  if (rects.length < 2) return false;
+
+  const width = element.clientWidth;
+  if (!width) return false;
+
+  const lastLine = rects[rects.length - 1];
+  return lastLine.width < width * 0.16;
+}
+
 function fitCardQuestionText() {
   ['questionText', 'cardBackText'].forEach((id) => {
     const element = document.getElementById(id);
@@ -2593,22 +2606,37 @@ function fitCardQuestionText() {
     const minSize = 12;
     element.style.fontSize = `${maxSize}px`;
 
-    if (body.scrollHeight <= body.clientHeight + 1) return;
-
-    let low = minSize;
-    let high = maxSize;
-    let best = minSize;
-    for (let i = 0; i < 12; i += 1) {
-      const mid = (low + high) / 2;
-      element.style.fontSize = `${mid}px`;
-      if (body.scrollHeight <= body.clientHeight + 1) {
-        best = mid;
-        low = mid;
-      } else {
-        high = mid;
+    let size = maxSize;
+    if (body.scrollHeight > body.clientHeight + 1) {
+      let low = minSize;
+      let high = maxSize;
+      let best = minSize;
+      for (let i = 0; i < 12; i += 1) {
+        const mid = (low + high) / 2;
+        element.style.fontSize = `${mid}px`;
+        if (body.scrollHeight <= body.clientHeight + 1) {
+          best = mid;
+          low = mid;
+        } else {
+          high = mid;
+        }
       }
+      size = best;
+      element.style.fontSize = `${size}px`;
     }
-    element.style.fontSize = `${best}px`;
+
+    // Older Android WebViews ignore text-wrap: balance, which can leave a lone
+    // "?" or a single short word on the last line. Shrink a little until the
+    // last line looks intentional, but never below the height-fit size by much.
+    const shrinkLimit = Math.max(1, maxSize * 0.15);
+    let shrink = 0;
+    while (size > minSize && shrink < shrinkLimit && hasShortLastLine(element)) {
+      size = Math.max(minSize, size - 0.5);
+      shrink += 0.5;
+      element.style.fontSize = `${size}px`;
+    }
+
+    element.style.fontSize = `${size}px`;
   });
 }
 
