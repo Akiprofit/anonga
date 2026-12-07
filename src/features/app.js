@@ -128,7 +128,7 @@ const SESSION_PROGRESS_KEY = 'anonga_session_progress';
 const APPEARANCE_KEY = 'anonga_appearance';
 const SHUFFLE_ON_OPEN_KEY = 'anonga_shuffle_on_open';
 const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
-const APP_VERSION = '1.15.7';
+const APP_VERSION = '1.16.0';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -751,8 +751,18 @@ function setupEventListeners() {
   // Collection cards (Favorites & Handmade)
   const favoritesCard = document.getElementById('favoritesCard');
   const handmadeCard = document.getElementById('handmadeCard');
-  if (favoritesCard) favoritesCard.addEventListener('click', openFavoritesView);
-  if (handmadeCard) handmadeCard.addEventListener('click', openHandmadeView);
+  const bindCard = (card, open) => {
+    if (!card) return;
+    card.addEventListener('click', open);
+    card.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        open();
+      }
+    });
+  };
+  bindCard(favoritesCard, openFavoritesView);
+  bindCard(handmadeCard, openHandmadeView);
 
   // Create deck button
   const createBtn = document.getElementById('createDeckBtn');
@@ -2000,23 +2010,41 @@ function renderCollectionsTab() {
   const customDecksList = document.getElementById('customDecksList');
   if (!customDecksList) return;
 
+  const favoritesCount = document.getElementById('favoritesCount');
+  if (favoritesCount) {
+    const saved = getFavorites().length;
+    favoritesCount.textContent = saved ? `${saved} saved` : 'Hearted by you';
+  }
+
+  const handmadeCount = document.getElementById('handmadeCount');
+  if (handmadeCount) {
+    const written = readJsonArray(HANDMADE_KEY).length;
+    handmadeCount.textContent = written ? `${written} written` : 'Written by you';
+  }
+
   const customDecks = allDecks.filter((deck) => !deck.isDefault && !deck.isHandmade);
 
   const html = customDecks.map((deck) => {
     const count = Number.isFinite(deck.count) ? deck.count : (Array.isArray(deck.questions) ? deck.questions.length : 0);
+    const color = safeColor(deck.color);
     return `
-    <div class="collection-card" data-deck-id="${escapeHtml(deck.id)}" role="button" tabindex="0" aria-label="Open ${escapeHtml(deck.name)}, ${questionCountLabel(count)}">
-      <div class="card-icon icon-wrapper" data-icon="pencil"></div>
+    <div class="collection-card library-card" data-deck-id="${escapeHtml(deck.id)}" role="button" tabindex="0" aria-label="Open ${escapeHtml(deck.name)}, ${questionCountLabel(count)}" style="--deck-accent: ${color};">
+      <div class="library-top">
+        <span class="library-mark icon-wrapper" data-icon="book"></span>
+        <span class="library-count">${questionCountLabel(count)}</span>
+      </div>
       <div class="card-text">
         <div class="card-title">${escapeHtml(deck.name)}</div>
-        <div class="card-subtitle">${questionCountLabel(count)}</div>
       </div>
-      <button class="collection-delete-btn" data-delete-id="${escapeHtml(deck.id)}" type="button" aria-label="Delete ${escapeHtml(deck.name)}"><span class="icon-wrapper" data-icon="trash"></span></button>
+      <div class="library-actions">
+        <button class="card-icon icon-wrapper" data-icon="pencil" type="button" aria-label="Edit ${escapeHtml(deck.name)}"></button>
+        <button class="collection-delete-btn" data-delete-id="${escapeHtml(deck.id)}" type="button" aria-label="Delete ${escapeHtml(deck.name)}"><span class="icon-wrapper" data-icon="trash"></span></button>
+      </div>
     </div>
   `;
   }).join('');
 
-  customDecksList.innerHTML = html || '<p class="collections-empty">No custom collections yet. Create one to get started!</p>';
+  customDecksList.innerHTML = html || '<p class="collections-empty">Nothing here yet. Generate a deck, or write your own questions.</p>';
   renderAllIcons();
 
   customDecksList.querySelectorAll('.collection-delete-btn').forEach((btn) => {
@@ -2115,7 +2143,7 @@ function applyAppearance() {
   const appearance = resolvedAppearance();
   document.documentElement.dataset.appearance = appearance;
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute('content', appearance === 'dark' ? '#12141a' : '#193d3a');
+  if (meta) meta.setAttribute('content', appearance === 'dark' ? '#141210' : '#193d3a');
 }
 
 function updateSettingsControls() {
@@ -2174,26 +2202,30 @@ function renderDecksList() {
     const theme = getTheme(getDeckTheme(deck));
     const count = Array.isArray(deck.questions) ? deck.questions.length : (deck.count || 0);
     const custom = !deck.isDefault;
-    // User-created decks show the color they picked. Inline `background` wins
-    // over the themed stylesheet gradient, which used to hide the choice.
+    // Each deck is a colour plate: the theme prints its own gradient, and a
+    // custom deck keeps the colour the user picked as its background.
     const color = safeColor(deck.color);
     const style = custom
-      ? `background: linear-gradient(150deg, ${color}, ${darkenColor(color, 18)});`
-      : '';
+      ? `background: linear-gradient(150deg, ${color}, ${darkenColor(color, 18)}); --i: ${idx};`
+      : `--i: ${idx};`;
     return `
     <div class="deck-card" data-theme="${theme.id}" data-deck-id="${escapeHtml(deck.id)}" role="button" tabindex="0" aria-label="Open ${escapeHtml(deck.name)}" style="${style}">
       <div class="deck-header">
-        <div class="deck-number">KUMUSTAHAN ${String(idx + 1).padStart(2, '0')}</div>
-        <div class="deck-count-badge">${questionCountLabel(count)}</div>
+        <span class="deck-number">No. ${String(idx + 1).padStart(2, '0')}</span>
+        <span class="deck-count-badge"><strong>${count}</strong> ${count === 1 ? 'question' : 'questions'}</span>
       </div>
       <div class="deck-title-main">${escapeHtml(deck.name)}</div>
       <div class="deck-description">${escapeHtml(deck.description)}</div>
-      <div class="deck-theme-tag">${escapeHtml(theme.label)}</div>
+      <div class="deck-foot">
+        <span class="deck-theme-tag">${escapeHtml(theme.label)}</span>
+        <span class="deck-open" aria-hidden="true">Open <span class="icon-wrapper" data-icon="arrow-right"></span></span>
+      </div>
     </div>
   `;
   }).join('');
 
   list.innerHTML = html;
+  renderAllIcons();
 
   list.querySelectorAll('.deck-card').forEach((card) => {
     const open = () => {

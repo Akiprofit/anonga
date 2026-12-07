@@ -229,6 +229,12 @@ multiplies against the existing slot pools.
   kept), `en`, and the `dark-cherry` and `ocean` deck themes. The reported long
   Tagalog card back now wraps in four balanced lines and keeps `pagsisinungaling?`
   whole instead of leaving a lone `?`.
+  v1.16.0 is the editorial redesign (`versionCode 33` / `1.16.0`): paper
+  masthead and serif hero, ruled search field, quiet filter chips, theme-colour
+  deck plates with a printed hierarchy, a personal-library Collections screen,
+  grouped Settings and generator sheets, a thin play progress rule and a warm
+  charcoal dark appearance. No data model or storage change, so decks,
+  favourites, CSV import, backup and restore behave exactly as before.
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions

@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.15.7" src="https://img.shields.io/badge/version-1.15.7-C9846F?style=for-the-badge" />
+  <img alt="Version 1.16.0" src="https://img.shields.io/badge/version-1.16.0-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.15.7.apk` from the latest release.
+1. Download `AnoNga-1.16.0.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -323,6 +323,17 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.16.0** — The editorial redesign. The home screen now opens like a small
+printed volume: a paper masthead, a serif hero, a ruled search field and quiet
+filter chips. Deck cards keep their full theme-colour gradients but gain a
+printed hierarchy — folio number, serif title, hairline footer — and custom
+decks keep the colour you picked. Collections became a personal library with
+bookplate cards and live favourite/handmade counts. The play screen gained a
+thin progress rule and quieter controls, Settings and Generate a deck became
+grouped sheets, and dark appearance moved from blue-grey to warm charcoal.
+Everything stays offline; decks, favourites, CSV import, backup and restore are
+untouched.
 
 **v1.15.7** — Card text layout fix. The card back now uses the bundled Fraunces
 italic face instead of a wider fallback, so long Tagalog translations wrap in
