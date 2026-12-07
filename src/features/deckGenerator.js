@@ -211,13 +211,8 @@ function showStep(name) {
 }
 
 function close(reason = 'cancel') {
-  const page = document.getElementById('generateDeckModal');
-  if (page) {
-    page.classList.add('hidden');
-    page.classList.remove('active');
-  }
-  // The host owns the floating nav. Announce the close so it can return to the
-  // Add chooser (or the library after a save) with the bubble in sync.
+  // The host owns page visibility and the nav. Announce the close and let the
+  // page switcher animate this page out and reveal Add (or Decks after a save).
   document.dispatchEvent(new CustomEvent('anonga:sheet-closed', { detail: { id: 'generateDeckModal', reason } }));
 }
 

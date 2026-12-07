@@ -138,7 +138,7 @@ const APPEARANCE_KEY = 'anonga_appearance';
 const SHUFFLE_ON_OPEN_KEY = 'anonga_shuffle_on_open';
 const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.19.0';
+const APP_VERSION = '1.20.0';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -1073,31 +1073,105 @@ const DESTINATION_PAGES = {
   settings: 'settingsModal',
 };
 
+// Left-to-right order of the stationary navigation. Used only to decide which
+// side the page content should enter from.
+const NAV_DESTINATIONS = ['home', 'decks', 'add', 'saved', 'settings'];
+const SUB_PAGES = new Set(['generateDeckModal', 'deckInfoModal']);
+const PAGE_TRANSITION_MS = 340;
+let pageTransitionTimer = null;
+let leavingPage = null;
+
+function pageDestination(pageId) {
+  return Object.keys(DESTINATION_PAGES).find((name) => DESTINATION_PAGES[name] === pageId) || null;
+}
+
+function resolvePageDirection(activePage, targetPage, options) {
+  if (options.direction === 'forward' || options.direction === 'back') {
+    return options.direction;
+  }
+  if (!activePage) return 'forward';
+
+  // Sub-pages always arrive forward and leave backwards, regardless of which
+  // destination slot they sit under.
+  const fromSubPage = SUB_PAGES.has(activePage.id);
+  const toSubPage = SUB_PAGES.has(targetPage.id);
+  if (toSubPage && !fromSubPage) return 'forward';
+  if (fromSubPage && !toSubPage) return 'back';
+
+  const fromIndex = NAV_DESTINATIONS.indexOf(pageDestination(activePage.id));
+  const toIndex = NAV_DESTINATIONS.indexOf(pageDestination(targetPage.id));
+  if (fromIndex === -1 || toIndex === -1 || fromIndex === toIndex) return 'forward';
+  return toIndex > fromIndex ? 'forward' : 'back';
+}
+
+function clearLeavingPage() {
+  if (!leavingPage) return;
+  leavingPage.classList.remove('is-leaving', 'is-back');
+  leavingPage.style.removeProperty('--page-exit-to');
+  leavingPage = null;
+}
+
 function showPage(pageId, options = {}) {
   const pages = Array.from(document.querySelectorAll('#homeScreen .app-page'));
   const target = pages.find((page) => page.id === pageId);
   if (!target) return;
 
+  const activePage = pages.find(
+    (page) => page.classList.contains('active') && page !== target,
+  ) || null;
+
+  // Rapid taps cancel the previous transition instead of stacking pages.
+  if (pageTransitionTimer !== null) {
+    window.clearTimeout(pageTransitionTimer);
+    pageTransitionTimer = null;
+  }
+  clearLeavingPage();
+
   pages.forEach((page) => {
-    if (page === target) return;
-    if (page.classList.contains('active')) {
-      pageScrollPositions.set(page.id, page.scrollTop);
-    }
+    if (page === target || page === activePage) return;
     // A page keeps `is-entering` after its animation so it must be cleared
-    // here; otherwise it stays display:block behind the new destination.
-    page.classList.remove('active', 'is-entering');
+    // here; otherwise it stays visible behind the new destination.
+    page.classList.remove('active', 'is-entering', 'is-leaving', 'is-back');
+    page.style.removeProperty('--page-enter-from');
+    page.style.removeProperty('--page-exit-to');
   });
 
-  target.classList.remove('hidden');
-  target.classList.add('active');
+  if (activePage) {
+    pageScrollPositions.set(activePage.id, activePage.scrollTop);
+  }
 
-  if (options.animate === false) {
-    target.classList.remove('is-entering');
-  } else {
-    // Restart the entrance animation on every destination change.
+  const direction = resolvePageDirection(activePage, target, options);
+  const wantsAnimation = options.animate !== false && !prefersReducedMotion();
+  const shouldAnimate = wantsAnimation && Boolean(activePage);
+
+  target.classList.remove('hidden', 'is-back', 'is-leaving');
+  target.style.removeProperty('--page-exit-to');
+
+  if (shouldAnimate) {
+    // Only the page pane travels: the outgoing pane slides out while the new
+    // one slides in from the side the user moved toward.
+    activePage.classList.remove('active', 'is-entering');
+    activePage.classList.add('is-leaving');
+    activePage.classList.toggle('is-back', direction === 'back');
+    leavingPage = activePage;
+
     target.classList.remove('is-entering');
     void target.offsetWidth;
-    target.classList.add('is-entering');
+    target.classList.add('active', 'is-entering');
+    target.classList.toggle('is-back', direction === 'back');
+
+    pageTransitionTimer = window.setTimeout(() => {
+      clearLeavingPage();
+      target.classList.remove('is-entering', 'is-back');
+      pageTransitionTimer = null;
+    }, PAGE_TRANSITION_MS);
+  } else {
+    if (activePage) {
+      activePage.classList.remove('active', 'is-entering', 'is-leaving', 'is-back');
+    }
+    target.classList.remove('is-entering', 'is-back');
+    target.classList.add('active');
+    clearLeavingPage();
   }
 
   const savedScroll = options.scrollTop != null
@@ -1158,7 +1232,7 @@ function goToDestination(name, options = {}) {
 
 // Android Back: close the top-most transient UI first, then walk the page
 // hierarchy (workflow -> Add, details -> Decks, destination -> Home) before
-// ever leaving the app. The bubble always follows the visible page.
+// ever leaving the app. Navigation always reflects the visible page.
 function handleAndroidBackButton() {
   if (isModalOpen('alertModal')) {
     document.getElementById('alertOkBtn')?.click();
@@ -3774,7 +3848,7 @@ function closeModals() {
   // Cancel means cancel: drop partial questions/details/file selection.
   if (addQuestionsWasOpen) resetQuestionEditor();
 
-  // The bubble belongs to the page that is actually on screen.
+  // The nav bar is stationary; only the page pane animates.
   updateBottomNav(currentDestination);
 }
 

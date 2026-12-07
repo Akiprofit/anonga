@@ -459,7 +459,7 @@
             </a>
           </section>
 
-          <p class="settings-version">AnoNga <span id="settingsVersion">1.19.0</span> <span class="settings-version-dot">·</span> Offline by design</p>
+          <p class="settings-version">AnoNga <span id="settingsVersion">1.20.0</span> <span class="settings-version-dot">·</span> Offline by design</p>
         </section>
 
         <!-- ADD WORKFLOW: GENERATOR (full-screen) -->
@@ -544,28 +544,8 @@
         </section>
       </main>
 
-      <!-- Floating primary navigation: one bubble travels between destinations -->
+      <!-- Stationary primary navigation: only the page pane animates -->
       <nav class="bottom-nav" aria-label="Primary" data-active-nav="home">
-        <svg class="nav-shape" aria-hidden="true" focusable="false">
-          <defs>
-            <mask id="navNotchMask">
-              <rect x="-60" y="-60" width="2600" height="400" fill="#fff"></rect>
-              <circle class="nav-notch-circle" cx="-999" cy="6" r="31" fill="#000"></circle>
-            </mask>
-          </defs>
-          <g mask="url(#navNotchMask)">
-            <rect class="nav-shape-rect" x="0" y="0" width="100%" height="100%" rx="24"></rect>
-          </g>
-        </svg>
-
-        <span class="nav-bubble" id="navBubble" aria-hidden="true">
-          <span class="nav-bubble-icon icon-wrapper" data-icon="home" data-for="home"></span>
-          <span class="nav-bubble-icon icon-wrapper" data-icon="folder" data-for="decks"></span>
-          <span class="nav-bubble-icon icon-wrapper" data-icon="plus" data-for="add"></span>
-          <span class="nav-bubble-icon icon-wrapper" data-icon="heart" data-for="saved"></span>
-          <span class="nav-bubble-icon icon-wrapper" data-icon="settings" data-for="settings"></span>
-        </span>
-
         <button id="navHome" class="bottom-nav-btn is-active" type="button" data-nav="home" aria-current="page">
           <span class="nav-icon icon-wrapper" data-icon="home"></span>
           <span class="nav-label">Home</span>

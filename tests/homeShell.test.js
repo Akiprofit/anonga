@@ -25,7 +25,7 @@ describe('home shell', () => {
     expect(byId('collectionsTab').contains(byId('customDecksList'))).toBe(true);
   });
 
-  it('renders the five floating destinations in order', () => {
+  it('renders the five stationary destinations in order', () => {
     const nav = document.querySelector('.bottom-nav');
     expect(nav).not.toBeNull();
 
@@ -39,18 +39,30 @@ describe('home shell', () => {
     expect(byId('settingsBtn')).not.toBeNull();
   });
 
-  it('keeps one shared bubble and one moving notch for every destination', () => {
+  it('keeps the navigation stationary with no sliding indicator', () => {
     const nav = document.querySelector('.bottom-nav');
-    // A single bubble travels between slots; it is never five fading circles.
-    expect(nav.querySelectorAll('.nav-bubble')).toHaveLength(1);
-    expect(byId('navBubble')).not.toBeNull();
-    expect(nav.querySelectorAll('.nav-notch-circle')).toHaveLength(1);
-    expect(nav.querySelector('#navNotchMask')).not.toBeNull();
-    expect(nav.querySelector('.nav-shape-rect')).not.toBeNull();
 
-    // Every destination has its icon inside the shared bubble.
-    const bubbleIcons = Array.from(nav.querySelectorAll('.nav-bubble-icon')).map((icon) => icon.dataset.for);
-    expect(bubbleIcons).toEqual(['home', 'decks', 'add', 'saved', 'settings']);
+    // The bar is plain markup: no bubble, pill, notch or shape layer that could
+    // move between slots.
+    expect(nav.querySelector('.nav-bubble')).toBeNull();
+    expect(byId('navBubble')).toBeNull();
+    expect(nav.querySelector('.nav-shape')).toBeNull();
+    expect(nav.querySelector('.nav-notch-circle')).toBeNull();
+    expect(nav.querySelector('#navNotchMask')).toBeNull();
+
+    // Each destination owns its own fixed icon; nothing is shared or animated
+    // across slots.
+    const icons = Array.from(nav.querySelectorAll('.bottom-nav-btn')).map((button) => ({
+      destination: button.dataset.nav,
+      icons: button.querySelectorAll('.nav-icon').length,
+    }));
+    expect(icons).toEqual([
+      { destination: 'home', icons: 1 },
+      { destination: 'decks', icons: 1 },
+      { destination: 'add', icons: 1 },
+      { destination: 'saved', icons: 1 },
+      { destination: 'settings', icons: 1 },
+    ]);
   });
 
   it('offers the same creation chooser from both Add shortcuts', () => {

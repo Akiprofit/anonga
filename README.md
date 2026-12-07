@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.19.0" src="https://img.shields.io/badge/version-1.19.0-C9846F?style=for-the-badge" />
+  <img alt="Version 1.20.0" src="https://img.shields.io/badge/version-1.20.0-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.19.0.apk` from the latest release.
+1. Download `AnoNga-1.20.0.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -324,14 +324,22 @@ android/app/build/outputs/apk/release/app-release.apk
 
 ## Status
 
-**v1.19.0** — Every destination is now a real page. Add, Saved, Settings,
+**v1.20.0** — The navigation is now completely stationary. All five icons stay in
+their fixed slots and selection is shown only by colour and opacity: no bubble,
+sliding pill, moving highlight or curved notch. Instead the page content animates
+between destinations, sliding horizontally in the direction you move — rightward
+destinations enter from the right, leftward ones from the left — with a subtle
+opacity fade over 340ms. Home, My Decks, Add, Saved and Settings remain full-screen
+pages with the persistent bar, per-page scroll memory and the same Android Back
+hierarchy, and the whole page pane travels while the bar never moves.
+
+**v1.19.0** — Every destination is a real page. Add, Saved, Settings,
 deck details and the generator fill the screen instead of opening as half-height
-sheets, while the floating navigation and its single moving bubble stay visible
-the whole time. Add shows blank deck, generate and CSV as full-screen choices;
-Collections sit inside My Decks; Saved gains its own search; Settings keeps
-appearance, reading, backup/restore, credits and reset. Page changes fade up in
-place, Android Back walks details → Decks, workflow → Add, and destination →
-Home, and the bubble always follows the page on screen.
+sheets, while the floating navigation stays visible the whole time. Add shows
+blank deck, generate and CSV as full-screen choices; Collections sit inside My
+Decks; Saved gains its own search; Settings keeps appearance, reading,
+backup/restore, credits and reset. Page changes fade up in place, Android Back
+walks details → Decks, workflow → Add, and destination → Home.
 
 **v1.18.1** — Taps and long-presses now behave like a native app. The blue tap
 flash, focus ring and selection highlight are gone across buttons, cards,

@@ -34,6 +34,12 @@ describe('deck generator flow', () => {
   beforeAll(() => {
     document.body.innerHTML = body;
 
+    // The real shell animates the generator page out; the isolated tests only
+    // need the page hidden again after it announces the close.
+    document.addEventListener('anonga:sheet-closed', (event) => {
+      document.getElementById(event.detail.id)?.classList.add('hidden');
+    });
+
     initDeckGenerator({
       getDecks: () => savedDecks,
       addDeck: (deck) => {
