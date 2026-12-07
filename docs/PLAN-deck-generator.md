@@ -223,7 +223,12 @@ multiplies against the existing slot pools.
   and published the same way. v1.15.6 applies the sixth grammar pass and was
   built, signed (`versionCode 31` / `1.15.6`), and published the same way.
   v1.15.7 fixes the card text layout and was built, signed (`versionCode 32` /
-  `1.15.7`), and published the same way.
+  `1.15.7`), and published the same way. It installed over v1.15.6 on the same
+  phone (SM-A366B, serial RFCY30E0LRT): launched clean, no crash, autosave still
+  held 5 decks / 251 questions (the user's 50-question `Pinaka-ayaw` deck was
+  kept), `en`, and the `dark-cherry` and `ocean` deck themes. The reported long
+  Tagalog card back now wraps in four balanced lines and keeps `pagsisinungaling?`
+  whole instead of leaving a lone `?`.
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions
