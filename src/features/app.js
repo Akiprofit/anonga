@@ -17,7 +17,7 @@ import {
   questionsToCsv,
   csvFilename,
 } from './dataTransfer.js';
-import { initDeckGenerator } from './deckGenerator.js';
+import { initDeckGenerator, openDeckGenerator } from './deckGenerator.js';
 
 // Lucide icon SVG data
 const iconSvgs = {
@@ -131,7 +131,7 @@ const APPEARANCE_KEY = 'anonga_appearance';
 const SHUFFLE_ON_OPEN_KEY = 'anonga_shuffle_on_open';
 const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.17.0';
+const APP_VERSION = '1.17.1';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -862,6 +862,7 @@ function setupEventListeners() {
       allDecks = next;
       renderDecksList();
       renderCollectionsTab();
+      renderHomeScreen();
       return true;
     },
     showToast,
@@ -904,6 +905,16 @@ function setupEventListeners() {
 
   const startCsvImportBtn = document.getElementById('startCsvImportBtn');
   if (startCsvImportBtn) startCsvImportBtn.addEventListener('click', () => showCreationStep('csvImportStep'));
+
+  // The generator keeps its own sheet; leave the creation wizard before
+  // opening it so two modals are never stacked on top of each other.
+  const startGeneratorBtn = document.getElementById('startGeneratorBtn');
+  if (startGeneratorBtn) {
+    startGeneratorBtn.addEventListener('click', () => {
+      closeModals();
+      openDeckGenerator();
+    });
+  }
 
   const csvBackToChoiceBtn = document.getElementById('csvBackToChoiceBtn');
   if (csvBackToChoiceBtn) csvBackToChoiceBtn.addEventListener('click', () => showCreationStep('creationChoiceStep'));
@@ -3919,6 +3930,7 @@ function createPendingCollection() {
     showToast(`Created collection: "${name}" with ${newDeck.count} ${newDeck.count === 1 ? 'question' : 'questions'}.`, 'success');
     renderDecksList();
     renderCollectionsTab();
+    renderHomeScreen();
 
     // A blank folder starts empty, so open its details straight away instead
     // of leaving a deck that looks finished but has nothing to play.

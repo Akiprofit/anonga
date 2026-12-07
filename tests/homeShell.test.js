@@ -46,6 +46,18 @@ describe('home shell', () => {
     expect(byId('startBlankDeckBtn')).not.toBeNull();
     expect(byId('startCsvImportBtn')).not.toBeNull();
 
+    // The bundled generator must stay reachable from the same chooser, not
+    // only from the Collections footer.
+    expect(byId('startGeneratorBtn')).not.toBeNull();
+    const choiceButtons = Array.from(
+      document.querySelectorAll('#creationChoiceStep .creation-choice-btn'),
+    ).map((button) => button.id);
+    expect(choiceButtons).toEqual([
+      'startBlankDeckBtn',
+      'startGeneratorBtn',
+      'startCsvImportBtn',
+    ]);
+
     // The chooser must come before the real forms, otherwise the first step
     // shown by the modal is a stale legacy screen.
     const steps = Array.from(document.querySelectorAll('#createDeckModal .creation-step')).map((step) => step.id);
@@ -53,6 +65,13 @@ describe('home shell', () => {
     expect(steps).toContain('csvImportStep');
     expect(steps).toContain('manualAddStep');
     expect(steps).toContain('colorSelectStep');
+  });
+
+  it('keeps the generator sheet wired to the Collections shortcut', () => {
+    expect(byId('generateDeckBtn')).not.toBeNull();
+    expect(byId('generateDeckModal')).not.toBeNull();
+    expect(byId('generatorForm')).not.toBeNull();
+    expect(byId('generatorPreview')).not.toBeNull();
   });
 
   it('keeps the collection and play-screen hooks intact', () => {

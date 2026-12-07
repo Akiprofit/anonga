@@ -410,7 +410,7 @@
         <div id="creationChoiceStep" class="creation-step">
           <p class="creation-choice-eyebrow">New collection</p>
           <h3 class="creation-choice-title">How would you like to begin?</h3>
-          <p class="step-description">Start with a blank folder, or bring a list of questions in from a CSV file.</p>
+          <p class="step-description">Start with a blank folder, generate a set from the library, or bring a list of questions in from a CSV file.</p>
 
           <div class="creation-choice-grid">
             <button id="startBlankDeckBtn" class="creation-choice-btn" type="button">
@@ -418,6 +418,15 @@
               <span class="creation-choice-text">
                 <strong>Blank deck</strong>
                 <small>Name it, pick a folder colour, then add questions.</small>
+              </span>
+              <span class="creation-choice-arrow icon-wrapper" data-icon="arrow-right"></span>
+            </button>
+
+            <button id="startGeneratorBtn" class="creation-choice-btn" type="button">
+              <span class="creation-choice-icon"><span class="icon-wrapper" data-icon="sparkles"></span></span>
+              <span class="creation-choice-text">
+                <strong>Generate a deck</strong>
+                <small>Draw a set from the built-in question library.</small>
               </span>
               <span class="creation-choice-arrow icon-wrapper" data-icon="arrow-right"></span>
             </button>
@@ -710,7 +719,7 @@
           </a>
         </section>
 
-        <p class="settings-version">AnoNga <span id="settingsVersion">1.17.0</span> <span class="settings-version-dot">·</span> Offline by design</p>
+        <p class="settings-version">AnoNga <span id="settingsVersion">1.17.1</span> <span class="settings-version-dot">·</span> Offline by design</p>
       </div>
     </div>
 

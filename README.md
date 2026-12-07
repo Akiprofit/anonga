@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.17.0" src="https://img.shields.io/badge/version-1.17.0-C9846F?style=for-the-badge" />
+  <img alt="Version 1.17.1" src="https://img.shields.io/badge/version-1.17.1-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.17.0.apk` from the latest release.
+1. Download `AnoNga-1.17.1.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -323,6 +323,13 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.17.1** — The generator is back on the Add sheet. "Generate a deck" now sits
+between the blank folder and CSV options, opening the same bundled-library sheet
+the Collections footer uses: pick a theme or tags, a count and a language,
+preview, reshuffle, and save it as a normal collection. New collections — blank,
+imported or generated — also refresh the Home preview straight away instead of
+waiting for a tab change.
 
 **v1.17.0** — The folder library. Home is now a dashboard: a short welcome,
 one featured deck with a real question, the favourite/handmade plates and a

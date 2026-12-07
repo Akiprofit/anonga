@@ -271,6 +271,16 @@ multiplies against the existing slot pools.
   details), folder open, flip, favourite, favourite removal with the plate
   count refresh, the EN/TL question toggle and the hardware Back button all
   behaved.
+  v1.17.1 fixes a regression the folder redesign introduced: the bundled
+  generator lost its place on the Add sheet and was only reachable at the bottom
+  of Collections. `startGeneratorBtn` now sits in `creationChoiceStep` between
+  blank and CSV, closes the wizard and opens `generateDeckModal` through
+  `openDeckGenerator()`; `tests/homeShell.test.js` pins the three-choice order and
+  the generator sheet ids. Blank, imported and generated collections also call
+  `renderHomeScreen()` so the Home preview and counts update immediately. The
+  pool itself is untouched: the same themed chunks, `npm run build:pool`, and
+  `tests/pool.test.js` / `tests/questionPool.test.js` still pin every card's
+  English, Taglish and tag (4,586 questions, no data or storage change).
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions
