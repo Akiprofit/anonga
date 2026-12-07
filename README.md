@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.17.1" src="https://img.shields.io/badge/version-1.17.1-C9846F?style=for-the-badge" />
+  <img alt="Version 1.18.0" src="https://img.shields.io/badge/version-1.18.0-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.17.1.apk` from the latest release.
+1. Download `AnoNga-1.18.0.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -323,6 +323,14 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.18.0** — The bottom bar is now a single moving bubble. One orange circle
+travels between the five destinations, lifting the selected icon into it,
+carving the concave notch into the bar underneath, and revealing only the active
+label. The travel is spring-driven and snaps under reduced motion. Add, Saved and
+Settings park the bubble on their destination while the sheet is open and return
+it to the tab you were on when it closes; Home and My Decks stay in sync on tab
+changes, deck returns and Android back.
 
 **v1.17.1** — The generator is back on the Add sheet. "Generate a deck" now sits
 between the blank folder and CSV options, opening the same bundled-library sheet

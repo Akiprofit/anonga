@@ -39,6 +39,20 @@ describe('home shell', () => {
     expect(byId('settingsBtn')).not.toBeNull();
   });
 
+  it('keeps one shared bubble and one moving notch for every destination', () => {
+    const nav = document.querySelector('.bottom-nav');
+    // A single bubble travels between slots; it is never five fading circles.
+    expect(nav.querySelectorAll('.nav-bubble')).toHaveLength(1);
+    expect(byId('navBubble')).not.toBeNull();
+    expect(nav.querySelectorAll('.nav-notch-circle')).toHaveLength(1);
+    expect(nav.querySelector('#navNotchMask')).not.toBeNull();
+    expect(nav.querySelector('.nav-shape-rect')).not.toBeNull();
+
+    // Every destination has its icon inside the shared bubble.
+    const bubbleIcons = Array.from(nav.querySelectorAll('.nav-bubble-icon')).map((icon) => icon.dataset.for);
+    expect(bubbleIcons).toEqual(['home', 'decks', 'add', 'saved', 'settings']);
+  });
+
   it('offers the same creation chooser from both Add shortcuts', () => {
     expect(byId('quickAddBtn')).not.toBeNull();
     expect(byId('navAdd')).not.toBeNull();

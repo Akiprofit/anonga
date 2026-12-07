@@ -213,6 +213,9 @@ function showStep(name) {
 function close() {
   const modal = document.getElementById('generateDeckModal');
   if (modal) modal.classList.add('hidden');
+  // The host owns the floating nav. Announce the close so the bubble can go
+  // back to the tab that is actually on screen instead of staying on Add.
+  document.dispatchEvent(new CustomEvent('anonga:sheet-closed', { detail: { id: 'generateDeckModal' } }));
 }
 
 function currentTheme() {

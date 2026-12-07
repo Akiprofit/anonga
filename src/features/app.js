@@ -18,6 +18,7 @@ import {
   csvFilename,
 } from './dataTransfer.js';
 import { initDeckGenerator, openDeckGenerator } from './deckGenerator.js';
+import { initBottomNav, setBottomNavActive } from './bottomNav.js';
 
 // Lucide icon SVG data
 const iconSvgs = {
@@ -131,7 +132,7 @@ const APPEARANCE_KEY = 'anonga_appearance';
 const SHUFFLE_ON_OPEN_KEY = 'anonga_shuffle_on_open';
 const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.17.1';
+const APP_VERSION = '1.18.0';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -588,6 +589,9 @@ export async function initApp() {
     // Render icons
     renderAllIcons();
 
+    // The moving bubble measures the five slots once the icons exist.
+    initBottomNav();
+
     // Render home screen
     renderHomeScreen();
 
@@ -912,6 +916,7 @@ function setupEventListeners() {
   if (startGeneratorBtn) {
     startGeneratorBtn.addEventListener('click', () => {
       closeModals();
+      updateBottomNav('add');
       openDeckGenerator();
     });
   }
@@ -966,6 +971,11 @@ function setupEventListeners() {
     modal.addEventListener('click', (event) => {
       if (event.target === modal) closeModals();
     });
+  });
+
+  // Sheets that manage their own close path tell the nav when they are gone.
+  document.addEventListener('anonga:sheet-closed', () => {
+    updateBottomNav(currentTab === 'collections' ? 'home' : currentTab);
   });
 }
 
@@ -1037,15 +1047,7 @@ function switchTab(tab) {
 }
 
 function updateBottomNav(activeNav) {
-  document.querySelectorAll('.bottom-nav [data-nav]').forEach((btn) => {
-    const isActive = btn.dataset.nav === activeNav;
-    btn.classList.toggle('active', isActive);
-    if (isActive) {
-      btn.setAttribute('aria-current', 'page');
-    } else {
-      btn.removeAttribute('aria-current');
-    }
-  });
+  setBottomNavActive(activeNav);
 }
 
 
@@ -2244,6 +2246,9 @@ function openSettingsModal() {
   updateSettingsControls();
   const modal = document.getElementById('settingsModal');
   if (modal) modal.classList.remove('hidden');
+  // The bubble marks the destination the user is looking at, so it parks on
+  // Settings while the sheet is open and returns to the tab when it closes.
+  updateBottomNav('settings');
 }
 
 function chooseAppearance(appearance) {
@@ -2689,6 +2694,7 @@ function openFavoritesView() {
   }
 
   document.getElementById('favoritesModal').classList.remove('hidden');
+  updateBottomNav('saved');
 }
 
 window.openFavoritesView = openFavoritesView;
@@ -2826,6 +2832,7 @@ function goBack() {
   isComplete = false;
   document.getElementById('playScreen').classList.remove('active');
   document.getElementById('homeScreen').classList.add('active');
+  updateBottomNav(currentTab === 'collections' ? 'home' : currentTab);
   renderHomeScreen();
 }
 
@@ -3477,6 +3484,7 @@ function openCreateDeckModal() {
   const createBtn = document.getElementById('colorCreateBtn');
   if (createBtn) createBtn.textContent = 'Create Collection';
   modal.classList.remove('hidden');
+  updateBottomNav('add');
 }
 
 function openEditCollectionModal(deckId) {
@@ -3569,6 +3577,10 @@ function closeModals() {
   // Cancel means cancel: drop partial questions/details/file selection.
   if (creationWasOpen) resetCreationFlow();
   if (addQuestionsWasOpen) resetQuestionEditor();
+
+  // Add, Saved and Settings are modal destinations; once their sheet is gone
+  // the bubble belongs back on the tab that is actually on screen.
+  updateBottomNav(currentTab === 'collections' ? 'home' : currentTab);
 }
 
 function handleCreateDeck(e) {
