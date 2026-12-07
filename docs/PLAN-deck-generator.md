@@ -23,7 +23,8 @@ themes, so the pool is now 3,586. v1.14.1 adds a Credits section in Settings
 with links to the developer GitHub profile and the source repository. v1.15.0
 adds another 1,000 hand-written bilingual questions, bringing the pool to
 4,586. v1.15.1 is a grammar pass over those new questions; the pool stays at
-4,586. v1.15.2 is a second grammar pass on the same set, also at 4,586.
+4,586. v1.15.2 is a second grammar pass on the same set, also at 4,586, and
+v1.15.3 is a third pass, also at 4,586.
 
 ## Goal
 
@@ -211,6 +212,8 @@ multiplies against the existing slot pools.
   grammar pass and was built, signed (`versionCode 26` / `1.15.1`), and
   published the same way. v1.15.2 applies the second grammar pass and was
   built, signed (`versionCode 27` / `1.15.2`), and published the same way.
+  v1.15.3 applies the third grammar pass and was built, signed
+  (`versionCode 28` / `1.15.3`), and published the same way.
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions

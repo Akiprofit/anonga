@@ -750,7 +750,7 @@
     {
       "tag": "childhood",
       "en": "Which birthday cake do you still remember the taste of?",
-      "tl": "Anong cake sa kaarawan mo ang lasa pa rin ang natatandaan mo?"
+      "tl": "Anong cake sa kaarawan mo ang natatandaan mo pa ang lasa?"
     },
     {
       "tag": "childhood",
@@ -940,7 +940,7 @@
     {
       "tag": "parents",
       "en": "How did your parents react the first time you came home late?",
-      "tl": "Paano nag-react ang magulang mo noong unang beses kang umuwing gabi?"
+      "tl": "Paano nag-react ang magulang mo noong unang beses kang umuwi nang gabing-gabi na?"
     },
     {
       "tag": "parents",
@@ -950,7 +950,7 @@
     {
       "tag": "parents",
       "en": "What is something you wish your parents had explained sooner?",
-      "tl": "Anong bagay ang sana ipinaliwanag na ng magulang mo nang mas maaga?"
+      "tl": "Anong bagay ang sana ipinaliwanag na sa iyo ng magulang mo nang mas maaga?"
     },
     {
       "tag": "parents",
@@ -1195,7 +1195,7 @@
     {
       "tag": "family",
       "en": "What is your family known for in your barangay?",
-      "tl": "Anong bagay ang kilala sa pamilya mo sa barangay ninyo?"
+      "tl": "Bakit kilala ang pamilya mo sa barangay ninyo?"
     },
     {
       "tag": "family",
