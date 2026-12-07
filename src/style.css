@@ -7015,8 +7015,8 @@ html[data-appearance="dark"] .folder-more:active {
 
 .app-page.is-entering {
   display: block;
-  --page-enter-from: 36px;
-  animation: anongaPageIn 340ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
+  --page-enter-from: 100%;
+  animation: anongaPageIn 340ms cubic-bezier(0.32, 0.72, 0, 1) both;
 }
 
 /* The outgoing page stays mounted only for the length of the transition, then
@@ -7027,28 +7027,29 @@ html[data-appearance="dark"] .folder-more:active {
   inset: 0;
   z-index: 2;
   pointer-events: none;
-  --page-exit-to: -32px;
-  animation: anongaPageOut 300ms cubic-bezier(0.4, 0, 0.2, 1) both;
+  --page-exit-to: -100%;
+  animation: anongaPageOut 340ms cubic-bezier(0.32, 0.72, 0, 1) both;
 }
 
 .app-page.is-entering.is-back {
-  --page-enter-from: -36px;
+  --page-enter-from: -100%;
 }
 
 .app-page.is-leaving.is-back {
-  --page-exit-to: 32px;
+  --page-exit-to: 100%;
 }
 
 .app-page.hidden {
   display: none !important;
 }
 
-/* Moving right in the bar makes the next page arrive from the right; moving
-   left mirrors it. The whole page pane travels, never the navigation. */
+/* A real page push: the old pane leaves the screen in one direction while the
+   new pane arrives from the other. The slide is full-width so it is clearly
+   visible, with only a light fade to keep it soft. */
 @keyframes anongaPageIn {
   from {
-    opacity: 0;
-    transform: translate3d(var(--page-enter-from, 36px), 0, 0);
+    opacity: 0.7;
+    transform: translate3d(var(--page-enter-from, 100%), 0, 0);
   }
   to {
     opacity: 1;
@@ -7062,8 +7063,8 @@ html[data-appearance="dark"] .folder-more:active {
     transform: translate3d(0, 0, 0);
   }
   to {
-    opacity: 0;
-    transform: translate3d(var(--page-exit-to, -32px), 0, 0);
+    opacity: 0.7;
+    transform: translate3d(var(--page-exit-to, -100%), 0, 0);
   }
 }
 

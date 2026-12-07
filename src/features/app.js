@@ -138,7 +138,7 @@ const APPEARANCE_KEY = 'anonga_appearance';
 const SHUFFLE_ON_OPEN_KEY = 'anonga_shuffle_on_open';
 const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.20.0';
+const APP_VERSION = '1.20.1';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -1077,7 +1077,7 @@ const DESTINATION_PAGES = {
 // side the page content should enter from.
 const NAV_DESTINATIONS = ['home', 'decks', 'add', 'saved', 'settings'];
 const SUB_PAGES = new Set(['generateDeckModal', 'deckInfoModal']);
-const PAGE_TRANSITION_MS = 340;
+const PAGE_TRANSITION_MS = 380;
 let pageTransitionTimer = null;
 let leavingPage = null;
 
