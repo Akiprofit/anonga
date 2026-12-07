@@ -5955,3 +5955,970 @@ html[data-appearance="dark"] .data-section {
     animation: none !important;
   }
 }
+
+/* ============================================================================
+   V3 — PHYSICAL FOLDERS + FLOATING NAVIGATION
+   ----------------------------------------------------------------------------
+   The deck library is a set of printed folders: a coloured tab, a coloured
+   backing sheet, warm paper inside, a folio number and one thin rule. The
+   floating nav sits above the page like a small instrument panel.
+   ============================================================================ */
+
+:root {
+  --folder-surface: #f5f0e6;
+  --folder-ink: #292722;
+  --folder-muted: rgba(41, 39, 34, 0.62);
+  --folder-line: rgba(41, 39, 34, 0.14);
+  --folder-texture: rgba(41, 39, 34, 0.045);
+  --folder-shadow: 0 12px 24px -20px rgba(31, 27, 22, 0.58), 0 2px 3px rgba(31, 27, 22, 0.05);
+}
+
+html[data-appearance="dark"] {
+  --folder-surface: #26231e;
+  --folder-ink: #f3ecdc;
+  --folder-muted: rgba(243, 236, 220, 0.6);
+  --folder-line: rgba(255, 255, 255, 0.14);
+  --folder-texture: rgba(255, 255, 255, 0.035);
+  --folder-shadow: 0 12px 24px -18px rgba(0, 0, 0, 0.8), 0 2px 3px rgba(0, 0, 0, 0.35);
+}
+
+/* ----------------------------------------------------------------------------
+   Header and the primary home paths
+   ---------------------------------------------------------------------------- */
+
+.masthead--compact {
+  padding-top: calc(12px + env(safe-area-inset-top, 0px));
+  padding-bottom: 12px;
+}
+
+.add-shortcut {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper-raised);
+}
+
+.add-shortcut .icon-wrapper,
+.add-shortcut svg {
+  width: 17px;
+  height: 17px;
+}
+
+.add-shortcut:active {
+  background: var(--ink-deep);
+}
+
+#homeTab.active {
+  display: block;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+  touch-action: pan-y;
+  padding: 22px 18px calc(112px + env(safe-area-inset-bottom, 0px));
+}
+
+#decksTab.active {
+  display: block;
+  padding-bottom: calc(112px + env(safe-area-inset-bottom, 0px));
+}
+
+#collectionsTab.active {
+  padding-bottom: calc(112px + env(safe-area-inset-bottom, 0px));
+}
+
+.home-welcome {
+  margin: 0 0 22px;
+}
+
+.home-welcome h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(31px, 8.8vw, 41px);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--text-dark);
+  text-wrap: balance;
+}
+
+.home-welcome h2 em {
+  color: var(--gold-ink);
+  font-style: italic;
+}
+
+.home-welcome-copy {
+  max-width: 36ch;
+  margin: 11px 0 0;
+  font-family: var(--font-ui);
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--muted-ink);
+}
+
+.home-section {
+  margin: 0 0 28px;
+}
+
+.section-link {
+  margin-left: auto;
+  padding: 5px 0;
+  border: 0;
+  background: transparent;
+  color: var(--gold-ink);
+  font-family: var(--font-ui);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.section-link:active {
+  opacity: 0.65;
+}
+
+.home-empty {
+  margin: 10px 0 0;
+  padding: 24px 16px;
+  border: 1px dashed var(--hairline-strong);
+  border-radius: 8px 16px 16px 16px;
+  font-family: var(--font-ui);
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--muted-ink);
+  text-align: center;
+}
+
+/* ----------------------------------------------------------------------------
+   Featured deck: a paper slip with one coloured edge
+   ---------------------------------------------------------------------------- */
+
+.featured-deck {
+  margin: 0 0 26px;
+}
+
+.featured-card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  gap: 14px;
+  align-items: stretch;
+  justify-content: space-between;
+  padding: 18px 16px 16px 20px;
+  border: 1px solid var(--hairline);
+  border-radius: 5px 16px 16px 16px;
+  background: var(--paper-raised);
+  box-shadow: var(--shadow-paper);
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 200ms ease;
+}
+
+.featured-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 4px;
+  background: var(--featured-accent, var(--gold));
+}
+
+.featured-card:active {
+  transform: scale(0.994);
+}
+
+.featured-copy {
+  min-width: 0;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.featured-eyebrow {
+  margin: 0 0 5px;
+  font-family: var(--font-ui);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+}
+
+.featured-title {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--text-dark);
+}
+
+.featured-question {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 16px;
+  line-height: 1.36;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.featured-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 11px;
+  font-family: var(--font-ui);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.featured-cta svg {
+  width: 12px;
+  height: 12px;
+}
+
+.featured-mark {
+  flex: 0 0 54px;
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  padding-left: 12px;
+  border-left: 1px solid var(--hairline);
+}
+
+.featured-mark strong {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--ink);
+}
+
+.featured-mark span {
+  font-family: var(--font-ui);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted-ink);
+}
+
+/* ----------------------------------------------------------------------------
+   My Decks heading
+   ---------------------------------------------------------------------------- */
+
+.library-heading {
+  margin: 0 0 18px;
+}
+
+.library-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.library-heading h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(34px, 9vw, 43px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--text-dark);
+}
+
+.library-heading > p:last-child {
+  max-width: 38ch;
+  margin: 9px 0 0;
+  font-family: var(--font-ui);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--muted-ink);
+}
+
+.library-add-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper-raised);
+  font-family: var(--font-ui);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.library-add-btn svg {
+  width: 13px;
+  height: 13px;
+}
+
+.library-add-btn:active {
+  background: var(--ink-deep);
+}
+
+.my-decks-screen .search-box {
+  margin-bottom: 13px;
+}
+
+.my-decks-screen .collection-tabs {
+  margin-bottom: 18px;
+}
+
+/* ----------------------------------------------------------------------------
+   Folders
+   ---------------------------------------------------------------------------- */
+
+.folder-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 12px;
+  padding: 10px 0 0;
+}
+
+.folder-card {
+  position: relative;
+  padding: 18px 0 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  animation: folderRise 420ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  animation-delay: calc(var(--i, 0) * 38ms);
+  transition: transform 170ms ease;
+}
+
+@keyframes folderRise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.folder-card:active {
+  transform: translateY(1px) scale(0.993);
+}
+
+.folder-card:focus-visible {
+  outline: none;
+}
+
+.folder-card:focus-visible .folder-body {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.folder-back {
+  position: absolute;
+  z-index: 0;
+  left: 6px;
+  right: -2px;
+  top: 24px;
+  bottom: -4px;
+  border-radius: 8px 12px 12px 12px;
+  background: var(--folder-accent-deep);
+  opacity: 0.94;
+  transform: rotate(0.5deg);
+}
+
+.folder-tab {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: var(--tab-x, 16px);
+  width: var(--tab-w, 52%);
+  height: 26px;
+  padding: 4px 10px 0;
+  display: flex;
+  align-items: flex-start;
+  background: var(--folder-accent);
+  clip-path: polygon(0 100%, 0 34%, 11% 0, 91% 0, 100% 30%, 100% 100%);
+}
+
+.folder-tab span {
+  font-family: var(--font-ui);
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.88);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.folder-body {
+  position: relative;
+  z-index: 3;
+  min-height: 190px;
+  padding: 14px 13px 11px;
+  display: flex;
+  flex-direction: column;
+  background: var(--folder-surface);
+  background-image: radial-gradient(var(--folder-texture) 0.6px, transparent 0.6px);
+  background-size: 4px 4px;
+  border: 1px solid var(--folder-line);
+  border-radius: 5px 13px 13px 13px;
+  box-shadow: var(--folder-shadow);
+  overflow: hidden;
+}
+
+.folder-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.folder-folio,
+.folder-count {
+  font-family: var(--font-ui);
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--folder-muted);
+  white-space: nowrap;
+}
+
+.folder-title {
+  margin: 12px 0 5px;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--folder-ink);
+  overflow-wrap: anywhere;
+}
+
+.folder-desc {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 10.5px;
+  line-height: 1.45;
+  color: var(--folder-muted);
+}
+
+.folder-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 9px;
+  border-top: 1px solid var(--folder-line);
+}
+
+.folder-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  font-family: var(--font-ui);
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--folder-muted);
+}
+
+.folder-category::before {
+  content: "";
+  flex: 0 0 5px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--folder-accent);
+}
+
+.folder-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-family: var(--font-ui);
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--folder-ink);
+  white-space: nowrap;
+}
+
+.folder-open svg {
+  width: 10px;
+  height: 10px;
+}
+
+.decks-empty {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 30px 20px;
+  border: 1px dashed var(--hairline-strong);
+  border-radius: 8px 16px 16px 16px;
+  text-align: center;
+}
+
+.decks-empty-icon {
+  width: 38px;
+  height: 38px;
+  color: var(--gold-ink);
+}
+
+.decks-empty-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.decks-empty h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 400;
+  color: var(--text-dark);
+}
+
+.decks-empty p {
+  max-width: 28ch;
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--muted-ink);
+}
+
+.decks-empty .btn {
+  margin-top: 6px;
+}
+
+/* ----------------------------------------------------------------------------
+   Collections shortcut plate
+   ---------------------------------------------------------------------------- */
+
+.plate--library::before {
+  background: var(--ink-soft);
+}
+
+.plate--library .plate-icon {
+  background: rgba(25, 61, 58, 0.1);
+  color: var(--ink-soft);
+}
+
+html[data-appearance="dark"] .plate--library .plate-icon {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--gold-soft);
+}
+
+/* ----------------------------------------------------------------------------
+   Floating navigation
+   ---------------------------------------------------------------------------- */
+
+.bottom-nav {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+  z-index: 50;
+  height: 68px;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: end;
+  padding: 6px 6px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  background: #24211c;
+  box-shadow: 0 18px 38px -20px rgba(0, 0, 0, 0.6), 0 2px 6px rgba(0, 0, 0, 0.24);
+}
+
+.bottom-nav-btn {
+  appearance: none;
+  height: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #b8b0a4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 3px;
+  font-family: var(--font-ui);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 160ms ease;
+}
+
+.bottom-nav-btn .nav-icon {
+  width: 22px;
+  height: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+}
+
+.bottom-nav-btn svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 1.8;
+}
+
+.bottom-nav-btn.active {
+  color: #fffefa;
+}
+
+.bottom-nav-btn.active .nav-icon,
+.bottom-nav-btn.active .nav-label {
+  color: var(--gold-soft);
+}
+
+.bottom-nav-add {
+  justify-content: flex-end;
+}
+
+.bottom-nav-add .add-ring {
+  width: 46px;
+  height: 46px;
+  margin-top: -25px;
+  border: 4px solid #24211c;
+  border-radius: 15px;
+  background: var(--gold);
+  color: #24211c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 16px -8px rgba(0, 0, 0, 0.55);
+}
+
+.bottom-nav-add .add-ring svg {
+  width: 21px;
+  height: 21px;
+  stroke-width: 2;
+}
+
+.bottom-nav-add .nav-label {
+  color: var(--gold-soft);
+}
+
+/* ----------------------------------------------------------------------------
+   Creation chooser and folder-colour preview
+   ---------------------------------------------------------------------------- */
+
+.creation-choice-eyebrow {
+  margin: 0 0 7px;
+  font-family: var(--font-ui);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+}
+
+.creation-choice-title {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--text-dark);
+}
+
+.creation-choice-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 18px 0 0;
+}
+
+.creation-choice-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  background: var(--paper-raised);
+  color: var(--text-dark);
+  text-align: left;
+  cursor: pointer;
+  transition: background 150ms ease, border-color 150ms ease;
+}
+
+.creation-choice-btn:active {
+  background: var(--paper-warm);
+  border-color: var(--hairline-strong);
+}
+
+.creation-choice-icon {
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--paper-warm);
+  color: var(--gold-ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.creation-choice-icon svg {
+  width: 17px;
+  height: 17px;
+}
+
+.creation-choice-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.creation-choice-text strong {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--text-dark);
+}
+
+.creation-choice-text small {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--muted-ink);
+}
+
+.creation-choice-arrow {
+  color: var(--muted-ink);
+}
+
+.creation-choice-arrow svg {
+  width: 15px;
+  height: 15px;
+}
+
+.creation-back-btn {
+  width: 100%;
+  margin-top: 10px;
+}
+
+#colorSelectStep .color-preview-wrap {
+  padding-top: 14px;
+}
+
+#colorSelectStep .color-preview-card {
+  max-width: min(160px, 24dvh);
+  overflow: visible;
+  border: 1px solid var(--folder-line);
+  border-radius: 5px 13px 13px 13px;
+  background: var(--folder-surface);
+  color: var(--folder-ink);
+  box-shadow: var(--folder-shadow);
+}
+
+#colorSelectStep .color-preview-card::before {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  top: -10px;
+  left: 12px;
+  width: 44%;
+  height: 18px;
+  background: var(--preview-accent, var(--gold));
+  clip-path: polygon(0 100%, 0 32%, 12% 0, 90% 0, 100% 32%, 100% 100%);
+}
+
+#colorSelectStep .color-preview-card::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 5px;
+  right: -2px;
+  bottom: -4px;
+  height: 22px;
+  border-radius: 0 0 13px 13px;
+  background: var(--preview-accent-deep, var(--gold-ink));
+  opacity: 0.9;
+}
+
+#colorSelectStep .color-preview-number,
+#colorSelectStep .color-preview-count,
+#colorSelectStep .color-preview-desc {
+  color: var(--folder-muted);
+  opacity: 1;
+}
+
+#colorSelectStep .color-preview-title {
+  margin: 7px 0 5px;
+  font-size: 16px;
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+  color: var(--folder-ink);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+#colorSelectStep .color-preview-desc {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+/* Unbroken collection names (long imports, underscores) should wrap inside
+   the sheet, the confirm dialog and the toast instead of bleeding out. */
+.modal-header h2,
+#confirmDescription,
+#infoDeckDescription {
+  overflow-wrap: anywhere;
+}
+
+.toast-message {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* ----------------------------------------------------------------------------
+   Small screens and motion preferences
+   ---------------------------------------------------------------------------- */
+
+@media (max-width: 360px) {
+  #homeTab.active,
+  #decksTab.active {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .library-heading h2 {
+    font-size: 34px;
+  }
+
+  .folder-grid {
+    gap: 26px 10px;
+  }
+
+  .folder-card {
+    padding-top: 17px;
+  }
+
+  .folder-body {
+    min-height: 178px;
+    padding: 12px 11px 10px;
+  }
+
+  .folder-title {
+    font-size: 18px;
+  }
+
+  .folder-desc {
+    font-size: 10px;
+  }
+
+  .folder-folio,
+  .folder-count,
+  .folder-category,
+  .folder-open {
+    font-size: 7px;
+  }
+
+  .bottom-nav {
+    left: 10px;
+    right: 10px;
+  }
+
+  .bottom-nav-btn {
+    font-size: 7px;
+  }
+
+  .bottom-nav-add .add-ring {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .folder-card,
+  .featured-card {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Folder overflow control: opens deck details without leaving the library. */
+.folder-top-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+}
+
+.folder-more {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin: -7px -7px -7px 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--folder-muted);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.folder-more svg {
+  width: 14px;
+  height: 14px;
+}
+
+.folder-more:active {
+  background: rgba(41, 39, 34, 0.08);
+}
+
+html[data-appearance="dark"] .folder-more:active {
+  background: rgba(255, 255, 255, 0.1);
+}

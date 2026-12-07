@@ -23,6 +23,7 @@ import { initDeckGenerator } from './deckGenerator.js';
 const iconSvgs = {
   'home': '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>',
   'book': '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
+  'folder': '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>',
   'heart': '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>',
   'pencil': '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>',
   'plus': '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>',
@@ -30,6 +31,7 @@ const iconSvgs = {
   'upload': '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>',
   'search': '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>',
   'info': '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>',
+  'more-horizontal': '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg>',
   'arrow-left': '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>',
   'arrow-right': '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>',
   'chevron-up': '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>',
@@ -75,7 +77,7 @@ let currentDeck = null;
 let allDecks = [];
 let currentDeckQuestions = [];
 let currentCollection = 'all';
-let currentTab = 'decks';
+let currentTab = 'home';
 let selectedDeckColor = '#c9846f';
 let window_importedQuestions = [];
 // Which step opened the color picker, so Back returns to the right place.
@@ -128,7 +130,8 @@ const SESSION_PROGRESS_KEY = 'anonga_session_progress';
 const APPEARANCE_KEY = 'anonga_appearance';
 const SHUFFLE_ON_OPEN_KEY = 'anonga_shuffle_on_open';
 const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
-const APP_VERSION = '1.16.0';
+const LAST_DECK_KEY = 'anonga_last_deck';
+const APP_VERSION = '1.17.0';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -428,11 +431,11 @@ function resetCreationFlow() {
   const modal = document.getElementById('createDeckModal');
   if (modal) modal.classList.remove('is-editing');
   const modalTitle = document.getElementById('createDeckTitle');
-  if (modalTitle) modalTitle.textContent = 'Add New Collection';
+  if (modalTitle) modalTitle.textContent = 'New collection';
   const manualBack = document.getElementById('manualBackBtn');
   if (manualBack) manualBack.textContent = 'Back';
   const manualStepTitle = document.getElementById('manualStepTitle');
-  if (manualStepTitle) manualStepTitle.textContent = 'Step 2: Collection Details';
+  if (manualStepTitle) manualStepTitle.textContent = 'Collection details';
   colorStepOrigin = 'csvImportStep';
   selectedDeckColor = DEFAULT_DECK_COLOR;
 
@@ -463,7 +466,7 @@ function resetCreationFlow() {
   if (previewCount) previewCount.textContent = '0 questions';
 
   updateColorPreview(DEFAULT_DECK_COLOR);
-  showCreationStep('csvImportStep');
+  showCreationStep('creationChoiceStep');
 }
 
 function updateColorPreviewMeta() {
@@ -680,8 +683,36 @@ function setupEventListeners() {
   if (langHomeBtn) langHomeBtn.addEventListener('click', toggleLanguageHome);
 
   // Settings
+  // Settings now lives in the floating navigation.
   const settingsBtn = document.getElementById('settingsBtn');
   if (settingsBtn) settingsBtn.addEventListener('click', openSettingsModal);
+
+  // Floating primary navigation.
+  document.querySelectorAll('.bottom-nav [data-nav]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const action = btn.dataset.nav;
+      if (action === 'home' || action === 'decks' || action === 'collections') {
+        switchTab(action);
+      } else if (action === 'add') {
+        openCreateDeckModal();
+      } else if (action === 'saved') {
+        openFavoritesView();
+      }
+      // "settings" is handled by the bound settingsBtn above.
+    });
+  });
+
+  const quickAddBtn = document.getElementById('quickAddBtn');
+  if (quickAddBtn) quickAddBtn.addEventListener('click', openCreateDeckModal);
+
+  const libraryAddBtn = document.getElementById('libraryAddBtn');
+  if (libraryAddBtn) libraryAddBtn.addEventListener('click', openCreateDeckModal);
+
+  const viewCollectionsBtn = document.getElementById('viewCollectionsBtn');
+  if (viewCollectionsBtn) viewCollectionsBtn.addEventListener('click', () => switchTab('collections'));
+
+  const viewAllDecksBtn = document.getElementById('viewAllDecksBtn');
+  if (viewAllDecksBtn) viewAllDecksBtn.addEventListener('click', () => switchTab('decks'));
 
   const appearanceGroup = document.getElementById('appearanceGroup');
   if (appearanceGroup) {
@@ -763,6 +794,7 @@ function setupEventListeners() {
   };
   bindCard(favoritesCard, openFavoritesView);
   bindCard(handmadeCard, openHandmadeView);
+  bindCard(document.getElementById('homeCollectionsCard'), () => switchTab('collections'));
 
   // Create deck button
   const createBtn = document.getElementById('createDeckBtn');
@@ -867,6 +899,15 @@ function setupEventListeners() {
   const manualBtn = document.getElementById('manualImportBtn');
   if (manualBtn) manualBtn.addEventListener('click', switchToManualAdd);
 
+  const startBlankDeckBtn = document.getElementById('startBlankDeckBtn');
+  if (startBlankDeckBtn) startBlankDeckBtn.addEventListener('click', switchToManualAdd);
+
+  const startCsvImportBtn = document.getElementById('startCsvImportBtn');
+  if (startCsvImportBtn) startCsvImportBtn.addEventListener('click', () => showCreationStep('csvImportStep'));
+
+  const csvBackToChoiceBtn = document.getElementById('csvBackToChoiceBtn');
+  if (csvBackToChoiceBtn) csvBackToChoiceBtn.addEventListener('click', () => showCreationStep('creationChoiceStep'));
+
   const manualBackBtn = document.getElementById('manualBackBtn');
   if (manualBackBtn) {
     manualBackBtn.addEventListener('click', () => {
@@ -876,7 +917,7 @@ function setupEventListeners() {
         closeModals();
         return;
       }
-      switchBackToCSVStep();
+      showCreationStep('creationChoiceStep');
     });
   }
 
@@ -963,26 +1004,37 @@ function handleAndroidBackButton() {
 }
 
 function switchTab(tab) {
-  const nextTab = tab === 'collections' ? 'collections' : 'decks';
+  const nextTab = ['home', 'decks', 'collections'].includes(tab) ? tab : 'home';
   currentTab = nextTab;
-
-  // Update tab buttons
-  document.querySelectorAll('.tab-navigation .tab-btn').forEach((btn) => {
-    btn.classList.toggle('active', btn.dataset.tab === nextTab);
-  });
 
   // Update tab content
   document.querySelectorAll('.tab-content').forEach((content) => {
-    content.classList.remove('active');
+    content.classList.toggle('active', content.id === `${nextTab}Tab`);
   });
 
-  if (nextTab === 'decks') {
-    document.getElementById('decksTab').classList.add('active');
+  // Collections live inside Home, so Home stays lit while browsing them.
+  updateBottomNav(nextTab === 'collections' ? 'home' : nextTab);
+
+  if (nextTab === 'home') {
+    renderHomeScreen();
+  } else if (nextTab === 'decks') {
     renderDecksList();
+    applySearch();
   } else {
-    document.getElementById('collectionsTab').classList.add('active');
     renderCollectionsTab();
   }
+}
+
+function updateBottomNav(activeNav) {
+  document.querySelectorAll('.bottom-nav [data-nav]').forEach((btn) => {
+    const isActive = btn.dataset.nav === activeNav;
+    btn.classList.toggle('active', isActive);
+    if (isActive) {
+      btn.setAttribute('aria-current', 'page');
+    } else {
+      btn.removeAttribute('aria-current');
+    }
+  });
 }
 
 
@@ -2006,10 +2058,7 @@ function restoreDeletedDeck(snapshot) {
   showToast(`Restored "${deck.name}".`, 'success');
 }
 
-function renderCollectionsTab() {
-  const customDecksList = document.getElementById('customDecksList');
-  if (!customDecksList) return;
-
+function refreshCollectionCounts() {
   const favoritesCount = document.getElementById('favoritesCount');
   if (favoritesCount) {
     const saved = getFavorites().length;
@@ -2021,6 +2070,19 @@ function renderCollectionsTab() {
     const written = readJsonArray(HANDMADE_KEY).length;
     handmadeCount.textContent = written ? `${written} written` : 'Written by you';
   }
+
+  const homeCustomCount = document.getElementById('homeCustomCount');
+  if (homeCustomCount) {
+    const made = allDecks.filter((deck) => !deck.isDefault && !deck.isHandmade).length;
+    homeCustomCount.textContent = made ? `${made} ${made === 1 ? 'collection' : 'collections'}` : 'Everything you\'ve made';
+  }
+}
+
+function renderCollectionsTab() {
+  const customDecksList = document.getElementById('customDecksList');
+  if (!customDecksList) return;
+
+  refreshCollectionCounts();
 
   const customDecks = allDecks.filter((deck) => !deck.isDefault && !deck.isHandmade);
 
@@ -2088,6 +2150,9 @@ function toggleLanguageHome() {
   currentLanguage = currentLanguage === 'en' ? 'tl' : 'en';
   setLanguage(currentLanguage);
   updateLanguageButtons();
+  // The featured card and previews are new home surfaces, so refresh the copy
+  // in place instead of waiting for the next tab change.
+  renderHomeScreen();
 }
 
 function updateLanguageButtons() {
@@ -2180,54 +2245,85 @@ function chooseAppearance(appearance) {
   updateSettingsControls();
 }
 
-function renderHomeScreen() {
-  renderDecksList();
-  applySearch();
+// ---------------------------------------------------------------------------
+// DECK FOLDERS
+// ---------------------------------------------------------------------------
+
+// The folder tab colour is the deck's identity. Built-in decks get a fixed
+// stationery colour; a custom deck keeps the colour chosen when it was made.
+const FOLDER_LOOKS = {
+  'getting-to-know': { accent: '#9CAF9A', tab: 'Solo' },
+  'in-relationship': { accent: '#C69A93', tab: 'Together' },
+  'friends': { accent: '#869DB4', tab: 'Friends' },
+  'faith-life': { accent: '#4F6F5A', tab: 'Faith' },
+  'fun-games': { accent: '#C88A5A', tab: 'Fun' },
+};
+
+const COLLECTION_FOLDER_ACCENTS = {
+  solo: '#9CAF9A',
+  together: '#C69A93',
+  friends: '#869DB4',
+  handmade: '#D6AA7A',
+  mixed: '#9CAF9A',
+};
+
+// Small proportional differences stop the library reading as a repeated card.
+const FOLDER_TAB_WIDTHS = [46, 58, 52, 64, 49];
+const FOLDER_TAB_OFFSETS = [16, 24, 18, 13, 26];
+
+function folderLookForDeck(deck) {
+  const known = FOLDER_LOOKS[deck.id];
+  const accent = known ? known.accent : safeColor(deck.color || COLLECTION_FOLDER_ACCENTS[deck.collection]);
+  const tab = known
+    ? known.tab
+    : (deck.isImported ? 'Imported' : 'Custom');
+  return { accent, tab };
 }
 
-function renderDecksList() {
-  const list = document.getElementById('decksList');
-  if (!list) {
-    console.error('decksList element not found');
-    return;
-  }
+function getVisibleDecks(collection = 'all') {
+  return allDecks.filter((deck) => {
+    if (!deck || deck.isHandmade || deck.id === 'handmade') return false;
+    return collection === 'all' || deck.collection === collection;
+  });
+}
 
-  // The ephemeral Handmade deck belongs only to its dedicated card.
-  let visibleDecks = allDecks.filter((deck) => !deck.isHandmade && deck.id !== 'handmade');
-  if (currentCollection !== 'all') {
-    visibleDecks = visibleDecks.filter((deck) => deck.collection === currentCollection);
-  }
-
-  const html = visibleDecks.map((deck, idx) => {
-    const theme = getTheme(getDeckTheme(deck));
-    const count = Array.isArray(deck.questions) ? deck.questions.length : (deck.count || 0);
-    const custom = !deck.isDefault;
-    // Each deck is a colour plate: the theme prints its own gradient, and a
-    // custom deck keeps the colour the user picked as its background.
-    const color = safeColor(deck.color);
-    const style = custom
-      ? `background: linear-gradient(150deg, ${color}, ${darkenColor(color, 18)}); --i: ${idx};`
-      : `--i: ${idx};`;
-    return `
-    <div class="deck-card" data-theme="${theme.id}" data-deck-id="${escapeHtml(deck.id)}" role="button" tabindex="0" aria-label="Open ${escapeHtml(deck.name)}" style="${style}">
-      <div class="deck-header">
-        <span class="deck-number">No. ${String(idx + 1).padStart(2, '0')}</span>
-        <span class="deck-count-badge"><strong>${count}</strong> ${count === 1 ? 'question' : 'questions'}</span>
-      </div>
-      <div class="deck-title-main">${escapeHtml(deck.name)}</div>
-      <div class="deck-description">${escapeHtml(deck.description)}</div>
-      <div class="deck-foot">
-        <span class="deck-theme-tag">${escapeHtml(theme.label)}</span>
-        <span class="deck-open" aria-hidden="true">Open <span class="icon-wrapper" data-icon="arrow-right"></span></span>
+function renderFolderCard(deck, idx) {
+  const count = Array.isArray(deck.questions) ? deck.questions.length : (deck.count || 0);
+  const look = folderLookForDeck(deck);
+  const theme = getTheme(getDeckTheme(deck));
+  const tabWidth = FOLDER_TAB_WIDTHS[idx % FOLDER_TAB_WIDTHS.length];
+  const tabOffset = FOLDER_TAB_OFFSETS[idx % FOLDER_TAB_OFFSETS.length];
+  const description = deck.description || 'A collection of questions.';
+  return `
+    <div class="folder-card" data-deck-id="${escapeHtml(deck.id)}" role="button" tabindex="0"
+         aria-label="Open ${escapeHtml(deck.name)}, ${questionCountLabel(count)}"
+         style="--folder-accent: ${look.accent}; --folder-accent-deep: ${darkenColor(look.accent, 14)}; --tab-w: ${tabWidth}%; --tab-x: ${tabOffset}px; --i: ${idx};">
+      <span class="folder-back" aria-hidden="true"></span>
+      <span class="folder-tab" aria-hidden="true"><span>${escapeHtml(look.tab)}</span></span>
+      <div class="folder-body">
+        <div class="folder-top">
+          <span class="folder-folio">No. ${String(idx + 1).padStart(2, '0')}</span>
+          <span class="folder-top-right">
+            <span class="folder-count">${questionCountLabel(count)}</span>
+            <button class="folder-more" type="button" data-more-id="${escapeHtml(deck.id)}" aria-label="Options for ${escapeHtml(deck.name)}">
+              <span class="icon-wrapper" data-icon="more-horizontal"></span>
+            </button>
+          </span>
+        </div>
+        <div class="folder-title">${escapeHtml(deck.name)}</div>
+        <p class="folder-desc">${escapeHtml(description)}</p>
+        <div class="folder-foot">
+          <span class="folder-category">${escapeHtml(theme.label)}</span>
+          <span class="folder-open">Open <span class="icon-wrapper" data-icon="arrow-right"></span></span>
+        </div>
       </div>
     </div>
   `;
-  }).join('');
+}
 
-  list.innerHTML = html;
-  renderAllIcons();
-
-  list.querySelectorAll('.deck-card').forEach((card) => {
+function bindFolderCards(container) {
+  if (!container) return;
+  container.querySelectorAll('.folder-card').forEach((card) => {
     const open = () => {
       const deck = allDecks.find((item) => item.id === card.dataset.deckId);
       if (deck) startDeckSession(deck);
@@ -2239,7 +2335,124 @@ function renderDecksList() {
         open();
       }
     });
+
+    // The folder's overflow control opens the existing management modal, so
+    // edit, delete, add-questions and CSV import stay reachable from here.
+    const more = card.querySelector('.folder-more');
+    if (more) {
+      more.addEventListener('click', (event) => {
+        event.stopPropagation();
+        window.viewDeckDetails(card.dataset.deckId);
+      });
+    }
   });
+}
+
+function renderHomeScreen() {
+  renderFeaturedCard();
+  renderHomeDeckPreview();
+  refreshCollectionCounts();
+  applySearch();
+}
+
+function renderFeaturedCard() {
+  const wrap = document.getElementById('featuredDeck');
+  if (!wrap) return;
+
+  let lastDeckId = null;
+  try {
+    lastDeckId = localStorage.getItem(LAST_DECK_KEY);
+  } catch (error) {
+    lastDeckId = null;
+  }
+
+  const decks = getVisibleDecks('all');
+  const playable = decks.filter((item) => Array.isArray(item.questions) && item.questions.length > 0);
+  const lastPlayed = playable.find((item) => item.id === lastDeckId);
+  const deck = lastPlayed || playable[0] || decks[0];
+
+  if (!deck) {
+    wrap.innerHTML = '';
+    return;
+  }
+
+  ensureQuestionIdsForDeck(deck);
+  const questions = Array.isArray(deck.questions) ? deck.questions : [];
+  const question = questions[0];
+  const copy = question
+    ? (currentLanguage === 'tl' ? (question.tl || question.en) : (question.en || question.tl))
+    : (deck.description || 'A collection of questions.');
+  const accent = folderLookForDeck(deck).accent;
+  const count = questions.length || deck.count || 0;
+  const kicker = lastDeckId === deck.id ? 'Pick up where you left off' : 'A deck for tonight';
+
+  wrap.innerHTML = `
+    <div class="featured-card" data-deck-id="${escapeHtml(deck.id)}" role="button" tabindex="0"
+         aria-label="Open ${escapeHtml(deck.name)}" style="--featured-accent: ${accent};">
+      <div class="featured-copy">
+        <p class="featured-eyebrow">${kicker}</p>
+        <h3 class="featured-title">${escapeHtml(deck.name)}</h3>
+        <p class="featured-question">${escapeHtml(copy)}</p>
+        <span class="featured-cta">Open deck <span class="icon-wrapper" data-icon="arrow-right"></span></span>
+      </div>
+      <div class="featured-mark" aria-hidden="true">
+        <strong>${count}</strong>
+        <span>${count === 1 ? 'card' : 'cards'}</span>
+      </div>
+    </div>
+  `;
+  renderAllIcons();
+
+  const card = wrap.querySelector('.featured-card');
+  if (!card) return;
+  const open = () => {
+    const target = allDecks.find((item) => item.id === card.dataset.deckId);
+    if (target) startDeckSession(target);
+  };
+  card.addEventListener('click', open);
+  card.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      open();
+    }
+  });
+}
+
+function renderHomeDeckPreview() {
+  const preview = document.getElementById('homeDeckPreview');
+  if (!preview) return;
+
+  const decks = getVisibleDecks('all').slice(0, 4);
+  preview.innerHTML = decks.length
+    ? decks.map((deck, idx) => renderFolderCard(deck, idx)).join('')
+    : '<p class="home-empty">Your first deck will appear here.</p>';
+  renderAllIcons();
+  bindFolderCards(preview);
+}
+
+function renderDecksList() {
+  const list = document.getElementById('decksList');
+  if (!list) {
+    console.error('decksList element not found');
+    return;
+  }
+
+  const visibleDecks = getVisibleDecks(currentCollection);
+  const html = visibleDecks.map((deck, idx) => renderFolderCard(deck, idx)).join('');
+
+  list.innerHTML = html || `
+    <div class="decks-empty">
+      <span class="decks-empty-icon icon-wrapper" data-icon="folder"></span>
+      <h3>No decks here yet</h3>
+      <p>Create a folder, or bring your own questions in from a CSV.</p>
+      <button type="button" class="btn btn-primary" data-create-deck>Create a deck</button>
+    </div>
+  `;
+  renderAllIcons();
+  bindFolderCards(list);
+
+  const emptyCreate = list.querySelector('[data-create-deck]');
+  if (emptyCreate) emptyCreate.addEventListener('click', openCreateDeckModal);
 }
 
 // ---------------------------------------------------------------------------
@@ -2436,6 +2649,7 @@ function openFavoritesView() {
       btn.addEventListener('click', (event) => {
         event.stopPropagation();
         removeFavorite(btn.dataset.favId);
+        refreshCollectionCounts();
         openFavoritesView();
       });
     });
@@ -2522,6 +2736,11 @@ function startDeckSession(deck, options = {}) {
 
   ensureQuestionIdsForDeck(deck);
   currentDeck = deck;
+  try {
+    localStorage.setItem(LAST_DECK_KEY, deck.id);
+  } catch (error) {
+    // The last-opened marker is a convenience only; ignore storage failures.
+  }
   currentDeckQuestions = Array.isArray(deck.questions) ? deck.questions : [];
   deck.count = currentDeckQuestions.length;
 
@@ -3305,8 +3524,11 @@ function updateColorPreview(color) {
   if (!previewCard) return;
 
   const safe = safeColor(color);
-  // Set background gradient
-  previewCard.style.background = `linear-gradient(135deg, ${safe} 0%, ${darkenColor(safe, 15)} 100%)`;
+  // The preview is a miniature folder: the chosen colour becomes its tab and
+  // edge, while the body stays the same warm paper as the library.
+  previewCard.style.removeProperty('background');
+  previewCard.style.setProperty('--preview-accent', safe);
+  previewCard.style.setProperty('--preview-accent-deep', darkenColor(safe, 15));
 }
 
 function darkenColor(hex, percent) {
@@ -3697,6 +3919,12 @@ function createPendingCollection() {
     showToast(`Created collection: "${name}" with ${newDeck.count} ${newDeck.count === 1 ? 'question' : 'questions'}.`, 'success');
     renderDecksList();
     renderCollectionsTab();
+
+    // A blank folder starts empty, so open its details straight away instead
+    // of leaving a deck that looks finished but has nothing to play.
+    if (newDeck.count === 0) {
+      window.setTimeout(() => window.viewDeckDetails(newDeck.id), 260);
+    }
   } finally {
     isCreatingCollection = false;
     editingDeckId = null;

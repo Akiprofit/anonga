@@ -12,9 +12,9 @@
 </head>
 <body>
   <div id="app" class="app">
-    <!-- Home Screen: Deck Collection -->
+    <!-- Home Screen: Dashboard, Deck Library and Collections -->
     <div id="homeScreen" class="screen active">
-      <header class="header masthead">
+      <header class="header masthead masthead--compact">
         <div class="header-content">
           <div class="header-left">
             <p class="masthead-eyebrow">The conversation collection</p>
@@ -24,26 +24,82 @@
             <button id="langToggleHome" class="lang-toggle" data-lang="en" aria-label="Toggle language">
               EN / TL
             </button>
-            <button id="settingsBtn" class="header-icon-btn" type="button" aria-label="Settings">
-              <span class="icon-wrapper" data-icon="settings"></span>
+            <button id="quickAddBtn" class="header-icon-btn add-shortcut" type="button" aria-label="Add a deck">
+              <span class="icon-wrapper" data-icon="plus"></span>
             </button>
           </div>
         </div>
       </header>
 
-      <!-- Tab Navigation -->
-      <nav class="tab-navigation" aria-label="Sections">
-        <button id="tabDecks" class="tab-btn active" data-tab="decks"><span class="icon-wrapper" data-icon="home"></span> Decks</button>
-        <button id="tabCollections" class="tab-btn" data-tab="collections"><span class="icon-wrapper" data-icon="book"></span> Collections</button>
-      </nav>
-
       <main class="home-main">
-        <!-- DECKS TAB -->
-        <div id="decksTab" class="tab-content active">
-          <div class="collection-header hero">
+        <!-- HOME DASHBOARD -->
+        <section id="homeTab" class="tab-content home-dashboard-screen active">
+          <div class="home-welcome">
             <p class="hero-eyebrow">Kumustahan</p>
-            <h2>A deck for every <em>conversation</em>.</h2>
-            <p class="hero-copy">Find a little laughter, a familiar story, or somewhere deeper to go.</p>
+            <h2>Pull up a chair.<br><em>Let's talk.</em></h2>
+            <p class="home-welcome-copy">A small library of questions for slow evenings, long drives, and the people you keep choosing.</p>
+          </div>
+
+          <div id="featuredDeck" class="featured-deck" aria-live="polite"></div>
+
+          <section class="home-section">
+            <div class="section-head">
+              <h3 class="section-title">My collections</h3>
+              <span class="section-rule" aria-hidden="true"></span>
+              <button id="viewCollectionsBtn" class="section-link" type="button">View all</button>
+            </div>
+            <div class="collections-grid collections-grid--plates">
+              <!-- Favorites Card -->
+              <div class="collection-card plate plate--favorites" id="favoritesCard" role="button" tabindex="0" aria-label="Open favorites">
+                <span class="plate-icon icon-wrapper" data-icon="heart" data-filled="true"></span>
+                <div class="card-text">
+                  <div class="card-title">Favorites</div>
+                  <div class="card-subtitle" id="favoritesCount">Hearted by you</div>
+                </div>
+              </div>
+
+              <!-- Handmade Card -->
+              <div class="collection-card plate plate--handmade" id="handmadeCard" role="button" tabindex="0" aria-label="Open handmade questions">
+                <span class="plate-icon icon-wrapper" data-icon="pencil"></span>
+                <div class="card-text">
+                  <div class="card-title">Handmade</div>
+                  <div class="card-subtitle" id="handmadeCount">Written by you</div>
+                </div>
+              </div>
+
+              <!-- Custom collections shortcut -->
+              <div class="collection-card plate plate--library" id="homeCollectionsCard" role="button" tabindex="0" aria-label="Open your collections">
+                <span class="plate-icon icon-wrapper" data-icon="folder"></span>
+                <div class="card-text">
+                  <div class="card-title">Your collections</div>
+                  <div class="card-subtitle" id="homeCustomCount">Everything you've made</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="home-section">
+            <div class="section-head">
+              <h3 class="section-title">Your decks</h3>
+              <span class="section-rule" aria-hidden="true"></span>
+              <button id="viewAllDecksBtn" class="section-link" type="button">All decks</button>
+            </div>
+            <div id="homeDeckPreview" class="folder-grid folder-grid--preview"></div>
+          </section>
+        </section>
+
+        <!-- MY DECKS -->
+        <section id="decksTab" class="tab-content my-decks-screen">
+          <div class="library-heading">
+            <p class="hero-eyebrow">Your library</p>
+            <div class="library-title-row">
+              <h2>My decks</h2>
+              <button id="libraryAddBtn" class="library-add-btn" type="button" aria-label="Create a deck">
+                <span class="icon-wrapper" data-icon="plus"></span>
+                <span>New</span>
+              </button>
+            </div>
+            <p>Every collection you've made, imported, or kept. Open a folder to begin.</p>
           </div>
 
           <!-- Search decks and questions -->
@@ -64,46 +120,19 @@
 
           <!-- Decks Grid -->
           <div class="decks-container">
-            <div id="decksList" class="decks-grid">
+            <div id="decksList" class="folder-grid">
               <!-- Decks will be rendered here -->
             </div>
           </div>
-        </div>
+        </section>
 
-        <!-- COLLECTIONS TAB -->
-        <div id="collectionsTab" class="tab-content">
+        <!-- COLLECTIONS (full library) -->
+        <section id="collectionsTab" class="tab-content">
           <div class="collection-header hero hero--compact">
             <p class="hero-eyebrow">Your library</p>
             <h2>Collections</h2>
             <p class="hero-copy">Good questions, kept together.</p>
           </div>
-
-          <!-- Always Here Section -->
-          <section class="collections-section">
-            <div class="section-head">
-              <h3 class="section-title">Always here</h3>
-              <span class="section-rule" aria-hidden="true"></span>
-            </div>
-            <div class="collections-grid collections-grid--plates">
-              <!-- Favorites Card -->
-              <div class="collection-card plate plate--favorites" id="favoritesCard" role="button" tabindex="0" aria-label="Open favorites">
-                <span class="plate-icon icon-wrapper" data-icon="heart" data-filled="true"></span>
-                <div class="card-text">
-                  <div class="card-title">Favorites</div>
-                  <div class="card-subtitle" id="favoritesCount">Hearted by you</div>
-                </div>
-              </div>
-
-              <!-- Handmade Card -->
-              <div class="collection-card plate plate--handmade" id="handmadeCard" role="button" tabindex="0" aria-label="Open handmade questions">
-                <span class="plate-icon icon-wrapper" data-icon="pencil"></span>
-                <div class="card-text">
-                  <div class="card-title">Handmade</div>
-                  <div class="card-subtitle" id="handmadeCount">Written by you</div>
-                </div>
-              </div>
-            </div>
-          </section>
 
           <!-- Your Collections Section -->
           <section class="collections-section">
@@ -152,8 +181,32 @@
             </button>
             <input id="restoreFileInput" type="file" accept=".json,application/json" hidden>
           </section>
-        </div>
+        </section>
       </main>
+
+      <!-- Floating primary navigation -->
+      <nav class="bottom-nav" aria-label="Primary">
+        <button id="navHome" class="bottom-nav-btn active" type="button" data-nav="home" aria-current="page">
+          <span class="nav-icon icon-wrapper" data-icon="home"></span>
+          <span class="nav-label">Home</span>
+        </button>
+        <button id="navDecks" class="bottom-nav-btn" type="button" data-nav="decks">
+          <span class="nav-icon icon-wrapper" data-icon="folder"></span>
+          <span class="nav-label">My Decks</span>
+        </button>
+        <button id="navAdd" class="bottom-nav-btn bottom-nav-add" type="button" data-nav="add" aria-label="Add a deck">
+          <span class="add-ring"><span class="icon-wrapper" data-icon="plus"></span></span>
+          <span class="nav-label">Add</span>
+        </button>
+        <button id="navSaved" class="bottom-nav-btn" type="button" data-nav="saved">
+          <span class="nav-icon icon-wrapper" data-icon="heart"></span>
+          <span class="nav-label">Saved</span>
+        </button>
+        <button id="settingsBtn" class="bottom-nav-btn" type="button" data-nav="settings">
+          <span class="nav-icon icon-wrapper" data-icon="settings"></span>
+          <span class="nav-label">Settings</span>
+        </button>
+      </nav>
     </div>
 
     <!-- Play Screen: Card Game -->
@@ -349,14 +402,41 @@
     <div id="createDeckModal" class="modal hidden">
       <div class="modal-content" role="dialog" aria-modal="true">
         <div class="modal-header">
-          <h2 id="createDeckTitle">Add New Collection</h2>
+          <h2 id="createDeckTitle">New collection</h2>
           <button class="modal-close" aria-label="Close"><span class="icon-wrapper" data-icon="x"></span></button>
+        </div>
+
+        <!-- Step 0: choose how to begin -->
+        <div id="creationChoiceStep" class="creation-step">
+          <p class="creation-choice-eyebrow">New collection</p>
+          <h3 class="creation-choice-title">How would you like to begin?</h3>
+          <p class="step-description">Start with a blank folder, or bring a list of questions in from a CSV file.</p>
+
+          <div class="creation-choice-grid">
+            <button id="startBlankDeckBtn" class="creation-choice-btn" type="button">
+              <span class="creation-choice-icon"><span class="icon-wrapper" data-icon="folder"></span></span>
+              <span class="creation-choice-text">
+                <strong>Blank deck</strong>
+                <small>Name it, pick a folder colour, then add questions.</small>
+              </span>
+              <span class="creation-choice-arrow icon-wrapper" data-icon="arrow-right"></span>
+            </button>
+
+            <button id="startCsvImportBtn" class="creation-choice-btn" type="button">
+              <span class="creation-choice-icon"><span class="icon-wrapper" data-icon="upload"></span></span>
+              <span class="creation-choice-text">
+                <strong>Import CSV</strong>
+                <small>Bring a whole set of questions in at once.</small>
+              </span>
+              <span class="creation-choice-arrow icon-wrapper" data-icon="arrow-right"></span>
+            </button>
+          </div>
         </div>
 
         <!-- Final step: color selection -->
         <div id="colorSelectStep" class="creation-step">
-          <div class="step-title">Final Step: Choose Card Color</div>
-          <p class="step-description">Pick a color for your collection deck.</p>
+          <div class="step-title">Choose a folder colour</div>
+          <p class="step-description">Pick the folder colour for your collection.</p>
 
           <!-- Fixed preview card (sticky) -->
           <div class="color-preview-sticky">
@@ -375,7 +455,7 @@
           <!-- Scrollable color options -->
           <div class="color-options-scroll">
             <div class="form-group">
-              <label>Card Color</label>
+              <label>Folder Color</label>
               <div class="color-picker">
               <input type="radio" name="selectedColor" value="#c9846f" id="color1" class="color-input">
               <label for="color1" class="color-label" style="background-color: #c9846f;" title="Terracotta"></label>
@@ -437,7 +517,7 @@
 
         <!-- Step 1: CSV Import or Manual (Primary) -->
         <div id="csvImportStep" class="creation-step">
-          <div class="step-title">Step 1: Import Questions</div>
+          <div class="step-title">Import questions</div>
           <p class="step-description">Upload a CSV file with your questions. This is the quickest way to create a collection.</p>
 
           <form id="csvImportForm" class="modal-form" novalidate>
@@ -454,11 +534,12 @@
           <button id="manualImportBtn" class="btn btn-secondary" style="width: 100%;">
             <span class="icon-wrapper" data-icon="pencil"></span> Add Questions Manually
           </button>
+          <button id="csvBackToChoiceBtn" class="btn btn-ghost creation-back-btn" type="button">Back</button>
         </div>
 
         <!-- Step 2: Manual Add (Alternative) -->
         <div id="manualAddStep" class="creation-step">
-          <div id="manualStepTitle" class="step-title">Step 2: Collection Details</div>
+          <div id="manualStepTitle" class="step-title">Collection details</div>
           <form id="createDeckForm" class="modal-form" novalidate>
             <div class="form-group">
               <label for="newDeckName">Collection Name</label>
@@ -486,7 +567,7 @@
 
         <!-- Step 2: Collection details (After CSV Import) -->
         <div id="deckDetailsStep" class="creation-step">
-          <div class="step-title">Step 2: Collection Details</div>
+          <div class="step-title">Collection details</div>
           <form id="deckDetailsForm" class="modal-form" novalidate>
             <div class="form-group">
               <label for="deckName">Collection Name</label>
@@ -629,7 +710,7 @@
           </a>
         </section>
 
-        <p class="settings-version">AnoNga <span id="settingsVersion">1.16.0</span> <span class="settings-version-dot">·</span> Offline by design</p>
+        <p class="settings-version">AnoNga <span id="settingsVersion">1.17.0</span> <span class="settings-version-dot">·</span> Offline by design</p>
       </div>
     </div>
 

@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.16.0" src="https://img.shields.io/badge/version-1.16.0-C9846F?style=for-the-badge" />
+  <img alt="Version 1.17.0" src="https://img.shields.io/badge/version-1.17.0-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.16.0.apk` from the latest release.
+1. Download `AnoNga-1.17.0.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -323,6 +323,22 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.17.0** — The folder library. Home is now a dashboard: a short welcome,
+one featured deck with a real question, the favourite/handmade plates and a
+preview of your folders. My Decks became a dedicated two-column library where
+every deck is a printed folder — coloured backing sheet, tab, warm paper body,
+folio number and question count — and each folder carries an overflow control
+for its details, edit, delete and CSV actions. A floating charcoal navigation
+now carries Home, My Decks, Add, Saved and Settings, with Add opening one
+chooser for a blank folder or a CSV import. Blank folders open their details
+straight away so questions can be added immediately. Play-screen themes,
+favourites, filters, search, EN/TL, backup/restore and offline storage are
+unchanged.
+
+**v1.16.1** — The favourite count on the Collections plate now refreshes the
+moment you remove a heart inside the Favorites sheet, instead of keeping the old
+number until the next tab change.
 
 **v1.16.0** — The editorial redesign. The home screen now opens like a small
 printed volume: a paper masthead, a serif hero, a ruled search field and quiet

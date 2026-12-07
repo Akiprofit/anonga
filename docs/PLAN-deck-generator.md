@@ -240,6 +240,37 @@ multiplies against the existing slot pools.
   `f706de0be31dc930adfe83013326d4951360a7729abe9406b7ee545e207a982c`, matching
   the digest GitHub reports for the uploaded asset). On-device install-over was
   pending because no phone was connected at release time.
+  v1.16.1 is a one-line fix found during that on-device pass (`versionCode 34` /
+  `1.16.1`): removing a favourite inside the Favorites sheet now refreshes the
+  Collections plate count immediately (`refreshCollectionCounts()`), instead of
+  leaving the old number until the next tab switch. Device check on the same
+  phone (SM-A366B, serial RFCY30E0LRT): installed over v1.16.0, launched clean,
+  autosave still held 5 decks / 251 questions, `tl`, the `dark-cherry` and
+  `ocean` deck themes, and 0 favourites; deck open, flip, draw, favourite,
+  Collections, theme sheet and EN/TL toggle all behaved.
+  v1.17.0 turns the library into a folder shelf (`versionCode 35` / `1.17.0`).
+  Home is a dashboard with a featured question, the saved/handmade plates and a
+  folder preview; My Decks is a two-column folder grid with tab proportions
+  that vary by position, a folio number, question count and an overflow control
+  that opens the existing details/edit/delete/CSV actions. A floating charcoal
+  navigation carries Home, My Decks, Add, Saved and Settings, and the Add
+  shortcut in the masthead opens the same chooser as the centre button. The
+  chooser starts every new collection with `creationChoiceStep` (blank folder or
+  CSV), and a blank folder opens its details so questions can be added at once.
+  Search, filters, favourites, custom collections, themes, backup/restore and
+  the play screen are untouched; `tests/homeShell.test.js` now pins the five
+  destinations and the chooser order. The colour step's folder miniature clamps
+  long names and descriptions to two lines, and long unbroken names wrap inside
+  sheets, the confirm dialog and the toast. Final artifact
+  `AnoNga-1.17.0.apk` (4,011,125 bytes, SHA-256
+  `49cdf0c93d4d13f0ed6cd608cf36ad73c9774010bd5713f3ee394a66193cea0a`) was
+  installed over v1.16.1 on the same phone (SM-A366B, serial RFCY30E0LRT):
+  launched clean, autosave still held 5 decks / 251 questions, `tl`, the
+  `dark-cherry` and `ocean` deck themes and 0 favourites; Home, My Decks,
+  Saved, Settings, Add, blank-folder creation (then deleted through its
+  details), folder open, flip, favourite, favourite removal with the plate
+  count refresh, the EN/TL question toggle and the hardware Back button all
+  behaved.
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions
