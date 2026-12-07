@@ -8,7 +8,7 @@
 
 const BUBBLE_SIZE = 48;
 const BUBBLE_CENTER_Y = 6;
-const NOTCH_RADIUS = 31;
+const NOTCH_RADIUS = 29;
 const SPRING = { stiffness: 205, damping: 25.5, mass: 1 };
 
 const state = {

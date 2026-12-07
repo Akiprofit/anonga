@@ -6593,7 +6593,9 @@ html[data-appearance="dark"] .plate--library .plate-icon {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   align-items: stretch;
-  padding: 0;
+  /* Inset the slots so the notch never cuts through the rounded ends at the
+     first and last destinations. */
+  padding: 0 4px;
   border: 0;
   background: transparent;
   isolation: isolate;
@@ -6696,9 +6698,9 @@ html[data-appearance="dark"] .plate--library .plate-icon {
   justify-content: flex-end;
   gap: 3px;
   font-family: var(--font-ui);
-  font-size: 8px;
+  font-size: 9.5px;
   font-weight: 700;
-  letter-spacing: 0.09em;
+  letter-spacing: 0.075em;
   text-transform: uppercase;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
@@ -6989,7 +6991,7 @@ html[data-appearance="dark"] .plate--library .plate-icon {
   }
 
   .bottom-nav-btn {
-    font-size: 7px;
+    font-size: 9px;
     letter-spacing: 0.06em;
   }
 }
@@ -7002,7 +7004,9 @@ html[data-appearance="dark"] .plate--library .plate-icon {
   }
 
   .bottom-nav-btn .nav-icon,
-  .bottom-nav-btn .nav-label {
+  .bottom-nav-btn .nav-label,
+  .nav-bubble-icon,
+  .bottom-nav.is-ready .nav-bubble {
     transition: none !important;
   }
 }

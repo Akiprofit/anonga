@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.21.0" src="https://img.shields.io/badge/version-1.21.0-C9846F?style=for-the-badge" />
+  <img alt="Version 1.21.1" src="https://img.shields.io/badge/version-1.21.1-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.21.0.apk` from the latest release.
+1. Download `AnoNga-1.21.1.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -323,6 +323,12 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.21.1** - Applied the designer-skills critique pass to the navigation. The
+five slots are inset so the travelling notch can no longer cut through the
+rounded ends of the bar, the destination labels are larger and more legible, and
+reduced-motion now also removes the bubble and label transitions. Behaviour,
+destination order and page transitions are unchanged.
 
 **v1.21.0** - The moving-bubble navigation is back, now on top of the five
 full-screen destinations. One circular indicator travels between Home, My Decks,
