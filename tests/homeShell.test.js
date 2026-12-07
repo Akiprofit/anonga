@@ -113,4 +113,83 @@ describe('home shell', () => {
     const duplicates = ids.filter((id, index) => ids.indexOf(id) !== index);
     expect(duplicates).toEqual([]);
   });
+
+  it('renders all five destinations as full-screen pages, not modals', () => {
+    const pages = Array.from(document.querySelectorAll('#homeScreen .app-page'));
+    expect(pages.map((page) => page.id)).toEqual([
+      'homeTab',
+      'decksTab',
+      'createDeckModal',
+      'favoritesModal',
+      'settingsModal',
+      'generateDeckModal',
+      'deckInfoModal',
+    ]);
+    expect(pages.map((page) => page.dataset.destination)).toEqual([
+      'home',
+      'decks',
+      'add',
+      'saved',
+      'settings',
+      'add',
+      'decks',
+    ]);
+
+    for (const page of pages) {
+      expect(page.classList.contains('modal'), `#${page.id} still uses modal chrome`).toBe(false);
+    }
+
+    // Only the Home destination is visible before the app boots.
+    const activePages = pages.filter((page) => page.classList.contains('active'));
+    expect(activePages.map((page) => page.id)).toEqual(['homeTab']);
+  });
+
+  it('keeps the navigation outside the scrolling page stack', () => {
+    const main = document.querySelector('#homeScreen .app-main');
+    const nav = document.querySelector('#homeScreen .bottom-nav');
+    expect(main).not.toBeNull();
+    expect(nav).not.toBeNull();
+    expect(main.contains(nav)).toBe(false);
+    expect(main.nextElementSibling).toBe(nav);
+    expect(main.querySelectorAll(':scope > .app-page').length).toBe(7);
+  });
+
+  it('folds collections into the full Decks library', () => {
+    const collections = byId('collectionsTab');
+    expect(collections).not.toBeNull();
+    expect(byId('decksTab').contains(collections)).toBe(true);
+    expect(collections.classList.contains('tab-content')).toBe(false);
+    expect(collections.classList.contains('library-subsection')).toBe(true);
+  });
+
+  it('gives Saved a searchable favorites page', () => {
+    const saved = byId('favoritesModal');
+    expect(saved).not.toBeNull();
+    expect(saved.querySelector('#savedSearchInput')).not.toBeNull();
+    expect(saved.querySelector('#clearSavedSearchBtn')).not.toBeNull();
+    expect(saved.querySelector('#favoritesList')).not.toBeNull();
+    expect(saved.querySelector('#playFavoritesBtn')).not.toBeNull();
+  });
+
+  it('keeps preferences and data controls on the Settings page', () => {
+    for (const id of [
+      'appearanceGroup',
+      'shuffleOnOpenToggle',
+      'resumePromptToggle',
+      'backupDataBtn',
+      'restoreDataBtn',
+      'resetDataBtn',
+      'settingsVersion',
+    ]) {
+      expect(byId(id), `#${id} is missing from Settings`).not.toBeNull();
+      expect(byId('settingsModal').contains(byId(id)), `#${id} is outside Settings`).toBe(true);
+    }
+  });
+
+  it('treats deck details and the generator as pages under their destinations', () => {
+    expect(byId('deckInfoModal').classList.contains('app-page')).toBe(true);
+    expect(byId('deckInfoModal').contains(byId('deckInfoBackBtn'))).toBe(true);
+    expect(byId('generateDeckModal').classList.contains('app-page')).toBe(true);
+    expect(byId('generateDeckModal').contains(byId('generatorPageBackBtn'))).toBe(true);
+  });
 });

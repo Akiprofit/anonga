@@ -210,12 +210,15 @@ function showStep(name) {
   if (title) title.textContent = name === 'preview' ? 'Review deck' : 'Generate a deck';
 }
 
-function close() {
-  const modal = document.getElementById('generateDeckModal');
-  if (modal) modal.classList.add('hidden');
-  // The host owns the floating nav. Announce the close so the bubble can go
-  // back to the tab that is actually on screen instead of staying on Add.
-  document.dispatchEvent(new CustomEvent('anonga:sheet-closed', { detail: { id: 'generateDeckModal' } }));
+function close(reason = 'cancel') {
+  const page = document.getElementById('generateDeckModal');
+  if (page) {
+    page.classList.add('hidden');
+    page.classList.remove('active');
+  }
+  // The host owns the floating nav. Announce the close so it can return to the
+  // Add chooser (or the library after a save) with the bubble in sync.
+  document.dispatchEvent(new CustomEvent('anonga:sheet-closed', { detail: { id: 'generateDeckModal', reason } }));
 }
 
 function currentTheme() {
@@ -462,7 +465,7 @@ function save() {
   if (!deps.addDeck(deck)) return;
 
   recordRecentKeys(state.theme, state.cards);
-  close();
+  close('saved');
   deps.showToast(`Created "${name}" with ${deck.count} questions.`, 'success');
 }
 
@@ -482,8 +485,8 @@ function reset() {
 }
 
 export async function openDeckGenerator() {
-  const modal = document.getElementById('generateDeckModal');
-  if (!modal) return;
+  const page = document.getElementById('generateDeckModal');
+  if (!page) return;
 
   reset();
   showStep('form');
@@ -493,7 +496,12 @@ export async function openDeckGenerator() {
   renderCategories();
   const nameInput = document.getElementById('generatorName');
   if (nameInput) nameInput.value = '';
-  modal.classList.remove('hidden');
+  page.classList.remove('hidden');
+  page.classList.add('active');
+  page.scrollTop = 0;
+
+  // Let the shell hide the other destinations and mark Add as the active tab.
+  document.dispatchEvent(new CustomEvent('anonga:generator-opened', { detail: { id: 'generateDeckModal' } }));
 
   await selectTheme(state.theme);
 }
@@ -504,7 +512,8 @@ export function initDeckGenerator(options) {
   bound = true;
 
   document.getElementById('generateDeckBtn')?.addEventListener('click', openDeckGenerator);
-  document.getElementById('generatorCancelBtn')?.addEventListener('click', close);
+  document.getElementById('generatorCancelBtn')?.addEventListener('click', () => close('cancel'));
+  document.getElementById('generatorPageBackBtn')?.addEventListener('click', () => close('cancel'));
   document.getElementById('generatorRunBtn')?.addEventListener('click', run);
   document.getElementById('generatorRegenerateBtn')?.addEventListener('click', run);
   document.getElementById('generatorSaveBtn')?.addEventListener('click', save);

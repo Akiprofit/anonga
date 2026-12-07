@@ -79,6 +79,12 @@ let allDecks = [];
 let currentDeckQuestions = [];
 let currentCollection = 'all';
 let currentTab = 'home';
+let currentDestination = 'home';
+let playOrigin = 'home';
+// Where an edit opened from the Decks detail page should return to.
+let editReturnDestination = 'decks';
+// Keep each destination's scroll position so switching pages never loses place.
+const pageScrollPositions = new Map();
 let selectedDeckColor = '#c9846f';
 let window_importedQuestions = [];
 // Which step opened the color picker, so Back returns to the right place.
@@ -132,7 +138,7 @@ const APPEARANCE_KEY = 'anonga_appearance';
 const SHUFFLE_ON_OPEN_KEY = 'anonga_shuffle_on_open';
 const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.18.1';
+const APP_VERSION = '1.19.0';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -417,6 +423,8 @@ function showCreationStep(stepId) {
   document.querySelectorAll('#createDeckModal .creation-step').forEach((step) => {
     step.classList.toggle('active', step.id === stepId);
   });
+  const page = document.getElementById('createDeckModal');
+  if (page && page.classList.contains('active')) page.scrollTop = 0;
 }
 
 // Clears every piece of transient creation state. Called when the modal opens
@@ -707,23 +715,22 @@ function setupEventListeners() {
   const langHomeBtn = document.getElementById('langToggleHome');
   if (langHomeBtn) langHomeBtn.addEventListener('click', toggleLanguageHome);
 
-  // Settings
-  // Settings now lives in the floating navigation.
-  const settingsBtn = document.getElementById('settingsBtn');
-  if (settingsBtn) settingsBtn.addEventListener('click', openSettingsModal);
+  // Settings now lives in the floating navigation (handled with the other
+  // destinations below).
 
   // Floating primary navigation.
   document.querySelectorAll('.bottom-nav [data-nav]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const action = btn.dataset.nav;
-      if (action === 'home' || action === 'decks' || action === 'collections') {
+      if (action === 'home' || action === 'decks') {
         switchTab(action);
       } else if (action === 'add') {
         openCreateDeckModal();
       } else if (action === 'saved') {
         openFavoritesView();
+      } else if (action === 'settings') {
+        openSettingsModal();
       }
-      // "settings" is handled by the bound settingsBtn above.
     });
   });
 
@@ -803,6 +810,31 @@ function setupEventListeners() {
       searchInput.focus();
     });
   }
+
+  // Saved questions search.
+  const savedSearchInput = document.getElementById('savedSearchInput');
+  const clearSavedSearchBtn = document.getElementById('clearSavedSearchBtn');
+  if (savedSearchInput) {
+    savedSearchInput.addEventListener('input', renderFavoritesView);
+    savedSearchInput.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        savedSearchInput.value = '';
+        renderFavoritesView();
+        savedSearchInput.blur();
+      }
+    });
+  }
+  if (clearSavedSearchBtn && savedSearchInput) {
+    clearSavedSearchBtn.addEventListener('click', () => {
+      savedSearchInput.value = '';
+      renderFavoritesView();
+      savedSearchInput.focus();
+    });
+  }
+
+  // Deck details is a page inside the Decks destination.
+  const deckInfoBackBtn = document.getElementById('deckInfoBackBtn');
+  if (deckInfoBackBtn) deckInfoBackBtn.addEventListener('click', () => goToDestination('decks'));
 
   // Collection cards (Favorites & Handmade)
   const favoritesCard = document.getElementById('favoritesCard');
@@ -931,13 +963,10 @@ function setupEventListeners() {
   const startCsvImportBtn = document.getElementById('startCsvImportBtn');
   if (startCsvImportBtn) startCsvImportBtn.addEventListener('click', () => showCreationStep('csvImportStep'));
 
-  // The generator keeps its own sheet; leave the creation wizard before
-  // opening it so two modals are never stacked on top of each other.
+  // Generate a deck is one of the Add workflows; the generator owns its page.
   const startGeneratorBtn = document.getElementById('startGeneratorBtn');
   if (startGeneratorBtn) {
     startGeneratorBtn.addEventListener('click', () => {
-      closeModals();
-      updateBottomNav('add');
       openDeckGenerator();
     });
   }
@@ -948,10 +977,11 @@ function setupEventListeners() {
   const manualBackBtn = document.getElementById('manualBackBtn');
   if (manualBackBtn) {
     manualBackBtn.addEventListener('click', () => {
-      // In edit mode "Back" cancels the edit; it must never drop into the CSV
-      // import step and start a second collection.
+      // In edit mode "Back" cancels the edit and returns to the library; it must
+      // never drop into the CSV import step and start a second collection.
       if (editingDeckId) {
-        closeModals();
+        editingDeckId = null;
+        goToDestination(editReturnDestination || 'decks');
         return;
       }
       showCreationStep('creationChoiceStep');
@@ -994,9 +1024,26 @@ function setupEventListeners() {
     });
   });
 
-  // Sheets that manage their own close path tell the nav when they are gone.
-  document.addEventListener('anonga:sheet-closed', () => {
-    updateBottomNav(currentTab === 'collections' ? 'home' : currentTab);
+  // The generator is a full-screen Add workflow, not an overlay. The host
+  // takes over page visibility and keeps the bubble on Add.
+  document.addEventListener('anonga:generator-opened', () => {
+    const playScreen = document.getElementById('playScreen');
+    if (playScreen) playScreen.classList.remove('active');
+    const homeScreen = document.getElementById('homeScreen');
+    if (homeScreen) homeScreen.classList.add('active');
+
+    // Route through the same page switcher as every destination so any page
+    // still carrying an entrance class cannot stay visible underneath.
+    showPage('generateDeckModal', { nav: 'add', scrollTop: 0 });
+  });
+
+  // Workflows that manage their own page tell the host when they are gone.
+  document.addEventListener('anonga:sheet-closed', (event) => {
+    if (event.detail && event.detail.id === 'generateDeckModal') {
+      goToDestination(event.detail.reason === 'saved' ? 'decks' : 'add');
+      return;
+    }
+    updateBottomNav(currentDestination);
   });
 }
 
@@ -1010,8 +1057,108 @@ function isModalOpen(id) {
   return Boolean(modal && !modal.classList.contains('hidden'));
 }
 
-// Android Back: close the top-most transient UI first, never leave a promise
-// hanging, then walk back from play, and only exit from the home screen.
+function isPageActive(id) {
+  const page = document.getElementById(id);
+  return Boolean(page && page.classList.contains('active'));
+}
+
+// ---- Five full-screen destinations -----------------------------------------
+// The nav is part of the shell, not of any page. Only the page pane changes,
+// so the bubble can travel while the bar itself never leaves the screen.
+const DESTINATION_PAGES = {
+  home: 'homeTab',
+  decks: 'decksTab',
+  add: 'createDeckModal',
+  saved: 'favoritesModal',
+  settings: 'settingsModal',
+};
+
+function showPage(pageId, options = {}) {
+  const pages = Array.from(document.querySelectorAll('#homeScreen .app-page'));
+  const target = pages.find((page) => page.id === pageId);
+  if (!target) return;
+
+  pages.forEach((page) => {
+    if (page === target) return;
+    if (page.classList.contains('active')) {
+      pageScrollPositions.set(page.id, page.scrollTop);
+    }
+    // A page keeps `is-entering` after its animation so it must be cleared
+    // here; otherwise it stays display:block behind the new destination.
+    page.classList.remove('active', 'is-entering');
+  });
+
+  target.classList.remove('hidden');
+  target.classList.add('active');
+
+  if (options.animate === false) {
+    target.classList.remove('is-entering');
+  } else {
+    // Restart the entrance animation on every destination change.
+    target.classList.remove('is-entering');
+    void target.offsetWidth;
+    target.classList.add('is-entering');
+  }
+
+  const savedScroll = options.scrollTop != null
+    ? options.scrollTop
+    : (pageScrollPositions.get(pageId) || 0);
+  target.scrollTop = savedScroll;
+
+  if (options.nav) {
+    currentDestination = options.nav;
+    if (options.nav === 'home' || options.nav === 'decks') currentTab = options.nav;
+    updateBottomNav(options.nav);
+  }
+}
+
+function goToDestination(name, options = {}) {
+  const destination = DESTINATION_PAGES[name] ? name : 'home';
+
+  // Destinations live in the home shell. Opening one from a play session
+  // leaves the session cleanly instead of stacking a page behind it.
+  const playScreen = document.getElementById('playScreen');
+  if (playScreen) playScreen.classList.remove('active');
+  const homeScreen = document.getElementById('homeScreen');
+  if (homeScreen) homeScreen.classList.add('active');
+
+  currentDestination = destination;
+
+  if (destination === 'home') {
+    currentTab = 'home';
+    renderHomeScreen();
+  } else if (destination === 'decks') {
+    currentTab = 'decks';
+    renderDecksList();
+    renderCollectionsTab();
+    applySearch();
+  } else if (destination === 'add') {
+    if (!options.keepCreationState) resetCreationFlow();
+  } else if (destination === 'saved') {
+    renderFavoritesView();
+  } else if (destination === 'settings') {
+    updateSettingsControls();
+  }
+
+  showPage(DESTINATION_PAGES[destination], {
+    nav: destination,
+    animate: options.animate !== false,
+    scrollTop: options.scrollTop,
+  });
+
+  if (destination === 'decks' && options.scrollToCollections) {
+    window.setTimeout(() => {
+      document.getElementById('collectionsTab')?.scrollIntoView({
+        behavior: prefersReducedMotion() ? 'auto' : 'smooth',
+        block: 'start',
+      });
+    }, 60);
+  }
+}
+
+// Android Back: close the top-most transient UI first, then walk the page
+// hierarchy (workflow -> Add, details -> Decks, destination -> Home) before
+// ever leaving the app. The bubble always follows the visible page.
 function handleAndroidBackButton() {
   if (isModalOpen('alertModal')) {
     document.getElementById('alertOkBtn')?.click();
@@ -1040,31 +1187,48 @@ function handleAndroidBackButton() {
     return;
   }
 
-  if (nativeAppPlugin && typeof nativeAppPlugin.exitApp === 'function') {
-    nativeAppPlugin.exitApp().catch(() => {});
+  if (isPageActive('deckInfoModal')) {
+    goToDestination('decks');
+    return;
   }
+
+  if (isPageActive('generateDeckModal')) {
+    document.getElementById('generatorPageBackBtn')?.click();
+    return;
+  }
+
+  if (isPageActive('createDeckModal')) {
+    if (editingDeckId) {
+      editingDeckId = null;
+      goToDestination(editReturnDestination || 'decks');
+      return;
+    }
+    const chooser = document.getElementById('creationChoiceStep');
+    if (chooser && chooser.classList.contains('active')) {
+      goToDestination('home');
+    } else {
+      showCreationStep('creationChoiceStep');
+    }
+    return;
+  }
+
+  if (currentDestination === 'home') {
+    if (nativeAppPlugin && typeof nativeAppPlugin.exitApp === 'function') {
+      nativeAppPlugin.exitApp().catch(() => {});
+    }
+    return;
+  }
+
+  goToDestination('home');
 }
 
 function switchTab(tab) {
-  const nextTab = ['home', 'decks', 'collections'].includes(tab) ? tab : 'home';
-  currentTab = nextTab;
-
-  // Update tab content
-  document.querySelectorAll('.tab-content').forEach((content) => {
-    content.classList.toggle('active', content.id === `${nextTab}Tab`);
-  });
-
-  // Collections live inside Home, so Home stays lit while browsing them.
-  updateBottomNav(nextTab === 'collections' ? 'home' : nextTab);
-
-  if (nextTab === 'home') {
-    renderHomeScreen();
-  } else if (nextTab === 'decks') {
-    renderDecksList();
-    applySearch();
-  } else {
-    renderCollectionsTab();
+  if (tab === 'collections') {
+    // Collections are part of the complete library now.
+    goToDestination('decks', { scrollToCollections: true });
+    return;
   }
+  goToDestination(tab === 'decks' ? 'decks' : 'home');
 }
 
 function updateBottomNav(activeNav) {
@@ -2021,9 +2185,7 @@ async function deleteDeck(deckId) {
       goBack();
     }
 
-    closeModals();
-    renderCollectionsTab();
-    renderDecksList();
+    goToDestination('decks');
     clearSessionProgress(deckId);
     showToast(`Deleted "${deck.name}".`, 'success', 6000, {
       label: 'Undo',
@@ -2264,12 +2426,7 @@ function updateSettingsControls() {
 }
 
 function openSettingsModal() {
-  updateSettingsControls();
-  const modal = document.getElementById('settingsModal');
-  if (modal) modal.classList.remove('hidden');
-  // The bubble marks the destination the user is looking at, so it parks on
-  // Settings while the sheet is open and returns to the tab when it closes.
-  updateBottomNav('settings');
+  goToDestination('settings');
 }
 
 function chooseAppearance(appearance) {
@@ -2628,11 +2785,10 @@ window.viewDeckDetails = function(deckId) {
   const deck = allDecks.find(d => d.id === deckId);
   if (deck) {
     infoDeckId = deck.id;
-    // Show info modal with delete option
+    // Deck details is a full-screen subpage of the Decks destination.
     document.getElementById('infoDeckName').textContent = deck.name;
     document.getElementById('infoDeckDescription').textContent = deck.description;
     document.getElementById('infoDeckCount').textContent = `${questionCountLabel(deck.count || 0)} in this deck`;
-    document.getElementById('deckInfoModal').classList.remove('hidden');
 
     const editBtn = document.getElementById('editDeckBtn');
     if (editBtn) {
@@ -2663,19 +2819,39 @@ window.viewDeckDetails = function(deckId) {
         deleteDeckBtn.onclick = () => deleteDeck(deck.id);
       }
     }
+
+    const playScreen = document.getElementById('playScreen');
+    if (playScreen) playScreen.classList.remove('active');
+    const homeScreen = document.getElementById('homeScreen');
+    if (homeScreen) homeScreen.classList.add('active');
+
+    currentDestination = 'decks';
+    currentTab = 'decks';
+    showPage('deckInfoModal', { nav: 'decks' });
   }
 };
 
-function openFavoritesView() {
+function renderFavoritesView() {
   const favorites = getFavorites();
   const favsList = document.getElementById('favoritesList');
   if (!favsList) return;
 
+  const searchInput = document.getElementById('savedSearchInput');
+  const clearBtn = document.getElementById('clearSavedSearchBtn');
+  const query = normalizeSearchQuery(searchInput ? searchInput.value : '');
+  if (clearBtn) clearBtn.classList.toggle('hidden', query.length === 0);
+
+  const filtered = query
+    ? favorites.filter((fav) => `${fav.en || ''} ${fav.tl || ''}`.toLowerCase().includes(query))
+    : favorites;
+
   if (favorites.length === 0) {
     favsList.innerHTML = '<div class="favorites-empty">No favorites yet. Heart questions while playing!</div>';
+  } else if (filtered.length === 0) {
+    favsList.innerHTML = `<div class="favorites-empty">No saved questions match "${escapeHtml(query)}".</div>`;
   } else {
-    favsList.innerHTML = favorites.map((fav, idx) => `
-      <div class="favorite-item" data-fav-index="${idx}">
+    favsList.innerHTML = filtered.map((fav) => `
+      <div class="favorite-item" data-fav-id="${escapeHtml(fav.id)}">
         <div class="favorite-item-text">${escapeHtml(fav.en)}</div>
         <div class="favorite-item-lang">— ${escapeHtml(fav.tl)}</div>
         <button type="button" class="favorite-remove-btn" data-fav-id="${escapeHtml(fav.id)}" aria-label="Remove from favorites">&times;</button>
@@ -2687,7 +2863,7 @@ function openFavoritesView() {
         event.stopPropagation();
         removeFavorite(btn.dataset.favId);
         refreshCollectionCounts();
-        openFavoritesView();
+        renderFavoritesView();
       });
     });
   }
@@ -2709,13 +2885,13 @@ function openFavoritesView() {
         isDefault: true,
         questions: favs.map((q) => ({ ...q })),
       };
-      closeModals();
       startDeckSession(favDeck);
     };
   }
+}
 
-  document.getElementById('favoritesModal').classList.remove('hidden');
-  updateBottomNav('saved');
+function openFavoritesView() {
+  goToDestination('saved');
 }
 
 window.openFavoritesView = openFavoritesView;
@@ -2771,6 +2947,9 @@ function shuffleArray(list) {
 
 function startDeckSession(deck, options = {}) {
   if (!deck) return;
+
+  // Remember the destination that launched the session so Back returns there.
+  playOrigin = currentDestination;
 
   ensureQuestionIdsForDeck(deck);
   currentDeck = deck;
@@ -2853,8 +3032,7 @@ function goBack() {
   isComplete = false;
   document.getElementById('playScreen').classList.remove('active');
   document.getElementById('homeScreen').classList.add('active');
-  updateBottomNav(currentTab === 'collections' ? 'home' : currentTab);
-  renderHomeScreen();
+  goToDestination(playOrigin || 'home');
 }
 
 function getCurrentQuestion() {
@@ -3492,20 +3670,16 @@ function openThemeModal() {
 }
 
 function openCreateDeckModal() {
-  const modal = document.getElementById('createDeckModal');
-  if (!modal) {
-    console.error('Modal not found');
+  const page = document.getElementById('createDeckModal');
+  if (!page) {
+    console.error('Add page not found');
     return;
   }
 
-  // Clear every transient piece of state first so a cancelled import can never
-  // leak into the next collection.
-  resetCreationFlow();
+  // A fresh Add visit always starts at the chooser, never mid-import.
   editingDeckId = null;
-  const createBtn = document.getElementById('colorCreateBtn');
-  if (createBtn) createBtn.textContent = 'Create Collection';
-  modal.classList.remove('hidden');
-  updateBottomNav('add');
+  editReturnDestination = 'decks';
+  goToDestination('add', { scrollTop: 0 });
 }
 
 function openEditCollectionModal(deckId) {
@@ -3543,7 +3717,9 @@ function openEditCollectionModal(deckId) {
   const radio = document.querySelector(`input[name="selectedColor"][value="${selectedDeckColor}"]`);
   if (radio) radio.checked = true;
 
+  editReturnDestination = 'decks';
   modal.classList.remove('hidden');
+  showPage('createDeckModal', { nav: 'add' });
   showCreationStep('manualAddStep');
 
   // Show the real collection in the preview, not the "0 questions" placeholder.
@@ -3585,23 +3761,21 @@ function darkenColor(hex, percent) {
 }
 
 function closeModals() {
-  const createModal = document.getElementById('createDeckModal');
-  const creationWasOpen = Boolean(createModal && !createModal.classList.contains('hidden'));
   const addQuestionsModal = document.getElementById('addQuestionsModal');
   const addQuestionsWasOpen = Boolean(addQuestionsModal && !addQuestionsModal.classList.contains('hidden'));
 
-  ['favoritesModal', 'deckInfoModal', 'themeModal', 'createDeckModal', 'addQuestionsModal', 'resetDataModal', 'mixDecksModal', 'moveQuestionsModal', 'settingsModal', 'generateDeckModal'].forEach((id) => {
+  // Destinations and deck details are pages, not modals. Only true overlays
+  // close here, so closing one can never navigate away from the current page.
+  ['themeModal', 'addQuestionsModal', 'resetDataModal', 'mixDecksModal', 'moveQuestionsModal'].forEach((id) => {
     const modal = document.getElementById(id);
     if (modal) modal.classList.add('hidden');
   });
 
   // Cancel means cancel: drop partial questions/details/file selection.
-  if (creationWasOpen) resetCreationFlow();
   if (addQuestionsWasOpen) resetQuestionEditor();
 
-  // Add, Saved and Settings are modal destinations; once their sheet is gone
-  // the bubble belongs back on the tab that is actually on screen.
-  updateBottomNav(currentTab === 'collections' ? 'home' : currentTab);
+  // The bubble belongs to the page that is actually on screen.
+  updateBottomNav(currentDestination);
 }
 
 function handleCreateDeck(e) {
@@ -3925,9 +4099,7 @@ function createPendingCollection() {
       }
 
       editingDeckId = null;
-      closeModals();
-      renderDecksList();
-      renderCollectionsTab();
+      goToDestination('decks');
       showToast(`Updated collection: "${name}".`, 'success');
       return;
     }
@@ -3958,12 +4130,9 @@ function createPendingCollection() {
     }
 
     allDecks = nextDecks;
-    closeModals();
+    goToDestination('decks');
 
     showToast(`Created collection: "${name}" with ${newDeck.count} ${newDeck.count === 1 ? 'question' : 'questions'}.`, 'success');
-    renderDecksList();
-    renderCollectionsTab();
-    renderHomeScreen();
 
     // A blank folder starts empty, so open its details straight away instead
     // of leaving a deck that looks finished but has nothing to play.
@@ -4638,7 +4807,6 @@ function setupPlayScreenListeners() {
     document.getElementById('infoDeckName').textContent = currentDeck.name;
     document.getElementById('infoDeckDescription').textContent = currentDeck.description;
     document.getElementById('infoDeckCount').textContent = `${questionCountLabel(currentDeck.count || 0)} in this deck`;
-    document.getElementById('deckInfoModal').classList.remove('hidden');
 
     // Wire up the Add Questions button
     const addQuestionsBtn = document.getElementById('addQuestionsToDeckBtn');
@@ -4659,6 +4827,13 @@ function setupPlayScreenListeners() {
         deleteDeckBtn.onclick = () => deleteDeck(currentDeck.id);
       }
     }
+
+    // Details live on the Decks destination, not over the play screen.
+    document.getElementById('playScreen').classList.remove('active');
+    document.getElementById('homeScreen').classList.add('active');
+    currentDestination = 'decks';
+    currentTab = 'decks';
+    showPage('deckInfoModal', { nav: 'decks' });
   });
 
   // Completion actions

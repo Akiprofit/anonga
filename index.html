@@ -12,7 +12,7 @@
 </head>
 <body>
   <div id="app" class="app">
-    <!-- Home Screen: Dashboard, Deck Library and Collections -->
+    <!-- App shell: every destination is a full-screen page in one persistent nav frame. -->
     <div id="homeScreen" class="screen active">
       <header class="header masthead masthead--compact">
         <div class="header-content">
@@ -31,12 +31,12 @@
         </div>
       </header>
 
-      <main class="home-main">
-        <!-- HOME DASHBOARD -->
-        <section id="homeTab" class="tab-content home-dashboard-screen active">
+      <main class="app-main">
+        <!-- DESTINATION: HOME -->
+        <section id="homeTab" class="app-page home-dashboard-screen active" data-destination="home" aria-labelledby="homeTitle">
           <div class="home-welcome">
             <p class="hero-eyebrow">Kumustahan</p>
-            <h2>Pull up a chair.<br><em>Let's talk.</em></h2>
+            <h2 id="homeTitle">Pull up a chair.<br><em>Let's talk.</em></h2>
             <p class="home-welcome-copy">A small library of questions for slow evenings, long drives, and the people you keep choosing.</p>
           </div>
 
@@ -88,12 +88,12 @@
           </section>
         </section>
 
-        <!-- MY DECKS -->
-        <section id="decksTab" class="tab-content my-decks-screen">
+        <!-- DESTINATION: DECKS -->
+        <section id="decksTab" class="app-page my-decks-screen" data-destination="decks" aria-labelledby="decksTitle">
           <div class="library-heading">
             <p class="hero-eyebrow">Your library</p>
             <div class="library-title-row">
-              <h2>My decks</h2>
+              <h2 id="decksTitle">My decks</h2>
               <button id="libraryAddBtn" class="library-add-btn" type="button" aria-label="Create a deck">
                 <span class="icon-wrapper" data-icon="plus"></span>
                 <span>New</span>
@@ -124,50 +124,307 @@
               <!-- Decks will be rendered here -->
             </div>
           </div>
-        </section>
 
-        <!-- COLLECTIONS (full library) -->
-        <section id="collectionsTab" class="tab-content">
-          <div class="collection-header hero hero--compact">
-            <p class="hero-eyebrow">Your library</p>
-            <h2>Collections</h2>
-            <p class="hero-copy">Good questions, kept together.</p>
-          </div>
-
-          <!-- Your Collections Section -->
-          <section class="collections-section">
+          <!-- Your collections (part of the complete library) -->
+          <section id="collectionsTab" class="library-subsection" aria-labelledby="collectionsTitle">
             <div class="section-head">
-              <h3 class="section-title">Your collections</h3>
+              <h3 id="collectionsTitle" class="section-title">Your collections</h3>
               <span class="section-rule" aria-hidden="true"></span>
             </div>
             <p class="section-description">Make your own collections and play them together. Favorites are always free.</p>
             <div id="customDecksList" class="collections-grid collections-grid--library">
               <!-- Custom decks will be rendered here -->
             </div>
-          </section>
 
-          <!-- Create Deck Button -->
-          <div class="collections-footer">
-            <button id="generateDeckBtn" class="btn btn-primary btn-large" type="button">
-              Generate a deck
-            </button>
-            <div class="collections-footer-row">
-              <button id="createDeckBtn" class="btn btn-secondary">
-                <span class="icon-wrapper" data-icon="plus"></span> Create collection
+            <div class="collections-footer">
+              <button id="generateDeckBtn" class="btn btn-primary btn-large" type="button">
+                Generate a deck
               </button>
-              <button id="mixDecksBtn" class="btn btn-secondary" type="button">
-                <span class="icon-wrapper" data-icon="shuffle"></span> Mix decks
+              <div class="collections-footer-row">
+                <button id="createDeckBtn" class="btn btn-secondary">
+                  <span class="icon-wrapper" data-icon="plus"></span> Create collection
+                </button>
+                <button id="mixDecksBtn" class="btn btn-secondary" type="button">
+                  <span class="icon-wrapper" data-icon="shuffle"></span> Mix decks
+                </button>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <!-- DESTINATION: ADD (full-screen creation chooser and workflows) -->
+        <section id="createDeckModal" class="app-page" data-destination="add" aria-labelledby="createDeckTitle">
+          <div class="library-heading creation-page-head">
+            <p class="hero-eyebrow">Add</p>
+            <div class="library-title-row">
+              <h2 id="createDeckTitle">New collection</h2>
+            </div>
+            <p>Start from a blank folder, generate a set from the library, or bring a list of questions in from a CSV file.</p>
+          </div>
+
+          <!-- Step 0: choose how to begin -->
+          <div id="creationChoiceStep" class="creation-step active">
+            <p class="creation-choice-eyebrow">New collection</p>
+            <h3 class="creation-choice-title">How would you like to begin?</h3>
+            <p class="step-description">Every option stays on this page. Nothing is created until you finish.</p>
+
+            <div class="creation-choice-grid">
+              <button id="startBlankDeckBtn" class="creation-choice-btn" type="button">
+                <span class="creation-choice-icon"><span class="icon-wrapper" data-icon="folder"></span></span>
+                <span class="creation-choice-text">
+                  <strong>Blank deck</strong>
+                  <small>Name it, pick a folder colour, then add questions.</small>
+                </span>
+                <span class="creation-choice-arrow icon-wrapper" data-icon="arrow-right"></span>
+              </button>
+
+              <button id="startGeneratorBtn" class="creation-choice-btn" type="button">
+                <span class="creation-choice-icon"><span class="icon-wrapper" data-icon="sparkles"></span></span>
+                <span class="creation-choice-text">
+                  <strong>Generate a deck</strong>
+                  <small>Draw a set from the built-in question library.</small>
+                </span>
+                <span class="creation-choice-arrow icon-wrapper" data-icon="arrow-right"></span>
+              </button>
+
+              <button id="startCsvImportBtn" class="creation-choice-btn" type="button">
+                <span class="creation-choice-icon"><span class="icon-wrapper" data-icon="upload"></span></span>
+                <span class="creation-choice-text">
+                  <strong>Import CSV</strong>
+                  <small>Bring a whole set of questions in at once.</small>
+                </span>
+                <span class="creation-choice-arrow icon-wrapper" data-icon="arrow-right"></span>
               </button>
             </div>
           </div>
 
-          <!-- Data safety -->
-          <section class="collections-section data-section">
-            <div class="section-head">
-              <h3 class="section-title">Your data</h3>
-              <span class="section-rule" aria-hidden="true"></span>
+          <!-- Final step: color selection -->
+          <div id="colorSelectStep" class="creation-step">
+            <div class="step-title">Choose a folder colour</div>
+            <p class="step-description">Pick the folder colour for your collection.</p>
+
+            <!-- Fixed preview card (sticky) -->
+            <div class="color-preview-sticky">
+              <div class="color-preview-wrap">
+                <div class="color-preview-card" id="colorPreviewCard">
+                  <div class="color-preview-header">
+                    <span class="color-preview-number">KUMUSTAHAN 01</span>
+                    <span class="color-preview-count">0 questions</span>
+                  </div>
+                  <div class="color-preview-title">Getting to Know</div>
+                  <div class="color-preview-desc">A little question to bring us closer.</div>
+                </div>
+              </div>
             </div>
-            <p class="section-description">AnoNga saves an automatic backup to <strong>Documents/AnoNga/anonga-autosave.json</strong> after every change. Reinstall the app and it restores that backup automatically. Keep it when you uninstall. Use Back Up Data for a manual copy before changing phones or clearing storage. Restore replaces everything on this device.</p>
+
+            <!-- Scrollable color options -->
+            <div class="color-options-scroll">
+              <div class="form-group">
+                <label>Folder Color</label>
+                <div class="color-picker">
+                <input type="radio" name="selectedColor" value="#c9846f" id="color1" class="color-input">
+                <label for="color1" class="color-label" style="background-color: #c9846f;" title="Terracotta"></label>
+
+                <input type="radio" name="selectedColor" value="#3d2f5c" id="color2" class="color-input">
+                <label for="color2" class="color-label" style="background-color: #3d2f5c;" title="Deep Purple"></label>
+
+                <input type="radio" name="selectedColor" value="#5a7a5c" id="color3" class="color-input">
+                <label for="color3" class="color-label" style="background-color: #5a7a5c;" title="Sage Green"></label>
+
+                <input type="radio" name="selectedColor" value="#8b6f47" id="color4" class="color-input">
+                <label for="color4" class="color-label" style="background-color: #8b6f47;" title="Warm Brown"></label>
+
+                <input type="radio" name="selectedColor" value="#c8957d" id="color5" class="color-input">
+                <label for="color5" class="color-label" style="background-color: #c8957d;" title="Dusty Rose"></label>
+
+                <input type="radio" name="selectedColor" value="#6b4c5a" id="color6" class="color-input">
+                <label for="color6" class="color-label" style="background-color: #6b4c5a;" title="Mauve"></label>
+
+                <!-- New colors -->
+                <input type="radio" name="selectedColor" value="#7b2d3f" id="color7" class="color-input">
+                <label for="color7" class="color-label" style="background-color: #7b2d3f;" title="Classic Maroon"></label>
+
+                <input type="radio" name="selectedColor" value="#6b1f3a" id="color8" class="color-input">
+                <label for="color8" class="color-label" style="background-color: #6b1f3a;" title="Wine Burgundy"></label>
+
+                <input type="radio" name="selectedColor" value="#8b4a52" id="color9" class="color-input">
+                <label for="color9" class="color-label" style="background-color: #8b4a52;" title="Dusty Rosewood"></label>
+
+                <input type="radio" name="selectedColor" value="#c75b6e" id="color10" class="color-input">
+                <label for="color10" class="color-label" style="background-color: #c75b6e;" title="Dark Cherry"></label>
+
+                <input type="radio" name="selectedColor" value="#3a7ca5" id="color11" class="color-input">
+                <label for="color11" class="color-label" style="background-color: #3a7ca5;" title="Ocean"></label>
+
+                <input type="radio" name="selectedColor" value="#5a7a5c" id="color12" class="color-input">
+                <label for="color12" class="color-label" style="background-color: #5a7a5c;" title="Sage"></label>
+
+                <input type="radio" name="selectedColor" value="#c75b3e" id="color13" class="color-input">
+                <label for="color13" class="color-label" style="background-color: #c75b3e;" title="Sunset"></label>
+
+                <input type="radio" name="selectedColor" value="#8b6fa8" id="color14" class="color-input">
+                <label for="color14" class="color-label" style="background-color: #8b6fa8;" title="Lavender"></label>
+
+                <input type="radio" name="selectedColor" value="#9b4d6e" id="color15" class="color-input">
+                <label for="color15" class="color-label" style="background-color: #9b4d6e;" title="Berry"></label>
+
+                <input type="radio" name="selectedColor" value="#b8860b" id="color16" class="color-input">
+                <label for="color16" class="color-label" style="background-color: #b8860b;" title="Citrus"></label>
+              </div>
+            </div>
+            </div>
+
+            <div class="color-step-actions">
+              <button id="colorBackBtn" class="btn btn-ghost" style="flex: 1;">Back</button>
+              <button id="colorCreateBtn" class="btn btn-primary" style="flex: 1;">Create Collection</button>
+            </div>
+          </div>
+
+          <!-- Step 1: CSV Import or Manual (Primary) -->
+          <div id="csvImportStep" class="creation-step">
+            <div class="step-title">Import questions</div>
+            <p class="step-description">Upload a CSV file with your questions. This is the quickest way to create a collection.</p>
+
+            <form id="csvImportForm" class="modal-form" novalidate>
+              <div class="form-group">
+                <label for="csvFile">Select CSV File</label>
+                <input id="csvFile" class="form-input" type="file" accept=".csv,text/csv,text/plain" required>
+                <div class="form-help">CSV should have columns: question_en, question_tl</div>
+              </div>
+              <button type="submit" class="btn btn-primary">Import Questions</button>
+            </form>
+
+            <div class="divider">or</div>
+
+            <button id="manualImportBtn" class="btn btn-secondary" style="width: 100%;">
+              <span class="icon-wrapper" data-icon="pencil"></span> Add Questions Manually
+            </button>
+            <button id="csvBackToChoiceBtn" class="btn btn-ghost creation-back-btn" type="button">Back</button>
+          </div>
+
+          <!-- Step 2: Manual Add (Alternative) -->
+          <div id="manualAddStep" class="creation-step">
+            <div id="manualStepTitle" class="step-title">Collection details</div>
+            <form id="createDeckForm" class="modal-form" novalidate>
+              <div class="form-group">
+                <label for="newDeckName">Collection Name</label>
+                <input id="newDeckName" class="form-input" type="text" placeholder="e.g., My Custom Deck" required>
+              </div>
+              <div class="form-group">
+                <label for="newDeckDescription">Description</label>
+                <textarea id="newDeckDescription" class="form-input" placeholder="What's this collection about?" required></textarea>
+              </div>
+              <div class="form-group">
+                <label for="newDeckCollection">Category</label>
+                <div class="category-pill-group" id="newDeckCollectionGroup">
+                  <button type="button" class="category-pill" data-value="solo">Solo</button>
+                  <button type="button" class="category-pill" data-value="together">Together</button>
+                  <button type="button" class="category-pill" data-value="friends">Friends</button>
+                </div>
+                <input type="hidden" id="newDeckCollection" value="" required>
+              </div>
+              <div class="step-actions">
+                <button type="button" id="manualBackBtn" class="btn btn-ghost">Back</button>
+                <button type="submit" class="btn btn-primary">Continue</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Step 2: Collection details (After CSV Import) -->
+          <div id="deckDetailsStep" class="creation-step">
+            <div class="step-title">Collection details</div>
+            <form id="deckDetailsForm" class="modal-form" novalidate>
+              <div class="form-group">
+                <label for="deckName">Collection Name</label>
+                <input id="deckName" class="form-input" type="text" placeholder="e.g., My Custom Deck" required>
+              </div>
+              <div class="form-group">
+                <label for="deckDescription">Description</label>
+                <textarea id="deckDescription" class="form-input" placeholder="What's this collection about?" required></textarea>
+              </div>
+              <div class="form-group">
+                <label for="deckCategory">Category</label>
+                <div class="category-pill-group" id="deckCategoryGroup">
+                  <button type="button" class="category-pill" data-value="solo">Solo</button>
+                  <button type="button" class="category-pill" data-value="together">Together</button>
+                  <button type="button" class="category-pill" data-value="friends">Friends</button>
+                </div>
+                <input type="hidden" id="deckCategory" value="" required>
+              </div>
+              <div class="step-actions">
+                <button type="button" id="deckDetailsBackBtn" class="btn btn-ghost">Back</button>
+                <button type="submit" class="btn btn-primary">Continue</button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- DESTINATION: SAVED -->
+        <section id="favoritesModal" class="app-page" data-destination="saved" aria-labelledby="savedTitle">
+          <div class="library-heading">
+            <p class="hero-eyebrow">Saved</p>
+            <div class="library-title-row">
+              <h2 id="savedTitle">Favorite questions</h2>
+            </div>
+            <p>Everything you've hearted, kept in one quiet place.</p>
+          </div>
+
+          <div class="search-box">
+            <span class="icon-wrapper search-icon" data-icon="search"></span>
+            <input id="savedSearchInput" class="search-input" type="search" placeholder="Search saved questions" autocomplete="off" spellcheck="false" aria-label="Search saved questions">
+            <button id="clearSavedSearchBtn" class="search-clear hidden" type="button" aria-label="Clear saved search"><span class="icon-wrapper" data-icon="x"></span></button>
+          </div>
+
+          <div id="favoritesList" class="favorites-list">
+            <!-- Favorites will be listed here -->
+          </div>
+
+          <div class="saved-actions">
+            <button id="playFavoritesBtn" class="btn btn-primary" type="button">Play Favorites</button>
+          </div>
+        </section>
+
+        <!-- DESTINATION: SETTINGS -->
+        <section id="settingsModal" class="app-page" data-destination="settings" aria-labelledby="settingsTitle">
+          <div class="library-heading">
+            <p class="hero-eyebrow">Preferences</p>
+            <div class="library-title-row">
+              <h2 id="settingsTitle">Settings</h2>
+            </div>
+            <p>Make AnoNga feel like yours.</p>
+          </div>
+
+          <section class="settings-group">
+            <h3 class="settings-heading">Appearance</h3>
+            <div id="appearanceGroup" class="settings-segmented" role="radiogroup" aria-label="Appearance">
+              <button class="settings-choice" type="button" data-appearance="light" role="radio" aria-checked="false">Light</button>
+              <button class="settings-choice" type="button" data-appearance="dark" role="radio" aria-checked="false">Dark</button>
+              <button class="settings-choice" type="button" data-appearance="system" role="radio" aria-checked="false">System</button>
+            </div>
+            <p class="settings-help">System follows your phone's light or dark setting.</p>
+          </section>
+
+          <section class="settings-group">
+            <h3 class="settings-heading">Reading</h3>
+            <label class="settings-row" for="shuffleOnOpenToggle">
+              <span class="settings-row-text">
+                <span class="settings-row-title">Shuffle when a deck opens</span>
+                <span class="settings-row-help">Start every session in a random order.</span>
+              </span>
+              <input id="shuffleOnOpenToggle" class="settings-switch" type="checkbox" role="switch">
+            </label>
+            <label class="settings-row" for="resumePromptToggle">
+              <span class="settings-row-text">
+                <span class="settings-row-title">Resume where you stopped</span>
+                <span class="settings-row-help">Reopen a deck at the last card you saw.</span>
+              </span>
+              <input id="resumePromptToggle" class="settings-switch" type="checkbox" role="switch">
+            </label>
+          </section>
+
+          <section class="settings-group">
+            <h3 class="settings-heading">Your data</h3>
+            <p class="settings-help">AnoNga saves an automatic backup to <strong>Documents/AnoNga/anonga-autosave.json</strong> after every change. Reinstall the app and it restores that backup automatically. Keep it when you uninstall. Use Back Up Data for a manual copy before changing phones or clearing storage. Restore replaces everything on this device.</p>
             <div class="data-actions">
               <button id="backupDataBtn" class="btn btn-secondary" type="button">
                 <span class="icon-wrapper" data-icon="download"></span> Back Up Data
@@ -181,6 +438,109 @@
             </button>
             <input id="restoreFileInput" type="file" accept=".json,application/json" hidden>
           </section>
+
+          <section class="settings-group">
+            <h3 class="settings-heading">Credits</h3>
+            <a class="settings-link" href="https://github.com/Akiprofit" target="_blank" rel="noopener noreferrer">
+              <span class="settings-link-icon icon-wrapper" data-icon="github"></span>
+              <span class="settings-row-text">
+                <span class="settings-row-title">Made by Akiprofit</span>
+                <span class="settings-row-help">github.com/Akiprofit</span>
+              </span>
+              <span class="settings-link-arrow icon-wrapper" data-icon="external-link"></span>
+            </a>
+            <a class="settings-link" href="https://github.com/Akiprofit/anonga" target="_blank" rel="noopener noreferrer">
+              <span class="settings-link-icon icon-wrapper" data-icon="code"></span>
+              <span class="settings-row-text">
+                <span class="settings-row-title">Source code</span>
+                <span class="settings-row-help">github.com/Akiprofit/anonga</span>
+              </span>
+              <span class="settings-link-arrow icon-wrapper" data-icon="external-link"></span>
+            </a>
+          </section>
+
+          <p class="settings-version">AnoNga <span id="settingsVersion">1.19.0</span> <span class="settings-version-dot">·</span> Offline by design</p>
+        </section>
+
+        <!-- ADD WORKFLOW: GENERATOR (full-screen) -->
+        <section id="generateDeckModal" class="app-page" data-destination="add" aria-labelledby="generateDeckTitle">
+          <div class="library-heading">
+            <p class="hero-eyebrow">Add</p>
+            <div class="library-title-row">
+              <h2 id="generateDeckTitle">Generate a deck</h2>
+            </div>
+            <p>Draw a set from the built-in question library.</p>
+          </div>
+          <button id="generatorPageBackBtn" class="page-back-link" type="button">Back to Add</button>
+
+          <div id="generatorForm" class="generator-step">
+            <p class="generator-intro">Pick a theme, a focus, and a size. You will see every card before the deck is saved.</p>
+
+            <div class="generator-field">
+              <span class="generator-label" id="generatorThemeLabel">Theme</span>
+              <div id="generatorThemes" class="settings-segmented" role="radiogroup" aria-labelledby="generatorThemeLabel"></div>
+            </div>
+
+            <div class="generator-field">
+              <span class="generator-label" id="generatorTagLabel">Focus</span>
+              <div id="generatorTags" class="generator-chips" role="radiogroup" aria-labelledby="generatorTagLabel"></div>
+            </div>
+
+            <div class="generator-field">
+              <span class="generator-label" id="generatorCountLabel">Questions</span>
+              <div id="generatorCounts" class="settings-segmented" role="radiogroup" aria-labelledby="generatorCountLabel"></div>
+            </div>
+
+            <div class="generator-field">
+              <span class="generator-label" id="generatorLanguageLabel">Language</span>
+              <div id="generatorLanguages" class="settings-segmented" role="radiogroup" aria-labelledby="generatorLanguageLabel"></div>
+            </div>
+
+            <div class="generator-field">
+              <span class="generator-label" id="generatorCategoryLabel">Category</span>
+              <div id="generatorCategories" class="settings-segmented" role="radiogroup" aria-labelledby="generatorCategoryLabel"></div>
+            </div>
+
+            <div class="generator-actions">
+              <button id="generatorCancelBtn" class="btn btn-ghost" type="button">Cancel</button>
+              <button id="generatorRunBtn" class="btn btn-primary" type="button">Generate</button>
+            </div>
+          </div>
+
+          <div id="generatorPreview" class="generator-step hidden">
+            <label class="generator-name-field">
+              <span class="generator-label">Deck name</span>
+              <input id="generatorName" class="form-input" type="text" maxlength="60" autocomplete="off" spellcheck="false">
+            </label>
+            <p id="generatorSummary" class="generator-summary"></p>
+            <div id="generatorList" class="generator-list"></div>
+            <div class="generator-actions">
+              <button id="generatorBackBtn" class="btn btn-ghost" type="button">Back</button>
+              <button id="generatorRegenerateBtn" class="btn btn-secondary" type="button">Regenerate</button>
+              <button id="generatorSaveBtn" class="btn btn-primary" type="button">Save deck</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- DECK DETAILS (full-screen subpage of Decks) -->
+        <section id="deckInfoModal" class="app-page" data-destination="decks" aria-labelledby="infoDeckName">
+          <div class="page-head">
+            <button id="deckInfoBackBtn" class="page-back-link" type="button">
+              <span class="icon-wrapper" data-icon="arrow-left"></span> Back to Decks
+            </button>
+            <p class="hero-eyebrow">Deck details</p>
+            <h2 id="infoDeckName">Deck Name</h2>
+          </div>
+          <div class="deck-info-content">
+            <p id="infoDeckDescription"></p>
+            <p id="infoDeckCount" class="deck-count"></p>
+            <button id="editDeckBtn" class="btn btn-secondary"><span class="icon-wrapper" data-icon="pencil"></span> Edit Details</button>
+            <button id="addQuestionsToDeckBtn" class="btn btn-primary"><span class="icon-wrapper" data-icon="plus"></span> Add Questions</button>
+            <button id="importDeckCsvBtn" class="btn btn-secondary"><span class="icon-wrapper" data-icon="upload"></span> Import CSV</button>
+            <button id="exportDeckCsvBtn" class="btn btn-secondary"><span class="icon-wrapper" data-icon="download"></span> Export CSV</button>
+            <button id="deleteDeckBtn" class="btn btn-danger"><span class="icon-wrapper" data-icon="trash"></span> Delete Deck</button>
+            <input id="deckCsvFileInput" type="file" accept=".csv,text/csv" hidden>
+          </div>
         </section>
       </main>
 
@@ -349,41 +709,7 @@
       </div>
     </div>
 
-    <!-- Modals -->
-    <div id="favoritesModal" class="modal hidden">
-      <div class="modal-content" role="dialog" aria-modal="true">
-        <div class="modal-header">
-          <h2>Favorite Questions</h2>
-          <button class="modal-close" aria-label="Close"><span class="icon-wrapper" data-icon="x"></span></button>
-        </div>
-        <div id="favoritesList" class="favorites-list">
-          <!-- Favorites will be listed here -->
-        </div>
-        <div class="step-actions" style="margin-top: 12px;">
-          <button id="playFavoritesBtn" class="btn btn-primary" style="flex: 1;">Play Favorites</button>
-        </div>
-      </div>
-    </div>
-
-    <div id="deckInfoModal" class="modal hidden">
-      <div class="modal-content" role="dialog" aria-modal="true">
-        <div class="modal-header">
-          <h2 id="infoDeckName">Deck Name</h2>
-          <button class="modal-close" aria-label="Close"><span class="icon-wrapper" data-icon="x"></span></button>
-        </div>
-        <div class="deck-info-content">
-          <p id="infoDeckDescription"></p>
-          <p id="infoDeckCount" class="deck-count"></p>
-          <button id="editDeckBtn" class="btn btn-secondary"><span class="icon-wrapper" data-icon="pencil"></span> Edit Details</button>
-          <button id="addQuestionsToDeckBtn" class="btn btn-primary"><span class="icon-wrapper" data-icon="plus"></span> Add Questions</button>
-          <button id="importDeckCsvBtn" class="btn btn-secondary"><span class="icon-wrapper" data-icon="upload"></span> Import CSV</button>
-          <button id="exportDeckCsvBtn" class="btn btn-secondary"><span class="icon-wrapper" data-icon="download"></span> Export CSV</button>
-          <button id="deleteDeckBtn" class="btn btn-danger"><span class="icon-wrapper" data-icon="trash"></span> Delete Deck</button>
-          <input id="deckCsvFileInput" type="file" accept=".csv,text/csv" hidden>
-        </div>
-      </div>
-    </div>
-
+    <!-- Modals that are not destinations -->
     <div id="themeModal" class="modal hidden">
       <div class="modal-content theme-modal-content" role="dialog" aria-modal="true" aria-labelledby="themeModalTitle">
         <div class="modal-header">
@@ -415,211 +741,6 @@
         <div class="theme-actions">
           <button id="themeCancelBtn" class="btn btn-ghost">Cancel</button>
           <button id="themeApplyBtn" class="btn btn-primary">Apply Theme</button>
-        </div>
-      </div>
-    </div>
-
-    <div id="createDeckModal" class="modal hidden">
-      <div class="modal-content" role="dialog" aria-modal="true">
-        <div class="modal-header">
-          <h2 id="createDeckTitle">New collection</h2>
-          <button class="modal-close" aria-label="Close"><span class="icon-wrapper" data-icon="x"></span></button>
-        </div>
-
-        <!-- Step 0: choose how to begin -->
-        <div id="creationChoiceStep" class="creation-step">
-          <p class="creation-choice-eyebrow">New collection</p>
-          <h3 class="creation-choice-title">How would you like to begin?</h3>
-          <p class="step-description">Start with a blank folder, generate a set from the library, or bring a list of questions in from a CSV file.</p>
-
-          <div class="creation-choice-grid">
-            <button id="startBlankDeckBtn" class="creation-choice-btn" type="button">
-              <span class="creation-choice-icon"><span class="icon-wrapper" data-icon="folder"></span></span>
-              <span class="creation-choice-text">
-                <strong>Blank deck</strong>
-                <small>Name it, pick a folder colour, then add questions.</small>
-              </span>
-              <span class="creation-choice-arrow icon-wrapper" data-icon="arrow-right"></span>
-            </button>
-
-            <button id="startGeneratorBtn" class="creation-choice-btn" type="button">
-              <span class="creation-choice-icon"><span class="icon-wrapper" data-icon="sparkles"></span></span>
-              <span class="creation-choice-text">
-                <strong>Generate a deck</strong>
-                <small>Draw a set from the built-in question library.</small>
-              </span>
-              <span class="creation-choice-arrow icon-wrapper" data-icon="arrow-right"></span>
-            </button>
-
-            <button id="startCsvImportBtn" class="creation-choice-btn" type="button">
-              <span class="creation-choice-icon"><span class="icon-wrapper" data-icon="upload"></span></span>
-              <span class="creation-choice-text">
-                <strong>Import CSV</strong>
-                <small>Bring a whole set of questions in at once.</small>
-              </span>
-              <span class="creation-choice-arrow icon-wrapper" data-icon="arrow-right"></span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Final step: color selection -->
-        <div id="colorSelectStep" class="creation-step">
-          <div class="step-title">Choose a folder colour</div>
-          <p class="step-description">Pick the folder colour for your collection.</p>
-
-          <!-- Fixed preview card (sticky) -->
-          <div class="color-preview-sticky">
-            <div class="color-preview-wrap">
-              <div class="color-preview-card" id="colorPreviewCard">
-                <div class="color-preview-header">
-                  <span class="color-preview-number">KUMUSTAHAN 01</span>
-                  <span class="color-preview-count">0 questions</span>
-                </div>
-                <div class="color-preview-title">Getting to Know</div>
-                <div class="color-preview-desc">A little question to bring us closer.</div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Scrollable color options -->
-          <div class="color-options-scroll">
-            <div class="form-group">
-              <label>Folder Color</label>
-              <div class="color-picker">
-              <input type="radio" name="selectedColor" value="#c9846f" id="color1" class="color-input">
-              <label for="color1" class="color-label" style="background-color: #c9846f;" title="Terracotta"></label>
-
-              <input type="radio" name="selectedColor" value="#3d2f5c" id="color2" class="color-input">
-              <label for="color2" class="color-label" style="background-color: #3d2f5c;" title="Deep Purple"></label>
-
-              <input type="radio" name="selectedColor" value="#5a7a5c" id="color3" class="color-input">
-              <label for="color3" class="color-label" style="background-color: #5a7a5c;" title="Sage Green"></label>
-
-              <input type="radio" name="selectedColor" value="#8b6f47" id="color4" class="color-input">
-              <label for="color4" class="color-label" style="background-color: #8b6f47;" title="Warm Brown"></label>
-
-              <input type="radio" name="selectedColor" value="#c8957d" id="color5" class="color-input">
-              <label for="color5" class="color-label" style="background-color: #c8957d;" title="Dusty Rose"></label>
-
-              <input type="radio" name="selectedColor" value="#6b4c5a" id="color6" class="color-input">
-              <label for="color6" class="color-label" style="background-color: #6b4c5a;" title="Mauve"></label>
-
-              <!-- New colors -->
-              <input type="radio" name="selectedColor" value="#7b2d3f" id="color7" class="color-input">
-              <label for="color7" class="color-label" style="background-color: #7b2d3f;" title="Classic Maroon"></label>
-
-              <input type="radio" name="selectedColor" value="#6b1f3a" id="color8" class="color-input">
-              <label for="color8" class="color-label" style="background-color: #6b1f3a;" title="Wine Burgundy"></label>
-
-              <input type="radio" name="selectedColor" value="#8b4a52" id="color9" class="color-input">
-              <label for="color9" class="color-label" style="background-color: #8b4a52;" title="Dusty Rosewood"></label>
-
-              <input type="radio" name="selectedColor" value="#c75b6e" id="color10" class="color-input">
-              <label for="color10" class="color-label" style="background-color: #c75b6e;" title="Dark Cherry"></label>
-
-              <input type="radio" name="selectedColor" value="#3a7ca5" id="color11" class="color-input">
-              <label for="color11" class="color-label" style="background-color: #3a7ca5;" title="Ocean"></label>
-
-              <input type="radio" name="selectedColor" value="#5a7a5c" id="color12" class="color-input">
-              <label for="color12" class="color-label" style="background-color: #5a7a5c;" title="Sage"></label>
-
-              <input type="radio" name="selectedColor" value="#c75b3e" id="color13" class="color-input">
-              <label for="color13" class="color-label" style="background-color: #c75b3e;" title="Sunset"></label>
-
-              <input type="radio" name="selectedColor" value="#8b6fa8" id="color14" class="color-input">
-              <label for="color14" class="color-label" style="background-color: #8b6fa8;" title="Lavender"></label>
-
-              <input type="radio" name="selectedColor" value="#9b4d6e" id="color15" class="color-input">
-              <label for="color15" class="color-label" style="background-color: #9b4d6e;" title="Berry"></label>
-
-              <input type="radio" name="selectedColor" value="#b8860b" id="color16" class="color-input">
-              <label for="color16" class="color-label" style="background-color: #b8860b;" title="Citrus"></label>
-            </div>
-          </div>
-          </div>
-
-          <div class="color-step-actions">
-            <button id="colorBackBtn" class="btn btn-ghost" style="flex: 1;">Back</button>
-            <button id="colorCreateBtn" class="btn btn-primary" style="flex: 1;">Create Collection</button>
-          </div>
-        </div>
-
-        <!-- Step 1: CSV Import or Manual (Primary) -->
-        <div id="csvImportStep" class="creation-step">
-          <div class="step-title">Import questions</div>
-          <p class="step-description">Upload a CSV file with your questions. This is the quickest way to create a collection.</p>
-
-          <form id="csvImportForm" class="modal-form" novalidate>
-            <div class="form-group">
-              <label for="csvFile">Select CSV File</label>
-              <input id="csvFile" class="form-input" type="file" accept=".csv,text/csv,text/plain" required>
-              <div class="form-help">CSV should have columns: question_en, question_tl</div>
-            </div>
-            <button type="submit" class="btn btn-primary">Import Questions</button>
-          </form>
-
-          <div class="divider">or</div>
-
-          <button id="manualImportBtn" class="btn btn-secondary" style="width: 100%;">
-            <span class="icon-wrapper" data-icon="pencil"></span> Add Questions Manually
-          </button>
-          <button id="csvBackToChoiceBtn" class="btn btn-ghost creation-back-btn" type="button">Back</button>
-        </div>
-
-        <!-- Step 2: Manual Add (Alternative) -->
-        <div id="manualAddStep" class="creation-step">
-          <div id="manualStepTitle" class="step-title">Collection details</div>
-          <form id="createDeckForm" class="modal-form" novalidate>
-            <div class="form-group">
-              <label for="newDeckName">Collection Name</label>
-              <input id="newDeckName" class="form-input" type="text" placeholder="e.g., My Custom Deck" required>
-            </div>
-            <div class="form-group">
-              <label for="newDeckDescription">Description</label>
-              <textarea id="newDeckDescription" class="form-input" placeholder="What's this collection about?" required></textarea>
-            </div>
-            <div class="form-group">
-              <label for="newDeckCollection">Category</label>
-              <div class="category-pill-group" id="newDeckCollectionGroup">
-                <button type="button" class="category-pill" data-value="solo">Solo</button>
-                <button type="button" class="category-pill" data-value="together">Together</button>
-                <button type="button" class="category-pill" data-value="friends">Friends</button>
-              </div>
-              <input type="hidden" id="newDeckCollection" value="" required>
-            </div>
-            <div class="step-actions">
-              <button type="button" id="manualBackBtn" class="btn btn-ghost">Back</button>
-              <button type="submit" class="btn btn-primary">Continue</button>
-            </div>
-          </form>
-        </div>
-
-        <!-- Step 2: Collection details (After CSV Import) -->
-        <div id="deckDetailsStep" class="creation-step">
-          <div class="step-title">Collection details</div>
-          <form id="deckDetailsForm" class="modal-form" novalidate>
-            <div class="form-group">
-              <label for="deckName">Collection Name</label>
-              <input id="deckName" class="form-input" type="text" placeholder="e.g., My Custom Deck" required>
-            </div>
-            <div class="form-group">
-              <label for="deckDescription">Description</label>
-              <textarea id="deckDescription" class="form-input" placeholder="What's this collection about?" required></textarea>
-            </div>
-            <div class="form-group">
-              <label for="deckCategory">Category</label>
-              <div class="category-pill-group" id="deckCategoryGroup">
-                <button type="button" class="category-pill" data-value="solo">Solo</button>
-                <button type="button" class="category-pill" data-value="together">Together</button>
-                <button type="button" class="category-pill" data-value="friends">Friends</button>
-              </div>
-              <input type="hidden" id="deckCategory" value="" required>
-            </div>
-            <div class="step-actions">
-              <button type="button" id="deckDetailsBackBtn" class="btn btn-ghost">Back</button>
-              <button type="submit" class="btn btn-primary">Continue</button>
-            </div>
-          </form>
         </div>
       </div>
     </div>
@@ -684,122 +805,6 @@
       </div>
     </div>
 
-    <div id="settingsModal" class="modal hidden">
-      <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
-        <div class="modal-header">
-          <h2 id="settingsTitle">Settings</h2>
-          <button class="modal-close" aria-label="Close">&times;</button>
-        </div>
-
-        <section class="settings-group">
-          <h3 class="settings-heading">Appearance</h3>
-          <div id="appearanceGroup" class="settings-segmented" role="radiogroup" aria-label="Appearance">
-            <button class="settings-choice" type="button" data-appearance="light" role="radio" aria-checked="false">Light</button>
-            <button class="settings-choice" type="button" data-appearance="dark" role="radio" aria-checked="false">Dark</button>
-            <button class="settings-choice" type="button" data-appearance="system" role="radio" aria-checked="false">System</button>
-          </div>
-          <p class="settings-help">System follows your phone's light or dark setting.</p>
-        </section>
-
-        <section class="settings-group">
-          <h3 class="settings-heading">Reading</h3>
-          <label class="settings-row" for="shuffleOnOpenToggle">
-            <span class="settings-row-text">
-              <span class="settings-row-title">Shuffle when a deck opens</span>
-              <span class="settings-row-help">Start every session in a random order.</span>
-            </span>
-            <input id="shuffleOnOpenToggle" class="settings-switch" type="checkbox" role="switch">
-          </label>
-          <label class="settings-row" for="resumePromptToggle">
-            <span class="settings-row-text">
-              <span class="settings-row-title">Resume where you stopped</span>
-              <span class="settings-row-help">Reopen a deck at the last card you saw.</span>
-            </span>
-            <input id="resumePromptToggle" class="settings-switch" type="checkbox" role="switch">
-          </label>
-        </section>
-
-        <section class="settings-group">
-          <h3 class="settings-heading">Credits</h3>
-          <a class="settings-link" href="https://github.com/Akiprofit" target="_blank" rel="noopener noreferrer">
-            <span class="settings-link-icon icon-wrapper" data-icon="github"></span>
-            <span class="settings-row-text">
-              <span class="settings-row-title">Made by Akiprofit</span>
-              <span class="settings-row-help">github.com/Akiprofit</span>
-            </span>
-            <span class="settings-link-arrow icon-wrapper" data-icon="external-link"></span>
-          </a>
-          <a class="settings-link" href="https://github.com/Akiprofit/anonga" target="_blank" rel="noopener noreferrer">
-            <span class="settings-link-icon icon-wrapper" data-icon="code"></span>
-            <span class="settings-row-text">
-              <span class="settings-row-title">Source code</span>
-              <span class="settings-row-help">github.com/Akiprofit/anonga</span>
-            </span>
-            <span class="settings-link-arrow icon-wrapper" data-icon="external-link"></span>
-          </a>
-        </section>
-
-        <p class="settings-version">AnoNga <span id="settingsVersion">1.18.1</span> <span class="settings-version-dot">·</span> Offline by design</p>
-      </div>
-    </div>
-
-    <div id="generateDeckModal" class="modal hidden">
-      <div class="modal-content generator-modal" role="dialog" aria-modal="true" aria-labelledby="generateDeckTitle">
-        <div class="modal-header">
-          <h2 id="generateDeckTitle">Generate a deck</h2>
-          <button class="modal-close" aria-label="Close"><span class="icon-wrapper" data-icon="x"></span></button>
-        </div>
-
-        <div id="generatorForm" class="generator-step">
-          <p class="generator-intro">Pick a theme, a focus, and a size. You will see every card before the deck is saved.</p>
-
-          <div class="generator-field">
-            <span class="generator-label" id="generatorThemeLabel">Theme</span>
-            <div id="generatorThemes" class="settings-segmented" role="radiogroup" aria-labelledby="generatorThemeLabel"></div>
-          </div>
-
-          <div class="generator-field">
-            <span class="generator-label" id="generatorTagLabel">Focus</span>
-            <div id="generatorTags" class="generator-chips" role="radiogroup" aria-labelledby="generatorTagLabel"></div>
-          </div>
-
-          <div class="generator-field">
-            <span class="generator-label" id="generatorCountLabel">Questions</span>
-            <div id="generatorCounts" class="settings-segmented" role="radiogroup" aria-labelledby="generatorCountLabel"></div>
-          </div>
-
-          <div class="generator-field">
-            <span class="generator-label" id="generatorLanguageLabel">Language</span>
-            <div id="generatorLanguages" class="settings-segmented" role="radiogroup" aria-labelledby="generatorLanguageLabel"></div>
-          </div>
-
-          <div class="generator-field">
-            <span class="generator-label" id="generatorCategoryLabel">Category</span>
-            <div id="generatorCategories" class="settings-segmented" role="radiogroup" aria-labelledby="generatorCategoryLabel"></div>
-          </div>
-
-          <div class="generator-actions">
-            <button id="generatorCancelBtn" class="btn btn-ghost" type="button">Cancel</button>
-            <button id="generatorRunBtn" class="btn btn-primary" type="button">Generate</button>
-          </div>
-        </div>
-
-        <div id="generatorPreview" class="generator-step hidden">
-          <label class="generator-name-field">
-            <span class="generator-label">Deck name</span>
-            <input id="generatorName" class="form-input" type="text" maxlength="60" autocomplete="off" spellcheck="false">
-          </label>
-          <p id="generatorSummary" class="generator-summary"></p>
-          <div id="generatorList" class="generator-list"></div>
-          <div class="generator-actions">
-            <button id="generatorBackBtn" class="btn btn-ghost" type="button">Back</button>
-            <button id="generatorRegenerateBtn" class="btn btn-secondary" type="button">Regenerate</button>
-            <button id="generatorSaveBtn" class="btn btn-primary" type="button">Save deck</button>
-          </div>
-        </div>
-      </div>
-    </div>
-
     <!-- Toast Notification Container -->
     <div id="toastContainer" class="toast-container"></div>
 
@@ -850,4 +855,3 @@
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>
-

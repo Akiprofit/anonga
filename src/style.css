@@ -7046,3 +7046,213 @@ html[data-appearance="dark"] .plate--library .plate-icon {
 html[data-appearance="dark"] .folder-more:active {
   background: rgba(255, 255, 255, 0.1);
 }
+
+/* ----------------------------------------------------------------------------
+   Five full-screen destinations in one persistent navigation shell
+   ---------------------------------------------------------------------------- */
+
+.app-main {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+.app-page {
+  display: none;
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+  touch-action: pan-y;
+  padding: 22px 18px calc(112px + env(safe-area-inset-bottom, 0px));
+  background: var(--background);
+  scrollbar-width: none;
+}
+
+.app-page::-webkit-scrollbar {
+  display: none;
+}
+
+.app-page.active,
+.app-page.is-entering {
+  display: block;
+  animation: anongaPageIn 220ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+.app-page.hidden {
+  display: none !important;
+}
+
+@keyframes anongaPageIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Home and Decks were the original tab panes. They keep their ids but now
+   occupy the whole destination area. */
+#homeTab.app-page,
+#decksTab.app-page {
+  display: none;
+}
+
+#homeTab.app-page.active,
+#decksTab.app-page.active {
+  display: block;
+  flex-direction: column;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 22px 18px calc(112px + env(safe-area-inset-bottom, 0px));
+}
+
+/* Collections now sit inside the Decks destination as part of the library. */
+.library-subsection {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--hairline, #e4e1da);
+}
+
+.library-subsection .section-description {
+  margin-bottom: 16px;
+}
+
+.library-subsection .collections-footer {
+  margin-top: 22px;
+}
+
+/* Add workflows are page content, never sheets. */
+#createDeckModal .creation-page-head {
+  margin-bottom: 20px;
+}
+
+#createDeckModal.app-page .creation-step {
+  flex: 0 0 auto;
+  min-height: 0;
+  overflow: visible;
+}
+
+#createDeckModal.app-page .creation-step.active {
+  display: block;
+}
+
+#createDeckModal.app-page .color-step-actions {
+  background: transparent;
+}
+
+#createDeckModal.app-page .color-preview-sticky {
+  position: relative;
+  top: auto;
+}
+
+/* Generator is an Add workflow page. */
+#generateDeckModal.app-page .generator-step {
+  flex: 0 0 auto;
+  min-height: 0;
+  overflow: visible;
+  padding-right: 0;
+}
+
+#generateDeckModal.app-page .generator-step.hidden {
+  display: none;
+}
+
+#generateDeckModal.app-page .generator-list {
+  max-height: none;
+}
+
+.page-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--gold-ink, #a8713f);
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.page-back-link .icon-wrapper,
+.page-back-link svg {
+  width: 15px;
+  height: 15px;
+}
+
+.page-head {
+  margin-bottom: 22px;
+}
+
+.page-head h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 8.4vw, 40px);
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  color: var(--text-dark);
+  overflow-wrap: anywhere;
+}
+
+#deckInfoModal .deck-info-content {
+  padding-bottom: 12px;
+}
+
+#deckInfoModal .deck-count {
+  margin-top: 0;
+}
+
+.saved-actions {
+  display: flex;
+  margin-top: 20px;
+}
+
+.saved-actions .btn {
+  flex: 1 1 auto;
+}
+
+#favoritesModal .favorites-list {
+  margin-top: 16px;
+}
+
+#favoritesModal .search-box {
+  margin-bottom: 4px;
+}
+
+#settingsModal .data-actions {
+  margin-top: 14px;
+}
+
+@media (max-width: 360px) {
+  .app-page,
+  #homeTab.app-page.active,
+  #decksTab.app-page.active {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-page.active,
+  .app-page.is-entering {
+    animation: none !important;
+  }
+}
