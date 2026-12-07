@@ -422,7 +422,7 @@
     },
     {
       "en": "What do you miss from before phones took over everything?",
-      "tl": "Anong bagay ang namimiss mo noong wala pang masyadong cellphone?",
+      "tl": "Anong bagay ang namimiss mo noong hindi pa kontrolado ng cellphone ang buhay?",
       "tag": "loss"
     },
     {
@@ -482,7 +482,7 @@
     },
     {
       "en": "What is a conversation you keep rehearsing in your head?",
-      "tl": "Anong usapan ang paulit-ulit mong pinag-eensayo sa isip mo?",
+      "tl": "Anong usapan ang paulit-ulit mong inensayo sa isip mo?",
       "tag": "fear"
     },
     {
@@ -512,7 +512,7 @@
     },
     {
       "en": "Which friend are you most thankful for right now?",
-      "tl": "Sinong kaibigan ang pinakamalaki ang pasasalamat mo ngayon?",
+      "tl": "Sinong kaibigan ang pinakapinapasalamatan mo ngayon?",
       "tag": "gratitude"
     },
     {
@@ -942,7 +942,7 @@
     },
     {
       "en": "Who did you look up to back in high school?",
-      "tl": "Sino ang hinahangaan mo noong high school ka?",
+      "tl": "Sino ang hinangaan mo noong high school ka?",
       "tag": "past"
     },
     {
@@ -1002,7 +1002,7 @@
     },
     {
       "en": "What about your home are you most thankful for?",
-      "tl": "Ano sa bahay ninyo ang pinakamalaki ang pasasalamat mo?",
+      "tl": "Ano sa bahay ninyo ang pinakapinapasalamatan mo?",
       "tag": "gratitude"
     },
     {
@@ -1402,7 +1402,7 @@
     },
     {
       "en": "When do you feel most like yourself?",
-      "tl": "Kailan ka pinakanagiging sarili mo?",
+      "tl": "Kailan mo pinakanararamdaman na ikaw na ikaw?",
       "tag": "self"
     },
     {
@@ -1487,7 +1487,7 @@
     },
     {
       "en": "What are you better at than you usually admit?",
-      "tl": "Anong bagay ang mas magaling ka kaysa inaamin mo?",
+      "tl": "Anong bagay ang mas magaling ka dito kaysa inaamin mo?",
       "tag": "self"
     },
     {
@@ -1697,7 +1697,7 @@
     },
     {
       "en": "What do you think you are too hard on yourself about?",
-      "tl": "Ano ang tingin mong sobra kang nagpapahirap sa sarili mo?",
+      "tl": "Ano ang tingin mong pinapahirapan mo nang sobra ang sarili mo?",
       "tag": "self"
     },
     {
@@ -1837,7 +1837,7 @@
     },
     {
       "en": "Which part of growing up scares you the most?",
-      "tl": "Anong bahagi ng pagtanda ang pinakanakakatakot sa iyo?",
+      "tl": "Anong bahagi ng paglaki ang pinakanakakatakot sa iyo?",
       "tag": "fear"
     },
     {
@@ -2037,7 +2037,7 @@
     },
     {
       "en": "How do you treat yourself when you make a mistake?",
-      "tl": "Paano mo trato ang sarili mo kapag nagkamali ka?",
+      "tl": "Paano mo tinatrato ang sarili mo kapag nagkamali ka?",
       "tag": "self"
     },
     {
@@ -2312,7 +2312,7 @@
     },
     {
       "en": "How has your idea of fun changed over the years?",
-      "tl": "Paano nagbago ang idea mo ng saya sa mga nakaraang taon?",
+      "tl": "Paano nagbago ang pananaw mo sa saya sa mga nakaraang taon?",
       "tag": "self"
     },
     {
@@ -2517,7 +2517,7 @@
     },
     {
       "en": "What did you learn about love from watching your grandparents?",
-      "tl": "Ano ang natutunan mo tungkol sa pag-ibig sa panonood sa lolo at lola mo?",
+      "tl": "Ano ang natutunan mo tungkol sa pag-ibig sa pagmamasid sa lolo at lola mo?",
       "tag": "love"
     },
     {
@@ -2557,7 +2557,7 @@
     },
     {
       "en": "What risk feels worth taking at this point in your life?",
-      "tl": "Anong risk ang pakiramdam mo ay sulit nang gawin sa puntong ito ng buhay mo?",
+      "tl": "Anong risk ang sulit gawin sa puntong ito ng buhay mo?",
       "tag": "future"
     },
     {
@@ -2977,7 +2977,7 @@
     },
     {
       "en": "How do you behave when you are trying to impress someone?",
-      "tl": "Paano ka kumilos kapag sinusubukan mong magpahanga sa isang tao?",
+      "tl": "Paano ka kumikilos kapag sinusubukan mong magpahanga sa isang tao?",
       "tag": "self"
     },
     {
@@ -3182,7 +3182,7 @@
     },
     {
       "en": "Which worry follows you around the most lately?",
-      "tl": "Anong alalahanin ang madalas sumunod-sunod sa iyo kamakailan?",
+      "tl": "Anong alalahanin ang madalas sumusunod sa iyo kamakailan?",
       "tag": "fear"
     },
     {
@@ -3217,7 +3217,7 @@
     },
     {
       "en": "What is one thing you refuse to change about yourself?",
-      "tl": "Anong isang bagay ang ayaw mong baguhin sa sarili mo?",
+      "tl": "Anong bagay ang ayaw mong baguhin sa sarili mo?",
       "tag": "self"
     },
     {
@@ -3357,7 +3357,7 @@
     },
     {
       "en": "How has your idea of love changed since your first relationship?",
-      "tl": "Paano nagbago ang idea mo ng pag-ibig mula noong una mong relasyon?",
+      "tl": "Paano nagbago ang pananaw mo sa pag-ibig mula noong una mong relasyon?",
       "tag": "love"
     },
     {
@@ -3992,7 +3992,7 @@
     },
     {
       "en": "What is something you want to say sorry for?",
-      "tl": "Ano ang isang bagay na gusto mong humingi ng tawad?",
+      "tl": "Ano ang isang bagay na gusto mong humingi ng tawad para dito?",
       "tag": "growth"
     },
     {
@@ -4337,7 +4337,7 @@
     },
     {
       "en": "When do you feel most afraid of being seen?",
-      "tl": "Kailan ka pinakatakot na makita ng iba kung sino ka talaga?",
+      "tl": "Kailan ka pinakanatakot na makita ng iba kung sino ka talaga?",
       "tag": "fear"
     },
     {
@@ -4522,7 +4522,7 @@
     },
     {
       "en": "What do you want to be known for in ten years that has nothing to do with work?",
-      "tl": "Para saan mo gustong makilala sampung taon mula ngayon, na walang kinalaman sa trabaho?",
+      "tl": "Sampung taon mula ngayon, ano ang gusto mong maging kilala ka, na walang kinalaman sa trabaho?",
       "tag": "future"
     },
     {
@@ -4612,7 +4612,7 @@
     },
     {
       "en": "When did you last hold back something you wanted to say?",
-      "tl": "Kailan ka huling nagpigil ng bagay na gusto mong sabihin?",
+      "tl": "Kailan ka huling nagpigil ng isang bagay na gusto mong sabihin?",
       "tag": "fear"
     },
     {
@@ -4797,7 +4797,7 @@
     },
     {
       "en": "Is there something you are weirdly competitive about?",
-      "tl": "May bagay ka bang hindi mo maiwasang maging sobrang competitive?",
+      "tl": "May bagay ka bang kakaiba ang pagka-competitive mo?",
       "tag": "self"
     },
     {
@@ -5022,7 +5022,7 @@
     },
     {
       "en": "Which fear stops you from asking for what you want?",
-      "tl": "Anong takot ang pumipigil sa iyong hingin ang gusto mo?",
+      "tl": "Anong takot ang pumipigil sa iyo na hingin ang gusto mo?",
       "tag": "fear"
     },
     {
@@ -5182,7 +5182,7 @@
     },
     {
       "en": "When you look back, where did you grow the most?",
-      "tl": "Pagbalik-tanaw mo, saan ka pinakamalaki ang paglago bilang tao?",
+      "tl": "Pagbalik-tanaw mo, saan ka pinakamalaki ang naging paglago bilang tao?",
       "tag": "growth"
     },
     {
@@ -5397,7 +5397,7 @@
     },
     {
       "en": "Who taught you something you use every single day?",
-      "tl": "Sino ang nagturo ng bagay na ginagamit mo araw-araw?",
+      "tl": "Sino ang nagturo sa iyo ng bagay na ginagamit mo araw-araw?",
       "tag": "gratitude"
     },
     {
@@ -5472,7 +5472,7 @@
     },
     {
       "en": "Which year of your life would you happily live again?",
-      "tl": "Anong taon ng buhay mo ang malugod mong babalikan?",
+      "tl": "Anong taon ng buhay mo ang gusto mong ulitin?",
       "tag": "past"
     },
     {
@@ -5497,7 +5497,7 @@
     },
     {
       "en": "What are you quietly good at that few people know?",
-      "tl": "Anong bagay ang magaling ka pero hindi mo masyadong pinapakita?",
+      "tl": "Anong bagay ang magaling ka dito pero hindi mo masyadong pinapakita?",
       "tag": "self"
     },
     {
@@ -5632,7 +5632,7 @@
     },
     {
       "en": "What do you want to thank your younger self for?",
-      "tl": "Ano ang gusto mong pasalamatan sa batang ikaw?",
+      "tl": "Ano ang gusto mong ipagpasalamat sa batang ikaw?",
       "tag": "gratitude"
     },
     {
@@ -5762,7 +5762,7 @@
     },
     {
       "en": "What is one thing you always do your own way?",
-      "tl": "Anong isang bagay ang lagi mong ginagawa sa sarili mong paraan?",
+      "tl": "Anong bagay ang laging ginagawa mo sa sarili mong paraan?",
       "tag": "self"
     },
     {
@@ -5782,7 +5782,7 @@
     },
     {
       "en": "What is something you need to stop apologizing for?",
-      "tl": "Anong bagay ang kailangan mong tigilan ang paghingi ng sorry?",
+      "tl": "Anong bagay ang dapat mo nang tigilan ang paghingi ng sorry?",
       "tag": "self"
     },
     {
@@ -5872,7 +5872,7 @@
     },
     {
       "en": "What is a conversation you want to have with someone before this year ends?",
-      "tl": "Anong usapan ang gusto mong gawin sa isang tao bago matapos ang taon?",
+      "tl": "Kanino ka gustong makipag-usap bago matapos ang taon?",
       "tag": "future"
     },
     {
