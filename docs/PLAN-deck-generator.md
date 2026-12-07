@@ -204,6 +204,9 @@ multiplies against the existing slot pools.
   v1.14.1 installed over v1.14.0 on the same phone: `versionCode 24` / `1.14.1`,
   no crash, autosave still 4 decks / 201 questions, and the Settings credits
   links opened the GitHub app to the profile and the repository.
+  v1.15.0 was built and release-signed (`versionCode 25` / `1.15.0`, certificate
+  SHA-256 `a7f42a28…be6df`) and published; on-device install-over was pending
+  because the phone was not connected at release time.
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions
