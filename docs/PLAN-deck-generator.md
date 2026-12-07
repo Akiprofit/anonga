@@ -234,7 +234,12 @@ multiplies against the existing slot pools.
   deck plates with a printed hierarchy, a personal-library Collections screen,
   grouped Settings and generator sheets, a thin play progress rule and a warm
   charcoal dark appearance. No data model or storage change, so decks,
-  favourites, CSV import, backup and restore behave exactly as before.
+  favourites, CSV import, backup and restore behave exactly as before. It was
+  built, release-signed with the same certificate, and published as
+  `AnoNga-1.16.0.apk` (4,006,640 bytes, SHA-256
+  `f706de0be31dc930adfe83013326d4951360a7729abe9406b7ee545e207a982c`, matching
+  the digest GitHub reports for the uploaded asset). On-device install-over was
+  pending because no phone was connected at release time.
 - Never clear storage during tests; use a throwaway deck.
 
 ## Open decisions
