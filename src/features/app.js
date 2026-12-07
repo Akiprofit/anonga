@@ -132,7 +132,7 @@ const APPEARANCE_KEY = 'anonga_appearance';
 const SHUFFLE_ON_OPEN_KEY = 'anonga_shuffle_on_open';
 const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.18.0';
+const APP_VERSION = '1.18.1';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -662,6 +662,27 @@ function ensureAllQuestionIds() {
 }
 
 function setupEventListeners() {
+  // Long-press and right-click on app copy should not open a selection or
+  // context menu. Fields and editable regions keep the native behaviour so
+  // typing, editing and pasting still work.
+  const editableTarget = (target) => {
+    const element = target instanceof Element ? target : null;
+    return Boolean(
+      element &&
+        element.closest('input, textarea, select, [contenteditable]:not([contenteditable="false"])')
+    );
+  };
+
+  document.addEventListener('contextmenu', (event) => {
+    if (editableTarget(event.target)) return;
+    event.preventDefault();
+  });
+
+  document.addEventListener('copy', (event) => {
+    if (editableTarget(event.target) || editableTarget(document.activeElement)) return;
+    event.preventDefault();
+  });
+
   // Keep keyboard focus inside an open modal (basic focus trap).
   document.addEventListener('keydown', (event) => {
     if (event.key !== 'Tab') return;

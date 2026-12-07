@@ -112,11 +112,50 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+  /* The app is a product surface, not a document: no selection highlight,
+     no long-press callout and no copy affordance on displayed copy. */
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Editable surfaces keep native text behaviour: type, select, edit, paste. */
+input,
+textarea,
+select,
+[contenteditable]:not([contenteditable="false"]) {
+  -webkit-touch-callout: default;
+  -webkit-user-select: text;
+  user-select: text;
 }
 
 /* Utility used across search, toolbars and modal actions. */
 .hidden {
   display: none !important;
+}
+
+/* Keep native button theming (and its active flash) out of the way; every
+   button in the app already carries its own background, border and shadow. */
+button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+button::-moz-focus-inner {
+  border: 0;
+  padding: 0;
+}
+
+/* A pointer press should not leave a ring behind; keyboard focus still gets
+   an explicit, on-palette indicator instead of the browser's blue outline. */
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
 }
 
 html, body {
@@ -1150,6 +1189,7 @@ body {
 }
 
 .card:focus-visible {
+  outline: none;
   box-shadow: 0 0 0 3px var(--c-accent-soft);
 }
 
