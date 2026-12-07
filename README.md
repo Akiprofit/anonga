@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.21.1" src="https://img.shields.io/badge/version-1.21.1-C9846F?style=for-the-badge" />
+  <img alt="Version 1.21.2" src="https://img.shields.io/badge/version-1.21.2-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.21.1.apk` from the latest release.
+1. Download `AnoNga-1.21.2.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -323,6 +323,11 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.21.2** - Home now shows the whole deck library instead of the first four
+folders. Generated, imported and hand-built decks are surfaced first (newest
+first), so a deck made in the Add flow is visible on Home as soon as it is
+saved.
 
 **v1.21.1** - Applied the designer-skills critique pass to the navigation. The
 five slots are inset so the travelling notch can no longer cut through the

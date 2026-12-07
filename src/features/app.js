@@ -19,6 +19,7 @@ import {
 } from './dataTransfer.js';
 import { initDeckGenerator, openDeckGenerator } from './deckGenerator.js';
 import { initBottomNav, setBottomNavActive } from './bottomNav.js';
+import { orderHomeDecks } from './homeDecks.js';
 
 // Lucide icon SVG data
 const iconSvgs = {
@@ -138,7 +139,7 @@ const APPEARANCE_KEY = 'anonga_appearance';
 const SHUFFLE_ON_OPEN_KEY = 'anonga_shuffle_on_open';
 const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.21.1';
+const APP_VERSION = '1.21.2';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -2690,7 +2691,9 @@ function renderHomeDeckPreview() {
   const preview = document.getElementById('homeDeckPreview');
   if (!preview) return;
 
-  const decks = getVisibleDecks('all').slice(0, 4);
+  // Every deck stays reachable from Home. Generated and saved decks come first
+  // so a deck made in the Add flow is visible without opening My Decks.
+  const decks = orderHomeDecks(getVisibleDecks('all'));
   preview.innerHTML = decks.length
     ? decks.map((deck, idx) => renderFolderCard(deck, idx)).join('')
     : '<p class="home-empty">Your first deck will appear here.</p>';
