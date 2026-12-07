@@ -39,24 +39,31 @@ describe('home shell', () => {
     expect(byId('settingsBtn')).not.toBeNull();
   });
 
-  it('keeps the navigation stationary with no sliding indicator', () => {
+  it('keeps one shared bubble and notch that can travel between all five slots', () => {
     const nav = document.querySelector('.bottom-nav');
 
-    // The bar is plain markup: no bubble, pill, notch or shape layer that could
-    // move between slots.
-    expect(nav.querySelector('.nav-bubble')).toBeNull();
-    expect(byId('navBubble')).toBeNull();
-    expect(nav.querySelector('.nav-shape')).toBeNull();
-    expect(nav.querySelector('.nav-notch-circle')).toBeNull();
-    expect(nav.querySelector('#navNotchMask')).toBeNull();
+    // A single indicator is shared by every destination. It cannot be a set of
+    // separate fixed circles, otherwise it could not travel across the bar.
+    const bubbles = nav.querySelectorAll('.nav-bubble');
+    expect(bubbles.length).toBe(1);
+    expect(byId('navBubble')).not.toBeNull();
 
-    // Each destination owns its own fixed icon; nothing is shared or animated
-    // across slots.
-    const icons = Array.from(nav.querySelectorAll('.bottom-nav-btn')).map((button) => ({
+    expect(nav.querySelector('.nav-shape')).not.toBeNull();
+    expect(nav.querySelector('.nav-notch-circle')).not.toBeNull();
+    expect(nav.querySelector('#navNotchMask')).not.toBeNull();
+
+    // The bubble carries one icon per destination, and each slot keeps its own
+    // stationary icon so the selected one can rise into the bubble.
+    const bubbleIcons = Array.from(nav.querySelectorAll('.nav-bubble-icon')).map(
+      (icon) => icon.dataset.for,
+    );
+    expect(bubbleIcons).toEqual(['home', 'decks', 'add', 'saved', 'settings']);
+
+    const slotIcons = Array.from(nav.querySelectorAll('.bottom-nav-btn')).map((button) => ({
       destination: button.dataset.nav,
       icons: button.querySelectorAll('.nav-icon').length,
     }));
-    expect(icons).toEqual([
+    expect(slotIcons).toEqual([
       { destination: 'home', icons: 1 },
       { destination: 'decks', icons: 1 },
       { destination: 'add', icons: 1 },

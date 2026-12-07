@@ -6599,18 +6599,85 @@ html[data-appearance="dark"] .plate--library .plate-icon {
   isolation: isolate;
 }
 
-/* The bar is completely stationary: one rounded panel that never moves,
-   morphs or grows a notch. Only the page pane animates between destinations. */
+/* The bar itself is an SVG so the concave scoop can follow the bubble exactly.
+   A mask cuts the notch out of the rounded rectangle; the circle inside the
+   mask is moved by the same spring value as the bubble. The shadow lives on a
+   pseudo-element instead of the SVG so the mask repaint stays cheap. */
 .bottom-nav::before {
   content: '';
   position: absolute;
   inset: 0;
   z-index: 0;
   border-radius: 24px;
-  background: #282724;
-  border: 1px solid rgba(255, 255, 255, 0.075);
   box-shadow: 0 16px 26px rgba(0, 0, 0, 0.42), 0 1px 2px rgba(0, 0, 0, 0.22);
   pointer-events: none;
+}
+
+.nav-shape {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.nav-shape-rect {
+  fill: #282724;
+  stroke: rgba(255, 255, 255, 0.075);
+  stroke-width: 1;
+}
+
+.nav-bubble {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #e99a64;
+  box-shadow: 0 10px 18px -8px rgba(0, 0, 0, 0.55);
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate3d(-120px, -120px, 0);
+  will-change: transform;
+}
+
+.bottom-nav.is-ready .nav-bubble {
+  opacity: 1;
+  transition: opacity 140ms ease;
+}
+
+.nav-bubble-icon {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  color: #282724;
+  opacity: 0;
+  transform: translateY(8px) scale(0.82);
+  transition: opacity 110ms ease, transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-bubble-icon.is-active {
+  opacity: 1;
+  transform: none;
+  transition: opacity 180ms ease 100ms, transform 320ms cubic-bezier(0.22, 1, 0.36, 1) 80ms;
+}
+
+.nav-bubble-icon svg {
+  width: 21px;
+  height: 21px;
+  stroke-width: 1.9;
+}
+
+.nav-bubble-icon[data-for="add"] svg {
+  width: 23px;
+  height: 23px;
+  stroke-width: 2.2;
 }
 
 .bottom-nav-btn {
@@ -6637,8 +6704,6 @@ html[data-appearance="dark"] .plate--library .plate-icon {
   -webkit-tap-highlight-color: transparent;
 }
 
-/* Icons stay in their slots forever. Selection is communicated with colour and
-   opacity only, never with movement. */
 .bottom-nav-btn .nav-icon {
   width: 22px;
   height: 22px;
@@ -6646,8 +6711,8 @@ html[data-appearance="dark"] .plate--library .plate-icon {
   align-items: center;
   justify-content: center;
   color: #f5f0e6;
-  opacity: 0.7;
-  transition: color 200ms ease, opacity 200ms ease;
+  opacity: 0.84;
+  transition: transform 460ms cubic-bezier(0.22, 1, 0.36, 1), opacity 200ms ease;
 }
 
 .bottom-nav-btn svg {
@@ -6662,21 +6727,26 @@ html[data-appearance="dark"] .plate--library .plate-icon {
   stroke-width: 2.1;
 }
 
+/* Only the selected destination keeps a visible label, so the eye reads the
+   raised icon and its name as one pair. Hidden labels stay in flow, which
+   keeps every icon on the same baseline. */
 .bottom-nav-btn .nav-label {
   color: #f5f0e6;
-  opacity: 0.6;
-  transition: color 200ms ease, opacity 200ms ease;
+  opacity: 0;
+  transform: translateY(5px);
+  transition: opacity 160ms ease, transform 260ms cubic-bezier(0.22, 1, 0.36, 1), color 160ms ease;
   white-space: nowrap;
 }
 
 .bottom-nav-btn.is-active .nav-icon {
-  color: #e99a64;
-  opacity: 1;
+  opacity: 0;
+  transform: translateY(-37px) scale(0.62);
 }
 
 .bottom-nav-btn.is-active .nav-label {
-  color: #e99a64;
   opacity: 1;
+  transform: none;
+  color: #e99a64;
 }
 
 .bottom-nav-btn:focus-visible {

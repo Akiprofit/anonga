@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.20.1" src="https://img.shields.io/badge/version-1.20.1-C9846F?style=for-the-badge" />
+  <img alt="Version 1.21.0" src="https://img.shields.io/badge/version-1.21.0-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.20.1.apk` from the latest release.
+1. Download `AnoNga-1.21.0.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -324,7 +324,15 @@ android/app/build/outputs/apk/release/app-release.apk
 
 ## Status
 
-**v1.20.1** — The page transition now slides the full width of the screen. The
+**v1.21.0** - The moving-bubble navigation is back, now on top of the five
+full-screen destinations. One circular indicator travels between Home, My Decks,
+Add, Saved and Settings, and the curved notch in the bar follows it as a single
+coordinated spring animation. The selected icon rises into the bubble and the
+active label appears underneath while the previous label fades away. Add is a
+full-screen page with Blank Deck, Generate and Import CSV, never a bottom sheet.
+Page content still slides between destinations with the bar always visible.
+
+**v1.20.1** - The page transition now slides the full width of the screen. The
 outgoing destination leaves in one direction while the next destination arrives
 from the other, so switching tabs reads as a real page push instead of a faint
 cross-fade. The navigation bar itself still never moves; only its active colour
