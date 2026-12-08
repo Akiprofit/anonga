@@ -3091,7 +3091,7 @@ body {
 }
 
 #colorSelectStep .color-options-scroll {
-  max-height: 250px;
+  max-height: min(260px, 32dvh);
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
   overscroll-behavior-y: contain;
@@ -3364,7 +3364,7 @@ body {
 #colorSelectStep .color-options-scroll {
   flex: 1 1 auto;
   min-height: 90px;
-  max-height: min(250px, 32dvh);
+  max-height: min(216px, 27dvh);
 }
 
 #colorSelectStep .color-step-actions {
@@ -6005,21 +6005,13 @@ html[data-appearance="dark"] .data-section {
    ============================================================================ */
 
 :root {
-  --folder-surface: #f5f0e6;
-  --folder-ink: #292722;
-  --folder-muted: rgba(41, 39, 34, 0.62);
-  --folder-line: rgba(41, 39, 34, 0.14);
-  --folder-texture: rgba(41, 39, 34, 0.045);
-  --folder-shadow: 0 12px 24px -20px rgba(31, 27, 22, 0.58), 0 2px 3px rgba(31, 27, 22, 0.05);
+  --folder-shadow: 0 14px 26px -22px rgba(31, 27, 22, 0.7), 0 2px 4px rgba(31, 27, 22, 0.07);
+  --folder-shadow-raised: 0 18px 32px -24px rgba(31, 27, 22, 0.8), 0 3px 6px rgba(31, 27, 22, 0.08);
 }
 
 html[data-appearance="dark"] {
-  --folder-surface: #26231e;
-  --folder-ink: #f3ecdc;
-  --folder-muted: rgba(243, 236, 220, 0.6);
-  --folder-line: rgba(255, 255, 255, 0.14);
-  --folder-texture: rgba(255, 255, 255, 0.035);
-  --folder-shadow: 0 12px 24px -18px rgba(0, 0, 0, 0.8), 0 2px 3px rgba(0, 0, 0, 0.35);
+  --folder-shadow: 0 14px 26px -20px rgba(0, 0, 0, 0.9), 0 2px 4px rgba(0, 0, 0, 0.45);
+  --folder-shadow-raised: 0 18px 34px -22px rgba(0, 0, 0, 0.95), 0 3px 6px rgba(0, 0, 0, 0.5);
 }
 
 /* ----------------------------------------------------------------------------
@@ -6336,7 +6328,7 @@ html[data-appearance="dark"] {
 
 .folder-card {
   position: relative;
-  padding: 18px 0 0;
+  padding: 20px 0 0;
   border: 0;
   background: transparent;
   text-align: left;
@@ -6367,35 +6359,27 @@ html[data-appearance="dark"] {
 }
 
 .folder-card:focus-visible .folder-body {
-  outline: 2px solid var(--gold);
+  outline: 2px solid var(--folder-ink, var(--gold));
   outline-offset: 3px;
 }
 
-.folder-back {
-  position: absolute;
-  z-index: 0;
-  left: 6px;
-  right: -2px;
-  top: 24px;
-  bottom: -4px;
-  border-radius: 8px 12px 12px 12px;
-  background: var(--folder-accent-deep);
-  opacity: 0.94;
-  transform: rotate(0.5deg);
-}
-
+/* Raised top-left tab. The tab shares the folder's colour family and tucks
+   under the body edge so the silhouette reads as one object. */
 .folder-tab {
   position: absolute;
   z-index: 2;
   top: 0;
   left: var(--tab-x, 16px);
   width: var(--tab-w, 52%);
+  min-width: 58px;
+  max-width: 64%;
   height: 26px;
-  padding: 4px 10px 0;
+  padding: 5px 12px 0;
   display: flex;
   align-items: flex-start;
-  background: var(--folder-accent);
-  clip-path: polygon(0 100%, 0 34%, 11% 0, 91% 0, 100% 30%, 100% 100%);
+  background: var(--folder-tab-fill, #b8705d);
+  clip-path: polygon(0 100%, 0 28%, 9% 0, 88% 0, 100% 28%, 100% 100%);
+  color: var(--folder-ink, #fff9ee);
 }
 
 .folder-tab span {
@@ -6404,12 +6388,15 @@ html[data-appearance="dark"] {
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.88);
+  color: inherit;
+  opacity: 0.88;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 
+/* The folder body is the solid colour. Text and icons are derived from that
+   fill, so a cream folder and a forest folder both stay readable. */
 .folder-body {
   position: relative;
   z-index: 3;
@@ -6417,20 +6404,46 @@ html[data-appearance="dark"] {
   padding: 14px 13px 11px;
   display: flex;
   flex-direction: column;
-  background: var(--folder-surface);
-  background-image: radial-gradient(var(--folder-texture) 0.6px, transparent 0.6px);
-  background-size: 4px 4px;
-  border: 1px solid var(--folder-line);
-  border-radius: 5px 13px 13px 13px;
+  background: var(--folder-fill, #c9846f);
+  color: var(--folder-ink, #fff9ee);
+  border: 1px solid var(--folder-line, rgba(0, 0, 0, 0.12));
+  border-radius: 4px 16px 16px 16px;
   box-shadow: var(--folder-shadow);
   overflow: hidden;
+  transition: background 200ms ease, color 200ms ease, border-color 200ms ease;
+}
+
+.folder-body::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.2);
+  pointer-events: none;
 }
 
 .folder-top {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
-  gap: 6px;
+  gap: 8px;
+}
+
+.folder-icon {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 9px;
+  background: var(--folder-icon-bg, rgba(255, 255, 255, 0.16));
+  color: var(--folder-ink, #fff9ee);
+}
+
+.folder-icon svg {
+  width: 15px;
+  height: 15px;
 }
 
 .folder-folio,
@@ -6440,7 +6453,7 @@ html[data-appearance="dark"] {
   font-weight: 700;
   letter-spacing: 0.13em;
   text-transform: uppercase;
-  color: var(--folder-muted);
+  color: var(--folder-muted, rgba(255, 255, 255, 0.78));
   white-space: nowrap;
 }
 
@@ -6451,7 +6464,7 @@ html[data-appearance="dark"] {
   font-weight: 400;
   line-height: 1.08;
   letter-spacing: -0.02em;
-  color: var(--folder-ink);
+  color: var(--folder-ink, #fff9ee);
   overflow-wrap: anywhere;
 }
 
@@ -6464,7 +6477,7 @@ html[data-appearance="dark"] {
   font-family: var(--font-ui);
   font-size: 10.5px;
   line-height: 1.45;
-  color: var(--folder-muted);
+  color: var(--folder-muted, rgba(255, 255, 255, 0.78));
 }
 
 .folder-foot {
@@ -6474,7 +6487,7 @@ html[data-appearance="dark"] {
   gap: 6px;
   margin-top: auto;
   padding-top: 9px;
-  border-top: 1px solid var(--folder-line);
+  border-top: 1px solid var(--folder-line, rgba(255, 255, 255, 0.2));
 }
 
 .folder-category {
@@ -6487,7 +6500,7 @@ html[data-appearance="dark"] {
   font-weight: 700;
   letter-spacing: 0.13em;
   text-transform: uppercase;
-  color: var(--folder-muted);
+  color: var(--folder-muted, rgba(255, 255, 255, 0.78));
 }
 
 .folder-category::before {
@@ -6496,7 +6509,8 @@ html[data-appearance="dark"] {
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: var(--folder-accent);
+  background: var(--folder-ink, #fff9ee);
+  opacity: 0.7;
 }
 
 .folder-open {
@@ -6508,7 +6522,7 @@ html[data-appearance="dark"] {
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--folder-ink);
+  color: var(--folder-ink, #fff9ee);
   white-space: nowrap;
 }
 
@@ -6516,6 +6530,40 @@ html[data-appearance="dark"] {
   width: 10px;
   height: 10px;
 }
+
+/* Compact row used on Home for Favorites, Handmade and the collections entry. */
+.folder-grid--collections {
+  gap: 22px 12px;
+  margin-top: 2px;
+}
+
+.folder-grid--preview {
+  padding-top: 6px;
+}
+
+/* Preview inside the colour editor and creation flow. */
+.folder-card--preview {
+  width: 100%;
+  max-width: 190px;
+  margin: 0 auto;
+  cursor: default;
+  animation: none;
+}
+
+.folder-card--preview .folder-body {
+  min-height: 172px;
+}
+
+.folder-card--preview .folder-title {
+  font-size: 18px;
+}
+
+.folder-card--preview .folder-open,
+.folder-card--preview .folder-category,
+.folder-card--preview .folder-count {
+  font-size: 7px;
+}
+
 
 .decks-empty {
   grid-column: 1 / -1;
@@ -6863,48 +6911,40 @@ html[data-appearance="dark"] .plate--library .plate-icon {
 }
 
 #colorSelectStep .color-preview-wrap {
-  padding-top: 14px;
+  padding-top: 10px;
 }
 
 #colorSelectStep .color-preview-card {
-  max-width: min(160px, 24dvh);
-  overflow: visible;
-  border: 1px solid var(--folder-line);
-  border-radius: 5px 13px 13px 13px;
-  background: var(--folder-surface);
-  color: var(--folder-ink);
+  max-width: min(140px, 21dvh);
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border: 1px solid var(--folder-line, rgba(0, 0, 0, 0.14));
+  border-radius: 4px 16px 16px 16px;
+  background: var(--folder-fill, #c9846f);
+  color: var(--folder-ink, #fff9ee);
   box-shadow: var(--folder-shadow);
 }
 
 #colorSelectStep .color-preview-card::before {
   content: "";
   position: absolute;
-  z-index: 3;
-  top: -10px;
+  z-index: 1;
+  top: 0;
   left: 12px;
-  width: 44%;
-  height: 18px;
-  background: var(--preview-accent, var(--gold));
-  clip-path: polygon(0 100%, 0 32%, 12% 0, 90% 0, 100% 32%, 100% 100%);
+  width: 48%;
+  height: 19px;
+  background: var(--folder-tab-fill, #b8705d);
+  clip-path: polygon(0 100%, 0 30%, 10% 0, 88% 0, 100% 30%, 100% 100%);
 }
 
 #colorSelectStep .color-preview-card::after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  left: 5px;
-  right: -2px;
-  bottom: -4px;
-  height: 22px;
-  border-radius: 0 0 13px 13px;
-  background: var(--preview-accent-deep, var(--gold-ink));
-  opacity: 0.9;
+  content: none;
 }
 
 #colorSelectStep .color-preview-number,
 #colorSelectStep .color-preview-count,
 #colorSelectStep .color-preview-desc {
-  color: var(--folder-muted);
+  color: var(--folder-muted, rgba(255, 255, 255, 0.8));
   opacity: 1;
 }
 
@@ -6913,7 +6953,7 @@ html[data-appearance="dark"] .plate--library .plate-icon {
   font-size: 16px;
   line-height: 1.22;
   letter-spacing: -0.01em;
-  color: var(--folder-ink);
+  color: var(--folder-ink, #fff9ee);
   display: -webkit-box;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
@@ -7031,7 +7071,8 @@ html[data-appearance="dark"] .plate--library .plate-icon {
   border: 0;
   border-radius: 50%;
   background: transparent;
-  color: var(--folder-muted);
+  color: var(--folder-ink, #fff9ee);
+  opacity: 0.78;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }
@@ -7042,11 +7083,8 @@ html[data-appearance="dark"] .plate--library .plate-icon {
 }
 
 .folder-more:active {
-  background: rgba(41, 39, 34, 0.08);
-}
-
-html[data-appearance="dark"] .folder-more:active {
-  background: rgba(255, 255, 255, 0.1);
+  background: var(--folder-chip, rgba(0, 0, 0, 0.14));
+  opacity: 1;
 }
 
 /* ----------------------------------------------------------------------------
@@ -7300,4 +7338,272 @@ html[data-appearance="dark"] .folder-more:active {
   .app-page.is-leaving {
     animation: none !important;
   }
+}
+
+/* ----------------------------------------------------------------------------
+   Folder colour editor and contextual menu
+   ---------------------------------------------------------------------------- */
+
+.color-custom-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--light-warm-border, #e4e1da);
+  border-radius: 12px;
+  background: var(--paper-raised);
+}
+
+.color-custom-label {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.color-custom-input,
+.folder-color-custom input {
+  width: 46px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.folder-menu-content {
+  max-width: 420px;
+}
+
+.folder-menu-subtitle {
+  margin: -4px 0 14px;
+  font-family: var(--font-ui);
+  font-size: 12px;
+  color: var(--muted-ink);
+}
+
+.folder-menu-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.folder-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  background: var(--paper-raised);
+  color: var(--text-dark);
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 120ms ease, background 160ms ease;
+}
+
+.folder-menu-item:active {
+  transform: scale(0.99);
+}
+
+.folder-menu-item svg {
+  width: 18px;
+  height: 18px;
+  color: var(--gold-ink);
+}
+
+.folder-menu-item--danger {
+  color: #a23a3a;
+  border-color: rgba(162, 58, 58, 0.32);
+}
+
+.folder-menu-item--danger svg {
+  color: #a23a3a;
+}
+
+html[data-appearance="dark"] .folder-menu-item--danger {
+  color: #f0a0a0;
+  border-color: rgba(240, 160, 160, 0.32);
+}
+
+html[data-appearance="dark"] .folder-menu-item--danger svg {
+  color: #f0a0a0;
+}
+
+.folder-color-content {
+  max-width: 460px;
+}
+
+.folder-color-intro {
+  margin: -2px 0 6px;
+  font-family: var(--font-ui);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted-ink);
+}
+
+.folder-color-preview {
+  display: flex;
+  justify-content: center;
+  padding: 14px 0 6px;
+  margin-bottom: 12px;
+}
+
+.folder-color-swatches {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.folder-swatch {
+  position: relative;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: var(--swatch-fill, #c9846f);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 120ms ease;
+}
+
+.folder-swatch span {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 -16px 18px -12px rgba(0, 0, 0, 0.22);
+}
+
+.folder-swatch:active {
+  transform: scale(0.94);
+}
+
+.folder-swatch.is-active {
+  outline: 2px solid var(--text-dark);
+  outline-offset: 2px;
+}
+
+html[data-appearance="dark"] .folder-swatch.is-active {
+  outline-color: var(--gold-soft, #d8c9a8);
+}
+
+.folder-color-custom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  background: var(--paper-raised);
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-dark);
+  cursor: pointer;
+}
+
+.folder-color-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.folder-color-actions .btn {
+  flex: 1 1 auto;
+}
+
+.folder-color-actions #folderColorResetBtn {
+  flex-basis: 100%;
+}
+
+@media (max-width: 360px) {
+  .folder-color-swatches {
+    gap: 8px;
+  }
+}
+
+.color-reset-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 4px 2px;
+  border: 0;
+  background: transparent;
+  color: var(--gold-ink);
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+
+.color-reset-link:active {
+  opacity: 0.65;
+}
+
+/* The creation colour step shows all twelve presets at once, so it uses a
+   denser grid than the generic picker and never needs scrolling on a phone. */
+#colorSelectStep .color-picker {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 0;
+  padding: 0;
+}
+
+#colorSelectStep .color-label {
+  border-width: 2px;
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+#colorSelectStep .color-options-scroll .form-group > label:not(.color-custom-row) {
+  display: block;
+  margin-bottom: 10px;
+  font-family: var(--font-ui);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted-ink);
+}
+
+/* On the colour step the intro copy is redundant; reclaim the height so the
+   preview, every swatch and the action buttons all fit above the bottom nav. */
+#createDeckModal.is-color-step .creation-page-head {
+  display: none;
+}
+
+#createDeckModal.is-color-step .color-options-scroll {
+  max-height: min(300px, 40dvh);
+}
+
+/* This row lives inside a .form-group, so reset the label typography that the
+   form styles impose and keep the picker pinned to the right edge. */
+.form-group .color-custom-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.form-group .color-custom-row .color-custom-label {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--text-dark);
 }

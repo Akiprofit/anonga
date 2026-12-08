@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.21.2" src="https://img.shields.io/badge/version-1.21.2-C9846F?style=for-the-badge" />
+  <img alt="Version 1.21.3" src="https://img.shields.io/badge/version-1.21.3-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.21.2.apk` from the latest release.
+1. Download `AnoNga-1.21.3.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -127,7 +127,9 @@ to open that collection at the matching card.
 - Undo a deleted collection or question for a few seconds
 - Import questions from a CSV file
 - Append questions from a CSV file to an existing collection
-- Choose from **16 collection colors** in a live preview
+- Pick from **12 folder colours** in a live preview, or use a custom colour
+- Every folder keeps its own colour; change one and the others stay put
+- Colours adapt to light and dark mode, with text and icons that stay readable
 - Custom confirmation modal before deleting a collection
 - Resume a collection at the card where you stopped
 - Collections and their questions persist after restarting the app
@@ -323,6 +325,17 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.21.3** - Every deck and collection is now a solid-colour folder with a
+raised tab, a folder icon and a live colour of its own. The same silhouette is
+used for built-in decks, generated decks, imported CSVs, Favorites, Handmade and
+your collections. A new colour editor (folder menu, deck details, and the
+creation wizard) offers twelve curated presets plus a custom picker, a live
+preview, reset-to-default, and readable text/icon colours derived from whatever
+fill you choose. Colours are stored per folder ID, survive restarts, theme
+switches, edits and backup/restore, and adapt between light and dark without
+changing the colour you picked. Maroon (`#873B4B`, `#A84F62` in dark) is part of
+the palette.
 
 **v1.21.2** - Home now shows the whole deck library instead of the first four
 folders. Generated, imported and hand-built decks are surfaced first (newest

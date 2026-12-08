@@ -170,6 +170,17 @@ function normalizeThemes(raw) {
   return themes;
 }
 
+function normalizeFolderColors(raw) {
+  if (!isPlainObject(raw)) return {};
+
+  const colors = {};
+  Object.keys(raw).forEach((id) => {
+    const value = raw[id];
+    if (id && isHexColor(value)) colors[id] = value.toLowerCase();
+  });
+  return colors;
+}
+
 export function buildBackup({
   language = 'en',
   favorites = [],
@@ -178,6 +189,7 @@ export function buildBackup({
   handmadeQuestions = [],
   deckOverrides = {},
   deckThemes = {},
+  folderColors = {},
   appVersion = '',
   now = new Date(),
 } = {}) {
@@ -195,6 +207,7 @@ export function buildBackup({
       handmadeQuestions: Array.isArray(handmadeQuestions) ? handmadeQuestions : [],
       deckOverrides: isPlainObject(deckOverrides) ? deckOverrides : {},
       deckThemes: isPlainObject(deckThemes) ? deckThemes : {},
+      folderColors: isPlainObject(folderColors) ? folderColors : {},
     },
   };
 }
@@ -277,6 +290,7 @@ export function parseBackup(text) {
   const handmadeQuestions = normalizeQuestions(raw.handmadeQuestions, 'handmade');
   const deckOverrides = normalizeOverrides(raw.deckOverrides);
   const deckThemes = normalizeThemes(raw.deckThemes);
+  const folderColors = normalizeFolderColors(raw.folderColors);
   const favorites = normalizeFavorites(raw.favorites);
 
   const totalQuestions = customDecks.reduce((total, deck) => total + deck.questions.length, 0)
@@ -300,6 +314,7 @@ export function parseBackup(text) {
       handmadeQuestions,
       deckOverrides,
       deckThemes,
+      folderColors,
     },
   };
 

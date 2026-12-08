@@ -20,6 +20,15 @@ import {
 import { initDeckGenerator, openDeckGenerator } from './deckGenerator.js';
 import { initBottomNav, setBottomNavActive } from './bottomNav.js';
 import { orderHomeDecks } from './homeDecks.js';
+import {
+  DEFAULT_FOLDER_COLOR,
+  FOLDER_COLOR_PRESETS,
+  defaultFolderColor,
+  folderCssProperties,
+  folderStyleVars,
+  isHexColor as isFolderHexColor,
+  normalizeHexColor,
+} from './folderColors.js';
 
 // Lucide icon SVG data
 const iconSvgs = {
@@ -124,6 +133,9 @@ let pendingDeckDetails = null;
 let editingDeckId = null;
 let infoDeckId = null;
 let editingQuestionId = null;
+let folderColorTargetId = null;
+let folderColorDraft = DEFAULT_FOLDER_COLOR;
+let folderActionTargetId = null;
 
 const DEFAULT_DECK_COLOR = '#c9846f';
 const CUSTOM_DECKS_KEY = 'anonga_custom_decks';
@@ -131,6 +143,7 @@ const IMPORTED_DECKS_KEY = 'anonga_imported_decks';
 const HANDMADE_KEY = 'anonga_handmade_questions';
 const DECK_OVERRIDES_KEY = 'anonga_deck_questions';
 const DECK_THEMES_KEY = 'anonga_deck_themes';
+const FOLDER_COLORS_KEY = 'anonga_folder_colors';
 const LANGUAGE_KEY = 'anonga_language';
 const FAVORITES_KEY = 'anonga_favorites';
 const LEGACY_CUSTOM_QUESTIONS_KEY = 'anonga_custom_questions';
@@ -425,7 +438,12 @@ function showCreationStep(stepId) {
     step.classList.toggle('active', step.id === stepId);
   });
   const page = document.getElementById('createDeckModal');
-  if (page && page.classList.contains('active')) page.scrollTop = 0;
+  if (page) {
+    // The colour step owns the whole screen: the page intro is about choosing a
+    // starting point, so it only adds noise (and height) once we are far past it.
+    page.classList.toggle('is-color-step', stepId === 'colorSelectStep');
+    if (page.classList.contains('active')) page.scrollTop = 0;
+  }
 }
 
 // Clears every piece of transient creation state. Called when the modal opens
@@ -439,7 +457,7 @@ function resetCreationFlow() {
 
   // Edit mode reuses this wizard, so every piece of edit chrome must reset too.
   const modal = document.getElementById('createDeckModal');
-  if (modal) modal.classList.remove('is-editing');
+  if (modal) modal.classList.remove('is-editing', 'is-color-step');
   const modalTitle = document.getElementById('createDeckTitle');
   if (modalTitle) modalTitle.textContent = 'New collection';
   const manualBack = document.getElementById('manualBackBtn');
@@ -467,6 +485,8 @@ function resetCreationFlow() {
   });
   const defaultColor = document.getElementById('color1');
   if (defaultColor) defaultColor.checked = true;
+  const customColorInput = document.getElementById('customDeckColor');
+  if (customColorInput) customColorInput.value = DEFAULT_DECK_COLOR;
 
   const previewTitle = document.querySelector('.color-preview-title');
   if (previewTitle) previewTitle.textContent = 'Your collection';
@@ -842,12 +862,21 @@ function setupEventListeners() {
   const handmadeCard = document.getElementById('handmadeCard');
   const bindCard = (card, open) => {
     if (!card) return;
-    card.addEventListener('click', open);
+    card.addEventListener('click', (event) => {
+      if (event.target.closest('[data-folder-menu]')) return;
+      open();
+    });
     card.addEventListener('keydown', (event) => {
       if (event.key === 'Enter' || event.key === ' ') {
         event.preventDefault();
         open();
       }
+    });
+    card.querySelectorAll('[data-folder-menu]').forEach((button) => {
+      button.addEventListener('click', (event) => {
+        event.stopPropagation();
+        openFolderActions(button.dataset.folderMenu);
+      });
     });
   };
   bindCard(favoritesCard, openFavoritesView);
@@ -997,9 +1026,51 @@ function setupEventListeners() {
     radio.addEventListener('change', () => {
       if (!radio.checked) return;
       selectedDeckColor = safeColor(radio.value);
+      const customInput = document.getElementById('customDeckColor');
+      if (customInput) customInput.value = selectedDeckColor;
       updateColorPreview(selectedDeckColor);
     });
   });
+
+  const customDeckColor = document.getElementById('customDeckColor');
+  if (customDeckColor) {
+    customDeckColor.addEventListener('input', () => {
+      if (!isFolderHexColor(customDeckColor.value)) return;
+      document.querySelectorAll('input[name="selectedColor"]').forEach((radio) => {
+        radio.checked = false;
+      });
+      selectedDeckColor = normalizeHexColor(customDeckColor.value);
+      updateColorPreview(selectedDeckColor);
+    });
+  }
+
+  // Folder colour editor (opened from a folder's contextual menu).
+  const folderColorCustom = document.getElementById('folderColorCustomInput');
+  if (folderColorCustom) {
+    folderColorCustom.addEventListener('input', () => {
+      if (!isFolderHexColor(folderColorCustom.value)) return;
+      folderColorDraft = normalizeHexColor(folderColorCustom.value);
+      syncFolderColorControls();
+    });
+  }
+  const folderColorSaveBtn = document.getElementById('folderColorSaveBtn');
+  if (folderColorSaveBtn) folderColorSaveBtn.addEventListener('click', saveFolderColor);
+  const colorResetBtn = document.getElementById('colorResetBtn');
+  if (colorResetBtn) {
+    colorResetBtn.addEventListener('click', () => {
+      applyColorSelection(DEFAULT_DECK_COLOR);
+    });
+  }
+  const folderColorCancelBtn = document.getElementById('folderColorCancelBtn');
+  if (folderColorCancelBtn) folderColorCancelBtn.addEventListener('click', closeFolderColorEditor);
+  const folderColorResetBtn = document.getElementById('folderColorResetBtn');
+  if (folderColorResetBtn) {
+    folderColorResetBtn.addEventListener('click', () => {
+      if (!folderColorTargetId) return;
+      folderColorDraft = defaultColorForFolder(folderColorTargetId);
+      syncFolderColorControls();
+    });
+  }
 
   const colorBackBtn = document.getElementById('colorBackBtn');
   if (colorBackBtn) {
@@ -1610,6 +1681,7 @@ function collectBackupData() {
     handmadeQuestions: readJsonArray(HANDMADE_KEY),
     deckOverrides: readJson(DECK_OVERRIDES_KEY, {}),
     deckThemes: readJson(DECK_THEMES_KEY, {}),
+    folderColors: readFolderColorMap(),
     appVersion: APP_VERSION,
   });
 }
@@ -1858,6 +1930,7 @@ function applyBackup(backup) {
     [HANDMADE_KEY]: JSON.stringify(data.handmadeQuestions),
     [DECK_OVERRIDES_KEY]: JSON.stringify(data.deckOverrides),
     [DECK_THEMES_KEY]: JSON.stringify(data.deckThemes),
+    [FOLDER_COLORS_KEY]: JSON.stringify(data.folderColors || {}),
   };
 
   // Keep a snapshot so a mid-write failure cannot leave half a backup applied.
@@ -2243,12 +2316,21 @@ async function deleteDeck(deckId) {
     }
     const okOverrides = writeJson(DECK_OVERRIDES_KEY, overrides && typeof overrides === 'object' ? overrides : {});
 
+    // Drop the folder colour too, so a future deck that reuses the id cannot
+    // inherit it. Undo puts it back with the deck.
+    const folderColors = readFolderColorMap();
+    const deletedFolderColor = folderColors[deckId];
+    if (Object.prototype.hasOwnProperty.call(folderColors, deckId)) {
+      delete folderColors[deckId];
+    }
+    const okFolderColors = writeFolderColorMap(folderColors);
+
     let okHandmade = true;
     if (deck.isHandmade || deck.id === 'handmade') {
       okHandmade = writeJson(HANDMADE_KEY, []);
     }
 
-    if (!okCustom || !okImported || !okThemes || !okOverrides || !okHandmade) {
+    if (!okCustom || !okImported || !okThemes || !okOverrides || !okFolderColors || !okHandmade) {
       notifySaveFailure();
       return;
     }
@@ -2269,6 +2351,7 @@ async function deleteDeck(deckId) {
         index: deletedIndex,
         theme: deletedTheme,
         override: deletedOverride,
+        folderColor: deletedFolderColor,
         wasImported,
       }),
     });
@@ -2280,7 +2363,7 @@ async function deleteDeck(deckId) {
 
 function restoreDeletedDeck(snapshot) {
   if (!snapshot || !snapshot.deck) return;
-  const { deck, index, theme, override, wasImported } = snapshot;
+  const { deck, index, theme, override, folderColor, wasImported } = snapshot;
   if (allDecks.some((item) => item.id === deck.id)) return;
 
   // A new deck may have taken the same name during the undo window.
@@ -2317,7 +2400,12 @@ function restoreDeletedDeck(snapshot) {
     }
   }
 
-  if (!deckListOk || !themeOk || !overrideOk) {
+  let folderColorOk = true;
+  if (folderColor !== undefined) {
+    folderColorOk = rememberFolderColor(deck.id, folderColor);
+  }
+
+  if (!deckListOk || !themeOk || !overrideOk || !folderColorOk) {
     allDecks = allDecks.filter((item) => item.id !== deck.id);
     notifySaveFailure();
     return;
@@ -2357,63 +2445,11 @@ function renderCollectionsTab() {
 
   const customDecks = allDecks.filter((deck) => !deck.isDefault && !deck.isHandmade);
 
-  const html = customDecks.map((deck) => {
-    const count = Number.isFinite(deck.count) ? deck.count : (Array.isArray(deck.questions) ? deck.questions.length : 0);
-    const color = safeColor(deck.color);
-    return `
-    <div class="collection-card library-card" data-deck-id="${escapeHtml(deck.id)}" role="button" tabindex="0" aria-label="Open ${escapeHtml(deck.name)}, ${questionCountLabel(count)}" style="--deck-accent: ${color};">
-      <div class="library-top">
-        <span class="library-mark icon-wrapper" data-icon="book"></span>
-        <span class="library-count">${questionCountLabel(count)}</span>
-      </div>
-      <div class="card-text">
-        <div class="card-title">${escapeHtml(deck.name)}</div>
-      </div>
-      <div class="library-actions">
-        <button class="card-icon icon-wrapper" data-icon="pencil" type="button" aria-label="Edit ${escapeHtml(deck.name)}"></button>
-        <button class="collection-delete-btn" data-delete-id="${escapeHtml(deck.id)}" type="button" aria-label="Delete ${escapeHtml(deck.name)}"><span class="icon-wrapper" data-icon="trash"></span></button>
-      </div>
-    </div>
-  `;
-  }).join('');
-
-  customDecksList.innerHTML = html || '<p class="collections-empty">Nothing here yet. Generate a deck, or write your own questions.</p>';
+  customDecksList.innerHTML = customDecks.length
+    ? customDecks.map((deck, idx) => renderFolderCard(deck, idx)).join('')
+    : '<p class="collections-empty">Nothing here yet. Generate a deck, or write your own questions.</p>';
   renderAllIcons();
-
-  customDecksList.querySelectorAll('.collection-delete-btn').forEach((btn) => {
-    btn.addEventListener('click', (event) => {
-      event.stopPropagation();
-      event.preventDefault();
-      const id = btn.dataset.deleteId;
-      if (id) deleteDeck(id);
-    });
-  });
-
-  customDecksList.querySelectorAll('.collection-card').forEach((card) => {
-    const openCard = () => {
-      const id = card.dataset.deckId;
-      if (id) window.viewDeckDetails(id);
-    };
-
-    card.addEventListener('click', (event) => {
-      if (event.target.closest('.collection-delete-btn')) return;
-      // The pencil icon is an edit affordance; tapping it should not make the
-      // user hunt for a second "Edit Details" button inside the info modal.
-      if (event.target.closest('.card-icon')) {
-        const id = card.dataset.deckId;
-        if (id) openEditCollectionModal(id);
-        return;
-      }
-      openCard();
-    });
-
-    card.addEventListener('keydown', (event) => {
-      if (event.key === 'Enter' || event.key === ' ') {
-        event.preventDefault();
-        openCard();
-      }
-    });
-  });
+  bindFolderCards(customDecksList);
 }
 
 
@@ -2480,6 +2516,8 @@ function applyAppearance() {
   document.documentElement.dataset.appearance = appearance;
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.setAttribute('content', appearance === 'dark' ? '#141210' : '#193d3a');
+  refreshFolderSurfaces();
+  if (folderColorTargetId) syncFolderColorControls();
 }
 
 function updateSettingsControls() {
@@ -2518,22 +2556,22 @@ function chooseAppearance(appearance) {
 // DECK FOLDERS
 // ---------------------------------------------------------------------------
 
-// The folder tab colour is the deck's identity. Built-in decks get a fixed
-// stationery colour; a custom deck keeps the colour chosen when it was made.
+// Built-in folders get a curated default colour. Every one of them can be
+// recoloured; the colour map overrides this default per folder id.
 const FOLDER_LOOKS = {
-  'getting-to-know': { accent: '#9CAF9A', tab: 'Solo' },
-  'in-relationship': { accent: '#C69A93', tab: 'Together' },
-  'friends': { accent: '#869DB4', tab: 'Friends' },
-  'faith-life': { accent: '#4F6F5A', tab: 'Faith' },
-  'fun-games': { accent: '#C88A5A', tab: 'Fun' },
+  'getting-to-know': { color: '#c9846f', tab: 'Solo' },
+  'in-relationship': { color: '#6b4fa0', tab: 'Together' },
+  'friends': { color: '#6f8d6a', tab: 'Friends' },
+  'faith-life': { color: '#2f5d46', tab: 'Faith' },
+  'fun-games': { color: '#d07a3a', tab: 'Fun' },
 };
 
 const COLLECTION_FOLDER_ACCENTS = {
-  solo: '#9CAF9A',
-  together: '#C69A93',
-  friends: '#869DB4',
-  handmade: '#D6AA7A',
-  mixed: '#9CAF9A',
+  solo: '#c9846f',
+  together: '#6b4fa0',
+  friends: '#6f8d6a',
+  handmade: '#2f6f6b',
+  mixed: '#3a7ca5',
 };
 
 // Small proportional differences stop the library reading as a repeated card.
@@ -2542,11 +2580,65 @@ const FOLDER_TAB_OFFSETS = [16, 24, 18, 13, 26];
 
 function folderLookForDeck(deck) {
   const known = FOLDER_LOOKS[deck.id];
-  const accent = known ? known.accent : safeColor(deck.color || COLLECTION_FOLDER_ACCENTS[deck.collection]);
   const tab = known
     ? known.tab
     : (deck.isImported ? 'Imported' : 'Custom');
-  return { accent, tab };
+  return { tab };
+}
+
+function readFolderColorMap() {
+  const raw = readJson(FOLDER_COLORS_KEY, {});
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return {};
+  const colors = {};
+  Object.keys(raw).forEach((id) => {
+    if (id && isFolderHexColor(raw[id])) colors[id] = normalizeHexColor(raw[id]);
+  });
+  return colors;
+}
+
+function writeFolderColorMap(colors) {
+  return writeJson(FOLDER_COLORS_KEY, colors || {});
+}
+
+function deckForFolder(id) {
+  return allDecks.find((deck) => deck && deck.id === id) || null;
+}
+
+function colorForFolder(id) {
+  const saved = readFolderColorMap()[id];
+  if (isFolderHexColor(saved)) return saved;
+
+  const deck = deckForFolder(id);
+  if (deck && deck.isDefault && FOLDER_LOOKS[deck.id]) return FOLDER_LOOKS[deck.id].color;
+  return normalizeHexColor(defaultFolderColor(id, deck));
+}
+
+function folderInlineStyle(id) {
+  return folderStyleVars(colorForFolder(id), resolvedAppearance());
+}
+
+function applyFolderVariables(element, id) {
+  if (!element) return;
+  const properties = folderCssProperties(colorForFolder(id), resolvedAppearance());
+  Object.keys(properties).forEach((property) => {
+    element.style.setProperty(property, properties[property]);
+  });
+}
+
+function rememberFolderColor(id, color) {
+  if (!id || !isFolderHexColor(color)) return false;
+  const colors = readFolderColorMap();
+  colors[id] = normalizeHexColor(color);
+  return writeFolderColorMap(colors);
+}
+
+function folderIconFor(deck) {
+  if (!deck) return 'folder';
+  if (deck.isHandmade || deck.id === 'handmade') return 'pencil';
+  if (deck.isImported) return 'upload';
+  if (deck.generated) return 'sparkles';
+  if (deck.isDefault) return 'book';
+  return 'folder';
 }
 
 function getVisibleDecks(collection = 'all') {
@@ -2556,6 +2648,14 @@ function getVisibleDecks(collection = 'all') {
   });
 }
 
+function folderMenuButton(id, name) {
+  return `
+    <button class="folder-more" type="button" data-folder-menu="${escapeHtml(id)}" aria-label="Options for ${escapeHtml(name)}">
+      <span class="icon-wrapper" data-icon="more-horizontal"></span>
+    </button>
+  `;
+}
+
 function renderFolderCard(deck, idx) {
   const count = Array.isArray(deck.questions) ? deck.questions.length : (deck.count || 0);
   const look = folderLookForDeck(deck);
@@ -2563,20 +2663,19 @@ function renderFolderCard(deck, idx) {
   const tabWidth = FOLDER_TAB_WIDTHS[idx % FOLDER_TAB_WIDTHS.length];
   const tabOffset = FOLDER_TAB_OFFSETS[idx % FOLDER_TAB_OFFSETS.length];
   const description = deck.description || 'A collection of questions.';
+  const icon = folderIconFor(deck);
   return `
-    <div class="folder-card" data-deck-id="${escapeHtml(deck.id)}" role="button" tabindex="0"
+    <div class="folder-card" data-deck-id="${escapeHtml(deck.id)}" data-folder-id="${escapeHtml(deck.id)}"
+         role="button" tabindex="0"
          aria-label="Open ${escapeHtml(deck.name)}, ${questionCountLabel(count)}"
-         style="--folder-accent: ${look.accent}; --folder-accent-deep: ${darkenColor(look.accent, 14)}; --tab-w: ${tabWidth}%; --tab-x: ${tabOffset}px; --i: ${idx};">
-      <span class="folder-back" aria-hidden="true"></span>
+         style="${folderInlineStyle(deck.id)}; --tab-w: ${tabWidth}%; --tab-x: ${tabOffset}px; --i: ${idx};">
       <span class="folder-tab" aria-hidden="true"><span>${escapeHtml(look.tab)}</span></span>
       <div class="folder-body">
         <div class="folder-top">
-          <span class="folder-folio">No. ${String(idx + 1).padStart(2, '0')}</span>
+          <span class="folder-icon icon-wrapper" data-icon="${icon}" aria-hidden="true"></span>
           <span class="folder-top-right">
             <span class="folder-count">${questionCountLabel(count)}</span>
-            <button class="folder-more" type="button" data-more-id="${escapeHtml(deck.id)}" aria-label="Options for ${escapeHtml(deck.name)}">
-              <span class="icon-wrapper" data-icon="more-horizontal"></span>
-            </button>
+            ${folderMenuButton(deck.id, deck.name)}
           </span>
         </div>
         <div class="folder-title">${escapeHtml(deck.name)}</div>
@@ -2605,19 +2704,264 @@ function bindFolderCards(container) {
       }
     });
 
-    // The folder's overflow control opens the existing management modal, so
-    // edit, delete, add-questions and CSV import stay reachable from here.
+    // The folder's contextual control keeps details, colour, and delete in one
+    // predictable place without turning the card itself into a menu trigger.
     const more = card.querySelector('.folder-more');
     if (more) {
       more.addEventListener('click', (event) => {
         event.stopPropagation();
-        window.viewDeckDetails(card.dataset.deckId);
+        openFolderActions(card.dataset.deckId);
       });
     }
   });
 }
 
+const SYNTHETIC_FOLDER_NAMES = {
+  favorites: 'Favorites',
+  handmade: 'Handmade',
+  collections: 'Your collections',
+};
+
+function folderDisplayName(id) {
+  const deck = deckForFolder(id);
+  if (deck) return deck.name;
+  return SYNTHETIC_FOLDER_NAMES[id] || 'Folder';
+}
+
+function defaultColorForFolder(id) {
+  const deck = deckForFolder(id);
+  if (deck && deck.isDefault && FOLDER_LOOKS[id]) return FOLDER_LOOKS[id].color;
+  return normalizeHexColor(defaultFolderColor(id, deck));
+}
+
+// Keep every folder surface in step with the current theme. The base colour is
+// unchanged; only the rendered fill/ink pair is recomputed.
+function refreshFolderSurfaces() {
+  document.querySelectorAll('[data-folder-id]').forEach((element) => {
+    applyFolderVariables(element, element.dataset.folderId);
+  });
+}
+
+function folderPreviewMarkup(name, color, count = 0) {
+  return `
+    <div class="folder-card folder-card--preview" style="${folderStyleVars(color, resolvedAppearance())}; --tab-w: 56%; --tab-x: 16px;" aria-hidden="true">
+      <span class="folder-tab"><span>Folder</span></span>
+      <div class="folder-body">
+        <div class="folder-top">
+          <span class="folder-icon icon-wrapper" data-icon="folder"></span>
+          <span class="folder-top-right"><span class="folder-count">${questionCountLabel(count)}</span></span>
+        </div>
+        <div class="folder-title">${escapeHtml(name)}</div>
+        <p class="folder-desc">A little question to bring us closer.</p>
+        <div class="folder-foot">
+          <span class="folder-category">Collection</span>
+          <span class="folder-open">Open <span class="icon-wrapper" data-icon="arrow-right"></span></span>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function folderItemCount(id) {
+  if (id === 'favorites') return getFavorites().length;
+  if (id === 'handmade') return readJsonArray(HANDMADE_KEY).length;
+  if (id === 'collections') {
+    return allDecks.filter((deck) => deck && !deck.isDefault && !deck.isHandmade).length;
+  }
+  const deck = deckForFolder(id);
+  if (!deck) return 0;
+  return Array.isArray(deck.questions) ? deck.questions.length : (deck.count || 0);
+}
+
+function openFolderActions(id) {
+  if (!id) return;
+  folderActionTargetId = id;
+
+  const deck = deckForFolder(id);
+  const title = document.getElementById('folderMenuTitle');
+  const subtitle = document.getElementById('folderMenuSubtitle');
+  const actions = document.getElementById('folderMenuActions');
+  const modal = document.getElementById('folderMenuModal');
+  if (!actions || !modal) return;
+
+  if (title) title.textContent = folderDisplayName(id);
+  if (subtitle) {
+    const count = deck
+      ? (Array.isArray(deck.questions) ? deck.questions.length : (deck.count || 0))
+      : 0;
+    subtitle.textContent = deck ? questionCountLabel(count) : 'Saved collection';
+  }
+
+  const canEdit = Boolean(deck && !deck.isDefault && !deck.isHandmade);
+  actions.innerHTML = `
+    <button class="folder-menu-item" type="button" data-folder-action="open">
+      <span class="icon-wrapper" data-icon="folder"></span><span>Open folder</span>
+    </button>
+    <button class="folder-menu-item" type="button" data-folder-action="color">
+      <span class="icon-wrapper" data-icon="sparkles"></span><span>Folder colour</span>
+    </button>
+    ${canEdit ? `
+    <button class="folder-menu-item" type="button" data-folder-action="edit">
+      <span class="icon-wrapper" data-icon="pencil"></span><span>Edit details</span>
+    </button>
+    <button class="folder-menu-item folder-menu-item--danger" type="button" data-folder-action="delete">
+      <span class="icon-wrapper" data-icon="trash"></span><span>Delete folder</span>
+    </button>` : ''}
+  `;
+  renderAllIcons();
+
+  actions.querySelectorAll('[data-folder-action]').forEach((button) => {
+    button.addEventListener('click', () => handleFolderAction(button.dataset.folderAction));
+  });
+
+  modal.classList.remove('hidden');
+}
+
+function closeFolderMenu() {
+  const modal = document.getElementById('folderMenuModal');
+  if (modal) modal.classList.add('hidden');
+}
+
+function handleFolderAction(action) {
+  const id = folderActionTargetId;
+  if (!id) return;
+  const deck = deckForFolder(id);
+  closeFolderMenu();
+
+  if (action === 'open') {
+    if (deck) {
+      window.viewDeckDetails(id);
+    } else if (id === 'favorites') {
+      openFavoritesView();
+    } else if (id === 'handmade') {
+      openHandmadeView();
+    } else {
+      switchTab('collections');
+    }
+    return;
+  }
+
+  if (action === 'color') {
+    openFolderColorEditor(id);
+    return;
+  }
+
+  if (action === 'edit' && deck && !deck.isDefault) {
+    openEditCollectionModal(id);
+    return;
+  }
+
+  if (action === 'delete' && deck && !deck.isDefault) {
+    deleteDeck(id);
+  }
+}
+
+function openFolderColorEditor(id) {
+  if (!id) return;
+  folderColorTargetId = id;
+  folderColorDraft = colorForFolder(id);
+  renderFolderColorEditor();
+  const modal = document.getElementById('folderColorModal');
+  if (modal) modal.classList.remove('hidden');
+}
+
+function closeFolderColorEditor() {
+  const modal = document.getElementById('folderColorModal');
+  if (modal) modal.classList.add('hidden');
+  folderColorTargetId = null;
+}
+
+function renderFolderColorEditor() {
+  const title = document.getElementById('folderColorTitle');
+  if (title) title.textContent = `Colour for ${folderDisplayName(folderColorTargetId)}`;
+
+  const swatches = document.getElementById('folderColorSwatches');
+  if (swatches) {
+    const appearance = resolvedAppearance();
+    swatches.innerHTML = FOLDER_COLOR_PRESETS.map((preset) => {
+      const active = preset.base === normalizeHexColor(folderColorDraft);
+      const fill = folderCssProperties(preset.base, appearance)['--folder-fill'];
+      return `
+        <button type="button" class="folder-swatch${active ? ' is-active' : ''}"
+                data-folder-swatch="${preset.base}" role="radio" aria-checked="${active}"
+                aria-label="${preset.name}" title="${preset.name}" style="--swatch-fill: ${fill};">
+          <span></span>
+        </button>
+      `;
+    }).join('');
+
+    swatches.querySelectorAll('[data-folder-swatch]').forEach((button) => {
+      button.addEventListener('click', () => {
+        folderColorDraft = normalizeHexColor(button.dataset.folderSwatch);
+        syncFolderColorControls();
+      });
+    });
+  }
+
+  const custom = document.getElementById('folderColorCustomInput');
+  if (custom) custom.value = normalizeHexColor(folderColorDraft);
+
+  syncFolderColorControls();
+}
+
+// Refresh the preview and selected-swatch state without rebuilding the modal.
+function syncFolderColorControls() {
+  const wrap = document.getElementById('folderColorPreviewWrap');
+  if (wrap) {
+    wrap.innerHTML = folderPreviewMarkup(
+      folderDisplayName(folderColorTargetId),
+      folderColorDraft,
+      folderItemCount(folderColorTargetId),
+    );
+    renderAllIcons();
+  }
+
+  const current = normalizeHexColor(folderColorDraft);
+  document.querySelectorAll('[data-folder-swatch]').forEach((button) => {
+    const active = normalizeHexColor(button.dataset.folderSwatch) === current;
+    button.classList.toggle('is-active', active);
+    button.setAttribute('aria-checked', String(active));
+  });
+
+  const custom = document.getElementById('folderColorCustomInput');
+  if (custom && custom.value.toLowerCase() !== current) custom.value = current;
+}
+
+function saveFolderColor() {
+  const id = folderColorTargetId;
+  if (!id) return;
+  const color = normalizeHexColor(folderColorDraft);
+
+  // Custom and imported decks keep the colour on the deck record too, so the
+  // backup file and the deck editor agree with the folder map.
+  const deck = deckForFolder(id);
+  if (deck && (deck.isCustom || deck.isImported)) {
+    const previous = deck.color;
+    deck.color = color;
+    if (!persistDeckEdit(deck)) {
+      deck.color = previous;
+      notifySaveFailure();
+      return;
+    }
+  }
+
+  if (!rememberFolderColor(id, color)) {
+    notifySaveFailure();
+    return;
+  }
+
+  closeFolderColorEditor();
+  refreshFolderSurfaces();
+  renderFeaturedCard();
+  renderHomeDeckPreview();
+  renderDecksList();
+  renderCollectionsTab();
+  showToast('Folder colour updated.', 'success');
+}
+
+
 function renderHomeScreen() {
+  refreshFolderSurfaces();
   renderFeaturedCard();
   renderHomeDeckPreview();
   refreshCollectionCounts();
@@ -2651,7 +2995,7 @@ function renderFeaturedCard() {
   const copy = question
     ? (currentLanguage === 'tl' ? (question.tl || question.en) : (question.en || question.tl))
     : (deck.description || 'A collection of questions.');
-  const accent = folderLookForDeck(deck).accent;
+  const accent = folderCssProperties(colorForFolder(deck.id), resolvedAppearance())['--folder-fill'];
   const count = questions.length || deck.count || 0;
   const kicker = lastDeckId === deck.id ? 'Pick up where you left off' : 'A deck for tonight';
 
@@ -3790,9 +4134,7 @@ function openEditCollectionModal(deckId) {
   }
 
   // Color
-  selectedDeckColor = safeColor(deck.color);
-  const radio = document.querySelector(`input[name="selectedColor"][value="${selectedDeckColor}"]`);
-  if (radio) radio.checked = true;
+  applyColorSelection(colorForFolder(deck.id));
 
   editReturnDestination = 'decks';
   modal.classList.remove('hidden');
@@ -3816,25 +4158,27 @@ function updateColorPreview(color) {
   const previewCard = document.getElementById('colorPreviewCard');
   if (!previewCard) return;
 
-  const safe = safeColor(color);
-  // The preview is a miniature folder: the chosen colour becomes its tab and
-  // edge, while the body stays the same warm paper as the library.
-  previewCard.style.removeProperty('background');
-  previewCard.style.setProperty('--preview-accent', safe);
-  previewCard.style.setProperty('--preview-accent-deep', darkenColor(safe, 15));
+  const properties = folderCssProperties(color, resolvedAppearance());
+  Object.keys(properties).forEach((property) => {
+    previewCard.style.setProperty(property, properties[property]);
+  });
 }
 
-function darkenColor(hex, percent) {
-  // Simple color darkening
-  let r = parseInt(hex.slice(1, 3), 16);
-  let g = parseInt(hex.slice(3, 5), 16);
-  let b = parseInt(hex.slice(5, 7), 16);
+// Keep the radio palette, the custom picker and the live preview in one state.
+// Custom colours leave every radio unchecked instead of silently snapping the
+// user back to the first preset.
+function applyColorSelection(color) {
+  const normalized = normalizeHexColor(color, DEFAULT_DECK_COLOR);
+  const radios = Array.from(document.querySelectorAll('input[name="selectedColor"]'));
+  radios.forEach((radio) => {
+    radio.checked = safeColor(radio.value) === normalized;
+  });
+  selectedDeckColor = normalized;
 
-  r = Math.max(0, Math.round(r * (1 - percent / 100)));
-  g = Math.max(0, Math.round(g * (1 - percent / 100)));
-  b = Math.max(0, Math.round(b * (1 - percent / 100)));
+  const customInput = document.getElementById('customDeckColor');
+  if (customInput) customInput.value = normalized;
 
-  return `#${r.toString(16).padStart(2, '0')}${g.toString(16).padStart(2, '0')}${b.toString(16).padStart(2, '0')}`;
+  updateColorPreview(normalized);
 }
 
 function closeModals() {
@@ -3843,10 +4187,11 @@ function closeModals() {
 
   // Destinations and deck details are pages, not modals. Only true overlays
   // close here, so closing one can never navigate away from the current page.
-  ['themeModal', 'addQuestionsModal', 'resetDataModal', 'mixDecksModal', 'moveQuestionsModal'].forEach((id) => {
+  ['themeModal', 'addQuestionsModal', 'resetDataModal', 'mixDecksModal', 'moveQuestionsModal', 'folderMenuModal', 'folderColorModal'].forEach((id) => {
     const modal = document.getElementById(id);
     if (modal) modal.classList.add('hidden');
   });
+  folderColorTargetId = null;
 
   // Cancel means cancel: drop partial questions/details/file selection.
   if (addQuestionsWasOpen) resetQuestionEditor();
@@ -3891,19 +4236,12 @@ function handleCreateDeck(e) {
   updateColorPreviewMeta();
 
   // Reset color selection, pre-selecting the deck's colour when editing.
-  document.querySelectorAll('input[name="selectedColor"]').forEach(r => r.checked = false);
   let initialColor = DEFAULT_DECK_COLOR;
   if (editingDeckId) {
     const ed = allDecks.find(d => d.id === editingDeckId);
-    if (ed) initialColor = safeColor(ed.color);
+    if (ed) initialColor = colorForFolder(ed.id);
   }
-  const matchingRadio = Array.from(document.querySelectorAll('input[name="selectedColor"]')).find(r => safeColor(r.value) === initialColor);
-  const defaultColor = matchingRadio || document.getElementById('color1');
-  if (defaultColor) {
-    defaultColor.checked = true;
-    selectedDeckColor = safeColor(defaultColor.value);
-    updateColorPreview(selectedDeckColor);
-  }
+  applyColorSelection(initialColor);
 }
 
 function handleCsvImport(e) {
@@ -4106,19 +4444,12 @@ function handleDeckDetails(e) {
   updateColorPreviewMeta();
 
   // Reset color selection, pre-selecting the deck's colour when editing.
-  document.querySelectorAll('input[name="selectedColor"]').forEach(r => r.checked = false);
   let initialColor = DEFAULT_DECK_COLOR;
   if (editingDeckId) {
     const ed = allDecks.find(d => d.id === editingDeckId);
-    if (ed) initialColor = safeColor(ed.color);
+    if (ed) initialColor = colorForFolder(ed.id);
   }
-  const matchingRadio = Array.from(document.querySelectorAll('input[name="selectedColor"]')).find(r => safeColor(r.value) === initialColor);
-  const defaultColor = matchingRadio || document.getElementById('color1');
-  if (defaultColor) {
-    defaultColor.checked = true;
-    selectedDeckColor = safeColor(defaultColor.value);
-    updateColorPreview(selectedDeckColor);
-  }
+  applyColorSelection(initialColor);
 }
 
 // The one and only place a collection is written. Runs when the user presses
@@ -4126,8 +4457,7 @@ function handleDeckDetails(e) {
 function createPendingCollection() {
   if (isCreatingCollection) return;
 
-  const selected = document.querySelector('input[name="selectedColor"]:checked');
-  if (!selected) {
+  if (!isFolderHexColor(selectedDeckColor)) {
     showAlertModal({ title: 'Missing Selection', message: 'Please select a color.', type: 'warning' });
     return;
   }
@@ -4151,7 +4481,7 @@ function createPendingCollection() {
 
   isCreatingCollection = true;
   try {
-    const color = safeColor(selected.value);
+    const color = normalizeHexColor(selectedDeckColor);
 
     if (editingDeckId) {
       const deck = allDecks.find((d) => d.id === editingDeckId);
@@ -4175,8 +4505,17 @@ function createPendingCollection() {
         return;
       }
 
+      // A saved folder colour wins over deck.color, so an edit that changes the
+      // colour must update the map as well or the folder would keep the old one.
+      rememberFolderColor(deck.id, color);
+
       editingDeckId = null;
       goToDestination('decks');
+      renderFeaturedCard();
+      renderHomeDeckPreview();
+      renderDecksList();
+      renderCollectionsTab();
+      refreshFolderSurfaces();
       showToast(`Updated collection: "${name}".`, 'success');
       return;
     }

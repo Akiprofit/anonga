@@ -48,31 +48,70 @@
               <span class="section-rule" aria-hidden="true"></span>
               <button id="viewCollectionsBtn" class="section-link" type="button">View all</button>
             </div>
-            <div class="collections-grid collections-grid--plates">
-              <!-- Favorites Card -->
-              <div class="collection-card plate plate--favorites" id="favoritesCard" role="button" tabindex="0" aria-label="Open favorites">
-                <span class="plate-icon icon-wrapper" data-icon="heart" data-filled="true"></span>
-                <div class="card-text">
-                  <div class="card-title">Favorites</div>
-                  <div class="card-subtitle" id="favoritesCount">Hearted by you</div>
+            <div class="folder-grid folder-grid--collections">
+              <!-- Favorites Folder -->
+              <div class="folder-card" id="favoritesCard" data-folder-id="favorites" role="button" tabindex="0" aria-label="Open favorites">
+                <span class="folder-tab" aria-hidden="true"><span>Saved</span></span>
+                <div class="folder-body">
+                  <div class="folder-top">
+                    <span class="folder-icon icon-wrapper" data-icon="heart" data-filled="true" aria-hidden="true"></span>
+                    <span class="folder-top-right">
+                      <span class="folder-count" id="favoritesCount">Hearted by you</span>
+                      <button class="folder-more" type="button" data-folder-menu="favorites" aria-label="Options for favorites">
+                        <span class="icon-wrapper" data-icon="more-horizontal"></span>
+                      </button>
+                    </span>
+                  </div>
+                  <div class="folder-title">Favorites</div>
+                  <p class="folder-desc">The questions you keep coming back to.</p>
+                  <div class="folder-foot">
+                    <span class="folder-category">Saved</span>
+                    <span class="folder-open">Open <span class="icon-wrapper" data-icon="arrow-right"></span></span>
+                  </div>
                 </div>
               </div>
 
-              <!-- Handmade Card -->
-              <div class="collection-card plate plate--handmade" id="handmadeCard" role="button" tabindex="0" aria-label="Open handmade questions">
-                <span class="plate-icon icon-wrapper" data-icon="pencil"></span>
-                <div class="card-text">
-                  <div class="card-title">Handmade</div>
-                  <div class="card-subtitle" id="handmadeCount">Written by you</div>
+              <!-- Handmade Folder -->
+              <div class="folder-card" id="handmadeCard" data-folder-id="handmade" role="button" tabindex="0" aria-label="Open handmade questions">
+                <span class="folder-tab" aria-hidden="true"><span>Written</span></span>
+                <div class="folder-body">
+                  <div class="folder-top">
+                    <span class="folder-icon icon-wrapper" data-icon="pencil" aria-hidden="true"></span>
+                    <span class="folder-top-right">
+                      <span class="folder-count" id="handmadeCount">Written by you</span>
+                      <button class="folder-more" type="button" data-folder-menu="handmade" aria-label="Options for handmade">
+                        <span class="icon-wrapper" data-icon="more-horizontal"></span>
+                      </button>
+                    </span>
+                  </div>
+                  <div class="folder-title">Handmade</div>
+                  <p class="folder-desc">Questions and notes you wrote yourself.</p>
+                  <div class="folder-foot">
+                    <span class="folder-category">Written</span>
+                    <span class="folder-open">Open <span class="icon-wrapper" data-icon="arrow-right"></span></span>
+                  </div>
                 </div>
               </div>
 
               <!-- Custom collections shortcut -->
-              <div class="collection-card plate plate--library" id="homeCollectionsCard" role="button" tabindex="0" aria-label="Open your collections">
-                <span class="plate-icon icon-wrapper" data-icon="folder"></span>
-                <div class="card-text">
-                  <div class="card-title">Your collections</div>
-                  <div class="card-subtitle" id="homeCustomCount">Everything you've made</div>
+              <div class="folder-card" id="homeCollectionsCard" data-folder-id="collections" role="button" tabindex="0" aria-label="Open your collections">
+                <span class="folder-tab" aria-hidden="true"><span>Library</span></span>
+                <div class="folder-body">
+                  <div class="folder-top">
+                    <span class="folder-icon icon-wrapper" data-icon="folder" aria-hidden="true"></span>
+                    <span class="folder-top-right">
+                      <span class="folder-count" id="homeCustomCount">Everything you've made</span>
+                      <button class="folder-more" type="button" data-folder-menu="collections" aria-label="Options for your collections">
+                        <span class="icon-wrapper" data-icon="more-horizontal"></span>
+                      </button>
+                    </span>
+                  </div>
+                  <div class="folder-title">Your collections</div>
+                  <p class="folder-desc">Everything you have made, imported, or mixed.</p>
+                  <div class="folder-foot">
+                    <span class="folder-category">Library</span>
+                    <span class="folder-open">Open <span class="icon-wrapper" data-icon="arrow-right"></span></span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -132,7 +171,7 @@
               <span class="section-rule" aria-hidden="true"></span>
             </div>
             <p class="section-description">Make your own collections and play them together. Favorites are always free.</p>
-            <div id="customDecksList" class="collections-grid collections-grid--library">
+            <div id="customDecksList" class="folder-grid">
               <!-- Custom decks will be rendered here -->
             </div>
 
@@ -206,13 +245,20 @@
             <!-- Fixed preview card (sticky) -->
             <div class="color-preview-sticky">
               <div class="color-preview-wrap">
-                <div class="color-preview-card" id="colorPreviewCard">
-                  <div class="color-preview-header">
-                    <span class="color-preview-number">KUMUSTAHAN 01</span>
-                    <span class="color-preview-count">0 questions</span>
+                <div id="colorPreviewCard" class="folder-card folder-card--preview" style="--tab-w: 56%; --tab-x: 16px;" aria-hidden="true">
+                  <span class="folder-tab" aria-hidden="true"><span>Preview</span></span>
+                  <div class="folder-body">
+                    <div class="folder-top">
+                      <span class="folder-icon icon-wrapper" data-icon="folder"></span>
+                      <span class="folder-top-right"><span class="folder-count color-preview-count">0 questions</span></span>
+                    </div>
+                    <div class="folder-title color-preview-title">Getting to Know</div>
+                    <p class="folder-desc color-preview-desc">A little question to bring us closer.</p>
+                    <div class="folder-foot">
+                      <span class="folder-category">Collection</span>
+                      <span class="folder-open">Open <span class="icon-wrapper" data-icon="arrow-right"></span></span>
+                    </div>
                   </div>
-                  <div class="color-preview-title">Getting to Know</div>
-                  <div class="color-preview-desc">A little question to bring us closer.</div>
                 </div>
               </div>
             </div>
@@ -222,56 +268,50 @@
               <div class="form-group">
                 <label>Folder Color</label>
                 <div class="color-picker">
-                <input type="radio" name="selectedColor" value="#c9846f" id="color1" class="color-input">
-                <label for="color1" class="color-label" style="background-color: #c9846f;" title="Terracotta"></label>
+                  <input type="radio" name="selectedColor" value="#c9846f" id="color1" class="color-input">
+                  <label for="color1" class="color-label" style="background-color: #c9846f;" title="Coral"></label>
 
-                <input type="radio" name="selectedColor" value="#3d2f5c" id="color2" class="color-input">
-                <label for="color2" class="color-label" style="background-color: #3d2f5c;" title="Deep Purple"></label>
+                  <input type="radio" name="selectedColor" value="#2f6f6b" id="color2" class="color-input">
+                  <label for="color2" class="color-label" style="background-color: #2f6f6b;" title="Teal"></label>
 
-                <input type="radio" name="selectedColor" value="#5a7a5c" id="color3" class="color-input">
-                <label for="color3" class="color-label" style="background-color: #5a7a5c;" title="Sage Green"></label>
+                  <input type="radio" name="selectedColor" value="#6b4fa0" id="color3" class="color-input">
+                  <label for="color3" class="color-label" style="background-color: #6b4fa0;" title="Purple"></label>
 
-                <input type="radio" name="selectedColor" value="#8b6f47" id="color4" class="color-input">
-                <label for="color4" class="color-label" style="background-color: #8b6f47;" title="Warm Brown"></label>
+                  <input type="radio" name="selectedColor" value="#9db83f" id="color4" class="color-input">
+                  <label for="color4" class="color-label" style="background-color: #9db83f;" title="Lime"></label>
 
-                <input type="radio" name="selectedColor" value="#c8957d" id="color5" class="color-input">
-                <label for="color5" class="color-label" style="background-color: #c8957d;" title="Dusty Rose"></label>
+                  <input type="radio" name="selectedColor" value="#6f8d6a" id="color5" class="color-input">
+                  <label for="color5" class="color-label" style="background-color: #6f8d6a;" title="Sage"></label>
 
-                <input type="radio" name="selectedColor" value="#6b4c5a" id="color6" class="color-input">
-                <label for="color6" class="color-label" style="background-color: #6b4c5a;" title="Mauve"></label>
+                  <input type="radio" name="selectedColor" value="#3a7ca5" id="color6" class="color-input">
+                  <label for="color6" class="color-label" style="background-color: #3a7ca5;" title="Blue"></label>
 
-                <!-- New colors -->
-                <input type="radio" name="selectedColor" value="#7b2d3f" id="color7" class="color-input">
-                <label for="color7" class="color-label" style="background-color: #7b2d3f;" title="Classic Maroon"></label>
+                  <input type="radio" name="selectedColor" value="#c75b7a" id="color7" class="color-input">
+                  <label for="color7" class="color-label" style="background-color: #c75b7a;" title="Rose"></label>
 
-                <input type="radio" name="selectedColor" value="#6b1f3a" id="color8" class="color-input">
-                <label for="color8" class="color-label" style="background-color: #6b1f3a;" title="Wine Burgundy"></label>
+                  <input type="radio" name="selectedColor" value="#d07a3a" id="color8" class="color-input">
+                  <label for="color8" class="color-label" style="background-color: #d07a3a;" title="Orange"></label>
 
-                <input type="radio" name="selectedColor" value="#8b4a52" id="color9" class="color-input">
-                <label for="color9" class="color-label" style="background-color: #8b4a52;" title="Dusty Rosewood"></label>
+                  <input type="radio" name="selectedColor" value="#dccbaa" id="color9" class="color-input">
+                  <label for="color9" class="color-label" style="background-color: #dccbaa;" title="Cream"></label>
 
-                <input type="radio" name="selectedColor" value="#c75b6e" id="color10" class="color-input">
-                <label for="color10" class="color-label" style="background-color: #c75b6e;" title="Dark Cherry"></label>
+                  <input type="radio" name="selectedColor" value="#2f5d46" id="color10" class="color-input">
+                  <label for="color10" class="color-label" style="background-color: #2f5d46;" title="Forest"></label>
 
-                <input type="radio" name="selectedColor" value="#3a7ca5" id="color11" class="color-input">
-                <label for="color11" class="color-label" style="background-color: #3a7ca5;" title="Ocean"></label>
+                  <input type="radio" name="selectedColor" value="#8b7fbf" id="color11" class="color-input">
+                  <label for="color11" class="color-label" style="background-color: #8b7fbf;" title="Lavender"></label>
 
-                <input type="radio" name="selectedColor" value="#5a7a5c" id="color12" class="color-input">
-                <label for="color12" class="color-label" style="background-color: #5a7a5c;" title="Sage"></label>
+                  <input type="radio" name="selectedColor" value="#873b4b" id="color12" class="color-input">
+                  <label for="color12" class="color-label" style="background-color: #873b4b;" title="Maroon"></label>
+                </div>
 
-                <input type="radio" name="selectedColor" value="#c75b3e" id="color13" class="color-input">
-                <label for="color13" class="color-label" style="background-color: #c75b3e;" title="Sunset"></label>
+                <label class="color-custom-row" for="customDeckColor">
+                  <span class="color-custom-label">Custom colour</span>
+                  <input type="color" id="customDeckColor" class="color-custom-input" value="#c9846f" aria-label="Choose a custom folder colour">
+                </label>
 
-                <input type="radio" name="selectedColor" value="#8b6fa8" id="color14" class="color-input">
-                <label for="color14" class="color-label" style="background-color: #8b6fa8;" title="Lavender"></label>
-
-                <input type="radio" name="selectedColor" value="#9b4d6e" id="color15" class="color-input">
-                <label for="color15" class="color-label" style="background-color: #9b4d6e;" title="Berry"></label>
-
-                <input type="radio" name="selectedColor" value="#b8860b" id="color16" class="color-input">
-                <label for="color16" class="color-label" style="background-color: #b8860b;" title="Citrus"></label>
+                <button type="button" id="colorResetBtn" class="color-reset-link">Reset to default</button>
               </div>
-            </div>
             </div>
 
             <div class="color-step-actions">
@@ -790,6 +830,38 @@
         <div id="mixDecksList" class="picker-list"></div>
         <div class="picker-actions">
           <button id="mixDecksStartBtn" class="btn btn-primary" type="button" disabled>Start mixed session</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="folderMenuModal" class="modal hidden">
+      <div class="modal-content folder-menu-content" role="dialog" aria-modal="true" aria-labelledby="folderMenuTitle">
+        <div class="modal-header">
+          <h2 id="folderMenuTitle">Folder</h2>
+          <button class="modal-close" aria-label="Close"><span class="icon-wrapper" data-icon="x"></span></button>
+        </div>
+        <p class="folder-menu-subtitle" id="folderMenuSubtitle"></p>
+        <div id="folderMenuActions" class="folder-menu-actions"></div>
+      </div>
+    </div>
+
+    <div id="folderColorModal" class="modal hidden">
+      <div class="modal-content folder-color-content" role="dialog" aria-modal="true" aria-labelledby="folderColorTitle">
+        <div class="modal-header">
+          <h2 id="folderColorTitle">Folder colour</h2>
+          <button class="modal-close" aria-label="Close"><span class="icon-wrapper" data-icon="x"></span></button>
+        </div>
+        <p class="folder-color-intro">Pick a colour. Text and icons adjust automatically so the folder stays readable in light and dark mode.</p>
+        <div class="folder-color-preview" id="folderColorPreviewWrap"></div>
+        <div class="folder-color-swatches" id="folderColorSwatches" role="radiogroup" aria-label="Folder colour palette"></div>
+        <label class="folder-color-custom" for="folderColorCustomInput">
+          <span>Custom colour</span>
+          <input type="color" id="folderColorCustomInput" value="#c9846f" aria-label="Choose a custom folder colour">
+        </label>
+        <div class="folder-color-actions">
+          <button id="folderColorResetBtn" class="btn btn-ghost" type="button">Reset to default</button>
+          <button id="folderColorCancelBtn" class="btn btn-secondary" type="button">Cancel</button>
+          <button id="folderColorSaveBtn" class="btn btn-primary" type="button">Save</button>
         </div>
       </div>
     </div>

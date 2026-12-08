@@ -31,6 +31,7 @@ function sampleBackup(overrides = {}) {
     handmadeQuestions: [{ id: 'handmade_q0', en: 'Handmade?', tl: 'Gawa-gawa?' }],
     deckOverrides: { 'getting-to-know': [{ id: 'getting-to-know_q0', en: 'Override', tl: 'Override TL' }] },
     deckThemes: { custom_100: 'romantic' },
+    folderColors: { custom_100: '#873b4b', favorites: '#2f6f6b' },
     appVersion: '1.2',
     now: new Date('2026-11-07T12:00:00Z'),
     ...overrides,
@@ -62,6 +63,10 @@ describe('parseBackup', () => {
       totalQuestions: 3,
     });
     expect(parsed.backup.data.customDecks[0].questions).toHaveLength(2);
+    expect(parsed.backup.data.folderColors).toEqual({
+      custom_100: '#873b4b',
+      favorites: '#2f6f6b',
+    });
     expect(parsed.backup.data.customDecks[0].questions[1].reflection).toBe('Somewhere quiet.');
   });
 
@@ -77,6 +82,23 @@ describe('parseBackup', () => {
     const parsed = parseBackup(JSON.stringify(empty));
     expect(parsed.ok).toBe(true);
     expect(parsed.summary.totalQuestions).toBe(0);
+    expect(parsed.backup.data.folderColors).toEqual({});
+  });
+
+  it('keeps one colour per folder and drops malformed entries', () => {
+    const backup = sampleBackup({
+      folderColors: {
+        favorites: '#C9846F',
+        handmade: 'not-a-colour',
+        collections: '#873b4b',
+      },
+    });
+    const parsed = parseBackup(JSON.stringify(backup));
+    expect(parsed.ok).toBe(true);
+    expect(parsed.backup.data.folderColors).toEqual({
+      favorites: '#c9846f',
+      collections: '#873b4b',
+    });
   });
 
   it('remaps ids that collide with built-in decks', () => {
