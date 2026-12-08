@@ -1,6 +1,8 @@
 // Card visual themes for AnoNga.
 // Visual identity is separate from question content and session order.
 
+import { FOLDER_CARD_THEME } from './cardColorTheme.js';
+
 export const THEME_LIST = [
   {
     id: 'romantic',
@@ -119,35 +121,6 @@ const COLLECTION_THEMES = {
   friends: 'pastel',
 };
 
-const DECK_THEMES = {
-  'getting-to-know': 'friendly',
-  'in-relationship': 'romantic',
-  friends: 'pastel',
-  'faith-life': 'deep',
-  'fun-games': 'funny',
-};
-
-const COLOR_THEMES = {
-  '#c9846f': 'romantic',
-  '#3d2f5c': 'dark',
-  '#5a7a5c': 'friendly',
-  '#8b6f47': 'minimal',
-  '#c8957d': 'pastel',
-  '#6b4c5a': 'dark',
-  // The remaining palette swatches used to fall back to the collection theme,
-  // so e.g. a blue collection played with a pink card. Map every swatch to the
-  // existing theme built from that colour.
-  '#7b2d3f': 'classic-maroon',
-  '#6b1f3a': 'wine-burgundy',
-  '#8b4a52': 'dusty-rosewood',
-  '#c75b6e': 'dark-cherry',
-  '#3a7ca5': 'ocean',
-  '#c75b3e': 'sunset',
-  '#8b6fa8': 'lavender',
-  '#9b4d6e': 'berry',
-  '#b8860b': 'citrus',
-};
-
 const STORAGE_KEY = 'anonga_deck_themes';
 
 export function isValidTheme(themeId) {
@@ -186,32 +159,31 @@ export function saveDeckTheme(deckId, themeId) {
   }
 }
 
-export function getDeckTheme(deck) {
-  if (!deck) return DEFAULT_THEME;
+// Drop the explicit choice so the deck goes back to its folder colour.
+export function clearDeckTheme(deckId) {
+  if (!deckId) return false;
+  const map = readThemeMap();
+  if (!Object.prototype.hasOwnProperty.call(map, deckId)) return true;
+  delete map[deckId];
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
+    return true;
+  } catch (error) {
+    console.warn('Could not clear deck theme:', error);
+    return false;
+  }
+}
 
-  // An explicit choice saved by the theme picker always wins. The deck record's
-  // creation-time `theme` must not override it (that made themes revert).
+export function getDeckTheme(deck) {
+  if (!deck) return FOLDER_CARD_THEME;
+
+  // A theme the user picked from the picker is the only thing that overrides
+  // the folder colour. Everything else follows the colour, so the card a deck
+  // plays with is the colour shown on its folder.
   const stored = getStoredDeckTheme(deck.id);
   if (stored && isValidTheme(stored)) return stored;
 
-  // Generated decks carry the card theme chosen in the generator, so it must
-  // beat the colour mapping (which only knows the old fixed palette).
-  if (deck.generated && deck.theme && isValidTheme(deck.theme)) return deck.theme;
-
-  const byColor = COLOR_THEMES[String(deck.color || '').toLowerCase()];
-
-  // For user-created collections the colour chosen in the wizard is the card
-  // identity. The legacy creation-time `theme` used to win here, so a blue
-  // collection played with a pink card. Built-in decks keep their fixed themes.
-  if (!deck.isDefault && !deck.isHandmade && byColor) return byColor;
-
-  if (deck.theme && isValidTheme(deck.theme)) return deck.theme;
-
-  if (DECK_THEMES[deck.id]) return DECK_THEMES[deck.id];
-
-  if (byColor) return byColor;
-
-  return themeForCollection(deck.collection);
+  return FOLDER_CARD_THEME;
 }
 
 export function getTheme(themeId) {

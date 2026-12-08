@@ -4,12 +4,18 @@ import { initStorage, getLanguage, setLanguage, getFavorites, addFavorite, remov
 import { defaultQuestions } from '../data/questions.js';
 import {
   THEME_LIST,
+  clearDeckTheme,
   getDeckTheme,
   getTheme,
   saveDeckTheme,
   themeForCollection,
   isValidTheme,
 } from './cardThemes.js';
+import {
+  CARD_COLOR_PROPERTIES,
+  FOLDER_CARD_THEME,
+  cardPaletteFromColor,
+} from './cardColorTheme.js';
 import {
   buildBackup,
   parseBackup,
@@ -24,6 +30,7 @@ import {
   DEFAULT_FOLDER_COLOR,
   FOLDER_COLOR_PRESETS,
   defaultFolderColor,
+  findPreset,
   folderCssProperties,
   folderStyleVars,
   isHexColor as isFolderHexColor,
@@ -152,7 +159,7 @@ const APPEARANCE_KEY = 'anonga_appearance';
 const SHUFFLE_ON_OPEN_KEY = 'anonga_shuffle_on_open';
 const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.21.4';
+const APP_VERSION = '1.21.5';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -2659,7 +2666,7 @@ function folderMenuButton(id, name) {
 function renderFolderCard(deck, idx) {
   const count = Array.isArray(deck.questions) ? deck.questions.length : (deck.count || 0);
   const look = folderLookForDeck(deck);
-  const theme = getTheme(getDeckTheme(deck));
+  const lookLabel = cardThemeLabel(deck);
   const tabWidth = FOLDER_TAB_WIDTHS[idx % FOLDER_TAB_WIDTHS.length];
   const tabOffset = FOLDER_TAB_OFFSETS[idx % FOLDER_TAB_OFFSETS.length];
   const description = deck.description || 'A collection of questions.';
@@ -2681,7 +2688,7 @@ function renderFolderCard(deck, idx) {
         <div class="folder-title">${escapeHtml(deck.name)}</div>
         <p class="folder-desc">${escapeHtml(description)}</p>
         <div class="folder-foot">
-          <span class="folder-category">${escapeHtml(theme.label)}</span>
+          <span class="folder-category">${escapeHtml(lookLabel)}</span>
           <span class="folder-open">Open <span class="icon-wrapper" data-icon="arrow-right"></span></span>
         </div>
       </div>
@@ -3648,13 +3655,50 @@ function updatePlayControls() {
   if (favBtn) favBtn.disabled = !hasQuestions;
 }
 
+// The colour a deck's card should use: the same colour its folder shows.
+function deckCardColor(deck) {
+  if (!deck) return normalizeHexColor(defaultFolderColor(null));
+  if (allDecks.some((item) => item && item.id === deck.id)) return colorForFolder(deck.id);
+  if (isFolderHexColor(deck.color)) return normalizeHexColor(deck.color);
+  return normalizeHexColor(defaultFolderColor(deck.id, deck));
+}
+
+function cardThemeLabel(deck) {
+  const themeId = getDeckTheme(deck);
+  if (themeId === FOLDER_CARD_THEME) {
+    const preset = findPreset(deckCardColor(deck));
+    return preset ? preset.name : 'Custom colour';
+  }
+  return getTheme(themeId).label;
+}
+
+function applyCardColor(element, color) {
+  if (!element) return;
+  const palette = cardPaletteFromColor(color);
+  CARD_COLOR_PROPERTIES.forEach((property) => {
+    element.style.setProperty(property, palette[property]);
+  });
+}
+
+function clearCardColor(element) {
+  if (!element) return;
+  CARD_COLOR_PROPERTIES.forEach((property) => element.style.removeProperty(property));
+}
+
 function applyDeckTheme(deck) {
   const themeId = getDeckTheme(deck);
   const screen = document.getElementById('playScreen');
   const stage = document.getElementById('playStage');
 
-  if (screen) screen.dataset.theme = themeId;
-  if (stage) stage.setAttribute('data-theme', themeId);
+  [screen, stage].forEach((element) => {
+    if (!element) return;
+    if (themeId === FOLDER_CARD_THEME) {
+      applyCardColor(element, deckCardColor(deck));
+    } else {
+      clearCardColor(element);
+    }
+    element.setAttribute('data-theme', themeId);
+  });
 
   document.querySelectorAll('#themeGrid .theme-option').forEach((button) => {
     button.classList.toggle('is-active', button.dataset.theme === themeId);
@@ -3987,8 +4031,17 @@ function renderThemeGrid() {
 
   const activeTheme = getDeckTheme(currentDeck);
   pendingThemeId = activeTheme;
+  const folderColor = deckCardColor(currentDeck);
+  const folderPalette = cardPaletteFromColor(folderColor);
 
-  grid.innerHTML = THEME_LIST.map((theme) => `
+  const folderOption = `
+    <button type="button" class="theme-option ${activeTheme === FOLDER_CARD_THEME ? 'is-active' : ''}" data-theme="${FOLDER_CARD_THEME}">
+      <span class="theme-swatch" style="background:linear-gradient(135deg, ${folderPalette['--c-bg1']} 0%, ${folderPalette['--c-bg2']} 100%)"></span>
+      <span class="theme-name">Folder colour</span>
+    </button>
+  `;
+
+  grid.innerHTML = folderOption + THEME_LIST.map((theme) => `
     <button type="button" class="theme-option ${theme.id === activeTheme ? 'is-active' : ''}" data-theme="${theme.id}">
       <span class="theme-swatch" style="background:${theme.swatch}"></span>
       <span class="theme-name">${theme.label}</span>
@@ -4001,7 +4054,8 @@ function renderThemeGrid() {
   grid.querySelectorAll('.theme-option').forEach((button) => {
     button.addEventListener('click', () => {
       const themeId = button.dataset.theme;
-      if (!currentDeck || !isValidTheme(themeId)) return;
+      const isFolder = themeId === FOLDER_CARD_THEME;
+      if (!currentDeck || (!isFolder && !isValidTheme(themeId))) return;
       pendingThemeId = themeId;
       grid.querySelectorAll('.theme-option').forEach((b) => {
         b.classList.toggle('is-active', b.dataset.theme === themeId);
@@ -4014,21 +4068,37 @@ function renderThemeGrid() {
 function applyPreviewTheme(themeId) {
   const previewCard = document.getElementById('themePreviewCard');
   if (!previewCard) return;
-  // Apply theme to preview card by setting data-theme on a wrapper
-  // We use a temporary approach: set CSS variables on the preview card
+
+  // Start from a clean card so a property a named theme omits cannot keep the
+  // folder-colour value.
+  clearCardColor(previewCard);
+
+  if (themeId === FOLDER_CARD_THEME) {
+    if (!currentDeck) return;
+    const palette = cardPaletteFromColor(deckCardColor(currentDeck));
+    CARD_COLOR_PROPERTIES.forEach((property) => {
+      previewCard.style.setProperty(property, palette[property]);
+    });
+
+    const front = document.getElementById('themePreviewFront');
+    const back = document.getElementById('themePreviewBack');
+    if (front) front.style.color = palette['--c-ink'];
+    if (back) back.style.color = palette['--c-back-ink'];
+    return;
+  }
+
+  // Apply theme to preview card by setting data-theme on a hidden element and
+  // reading the computed styles it produces.
   const theme = getTheme(themeId);
   if (!theme) return;
 
-  // Find the theme's CSS block by checking the playScreen's theme
-  // We'll apply by setting data-theme on a hidden element and reading computed styles
   const tempEl = document.createElement('div');
   tempEl.setAttribute('data-theme', themeId);
   tempEl.style.display = 'none';
   document.body.appendChild(tempEl);
   const computed = getComputedStyle(tempEl);
 
-  // Apply all --c-* variables to the preview card. Copy every used variable
-  // before the temporary element is removed.
+  // Copy every used variable before the temporary element is removed.
   const props = ['--c-bg1', '--c-bg2', '--c-ink', '--c-muted', '--c-accent', '--c-accent-soft',
     '--c-btn1', '--c-btn2', '--c-line', '--c-shadow', '--c-back1', '--c-back2',
     '--c-back-ink', '--c-back-muted', '--c-back-glow', '--c-header', '--c-ornament',
@@ -4060,11 +4130,17 @@ function openThemeModal() {
   if (applyBtn) {
     applyBtn.onclick = () => {
       if (!currentDeck || !pendingThemeId) return;
-      if (!saveDeckTheme(currentDeck.id, pendingThemeId)) {
+      // "Folder colour" is the absence of an override, so clear the stored
+      // theme instead of saving one.
+      const isFolder = pendingThemeId === FOLDER_CARD_THEME;
+      const saved = isFolder
+        ? clearDeckTheme(currentDeck.id)
+        : saveDeckTheme(currentDeck.id, pendingThemeId);
+      if (!saved) {
         showAlertModal({ title: 'Could Not Save', message: 'The theme could not be saved to device storage.', type: 'error' });
         return;
       }
-      currentDeck.theme = pendingThemeId;
+      currentDeck.theme = isFolder ? null : pendingThemeId;
       applyDeckTheme(currentDeck);
       renderDecksList();
       closeModals();

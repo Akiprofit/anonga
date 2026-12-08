@@ -22,8 +22,8 @@ export const FOLDER_COLOR_PRESETS = [
   { id: 'maroon', name: 'Maroon', base: '#873b4b', light: '#873b4b', dark: '#a84f62' },
 ];
 
-const DARK_INK = '#1d1a16';
-const LIGHT_INK = '#fff9ee';
+export const DARK_INK = '#1d1a16';
+export const LIGHT_INK = '#fff9ee';
 const FALLBACK_ID_COLORS = {
   favorites: '#c9846f',
   handmade: '#2f6f6b',
@@ -142,7 +142,7 @@ function toHex({ r, g, b }) {
   return `#${part(r)}${part(g)}${part(b)}`;
 }
 
-function mixColors(from, to, amount) {
+export function mixColors(from, to, amount) {
   const a = parseHex(normalizeHexColor(from));
   const b = parseHex(normalizeHexColor(to));
   const t = Math.max(0, Math.min(1, amount));
@@ -153,7 +153,7 @@ function mixColors(from, to, amount) {
   });
 }
 
-function withAlpha(value, alpha) {
+export function withAlpha(value, alpha) {
   const { r, g, b } = parseHex(normalizeHexColor(value));
   return `rgba(${r}, ${g}, ${b}, ${alpha})`;
 }

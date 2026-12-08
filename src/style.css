@@ -5628,6 +5628,17 @@ body {
   padding: calc(8px + env(safe-area-inset-top, 0px)) 16px 9px;
 }
 
+/* A folder-colour card uses only the colour and its ink, so the header sits on
+   the fill and takes that ink instead of the fixed light header text. */
+#playScreen[data-theme="folder"] .header {
+  color: var(--c-ink);
+  border-bottom-color: var(--c-line);
+}
+
+#playScreen[data-theme="folder"] .lang-toggle {
+  border-color: var(--c-line);
+}
+
 .play-title-wrap {
   flex: 1 1 auto;
   min-width: 0;

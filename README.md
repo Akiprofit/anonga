@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.21.4" src="https://img.shields.io/badge/version-1.21.4-C9846F?style=for-the-badge" />
+  <img alt="Version 1.21.5" src="https://img.shields.io/badge/version-1.21.5-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.21.4.apk` from the latest release.
+1. Download `AnoNga-1.21.5.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -325,6 +325,14 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.21.5** - The card now wears the colour of its folder. Every deck - built-in,
+generated, imported or hand-made - plays with exactly the colour you picked. The
+card uses only two colours: that colour and one readable ink for text, lines,
+buttons, the header and the answer side. Nothing is tinted or mixed into a
+second hue, so there are no invented accents or shades. The card theme picker
+stays as an optional override and opens on "Folder colour" first, so you can go
+back to the colour whenever you want.
 
 **v1.21.4** - Fixed the generator and the collections footer. Generated decks
 now keep the card theme you chose in the generator (Deep talk plays as Deep
