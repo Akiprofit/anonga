@@ -4238,25 +4238,11 @@ html[data-appearance="dark"] .app {
 }
 
 .generator-actions {
-  position: sticky;
-  bottom: 0;
   display: flex;
   gap: 12px;
-  margin-top: 8px;
-  padding: 12px 0 4px;
-  background: var(--card-bg);
-}
-
-/* Content scrolls under the action bar; fade it instead of slicing a line. */
-.generator-actions::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: -28px;
-  height: 28px;
-  background: linear-gradient(to top, var(--card-bg), rgba(0, 0, 0, 0));
-  pointer-events: none;
+  margin-top: 14px;
+  padding: 0;
+  background: transparent;
 }
 
 .generator-actions .btn {
@@ -5134,7 +5120,7 @@ body {
 
 .collections-footer {
   gap: 10px;
-  padding: 2px 18px 30px;
+  padding: 22px 18px 30px;
 }
 
 .collections-footer .btn {
@@ -5603,13 +5589,10 @@ body {
 }
 
 .generator-actions {
-  background: var(--paper);
-  border-top: 1px solid var(--hairline);
-  padding: 12px 0 2px;
-}
-
-.generator-actions::before {
-  display: none;
+  margin-top: 6px;
+  padding: 0;
+  border-top: 0;
+  background: transparent;
 }
 
 .generator-item {
@@ -5924,10 +5907,6 @@ html[data-appearance="dark"] .settings-switch:checked {
 }
 
 html[data-appearance="dark"] .modal-content {
-  background: var(--paper);
-}
-
-html[data-appearance="dark"] .generator-actions {
   background: var(--paper);
 }
 

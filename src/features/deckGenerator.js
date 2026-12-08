@@ -11,6 +11,7 @@ import {
   recordRecentKeys,
   sampleQuestions,
 } from './questionPool.js';
+import { themeForGenerator } from './cardThemes.js';
 
 export const GENERATOR_COUNTS = [20, 50, 100, 200];
 
@@ -173,7 +174,9 @@ export function buildGeneratedDeck({
     count: questions.length,
     questions,
     color,
-    theme: themeForCollection(category),
+    // Keep the generator theme, not the category, so the cards played from this
+    // deck look like the theme the user generated.
+    theme: themeForGenerator(theme, themeForCollection(category)),
     isCustom: true,
     generated: true,
   };

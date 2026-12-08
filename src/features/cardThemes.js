@@ -93,6 +93,26 @@ export const THEME_LIST = [
 
 export const DEFAULT_THEME = 'friendly';
 
+// Question-pool themes and card themes are separate lists. A generated deck
+// used to fall back to its category theme, so "Deep talk" played with the
+// "Dark & elegant" card that its old colour happened to map to. Map each
+// generator theme to the card theme that actually matches it.
+const GENERATOR_THEMES = {
+  deep: 'deep',
+  dislikes: 'sunset',
+  'getting-to-know': 'friendly',
+  relationship: 'romantic',
+  friends: 'pastel',
+  'faith-life': 'sage',
+  'fun-games': 'funny',
+  family: 'citrus',
+  'work-money': 'minimal',
+};
+
+export function themeForGenerator(themeId, fallback = DEFAULT_THEME) {
+  return GENERATOR_THEMES[themeId] || fallback;
+}
+
 const COLLECTION_THEMES = {
   solo: 'friendly',
   together: 'romantic',
@@ -173,6 +193,10 @@ export function getDeckTheme(deck) {
   // creation-time `theme` must not override it (that made themes revert).
   const stored = getStoredDeckTheme(deck.id);
   if (stored && isValidTheme(stored)) return stored;
+
+  // Generated decks carry the card theme chosen in the generator, so it must
+  // beat the colour mapping (which only knows the old fixed palette).
+  if (deck.generated && deck.theme && isValidTheme(deck.theme)) return deck.theme;
 
   const byColor = COLOR_THEMES[String(deck.color || '').toLowerCase()];
 

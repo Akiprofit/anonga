@@ -152,7 +152,7 @@ const APPEARANCE_KEY = 'anonga_appearance';
 const SHUFFLE_ON_OPEN_KEY = 'anonga_shuffle_on_open';
 const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.21.2';
+const APP_VERSION = '1.21.4';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 

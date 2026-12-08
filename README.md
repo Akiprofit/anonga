@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.21.3" src="https://img.shields.io/badge/version-1.21.3-C9846F?style=for-the-badge" />
+  <img alt="Version 1.21.4" src="https://img.shields.io/badge/version-1.21.4-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.21.3.apk` from the latest release.
+1. Download `AnoNga-1.21.4.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -325,6 +325,14 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.21.4** - Fixed the generator and the collections footer. Generated decks
+now keep the card theme you chose in the generator (Deep talk plays as Deep
+talk, not as the theme its old colour happened to map to). The Cancel/Generate
+and Back/Regenerate/Save deck actions now sit at the end of the page without a
+sticky background bar covering the fields or cards. Your collections also gets a
+clear gap between the last folder and the Generate a deck button, and the app
+version label finally reports the current release.
 
 **v1.21.3** - Every deck and collection is now a solid-colour folder with a
 raised tab, a folder icon and a live colour of its own. The same silhouette is

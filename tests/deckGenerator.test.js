@@ -62,7 +62,7 @@ describe('deckGenerator', () => {
     expect(deck.questions).toHaveLength(2);
     expect(deck.questions[0].id).toBe('custom_1_q0');
     expect(deck.questions[0].tag).toBe('love');
-    expect(deck.theme).toBe('friendly');
+    expect(deck.theme).toBe('deep');
     expect(deck.isCustom).toBe(true);
     expect(deck.generated).toBe(true);
     expect(deck.description).toContain('Deep talk');
@@ -80,5 +80,19 @@ describe('deckGenerator', () => {
       themeForCollection: () => 'warm',
     });
     expect(deck.description).toBe('Generated from Pinaka-ayaw · Traits');
+    expect(deck.theme).toBe('sunset');
+  });
+
+  it('falls back to the collection theme for an unknown generator theme', () => {
+    const deck = buildGeneratedDeck({
+      id: 'custom_3',
+      name: 'Mystery',
+      cards,
+      theme: 'not-a-theme',
+      themeLabel: 'Mystery',
+      category: 'friends',
+      themeForCollection: () => 'pastel',
+    });
+    expect(deck.theme).toBe('pastel');
   });
 });

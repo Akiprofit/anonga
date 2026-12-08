@@ -3,6 +3,7 @@ import {
   getDeckTheme,
   saveDeckTheme,
   isValidTheme,
+  themeForGenerator,
   DEFAULT_THEME,
 } from '../src/features/cardThemes.js';
 
@@ -32,6 +33,34 @@ describe('cardThemes', () => {
 
   it('built-in decks keep their fixed theme', () => {
     expect(getDeckTheme({ id: 'getting-to-know', isDefault: true, color: '#3a7ca5' })).toBe('friendly');
+  });
+
+  it('maps generator themes to matching card themes', () => {
+    expect(themeForGenerator('deep')).toBe('deep');
+    expect(themeForGenerator('relationship')).toBe('romantic');
+    expect(themeForGenerator('fun-games')).toBe('funny');
+    expect(themeForGenerator('friends')).toBe('pastel');
+    expect(themeForGenerator('unknown-theme', 'ocean')).toBe('ocean');
+    expect(themeForGenerator('unknown-theme')).toBe(DEFAULT_THEME);
+  });
+
+  it('a generated deck keeps the theme chosen in the generator', () => {
+    // The old generator colour mapped to "dark", which made Deep talk play with
+    // a different card theme. The recorded theme now wins over the colour.
+    expect(getDeckTheme({
+      id: 'custom_generated',
+      generated: true,
+      theme: 'deep',
+      color: '#3d2f5c',
+      isDefault: false,
+    })).toBe('deep');
+    expect(getDeckTheme({
+      id: 'custom_generated_2',
+      generated: true,
+      theme: 'romantic',
+      color: '#c9846f',
+      isDefault: false,
+    })).toBe('romantic');
   });
 
   it('saveDeckTheme reports success/failure', () => {
