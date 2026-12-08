@@ -7597,3 +7597,272 @@ html[data-appearance="dark"] .folder-swatch.is-active {
   text-transform: none;
   color: var(--text-dark);
 }
+
+/* ============================================================================
+   RESPONSIVE: other devices
+   The layout is designed at phone width. These two rules keep it usable on a
+   phone held sideways and on tablets/desktop without changing the phone design.
+   ============================================================================ */
+
+/* Landscape phones: there is not enough height for a header, a full card and
+   two stacked control rows, so the controls move next to the card. */
+@media (orientation: landscape) and (max-height: 560px) and (min-width: 560px) {
+  #playScreen .header {
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+
+  .play-eyebrow {
+    display: none;
+  }
+
+  .play-main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(230px, 34vw, 330px);
+    grid-template-rows: 1fr auto auto auto 1fr;
+    grid-template-areas:
+      "stage ."
+      "stage progress"
+      "stage controls"
+      "stage footer"
+      "stage .";
+    column-gap: clamp(16px, 4vw, 44px);
+    row-gap: 8px;
+    align-items: center;
+    padding: 6px 16px;
+    overflow: hidden;
+  }
+
+  .play-stage {
+    grid-area: stage;
+    height: 100%;
+    --card-w: min(40vw, calc((100dvh - 92px) * 0.75), 320px);
+  }
+
+  .deck-progress {
+    grid-area: progress;
+  }
+
+  .play-controls {
+    grid-area: controls;
+  }
+
+  .play-footer {
+    grid-area: footer;
+  }
+}
+
+/* Tablets and desktop: keep the phone measure and control scale instead of
+   stretching everything across the window. */
+@media (min-width: 700px) {
+  #homeTab.app-page.active,
+  #homeTab.app-page.is-entering,
+  #decksTab.app-page.active,
+  #decksTab.app-page.is-entering,
+  .app-page.active,
+  .app-page.is-entering {
+    padding-left: max(18px, calc((100vw - 720px) / 2));
+    padding-right: max(18px, calc((100vw - 720px) / 2));
+  }
+
+  .header-content {
+    max-width: 720px;
+    margin-inline: auto;
+  }
+
+  .bottom-nav {
+    left: 50%;
+    right: auto;
+    width: min(calc(100vw - 24px), 600px);
+    transform: translateX(-50%);
+  }
+
+  .play-main .deck-progress,
+  .play-main .play-controls,
+  .play-main .play-footer {
+    width: min(100%, 560px);
+    margin-inline: auto;
+  }
+
+  .folder-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* ----------------------------------------------------------------------------
+   SHORT SCREENS
+   ---------------------------------------------------------------------------- */
+
+/* Portrait phones with little height: cap the theme preview by height so the
+   swatches are not pushed below the fold. */
+@media (max-height: 620px) {
+  .theme-preview-card {
+    max-width: min(100%, 30dvh);
+  }
+}
+
+/* A phone held sideways has very little height. The theme sheet, the colour
+   step and the completion panel trade vertical stacking for compact versions
+   here, so every control stays reachable without a long scroll. */
+@media (orientation: landscape) and (max-height: 560px) {
+  .theme-modal-content {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "head head"
+      "intro intro"
+      "preview options"
+      "actions options";
+    column-gap: clamp(16px, 4vw, 36px);
+    row-gap: 10px;
+    align-items: start;
+  }
+
+  .theme-modal-content .modal-header {
+    grid-area: head;
+    margin-bottom: 0;
+  }
+
+  .theme-intro {
+    grid-area: intro;
+    display: none;
+  }
+
+  .theme-preview-sticky {
+    grid-area: preview;
+    position: static;
+    padding: 0;
+    margin: 0;
+    border-bottom: 0;
+    background: transparent;
+  }
+
+  .theme-preview-wrap {
+    margin: 0;
+  }
+
+  .theme-preview-card {
+    max-width: min(100%, 30dvh);
+  }
+
+  /* The preview has to fit its own text at this size, so its type scales with
+     the card instead of keeping the portrait size. */
+  .theme-preview-front,
+  .theme-preview-back {
+    padding: 10px;
+  }
+
+  .theme-preview-kicker {
+    font-size: 7.5px;
+    letter-spacing: 0.12em;
+  }
+
+  .theme-preview-question,
+  .theme-preview-answer {
+    font-size: clamp(9px, 2.7dvh, 13px);
+    line-height: 1.35;
+  }
+
+  .theme-preview-hint {
+    font-size: 7px;
+  }
+
+  .theme-options-scroll {
+    grid-area: options;
+    max-height: 54dvh;
+  }
+
+  .theme-actions {
+    grid-area: actions;
+    margin-top: 0;
+  }
+
+  /* The colour step puts the folder preview beside the swatches. */
+  #createDeckModal.is-color-step #colorSelectStep.active {
+    display: grid;
+    grid-template-columns: minmax(150px, 0.85fr) minmax(0, 1.15fr);
+    grid-template-areas:
+      "head options"
+      "preview options"
+      "actions actions";
+    column-gap: clamp(16px, 3vw, 32px);
+    row-gap: 10px;
+    align-items: start;
+  }
+
+  #colorSelectStep .step-title {
+    grid-area: head;
+    margin-bottom: 0;
+  }
+
+  #colorSelectStep .step-description {
+    display: none;
+  }
+
+  #colorSelectStep .color-preview-sticky {
+    grid-area: preview;
+  }
+
+  #colorSelectStep .color-options-scroll {
+    grid-area: options;
+    min-height: 0;
+    max-height: none;
+    overflow: visible;
+  }
+
+  #colorSelectStep .color-step-actions {
+    grid-area: actions;
+  }
+
+  #colorSelectStep .color-preview-wrap {
+    padding-top: 0;
+  }
+
+  #colorSelectStep .folder-card--preview {
+    max-width: min(100%, 32dvh);
+  }
+
+  #colorSelectStep .folder-card--preview .folder-body {
+    min-height: 0;
+  }
+
+  /* At preview size the folder foot has no room for both labels. */
+  #colorSelectStep .folder-card--preview .folder-open {
+    display: none;
+  }
+}
+
+@media (max-height: 560px) {
+  .completion-overlay {
+    padding: 12px;
+  }
+
+  .completion-panel {
+    max-height: 100%;
+    padding: 16px 16px 14px;
+  }
+
+  .completion-mark {
+    display: none;
+  }
+
+  .completion-panel h2 {
+    margin-bottom: 3px;
+    font-size: 19px;
+  }
+
+  .completion-panel p {
+    margin-bottom: 12px;
+    font-size: 12px;
+  }
+
+  .completion-actions {
+    gap: 6px;
+  }
+
+  .completion-actions .btn {
+    padding: 9px;
+    font-size: 12px;
+  }
+}

@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.21.5" src="https://img.shields.io/badge/version-1.21.5-C9846F?style=for-the-badge" />
+  <img alt="Version 1.21.6" src="https://img.shields.io/badge/version-1.21.6-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.21.5.apk` from the latest release.
+1. Download `AnoNga-1.21.6.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -325,6 +325,14 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.21.6** - AnoNga now lays out properly beyond the phone it was designed on.
+On tablets and desktop windows the content keeps a comfortable measure and the
+folder grid grows to three columns instead of stretching two folders across the
+screen. A phone held sideways puts the card and its controls side by side, the
+theme sheet puts its swatches beside a smaller preview, the colour step does the
+same for the folder preview, and the completion panel stays fully visible. No
+storage keys, colours, or saved decks change in this release.
 
 **v1.21.5** - The card now wears the colour of its folder. Every deck - built-in,
 generated, imported or hand-made - plays with exactly the colour you picked. The
