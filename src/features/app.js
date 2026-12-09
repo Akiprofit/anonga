@@ -1508,11 +1508,11 @@ function showConfirmModal({ title, description, warning, confirmText, cancelText
     if (iconEl) {
       if (isDanger) {
         iconEl.innerHTML = '<span class="icon-wrapper" data-icon="trash"></span>';
-        iconEl.style.background = 'rgba(184, 87, 122, 0.12)';
+        iconEl.style.background = 'rgba(133, 75, 85, 0.12)';
         iconEl.style.color = 'var(--accent-rose)';
       } else {
         iconEl.innerHTML = '<span class="icon-wrapper" data-icon="info"></span>';
-        iconEl.style.background = 'rgba(25, 61, 58, 0.1)';
+        iconEl.style.background = 'rgba(64, 91, 72, 0.1)';
         iconEl.style.color = 'var(--primary-dark)';
       }
     }
@@ -1642,13 +1642,13 @@ function showAlertModal({ title, message, type = 'info' }) {
         info: 'ℹ'
       };
       iconEl.textContent = icons[type] || 'ℹ';
-      iconEl.style.background = type === 'error' ? 'rgba(184, 87, 122, 0.12)' :
-        type === 'success' ? 'rgba(45, 106, 79, 0.12)' :
-        type === 'warning' ? 'rgba(183, 121, 31, 0.12)' :
-        'rgba(25, 61, 58, 0.1)';
+      iconEl.style.background = type === 'error' ? 'rgba(133, 75, 85, 0.12)' :
+        type === 'success' ? 'rgba(64, 91, 72, 0.12)' :
+        type === 'warning' ? 'rgba(96, 52, 62, 0.12)' :
+        'rgba(64, 91, 72, 0.1)';
       iconEl.style.color = type === 'error' ? 'var(--accent-rose)' :
-        type === 'success' ? '#2d6a4f' :
-        type === 'warning' ? '#b7791f' :
+        type === 'success' ? '#405b48' :
+        type === 'warning' ? '#60343e' :
         'var(--primary-dark)';
     }
 
@@ -2644,7 +2644,7 @@ function applyAppearance() {
 
   root.dataset.appearance = appearance;
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute('content', appearance === 'dark' ? '#141210' : '#193d3a');
+  if (meta) meta.setAttribute('content', appearance === 'dark' ? '#17231f' : '#263d32');
   refreshFolderSurfaces();
   if (folderColorTargetId) syncFolderColorControls();
 }
@@ -4445,7 +4445,7 @@ function buildConfetti() {
   const container = document.getElementById('completionConfetti');
   if (!container) return;
 
-  const colors = ['#d4a574', '#c97777', '#2f7d6d', '#a78bda', '#ef8a3c'];
+  const colors = ['#a8b99c', '#b47a7d', '#718b70', '#e4ebdd', '#854b55'];
   const pieces = 18;
   let html = '';
 
