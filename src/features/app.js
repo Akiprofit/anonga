@@ -358,12 +358,51 @@ function saveSessionProgress() {
       delete map[key];
     }
   });
+  // Store the card's place in the deck itself (not in the shuffled order), so a
+  // later shuffle or an edited deck can still find the same card. The question
+  // id is the primary key; the index is the fallback when cards were replaced.
+  const sourceIndex = sessionOrder[sessionPosition];
   map[currentDeck.id] = {
     questionId: question && question.id ? question.id : '',
-    position: sessionPosition,
+    position: Number.isInteger(sourceIndex) ? sourceIndex : 0,
+    order: sessionPosition,
+    total: currentDeckQuestions.length,
     updatedAt: Date.now(),
   };
   writeSessionProgressMap(map);
+}
+
+// Where a deck should reopen: the saved question id wins because it survives
+// shuffling, editing and reordering; the saved index is the fallback. Anything
+// invalid settles on a card that still exists.
+function resolveResumeOrderIndex(saved, questions, order) {
+  if (!saved || !Array.isArray(questions) || !questions.length) return 0;
+  const orderIndexOf = (sourceIndex) => {
+    const at = order.indexOf(sourceIndex);
+    return at >= 0 ? at : -1;
+  };
+
+  if (saved.questionId) {
+    const sourceIndex = questions.findIndex((question) => question && question.id === saved.questionId);
+    if (sourceIndex >= 0) {
+      const at = orderIndexOf(sourceIndex);
+      if (at >= 0) return at;
+    }
+  }
+
+  const savedPosition = Number(saved.position);
+  if (Number.isInteger(savedPosition) && savedPosition >= 0) {
+    const at = orderIndexOf(savedPosition);
+    if (at >= 0) return at;
+    // The deck shrank or was reordered: settle on the nearest card that exists.
+    const clampedAt = orderIndexOf(Math.min(savedPosition, questions.length - 1));
+    if (clampedAt >= 0) return clampedAt;
+  }
+
+  const savedOrder = Number(saved.order);
+  if (Number.isInteger(savedOrder) && savedOrder >= 0 && savedOrder < order.length) return savedOrder;
+
+  return 0;
 }
 
 function clearSessionProgress(deckId) {
@@ -737,6 +776,7 @@ export async function initApp() {
     // Automatic backup: keep the shared-storage copy current, and tell the
     // user when a fresh install restored it.
     await setupAutoBackupListeners();
+    setupSessionProgressPersistence();
     showAutoRestoreNotice();
     scheduleAutoBackup();
     window.setTimeout(maybePromptStorageAccess, 500);
@@ -1378,6 +1418,7 @@ function goToDestination(name, options = {}) {
   // Destinations live in the home shell. Opening one from a play session
   // leaves the session cleanly instead of stacking a page behind it.
   const playScreen = document.getElementById('playScreen');
+  if (playScreen && playScreen.classList.contains('active')) saveSessionProgress();
   if (playScreen) playScreen.classList.remove('active');
   const homeScreen = document.getElementById('homeScreen');
   if (homeScreen) homeScreen.classList.add('active');
@@ -1985,6 +2026,28 @@ async function maybePromptStorageAccess() {
   });
 
   if (confirmed) await requestStorageAccess();
+}
+
+// The last-viewed card has to outlive more than a BACK press: the app can be
+// backgrounded, refreshed or killed from the recents list. Each of those
+// moments flushes the card that is already on screen.
+function setupSessionProgressPersistence() {
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') saveSessionProgress();
+  });
+  window.addEventListener('pagehide', () => saveSessionProgress());
+  window.addEventListener('beforeunload', () => saveSessionProgress());
+
+  if (!isNativePlatform()) return;
+  try {
+    CapacitorApp.addListener('appStateChange', ({ isActive }) => {
+      if (!isActive) saveSessionProgress();
+    }).catch((error) => {
+      console.warn('Could not attach progress listener:', error);
+    });
+  } catch (error) {
+    console.warn('Could not attach progress listener:', error);
+  }
 }
 
 async function setupAutoBackupListeners() {
@@ -3852,7 +3915,6 @@ function startDeckSession(deck, options = {}) {
 
     sessionPosition = 0;
     let resumedFromSaved = false;
-    const resumeOnOpen = readSettingFlag(RESUME_ON_OPEN_KEY, true);
     if (options.startQuestionId) {
       const sourceIndex = currentDeckQuestions.findIndex(
         (question) => question && question.id === options.startQuestionId,
@@ -3861,21 +3923,14 @@ function startDeckSession(deck, options = {}) {
         const orderIndex = sessionOrder.indexOf(sourceIndex);
         if (orderIndex >= 0) sessionPosition = orderIndex;
       }
-    } else if (!options.fresh && resumeOnOpen && deck.id && !deck.isMix) {
+    } else if (!options.fresh && deck.id && !deck.isMix) {
+      // Every deck keeps its own last-viewed card. Nothing here clears it:
+      // reopening a deck always resumes, and only a deleted deck drops its spot.
       const saved = readSessionProgressMap()[deck.id];
-      if (saved) {
-        const byQuestionId = saved.questionId
-          ? currentDeckQuestions.findIndex((question) => question && question.id === saved.questionId)
-          : -1;
-        const savedPosition = Number(saved.position);
-        let target = byQuestionId >= 0
-          ? sessionOrder.indexOf(byQuestionId)
-          : (Number.isInteger(savedPosition) ? savedPosition : 0);
-        if (!Number.isInteger(target) || target < 0 || target >= currentDeckQuestions.length) target = 0;
-        if (target > 0) {
-          sessionPosition = target;
-          resumedFromSaved = true;
-        }
+      const target = resolveResumeOrderIndex(saved, currentDeckQuestions, sessionOrder);
+      if (target > 0) {
+        sessionPosition = target;
+        resumedFromSaved = true;
       }
     }
     isFlipped = false;
@@ -3918,6 +3973,8 @@ function showPlayScreen() {
 }
 
 function goBack() {
+  // Leaving the deck is the moment the card on screen becomes "where I stopped".
+  saveSessionProgress();
   resetCardMotion();
   hideCompletion(true);
   isComplete = false;
