@@ -139,6 +139,7 @@ let highlightDeckId = null;
 let highlightDeckKind = '';
 let appearanceSwitchTimer = null;
 let appearanceSwitched = false;
+let glassNavSwitchTimer = null;
 let homeSettledTimer = null;
 let decksSettledTimer = null;
 let homeEntrancePlayed = false;
@@ -187,8 +188,9 @@ const SESSION_PROGRESS_KEY = 'anonga_session_progress';
 const APPEARANCE_KEY = 'anonga_appearance';
 const SHUFFLE_ON_OPEN_KEY = 'anonga_shuffle_on_open';
 const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
+const GLASS_NAV_KEY = 'anonga_glass_nav';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.21.9';
+const APP_VERSION = '1.21.14';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -722,6 +724,7 @@ export async function initApp() {
     initStorage();
     currentLanguage = getLanguage() || 'en';
     applyAppearance();
+    applyGlassNav();
     if (appearanceMedia && typeof appearanceMedia.addEventListener === 'function') {
       appearanceMedia.addEventListener('change', () => {
         if (readAppearancePreference() === 'system') applyAppearance();
@@ -947,6 +950,18 @@ function setupEventListeners() {
       // Off and back on again means "start over": drop the bookmarks so the
       // next deck opens on card 1 rather than an old position.
       clearAllSessionProgress();
+    });
+  }
+
+  const glassNavToggle = document.getElementById('glassNavToggle');
+  if (glassNavToggle) {
+    glassNavToggle.addEventListener('change', () => {
+      if (!writeSetting(GLASS_NAV_KEY, glassNavToggle.checked)) {
+        glassNavToggle.checked = !glassNavToggle.checked;
+        notifySaveFailure();
+        return;
+      }
+      applyGlassNav({ animate: true });
     });
   }
 
@@ -2750,6 +2765,26 @@ function applyAppearance() {
   if (folderColorTargetId) syncFolderColorControls();
 }
 
+// Liquid Glass is a navigation-only skin layered over the current appearance.
+// It is a class on the root so the bottom bar and the Back keys can read one
+// switch, while the deck, card and folder palettes stay exactly as they are.
+function applyGlassNav({ animate = false } = {}) {
+  const root = document.documentElement;
+  const enabled = readSettingFlag(GLASS_NAV_KEY, false);
+
+  if (animate && !prefersReducedMotion()) {
+    // The transition lives on this helper class, so a launch paints the chosen
+    // style straight away and only a live switch crossfades.
+    root.classList.add('is-nav-theme-changing');
+    window.clearTimeout(glassNavSwitchTimer);
+    glassNavSwitchTimer = window.setTimeout(() => {
+      root.classList.remove('is-nav-theme-changing');
+    }, 380);
+  }
+
+  root.classList.toggle('is-glass-nav', enabled);
+}
+
 function updateSettingsControls() {
   const appearance = readAppearancePreference();
   document.querySelectorAll('#appearanceGroup [data-appearance]').forEach((button) => {
@@ -2763,6 +2798,9 @@ function updateSettingsControls() {
 
   const resumeToggle = document.getElementById('resumePromptToggle');
   if (resumeToggle) resumeToggle.checked = readSettingFlag(RESUME_ON_OPEN_KEY, true);
+
+  const glassToggle = document.getElementById('glassNavToggle');
+  if (glassToggle) glassToggle.checked = readSettingFlag(GLASS_NAV_KEY, false);
 
   const versionEl = document.getElementById('settingsVersion');
   if (versionEl) versionEl.textContent = APP_VERSION;

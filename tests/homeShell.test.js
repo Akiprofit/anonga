@@ -193,6 +193,7 @@ describe('home shell', () => {
   it('keeps preferences and data controls on the Settings page', () => {
     for (const id of [
       'appearanceGroup',
+      'glassNavToggle',
       'shuffleOnOpenToggle',
       'resumePromptToggle',
       'backupDataBtn',

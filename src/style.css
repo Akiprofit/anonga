@@ -8137,3 +8137,138 @@ html.is-appearance-switching .bottom-nav-btn {
     transition: none !important;
   }
 }
+
+/* ----------------------------------------------------------------------------
+   Liquid Glass navigation (opt-in)
+   ----------------------------------------------------------------------------
+   A navigation-only skin drawn from its own --glass-* tokens. The deck, card
+   theme and folder palettes never read them, so with the option off every rule
+   below is inert and the original bar, icons and labels are untouched. */
+
+:root {
+  --glass-panel-top: rgba(255, 255, 255, 0.78);
+  --glass-panel-bottom: rgba(255, 255, 255, 0.62);
+  --glass-edge: rgba(255, 255, 255, 0.8);
+  --glass-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.95), inset 0 -1px 0 rgba(255, 255, 255, 0.38);
+  --glass-shadow: 0 18px 34px -22px rgba(31, 42, 36, 0.5), 0 2px 6px rgba(31, 42, 36, 0.1);
+  --glass-reflection: rgba(255, 255, 255, 0.42);
+  --glass-ink: #1e3a30;
+  --glass-orb-top: rgba(255, 255, 255, 0.96);
+  --glass-orb-bottom: rgba(255, 255, 255, 0.66);
+  --glass-orb-edge: rgba(255, 255, 255, 0.92);
+  --glass-orb-ink: #263d32;
+  --glass-key-top: rgba(255, 255, 255, 0.7);
+  --glass-key-bottom: rgba(255, 255, 255, 0.38);
+  --glass-key-edge: rgba(255, 255, 255, 0.82);
+  --glass-blur: 22px;
+}
+
+html[data-appearance="dark"] {
+  --glass-panel-top: rgba(52, 68, 60, 0.76);
+  --glass-panel-bottom: rgba(18, 29, 25, 0.7);
+  --glass-edge: rgba(255, 255, 255, 0.16);
+  --glass-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.18), inset 0 -1px 0 rgba(0, 0, 0, 0.32);
+  --glass-shadow: 0 20px 38px -24px rgba(0, 0, 0, 0.9), 0 2px 8px rgba(0, 0, 0, 0.45);
+  --glass-reflection: rgba(255, 255, 255, 0.1);
+  --glass-ink: #f3efe5;
+  --glass-orb-top: rgba(243, 239, 229, 0.26);
+  --glass-orb-bottom: rgba(243, 239, 229, 0.1);
+  --glass-orb-edge: rgba(255, 255, 255, 0.3);
+  --glass-orb-ink: #f3efe5;
+  --glass-key-top: rgba(255, 255, 255, 0.15);
+  --glass-key-bottom: rgba(255, 255, 255, 0.06);
+  --glass-key-edge: rgba(255, 255, 255, 0.22);
+}
+
+/* The frosted body sits on the pseudo-element because backdrop-filter needs a
+   normal box; the notched SVG silhouette fades out while the glass is on. */
+html.is-glass-nav .bottom-nav::before {
+  background: linear-gradient(158deg, var(--glass-panel-top) 0%, var(--glass-panel-bottom) 100%);
+  border: 1px solid var(--glass-edge);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(170%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(170%);
+  box-shadow: var(--glass-shadow), var(--glass-sheen);
+}
+
+html.is-glass-nav .nav-shape {
+  opacity: 0;
+}
+
+/* Soft light caught along the top edge, like a highlight rolling over glass. */
+html.is-glass-nav .bottom-nav::after {
+  content: '';
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  right: 1px;
+  height: 46%;
+  z-index: 0;
+  border-radius: 23px 23px 60% 60% / 23px 23px 100% 100%;
+  background: linear-gradient(180deg, var(--glass-reflection), rgba(255, 255, 255, 0));
+  pointer-events: none;
+}
+
+/* Sub-page navigation controls (the Back link on Deck Info and Add) become a
+   small glass key. The pill is painted behind the label, so the label keeps
+   its exact place and the page never shifts. The play-screen Back key is left
+   alone on purpose: it sits on the deck's own colour, which belongs to the
+   card theme this option must not change. */
+html.is-glass-nav .page-back-link {
+  position: relative;
+  isolation: isolate;
+}
+
+html.is-glass-nav .page-back-link::before {
+  content: '';
+  position: absolute;
+  inset: -3px -10px;
+  z-index: -1;
+  border-radius: 999px;
+  border: 1px solid var(--glass-key-edge);
+  background: linear-gradient(158deg, var(--glass-key-top), var(--glass-key-bottom));
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  backdrop-filter: blur(14px) saturate(160%);
+  box-shadow: 0 8px 18px -12px rgba(23, 31, 27, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  pointer-events: none;
+}
+
+/* Text and icons keep their positions; only their colour is retuned for the
+   translucent surface. */
+html.is-glass-nav .bottom-nav-btn,
+html.is-glass-nav .bottom-nav-btn .nav-icon,
+html.is-glass-nav .bottom-nav-btn .nav-label {
+  color: var(--glass-ink);
+}
+
+html.is-glass-nav .bottom-nav-btn .nav-icon {
+  opacity: 0.78;
+}
+
+html.is-glass-nav .bottom-nav-btn.is-active .nav-label {
+  color: var(--glass-ink);
+}
+
+html.is-glass-nav .nav-bubble {
+  background: linear-gradient(160deg, var(--glass-orb-top), var(--glass-orb-bottom));
+  border: 1px solid var(--glass-orb-edge);
+  box-shadow: 0 12px 24px -12px rgba(20, 30, 25, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  -webkit-backdrop-filter: blur(10px) saturate(150%);
+  backdrop-filter: blur(10px) saturate(150%);
+}
+
+html.is-glass-nav .nav-bubble-icon {
+  color: var(--glass-orb-ink);
+}
+
+/* Only a live switch animates; the launch paint is immediate. */
+html.is-nav-theme-changing .bottom-nav::before,
+html.is-nav-theme-changing .bottom-nav::after,
+html.is-nav-theme-changing .nav-shape,
+html.is-nav-theme-changing .nav-bubble,
+html.is-nav-theme-changing .page-back-link::before {
+  transition:
+    background 340ms ease,
+    border-color 340ms ease,
+    box-shadow 340ms ease,
+    opacity 340ms ease;
+}
