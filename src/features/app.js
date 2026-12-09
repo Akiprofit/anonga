@@ -124,6 +124,30 @@ let dragOffset = 0;
 let dragOffsetY = 0;
 let isDragging = false;
 
+// ---- Motion state -----------------------------------------------------------
+// Small, explicit pieces of state so transitions can be cancelled cleanly and
+// double taps never stack two animations on top of each other.
+let creationStepTimer = null;
+let deckExpandOrigin = null;
+let lastCounterLabel = null;
+let highlightDeckId = null;
+let highlightDeckKind = '';
+let appearanceSwitchTimer = null;
+let appearanceSwitched = false;
+let homeSettledTimer = null;
+let decksSettledTimer = null;
+let homeEntrancePlayed = false;
+let decksEntrancePlayed = false;
+
+const CREATION_STEP_ORDER = [
+  'creationChoiceStep',
+  'manualAddStep',
+  'csvImportStep',
+  'deckDetailsStep',
+  'colorSelectStep',
+];
+const CREATION_STEP_MS = 280;
+
 // Capacitor App plugin (native Android/iOS back button). Loaded lazily so the
 // web build keeps working even if the plugin is unavailable.
 let nativeAppPlugin = null;
@@ -440,18 +464,82 @@ function setupCategoryPills(groupId, hiddenId) {
   });
 }
 
-function showCreationStep(stepId) {
-  document.querySelectorAll('#createDeckModal .creation-step').forEach((step) => {
-    step.classList.toggle('active', step.id === stepId);
-  });
-  const page = document.getElementById('createDeckModal');
-  if (page) {
-    // The colour step owns the whole screen: the page intro is about choosing a
-    // starting point, so it only adds noise (and height) once we are far past it.
-    page.classList.toggle('is-color-step', stepId === 'colorSelectStep');
-    if (page.classList.contains('active')) page.scrollTop = 0;
+function finishCreationStepTransition() {
+  if (creationStepTimer !== null) {
+    window.clearTimeout(creationStepTimer);
+    creationStepTimer = null;
   }
+  document.querySelectorAll('#createDeckModal .creation-step').forEach((step) => {
+    if (step.classList.contains('is-step-leaving')) step.classList.remove('active');
+    step.classList.remove('is-step-entering', 'is-step-leaving', 'is-step-forward', 'is-step-backward');
+    step.style.removeProperty('top');
+    step.style.removeProperty('left');
+    step.style.removeProperty('right');
+    step.style.removeProperty('bottom');
+    step.style.removeProperty('width');
+  });
 }
+
+function showCreationStep(stepId) {
+  const steps = Array.from(document.querySelectorAll('#createDeckModal .creation-step'));
+  const next = steps.find((step) => step.id === stepId);
+  if (!next) return;
+
+  // A second tap during a slide replaces the running slide instead of
+  // queueing another one. The newest step always wins.
+  const wasAnimating = creationStepTimer !== null;
+  if (wasAnimating) finishCreationStepTransition();
+
+  const page = document.getElementById('createDeckModal');
+  const current = steps.find(
+    (step) => step.classList.contains('active') && step !== next && !step.classList.contains('is-step-leaving'),
+  ) || null;
+
+  page?.classList.toggle('is-color-step', stepId === 'colorSelectStep');
+
+  if (!current || prefersReducedMotion()) {
+    steps.forEach((step) => {
+      step.classList.remove('is-step-entering', 'is-step-leaving', 'is-step-forward', 'is-step-backward');
+      step.style.removeProperty('top');
+      step.style.removeProperty('left');
+      step.style.removeProperty('right');
+      step.style.removeProperty('bottom');
+      step.style.removeProperty('width');
+      step.classList.toggle('active', step === next);
+    });
+    if (page && page.classList.contains('active')) page.scrollTop = 0;
+    return;
+  }
+
+  const fromIndex = CREATION_STEP_ORDER.indexOf(current.id);
+  const toIndex = CREATION_STEP_ORDER.indexOf(stepId);
+  const forward = fromIndex < 0 || toIndex < 0 ? true : toIndex >= fromIndex;
+
+  // Outgoing step keeps its place for the length of the slide so the two
+  // panes cross without the page collapsing to one height mid-motion. Its
+  // flow position is captured first: removing it from flow would otherwise
+  // snap it to the top of the page, above the heading.
+  const originTop = current.offsetTop;
+  const originLeft = current.offsetLeft;
+  const originWidth = current.offsetWidth;
+  current.classList.add('is-step-leaving', forward ? 'is-step-forward' : 'is-step-backward');
+  current.style.top = `${originTop}px`;
+  current.style.left = `${originLeft}px`;
+  current.style.right = 'auto';
+  current.style.bottom = 'auto';
+  current.style.width = `${originWidth}px`;
+  next.classList.remove('is-step-leaving', 'is-step-backward', 'is-step-forward');
+  next.classList.add('active', 'is-step-entering', forward ? 'is-step-forward' : 'is-step-backward');
+
+  if (page && page.classList.contains('active')) page.scrollTop = 0;
+
+  creationStepTimer = window.setTimeout(() => {
+    creationStepTimer = null;
+    finishCreationStepTransition();
+    steps.forEach((step) => step.classList.toggle('active', step === next));
+  }, CREATION_STEP_MS);
+}
+
 
 // Clears every piece of transient creation state. Called when the modal opens
 // and whenever it closes, so a cancelled import can never leak into a new deck.
@@ -1156,7 +1244,7 @@ const DESTINATION_PAGES = {
 // side the page content should enter from.
 const NAV_DESTINATIONS = ['home', 'decks', 'add', 'saved', 'settings'];
 const SUB_PAGES = new Set(['generateDeckModal', 'deckInfoModal']);
-const PAGE_TRANSITION_MS = 380;
+const PAGE_TRANSITION_MS = 320;
 let pageTransitionTimer = null;
 let leavingPage = null;
 
@@ -2271,10 +2359,23 @@ window.confirm = function(message) {
 
 window.deleteDeck = deleteDeck;
 
+function visibleDeckCard(deckId) {
+  return Array.from(document.querySelectorAll('.folder-card[data-deck-id]'))
+    .find((card) => card.dataset.deckId === deckId && card.getClientRects().length > 0) || null;
+}
+
+function animateDeckRemoval(deckId) {
+  if (prefersReducedMotion()) return Promise.resolve();
+  const card = visibleDeckCard(deckId);
+  if (!card) return Promise.resolve();
+  card.classList.add('is-deleting');
+  card.style.pointerEvents = 'none';
+  return new Promise((resolve) => window.setTimeout(resolve, 260));
+}
+
 async function deleteDeck(deckId) {
   const deck = allDecks.find((item) => item.id === deckId);
   if (!deck) return;
-
   if (deck.isDefault) {
     showAlertModal({ title: 'Cannot Delete', message: 'Default decks cannot be deleted.', type: 'warning' });
     return;
@@ -2290,6 +2391,9 @@ async function deleteDeck(deckId) {
   });
 
   if (!confirmed) return;
+
+  // Let the folder itself leave the screen before the data disappears.
+  await animateDeckRemoval(deckId);
 
   const deletedIndex = allDecks.findIndex((item) => item.id === deckId);
   const wasImported = Boolean(deck.isImported || String(deck.id).startsWith('imported_'));
@@ -2520,7 +2624,20 @@ function resolvedAppearance() {
 // so it is not part of the backup.
 function applyAppearance() {
   const appearance = resolvedAppearance();
-  document.documentElement.dataset.appearance = appearance;
+  const root = document.documentElement;
+
+  // Crossfade the token swap after the first paint. On launch there is nothing
+  // to fade from, so the first application stays instant and flicker-free.
+  if (appearanceSwitched && !prefersReducedMotion()) {
+    root.classList.add('is-appearance-switching');
+    window.clearTimeout(appearanceSwitchTimer);
+    appearanceSwitchTimer = window.setTimeout(() => {
+      root.classList.remove('is-appearance-switching');
+    }, 320);
+  }
+  appearanceSwitched = true;
+
+  root.dataset.appearance = appearance;
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.setAttribute('content', appearance === 'dark' ? '#141210' : '#193d3a');
   refreshFolderSurfaces();
@@ -2671,8 +2788,12 @@ function renderFolderCard(deck, idx) {
   const tabOffset = FOLDER_TAB_OFFSETS[idx % FOLDER_TAB_OFFSETS.length];
   const description = deck.description || 'A collection of questions.';
   const icon = folderIconFor(deck);
+  const highlightClass = deck.id === highlightDeckId
+    ? (highlightDeckKind === 'updated' ? ' is-updated' : ' is-created')
+    : '';
+  if (deck.id === highlightDeckId) highlightDeckId = null;
   return `
-    <div class="folder-card" data-deck-id="${escapeHtml(deck.id)}" data-folder-id="${escapeHtml(deck.id)}"
+    <div class="folder-card${highlightClass}" data-deck-id="${escapeHtml(deck.id)}" data-folder-id="${escapeHtml(deck.id)}"
          role="button" tabindex="0"
          aria-label="Open ${escapeHtml(deck.name)}, ${questionCountLabel(count)}"
          style="${folderInlineStyle(deck.id)}; --tab-w: ${tabWidth}%; --tab-x: ${tabOffset}px; --i: ${idx};">
@@ -2701,7 +2822,7 @@ function bindFolderCards(container) {
   container.querySelectorAll('.folder-card').forEach((card) => {
     const open = () => {
       const deck = allDecks.find((item) => item.id === card.dataset.deckId);
-      if (deck) startDeckSession(deck);
+      if (deck) startDeckSession(deck, { origin: captureDeckOrigin(card) });
     };
     card.addEventListener('click', open);
     card.addEventListener('keydown', (event) => {
@@ -3027,7 +3148,7 @@ function renderFeaturedCard() {
   if (!card) return;
   const open = () => {
     const target = allDecks.find((item) => item.id === card.dataset.deckId);
-    if (target) startDeckSession(target);
+    if (target) startDeckSession(target, { origin: captureDeckOrigin(card) });
   };
   card.addEventListener('click', open);
   card.addEventListener('keydown', (event) => {
@@ -3042,6 +3163,11 @@ function renderHomeDeckPreview() {
   const preview = document.getElementById('homeDeckPreview');
   if (!preview) return;
 
+  // Entrance motion belongs to the first paint only. Returning to Home later
+  // must not replay it for every folder.
+  const homeTab = document.getElementById('homeTab');
+  if (homeEntrancePlayed && homeTab) homeTab.classList.add('is-settled');
+
   // Every deck stays reachable from Home. Generated and saved decks come first
   // so a deck made in the Add flow is visible without opening My Decks.
   const decks = orderHomeDecks(getVisibleDecks('all'));
@@ -3050,6 +3176,12 @@ function renderHomeDeckPreview() {
     : '<p class="home-empty">Your first deck will appear here.</p>';
   renderAllIcons();
   bindFolderCards(preview);
+
+  if (!homeEntrancePlayed) {
+    homeEntrancePlayed = true;
+    window.clearTimeout(homeSettledTimer);
+    homeSettledTimer = window.setTimeout(() => homeTab?.classList.add('is-settled'), 700);
+  }
 }
 
 function renderDecksList() {
@@ -3062,6 +3194,9 @@ function renderDecksList() {
   const visibleDecks = getVisibleDecks(currentCollection);
   const html = visibleDecks.map((deck, idx) => renderFolderCard(deck, idx)).join('');
 
+  const decksTab = document.getElementById('decksTab');
+  if (decksEntrancePlayed && decksTab) decksTab.classList.add('is-settled');
+
   list.innerHTML = html || `
     <div class="decks-empty">
       <span class="decks-empty-icon icon-wrapper" data-icon="folder"></span>
@@ -3072,6 +3207,12 @@ function renderDecksList() {
   `;
   renderAllIcons();
   bindFolderCards(list);
+
+  if (!decksEntrancePlayed) {
+    decksEntrancePlayed = true;
+    window.clearTimeout(decksSettledTimer);
+    decksSettledTimer = window.setTimeout(() => decksTab?.classList.add('is-settled'), 700);
+  }
 
   const emptyCreate = list.querySelector('[data-create-deck]');
   if (emptyCreate) emptyCreate.addEventListener('click', openCreateDeckModal);
@@ -3373,8 +3514,167 @@ function shuffleArray(list) {
   return result;
 }
 
+// ---- Folder expands into the collection ------------------------------------
+// A single solid overlay grows from the folder the user tapped to the full
+// screen while the play surface fades in beneath it. Only transform/opacity
+// animate, so the effect stays cheap on Android. Closing plays it in reverse.
+
+// A folder created or edited can land below the fold. Bring the one that just
+// animated into view so the highlight is actually seen.
+function revealHighlightedFolder() {
+  const card = document.querySelector('.folder-card.is-created, .folder-card.is-updated');
+  if (!card || !card.isConnected) return;
+  const nav = document.querySelector('.bottom-nav');
+  const limit = window.innerHeight - (nav ? nav.offsetHeight : 0);
+  const rect = card.getBoundingClientRect();
+  if (rect.top >= 0 && rect.bottom <= limit) return;
+  card.scrollIntoView({
+    block: 'center',
+    behavior: prefersReducedMotion() ? 'auto' : 'smooth',
+  });
+}
+
+function captureDeckOrigin(element) {
+  if (!element || prefersReducedMotion()) return null;
+  const rect = element.getBoundingClientRect();
+  if (!rect.width || !rect.height) return null;
+  const body = element.querySelector('.folder-body') || element;
+  const style = getComputedStyle(body);
+  const accent = getComputedStyle(element).getPropertyValue('--featured-accent').trim();
+  const bodyFill = style.backgroundColor;
+  const hasBodyFill = Boolean(bodyFill) && bodyFill !== 'rgba(0, 0, 0, 0)' && bodyFill !== 'transparent';
+  // The featured card is cream, not a folder, so its deck colour is the accent
+  // stripe. Using that keeps the plane the same colour as the collection it opens.
+  const isFeatured = element.classList.contains('featured-card');
+  const fill = isFeatured && accent
+    ? accent
+    : (hasBodyFill ? bodyFill : (accent || '#c9846f'));
+  return {
+    x: rect.left,
+    y: rect.top,
+    width: rect.width,
+    height: rect.height,
+    radius: style.borderTopLeftRadius || '16px',
+    fill,
+  };
+}
+
+function makeDeckExpandOverlay(origin) {
+  const overlay = document.createElement('div');
+  overlay.className = 'deck-expand-overlay';
+  overlay.setAttribute('aria-hidden', 'true');
+  overlay.style.backgroundColor = origin.fill;
+  document.body.appendChild(overlay);
+  return overlay;
+}
+
+// The play surface itself paints the same colour as the folder, so the collection
+// is only worth showing once the plane has covered the screen. Fading its direct
+// children in during the plane's dissolve reads as the folder becoming the deck.
+function deckRevealTargets() {
+  const screen = document.getElementById('playScreen');
+  if (!screen) return [];
+  return Array.from(screen.children).filter((child) => child.nodeType === 1);
+}
+
+function runDeckExpand(origin) {
+  if (!origin || prefersReducedMotion()) return;
+  const overlay = makeDeckExpandOverlay(origin);
+  const scaleX = origin.width / window.innerWidth;
+  const scaleY = origin.height / window.innerHeight;
+  const duration = 420;
+  const revealAt = 240;
+
+  deckRevealTargets().forEach((target) => {
+    target.animate(
+      [{ opacity: 0 }, { opacity: 1 }],
+      {
+        duration: duration - revealAt,
+        delay: revealAt,
+        easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+        fill: 'backwards',
+      },
+    );
+  });
+
+  const animation = overlay.animate(
+    [
+      {
+        transform: `translate3d(${origin.x}px, ${origin.y}px, 0) scale(${scaleX}, ${scaleY})`,
+        borderRadius: origin.radius,
+        opacity: 1,
+      },
+      {
+        transform: 'translate3d(0, 0, 0) scale(1, 1)',
+        borderRadius: '0px',
+        opacity: 1,
+        offset: 0.57,
+      },
+      {
+        transform: 'translate3d(0, 0, 0) scale(1, 1)',
+        borderRadius: '0px',
+        opacity: 0,
+      },
+    ],
+    { duration, easing: 'cubic-bezier(0.32, 0.72, 0, 1)', fill: 'forwards' },
+  );
+
+  animation.addEventListener('finish', () => overlay.remove(), { once: true });
+  animation.addEventListener('cancel', () => overlay.remove(), { once: true });
+  window.setTimeout(() => overlay.remove(), duration + 120);
+}
+
+function runDeckCollapse() {
+  const origin = deckExpandOrigin;
+  if (!origin || prefersReducedMotion()) return;
+  const overlay = makeDeckExpandOverlay(origin);
+  const scaleX = origin.width / window.innerWidth;
+  const scaleY = origin.height / window.innerHeight;
+
+  const reveals = deckRevealTargets().map((target) => target.animate(
+    [{ opacity: 1 }, { opacity: 0 }],
+    { duration: 130, easing: 'ease-in', fill: 'forwards' },
+  ));
+
+  const animation = overlay.animate(
+    [
+      {
+        transform: 'translate3d(0, 0, 0) scale(1, 1)',
+        borderRadius: '0px',
+        opacity: 1,
+      },
+      {
+        transform: `translate3d(${origin.x}px, ${origin.y}px, 0) scale(${scaleX}, ${scaleY})`,
+        borderRadius: origin.radius,
+        opacity: 1,
+        offset: 0.82,
+      },
+      {
+        transform: `translate3d(${origin.x}px, ${origin.y}px, 0) scale(${scaleX}, ${scaleY})`,
+        borderRadius: origin.radius,
+        opacity: 0,
+      },
+    ],
+    { duration: 340, easing: 'cubic-bezier(0.32, 0.72, 0, 1)', fill: 'forwards' },
+  );
+
+  // The reveal animations hold the play surface hidden; release them once the
+  // plane has shrunk back into the folder so the next open starts clean.
+  const release = () => {
+    overlay.remove();
+    reveals.forEach((reveal) => reveal.cancel());
+  };
+  animation.addEventListener('finish', release, { once: true });
+  animation.addEventListener('cancel', release, { once: true });
+  window.setTimeout(release, 460);
+}
+
 function startDeckSession(deck, options = {}) {
   if (!deck) return;
+
+  // Remember where the folder sat so Back can collapse the collection back
+  // into the exact same place.
+  deckExpandOrigin = options.origin || null;
 
   // Remember the destination that launched the session so Back returns there.
   playOrigin = currentDestination;
@@ -3440,6 +3740,7 @@ function startDeckSession(deck, options = {}) {
   updateStack();
   updatePlayControls();
   playStageEntrance();
+  runDeckExpand(deckExpandOrigin);
 
   if (resumedFromSaved) {
     showToast(`Resumed at card ${sessionPosition + 1} of ${currentDeckQuestions.length}.`, 'info', 2500);
@@ -3458,6 +3759,8 @@ function goBack() {
   resetCardMotion();
   hideCompletion(true);
   isComplete = false;
+  runDeckCollapse();
+  deckExpandOrigin = null;
   document.getElementById('playScreen').classList.remove('active');
   document.getElementById('homeScreen').classList.add('active');
   goToDestination(playOrigin || 'home');
@@ -3540,6 +3843,19 @@ function scheduleCardTextFit() {
   requestAnimationFrame(() => fitCardQuestionText());
 }
 
+function pulseCardCounter(label) {
+  if (prefersReducedMotion() || label === lastCounterLabel) return;
+  lastCounterLabel = label;
+  ['cardCounter', 'cardBackCounter'].forEach((id) => {
+    const element = document.getElementById(id);
+    if (!element) return;
+    element.classList.remove('is-counting');
+    void element.offsetWidth;
+    element.classList.add('is-counting');
+    window.setTimeout(() => element.classList.remove('is-counting'), 280);
+  });
+}
+
 function renderCardContent() {
   const total = currentDeckQuestions.length;
   const question = getCurrentQuestion();
@@ -3583,6 +3899,7 @@ function renderCardContent() {
   setText('cardBackLabel', backLabel);
   setText('cardCounter', `${sessionPosition + 1} / ${total}`);
   setText('cardBackCounter', `${sessionPosition + 1} / ${total}`);
+  pulseCardCounter(`${sessionPosition + 1} / ${total}`);
   setText('cardLanguage', currentLanguage === 'en' ? 'EN' : 'TL');
   setText('cardBackDeck', currentDeck?.name || 'Deck');
 
@@ -3615,6 +3932,16 @@ function updateFavoriteButtonState() {
   if (label) label.textContent = isFavorited ? 'Saved' : 'Favorite';
 }
 
+function pulseFavoriteHeart(adding) {
+  const btn = document.getElementById('favoriteBtn');
+  if (!btn || prefersReducedMotion()) return;
+  const icon = btn.querySelector('.icon') || btn;
+  icon.classList.remove('is-heart-popping');
+  void icon.offsetWidth;
+  icon.classList.add('is-heart-popping');
+  window.setTimeout(() => icon.classList.remove('is-heart-popping'), 340);
+}
+
 function toggleFavorite() {
   const question = getCurrentQuestion();
   if (!question) return;
@@ -3627,6 +3954,7 @@ function toggleFavorite() {
   }
 
   updateFavoriteButtonState();
+  pulseFavoriteHeart(!isFavorited);
 }
 
 function updateDeckProgress() {
@@ -3726,33 +4054,9 @@ function toggleCardFlip() {
 function drawNextCard() {
   if (!getCurrentQuestion() || isAnimating || isShuffling || isComplete) return;
 
-  if (sessionPosition >= currentDeckQuestions.length - 1) {
-    showCompletion();
-    return;
-  }
-
-  isAnimating = true;
-  const card = document.getElementById('card');
-  const float = card ? card.querySelector('.card-float') : null;
-  if (float) float.classList.add('is-busy', 'is-drawing');
-
-  window.setTimeout(() => {
-    if (float) float.classList.remove('is-drawing');
-    sessionPosition += 1;
-    renderCardContent();
-    updateDeckProgress();
-    updateStack();
-
-    if (float) {
-      float.classList.add('is-drawn-in');
-      window.setTimeout(() => {
-        float.classList.remove('is-drawn-in', 'is-busy');
-        isAnimating = false;
-      }, motionMs(340));
-    } else {
-      isAnimating = false;
-    }
-  }, motionMs(240));
+  // Next always travels the same way: the card leaves to the left and the new
+  // one arrives from the right, whether it was swiped or tapped.
+  animateSwipe('left');
 }
 
 function shuffleDeck() {
@@ -3792,7 +4096,7 @@ function resetCardMotion() {
   card.style.transform = '';
   card.style.opacity = '';
   const float = card.querySelector('.card-float');
-  if (float) float.classList.remove('is-paused', 'is-drawing', 'is-drawn-in', 'is-busy');
+  if (float) float.classList.remove('is-paused', 'is-busy');
 }
 
 function springBack() {
@@ -4065,9 +4369,31 @@ function renderThemeGrid() {
   });
 }
 
+function snapshotPreviewTheme(card) {
+  if (!card || prefersReducedMotion()) return null;
+  if (!card.getClientRects().length) return null;
+  const snapshot = card.cloneNode(true);
+  snapshot.removeAttribute('id');
+  snapshot.removeAttribute('role');
+  snapshot.querySelectorAll('[id]').forEach((element) => element.removeAttribute('id'));
+  snapshot.classList.add('theme-preview-snapshot');
+  card.appendChild(snapshot);
+  return snapshot;
+}
+
+function fadePreviewSnapshot(snapshot) {
+  if (!snapshot) return;
+  window.requestAnimationFrame(() => snapshot.classList.add('is-fading'));
+  window.setTimeout(() => snapshot.remove(), 280);
+}
+
 function applyPreviewTheme(themeId) {
   const previewCard = document.getElementById('themePreviewCard');
   if (!previewCard) return;
+
+  // Keep the old colours as a fading layer so changing the palette reads as a
+  // crossfade rather than an instant repaint.
+  const snapshot = snapshotPreviewTheme(previewCard);
 
   // Start from a clean card so a property a named theme omits cannot keep the
   // folder-colour value.
@@ -4084,6 +4410,7 @@ function applyPreviewTheme(themeId) {
     const back = document.getElementById('themePreviewBack');
     if (front) front.style.color = palette['--c-ink'];
     if (back) back.style.color = palette['--c-back-ink'];
+    fadePreviewSnapshot(snapshot);
     return;
   }
 
@@ -4117,6 +4444,7 @@ function applyPreviewTheme(themeId) {
   const back = document.getElementById('themePreviewBack');
   if (front && values['--c-ink']) front.style.color = values['--c-ink'];
   if (back && values['--c-back-ink']) back.style.color = values['--c-back-ink'];
+  fadePreviewSnapshot(snapshot);
 }
 
 function openThemeModal() {
@@ -4586,6 +4914,8 @@ function createPendingCollection() {
       rememberFolderColor(deck.id, color);
 
       editingDeckId = null;
+      highlightDeckId = deck.id;
+      highlightDeckKind = 'updated';
       goToDestination('decks');
       renderFeaturedCard();
       renderHomeDeckPreview();
@@ -4593,6 +4923,7 @@ function createPendingCollection() {
       renderCollectionsTab();
       refreshFolderSurfaces();
       showToast(`Updated collection: "${name}".`, 'success');
+      window.setTimeout(revealHighlightedFolder, 380);
       return;
     }
 
@@ -4622,6 +4953,8 @@ function createPendingCollection() {
     }
 
     allDecks = nextDecks;
+    highlightDeckId = deckId;
+    highlightDeckKind = 'created';
     goToDestination('decks');
 
     showToast(`Created collection: "${name}" with ${newDeck.count} ${newDeck.count === 1 ? 'question' : 'questions'}.`, 'success');
@@ -4630,6 +4963,8 @@ function createPendingCollection() {
     // of leaving a deck that looks finished but has nothing to play.
     if (newDeck.count === 0) {
       window.setTimeout(() => window.viewDeckDetails(newDeck.id), 260);
+    } else {
+      window.setTimeout(revealHighlightedFolder, 380);
     }
   } finally {
     isCreatingCollection = false;

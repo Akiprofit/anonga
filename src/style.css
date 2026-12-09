@@ -1746,31 +1746,8 @@ body {
   animation: shuffleD 680ms cubic-bezier(0.34, 1.2, 0.4, 1) 150ms;
 }
 
-@keyframes drawOut {
-  to {
-    opacity: 0;
-    transform: translate3d(0, -12%, 18px) rotate(-2deg) scale(1.03);
-  }
-}
-
-@keyframes drawIn {
-  from {
-    opacity: 0;
-    transform: translate3d(0, 14%, -10px) rotate(1.5deg) scale(0.97);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-
-.card-float.is-drawing {
-  animation: drawOut 240ms ease-in forwards;
-}
-
-.card-float.is-drawn-in {
-  animation: drawIn 340ms cubic-bezier(0.22, 1.3, 0.36, 1);
-}
+/* Next-card motion is horizontal everywhere, so Draw and swipe share one
+   animation (see swipeOutLeft / swipeInRight below). */
 
 /* ----------------------------------------------------------------------------
    Swipe animations (outer .card layer)
@@ -7864,5 +7841,295 @@ html[data-appearance="dark"] .folder-swatch.is-active {
   .completion-actions .btn {
     padding: 9px;
     font-size: 12px;
+  }
+}
+
+/* ============================================================================
+   MOTION PASS
+   ----------------------------------------------------------------------------
+   One shared vocabulary for the screen slides, folder expand/collapse, wizard
+   steps, counters and small confirmations. Everything below animates only
+   transform, opacity and colour; no JS frame loops are added.
+   ============================================================================ */
+
+/* Screen panes: keep the distance full-width but shorten the beat so the
+   transition lands inside the 280-320ms window. */
+.app-page.is-entering,
+.app-page.is-leaving {
+  animation-duration: 320ms;
+  will-change: transform, opacity;
+}
+
+/* Backdrop fades while only the sheet travels, so the dim never appears to
+   slide up the screen with the panel. */
+.modal {
+  animation: modalBackdropIn 260ms ease-out both;
+}
+
+.modal-content {
+  animation: modalSheetIn 320ms cubic-bezier(0.32, 0.72, 0, 1) both;
+}
+
+@keyframes modalBackdropIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes modalSheetIn {
+  from {
+    opacity: 0.65;
+    transform: translate3d(0, 42px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Theme preview: the previous palette fades over the new one. */
+.theme-preview-front,
+.theme-preview-back {
+  transition: color 200ms ease, border-color 200ms ease;
+}
+
+.theme-preview-snapshot {
+  position: absolute !important;
+  inset: 0;
+  z-index: 5;
+  width: auto;
+  height: auto;
+  max-width: none;
+  aspect-ratio: auto;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 1;
+  transition: opacity 220ms ease;
+}
+
+.theme-preview-snapshot.is-fading {
+  opacity: 0;
+}
+
+/* Folder expands into the collection. The overlay is a fixed plane scaled
+   from the tapped folder's box, so the whole effect is one compositor layer. */
+.deck-expand-overlay {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 900;
+  transform-origin: 0 0;
+  border-radius: 18px;
+  pointer-events: none;
+  will-change: transform, opacity;
+  overflow: hidden;
+}
+
+.deck-expand-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(120% 80% at 82% -10%, rgba(255, 255, 255, 0.16), transparent 62%);
+  pointer-events: none;
+}
+
+/* Creation wizard: a true horizontal push. Forward travels left, back travels
+   right. The outgoing step is pinned where it sat in the flow for the length
+   of the slide, so the two panes move side by side instead of cross-fading on
+   top of each other. */
+#createDeckModal .creation-step.is-step-entering,
+#createDeckModal .creation-step.is-step-leaving {
+  display: block;
+  will-change: transform, opacity;
+}
+
+#createDeckModal .creation-step.is-step-entering {
+  position: relative;
+  z-index: 3;
+}
+
+#createDeckModal .creation-step.is-step-leaving {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+#createDeckModal .creation-step.is-step-forward.is-step-entering {
+  animation: creationStepInForward 280ms cubic-bezier(0.32, 0.72, 0, 1) both;
+}
+
+#createDeckModal .creation-step.is-step-forward.is-step-leaving {
+  animation: creationStepOutForward 280ms cubic-bezier(0.32, 0.72, 0, 1) both;
+}
+
+#createDeckModal .creation-step.is-step-backward.is-step-entering {
+  animation: creationStepInBackward 280ms cubic-bezier(0.32, 0.72, 0, 1) both;
+}
+
+#createDeckModal .creation-step.is-step-backward.is-step-leaving {
+  animation: creationStepOutBackward 280ms cubic-bezier(0.32, 0.72, 0, 1) both;
+}
+
+/* The incoming pane starts fully off-screen, so it needs no fade-in. The
+   outgoing pane holds full opacity until the last moment: that keeps the pair
+   reading as one surface sliding, with no double-exposed text mid-move. */
+@keyframes creationStepInForward {
+  from { transform: translate3d(100%, 0, 0); }
+  to { transform: translate3d(0, 0, 0); }
+}
+
+@keyframes creationStepOutForward {
+  0% { opacity: 1; transform: translate3d(0, 0, 0); }
+  88% { opacity: 1; }
+  100% { opacity: 0; transform: translate3d(-100%, 0, 0); }
+}
+
+@keyframes creationStepInBackward {
+  from { transform: translate3d(-100%, 0, 0); }
+  to { transform: translate3d(0, 0, 0); }
+}
+
+@keyframes creationStepOutBackward {
+  0% { opacity: 1; transform: translate3d(0, 0, 0); }
+  88% { opacity: 1; }
+  100% { opacity: 0; transform: translate3d(100%, 0, 0); }
+}
+
+/* Card counter ticks rather than snapping. */
+.card-counter {
+  display: inline-block;
+}
+
+.card-counter.is-counting {
+  animation: counterTick 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes counterTick {
+  0% { opacity: 0.5; transform: translateY(2px) scale(0.94); }
+  55% { opacity: 1; transform: translateY(0) scale(1.02); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Favorite: a short, deliberate bloom, not a bounce loop. */
+#favoriteBtn .icon {
+  transition: fill 160ms ease, color 160ms ease;
+}
+
+#favoriteBtn .icon.is-heart-popping {
+  animation: heartPop 320ms cubic-bezier(0.22, 1.35, 0.36, 1);
+}
+
+@keyframes heartPop {
+  0% { transform: scale(1); }
+  38% { transform: scale(1.17); }
+  72% { transform: scale(0.98); }
+  100% { transform: scale(1); }
+}
+
+/* Folder lifecycle: creation rises in, deletion shrinks away, an edit gives a
+   single quiet pulse. Settled pages never replay their entrance. */
+.folder-card.is-created {
+  animation: folderCreated 440ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: 0ms;
+}
+
+.folder-card.is-updated {
+  animation: folderUpdated 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: 0ms;
+}
+
+.folder-card.is-deleting {
+  animation: folderDeleted 260ms cubic-bezier(0.4, 0, 0.7, 0.2) both;
+  pointer-events: none;
+}
+
+.is-settled .folder-card:not(.is-created):not(.is-updated):not(.is-deleting) {
+  animation: none;
+}
+
+@keyframes folderCreated {
+  from { opacity: 0; transform: translateY(10px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes folderUpdated {
+  0% { transform: scale(1); }
+  38% { transform: scale(1.014); }
+  100% { transform: scale(1); }
+}
+
+@keyframes folderDeleted {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(0.84) translateY(4px); }
+}
+
+/* Appearance toggle: token swap crossfades instead of flashing. */
+html.is-appearance-switching body,
+html.is-appearance-switching .app,
+html.is-appearance-switching .screen,
+html.is-appearance-switching .app-page,
+html.is-appearance-switching .header,
+html.is-appearance-switching .search-box,
+html.is-appearance-switching .folder-body,
+html.is-appearance-switching .collection-card,
+html.is-appearance-switching .settings-row,
+html.is-appearance-switching .settings-segmented,
+html.is-appearance-switching .modal,
+html.is-appearance-switching .modal-content,
+html.is-appearance-switching .bottom-nav-btn {
+  transition:
+    background-color 280ms ease,
+    color 280ms ease,
+    border-color 280ms ease,
+    box-shadow 280ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .deck-expand-overlay {
+    display: none !important;
+  }
+
+  .app-page.is-entering,
+  .app-page.is-leaving {
+    animation: none !important;
+  }
+
+  #createDeckModal .creation-step.is-step-entering,
+  #createDeckModal .creation-step.is-step-leaving {
+    animation: none !important;
+    position: static !important;
+  }
+
+  .card-counter.is-counting,
+  .folder-card.is-created,
+  .folder-card.is-updated,
+  .folder-card.is-deleting,
+  #favoriteBtn .icon.is-heart-popping,
+  .theme-preview-snapshot.is-fading {
+    animation: none !important;
+  }
+
+  .theme-preview-snapshot {
+    display: none !important;
+  }
+
+  html.is-appearance-switching body,
+  html.is-appearance-switching .app,
+  html.is-appearance-switching .screen,
+  html.is-appearance-switching .app-page,
+  html.is-appearance-switching .header,
+  html.is-appearance-switching .search-box,
+  html.is-appearance-switching .folder-body,
+  html.is-appearance-switching .collection-card,
+  html.is-appearance-switching .settings-row,
+  html.is-appearance-switching .settings-segmented,
+  html.is-appearance-switching .modal,
+  html.is-appearance-switching .modal-content,
+  html.is-appearance-switching .bottom-nav-btn {
+    transition: none !important;
   }
 }
