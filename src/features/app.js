@@ -129,6 +129,11 @@ let isDragging = false;
 // double taps never stack two animations on top of each other.
 let creationStepTimer = null;
 let deckExpandOrigin = null;
+// The running folder-expand transition, if any, so Back can abandon it.
+let activeDeckExpand = null;
+// Incremented whenever a deck session starts or ends, so a pending expand can
+// tell whether it still belongs to the screen the user is looking at.
+let deckSessionSerial = 0;
 let lastCounterLabel = null;
 let highlightDeckId = null;
 let highlightDeckKind = '';
@@ -183,7 +188,7 @@ const APPEARANCE_KEY = 'anonga_appearance';
 const SHUFFLE_ON_OPEN_KEY = 'anonga_shuffle_on_open';
 const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.21.6';
+const APP_VERSION = '1.21.9';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -3560,109 +3565,179 @@ function captureDeckOrigin(element) {
 }
 
 function makeDeckExpandOverlay(origin) {
+  // The plane is only as big as the folder it grows from, and the compositor
+  // scales it up. Rasterising a full-screen layer costs ~130ms on the reference
+  // phone — long enough to freeze the very animation that is meant to hide it —
+  // while a folder-sized layer is a fraction of that.
+  const inset = Math.min(8, origin.width * 0.08, origin.height * 0.08);
   const overlay = document.createElement('div');
   overlay.className = 'deck-expand-overlay';
   overlay.setAttribute('aria-hidden', 'true');
+  overlay.style.left = `${origin.x + inset}px`;
+  overlay.style.top = `${origin.y + inset}px`;
+  overlay.style.width = `${origin.width - inset * 2}px`;
+  overlay.style.height = `${origin.height - inset * 2}px`;
   overlay.style.backgroundColor = origin.fill;
   document.body.appendChild(overlay);
   return overlay;
 }
 
-// The play surface itself paints the same colour as the folder, so the collection
-// is only worth showing once the plane has covered the screen. Fading its direct
-// children in during the plane's dissolve reads as the folder becoming the deck.
-function deckRevealTargets() {
-  const screen = document.getElementById('playScreen');
-  if (!screen) return [];
-  return Array.from(screen.children).filter((child) => child.nodeType === 1);
-}
+// Tapping a folder used to feel laggy for two separate reasons, both of them
+// measured on the test phone:
+//
+//   1. The tap handler did its session setup before anything moved, so the
+//      first visible frame arrived 60-120ms after the finger landed.
+//   2. The play surface's first paint costs ~120ms of raster work, and because
+//      rasterising shares the GPU thread with presenting frames, the display
+//      stops dead while it runs. Anything moving at that moment freezes.
+//
+// So the plane covering the tapped folder appears and grows on its own first —
+// a small layer the compositor scales up, so it can keep moving while the main
+// thread is busy. Once it covers the screen, the play surface is built behind
+// it (the stall lands while nothing is moving), and the dissolve starts when
+// the display is producing frames again.
+//
+// `onCover(done)` runs the expensive work at that point and calls `done()` once
+// the content behind the plane is in place.
+function beginDeckExpand(origin, onCover) {
+  const coverWork = typeof onCover === 'function' ? onCover : () => {};
 
-function runDeckExpand(origin) {
-  if (!origin || prefersReducedMotion()) return;
+  if (!origin || prefersReducedMotion()) {
+    coverWork(() => {});
+    return {
+      isAnimating: false,
+      cancel() {},
+    };
+  }
+
   const overlay = makeDeckExpandOverlay(origin);
-  const scaleX = origin.width / window.innerWidth;
-  const scaleY = origin.height / window.innerHeight;
-  const duration = 420;
-  const revealAt = 240;
+  const planeLeft = overlay.offsetLeft;
+  const planeTop = overlay.offsetTop;
+  const scaleX = window.innerWidth / overlay.offsetWidth;
+  const scaleY = window.innerHeight / overlay.offsetHeight;
+  // Growing to full screen means both scaling the plane and sliding its
+  // top-left corner to the viewport's, otherwise it expands in place and leaves
+  // the home screen visible along its left and top edges.
+  const coveredTransform = `translate3d(${-planeLeft}px, ${-planeTop}px, 0) scale(${scaleX}, ${scaleY})`;
+  const folderTransform = 'translate3d(0, 0, 0) scale(1, 1)';
 
-  deckRevealTargets().forEach((target) => {
-    target.animate(
-      [{ opacity: 0 }, { opacity: 1 }],
-      {
-        duration: duration - revealAt,
-        delay: revealAt,
-        easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
-        fill: 'backwards',
-      },
+  let covered = false;
+  let dissolving = false;
+  let closed = false;
+
+  const cleanup = () => {
+    if (closed) return;
+    closed = true;
+    if (activeDeckExpand === handle) activeDeckExpand = null;
+    overlay.getAnimations().forEach((animation) => animation.cancel());
+    overlay.remove();
+  };
+
+  const dissolve = () => {
+    if (dissolving || closed) return;
+    dissolving = true;
+    if (!overlay.isConnected) return;
+    const fade = overlay.animate(
+      [{ opacity: 1 }, { opacity: 0 }],
+      { duration: 180, easing: 'cubic-bezier(0.32, 0.72, 0, 1)', fill: 'forwards' },
     );
-  });
+    fade.addEventListener('finish', cleanup, { once: true });
+    fade.addEventListener('cancel', cleanup, { once: true });
+    window.setTimeout(cleanup, 300);
+  };
 
-  const animation = overlay.animate(
+  // The surface's first paint blocks the display, so a fixed delay would start
+  // the fade in the middle of that freeze and the stutter would come back. Wait
+  // for the display to actually produce a healthy frame instead.
+  const dissolveWhenPainted = () => {
+    if (dissolving || closed) return;
+    const deadline = performance.now() + 700;
+    let previous = 0;
+    const step = (timestamp) => {
+      if (dissolving || closed) return;
+      if (previous) {
+        // A frame arriving this fast means the paint stall is over.
+        if (timestamp - previous < 26) {
+          dissolve();
+          return;
+        }
+      }
+      if (performance.now() > deadline) {
+        dissolve();
+        return;
+      }
+      previous = timestamp;
+      requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+
+  const cover = () => {
+    if (covered) return;
+    covered = true;
+    // Nothing is moving while this runs; the plane is static and opaque over
+    // the whole screen, so the stall is invisible. The work reports back once
+    // the surface behind the plane is mounted.
+    coverWork(() => {
+      dissolveWhenPainted();
+    });
+  };
+
+  const grow = overlay.animate(
     [
-      {
-        transform: `translate3d(${origin.x}px, ${origin.y}px, 0) scale(${scaleX}, ${scaleY})`,
-        borderRadius: origin.radius,
-        opacity: 1,
-      },
-      {
-        transform: 'translate3d(0, 0, 0) scale(1, 1)',
-        borderRadius: '0px',
-        opacity: 1,
-        offset: 0.57,
-      },
-      {
-        transform: 'translate3d(0, 0, 0) scale(1, 1)',
-        borderRadius: '0px',
-        opacity: 0,
-      },
+      { transform: folderTransform, opacity: 1 },
+      { transform: coveredTransform, opacity: 1 },
     ],
-    { duration, easing: 'cubic-bezier(0.32, 0.72, 0, 1)', fill: 'forwards' },
+    { duration: 130, easing: 'cubic-bezier(0.32, 0.72, 0, 1)', fill: 'forwards' },
   );
 
-  animation.addEventListener('finish', () => overlay.remove(), { once: true });
-  animation.addEventListener('cancel', () => overlay.remove(), { once: true });
-  window.setTimeout(() => overlay.remove(), duration + 120);
+  grow.addEventListener('finish', cover, { once: true });
+  grow.addEventListener('cancel', cover, { once: true });
+  // If the animation never reports back the surface still has to appear.
+  window.setTimeout(cover, 900);
+
+  const handle = {
+    isAnimating: true,
+    cancel() {
+      cleanup();
+    },
+  };
+
+  activeDeckExpand = handle;
+  return handle;
 }
 
 function runDeckCollapse() {
+  // An expand that has not covered the screen yet belongs to the open the user
+  // is backing out of; drop it before the collapse plane appears.
+  if (activeDeckExpand) {
+    activeDeckExpand.cancel();
+    activeDeckExpand = null;
+  }
   const origin = deckExpandOrigin;
   if (!origin || prefersReducedMotion()) return;
   const overlay = makeDeckExpandOverlay(origin);
-  const scaleX = origin.width / window.innerWidth;
-  const scaleY = origin.height / window.innerHeight;
-
-  const reveals = deckRevealTargets().map((target) => target.animate(
-    [{ opacity: 1 }, { opacity: 0 }],
-    { duration: 130, easing: 'ease-in', fill: 'forwards' },
-  ));
+  const planeLeft = overlay.offsetLeft;
+  const planeTop = overlay.offsetTop;
+  const scaleX = window.innerWidth / overlay.offsetWidth;
+  const scaleY = window.innerHeight / overlay.offsetHeight;
 
   const animation = overlay.animate(
     [
       {
-        transform: 'translate3d(0, 0, 0) scale(1, 1)',
-        borderRadius: '0px',
+        transform: `translate3d(${-planeLeft}px, ${-planeTop}px, 0) scale(${scaleX}, ${scaleY})`,
         opacity: 1,
       },
-      {
-        transform: `translate3d(${origin.x}px, ${origin.y}px, 0) scale(${scaleX}, ${scaleY})`,
-        borderRadius: origin.radius,
-        opacity: 1,
-        offset: 0.82,
-      },
-      {
-        transform: `translate3d(${origin.x}px, ${origin.y}px, 0) scale(${scaleX}, ${scaleY})`,
-        borderRadius: origin.radius,
-        opacity: 0,
-      },
+      { transform: 'translate3d(0, 0, 0) scale(1, 1)', opacity: 1, offset: 0.82 },
+      { transform: 'translate3d(0, 0, 0) scale(1, 1)', opacity: 0 },
     ],
     { duration: 340, easing: 'cubic-bezier(0.32, 0.72, 0, 1)', fill: 'forwards' },
   );
 
-  // The reveal animations hold the play surface hidden; release them once the
-  // plane has shrunk back into the folder so the next open starts clean.
+  // Release the plane once it has shrunk back into the folder so the next open
+  // starts clean.
   const release = () => {
     overlay.remove();
-    reveals.forEach((reveal) => reveal.cancel());
   };
   animation.addEventListener('finish', release, { once: true });
   animation.addEventListener('cancel', release, { once: true });
@@ -3679,71 +3754,139 @@ function startDeckSession(deck, options = {}) {
   // Remember the destination that launched the session so Back returns there.
   playOrigin = currentDestination;
 
-  ensureQuestionIdsForDeck(deck);
-  currentDeck = deck;
-  try {
-    localStorage.setItem(LAST_DECK_KEY, deck.id);
-  } catch (error) {
-    // The last-opened marker is a convenience only; ignore storage failures.
-  }
-  currentDeckQuestions = Array.isArray(deck.questions) ? deck.questions : [];
-  deck.count = currentDeckQuestions.length;
+  // The plane grows on its own first, so the tap responds immediately even
+  // though everything below is expensive.
+  const animating = Boolean(deckExpandOrigin) && !prefersReducedMotion();
+  const serial = ++deckSessionSerial;
 
-  sessionOrder = currentDeckQuestions.map((_, index) => index);
-  const shuffleOnOpen = options.shuffle || readSettingFlag(SHUFFLE_ON_OPEN_KEY, false);
-  if (shuffleOnOpen) sessionOrder = shuffleArray(sessionOrder);
+  const mountPlaySurface = () => {
+    if (serial !== deckSessionSerial) return;
+    showPlayScreen();
 
-  sessionPosition = 0;
-  let resumedFromSaved = false;
-  const resumeOnOpen = readSettingFlag(RESUME_ON_OPEN_KEY, true);
-  if (options.startQuestionId) {
-    const sourceIndex = currentDeckQuestions.findIndex(
-      (question) => question && question.id === options.startQuestionId,
-    );
-    if (sourceIndex >= 0) {
-      const orderIndex = sessionOrder.indexOf(sourceIndex);
-      if (orderIndex >= 0) sessionPosition = orderIndex;
+    // Colours snap into place while the plane still covers the screen.
+    // Animating them here would repaint the whole surface on every frame.
+    const playScreen = document.getElementById('playScreen');
+    if (playScreen) playScreen.classList.add('is-theme-instant');
+    applyDeckTheme(deck);
+    window.setTimeout(() => {
+      if (!playScreen) return;
+      if (serial !== deckSessionSerial) return;
+      playScreen.classList.remove('is-theme-instant');
+    }, 520);
+
+    // A mixed deck has no collection record behind it, so Info would offer
+    // editing actions that cannot be saved.
+    const infoBtn = document.getElementById('infoBtn');
+    if (infoBtn) infoBtn.classList.toggle('hidden', Boolean(deck.isMix));
+
+    renderCardContent();
+    updateDeckProgress();
+    updateStack();
+    updatePlayControls();
+    // With the plane still covering the screen, its dissolve is the entrance.
+    // Running the stage animation underneath it would repaint the whole card
+    // for nothing.
+    if (!animating) playStageEntrance();
+  };
+
+  let setupDone = false;
+  let covered = false;
+  let coverDone = null;
+
+  const finishCover = () => {
+    if (!coverDone) return;
+    const done = coverDone;
+    coverDone = null;
+    done();
+  };
+
+  const mountAndFinish = () => {
+    if (serial !== deckSessionSerial) {
+      finishCover();
+      return;
     }
-  } else if (!options.fresh && resumeOnOpen && deck.id && !deck.isMix) {
-    const saved = readSessionProgressMap()[deck.id];
-    if (saved) {
-      const byQuestionId = saved.questionId
-        ? currentDeckQuestions.findIndex((question) => question && question.id === saved.questionId)
-        : -1;
-      const savedPosition = Number(saved.position);
-      let target = byQuestionId >= 0
-        ? sessionOrder.indexOf(byQuestionId)
-        : (Number.isInteger(savedPosition) ? savedPosition : 0);
-      if (!Number.isInteger(target) || target < 0 || target >= currentDeckQuestions.length) target = 0;
-      if (target > 0) {
-        sessionPosition = target;
-        resumedFromSaved = true;
+    mountPlaySurface();
+    finishCover();
+  };
+
+  const runSetup = () => {
+    if (setupDone || serial !== deckSessionSerial) return;
+
+    ensureQuestionIdsForDeck(deck);
+    currentDeck = deck;
+    try {
+      localStorage.setItem(LAST_DECK_KEY, deck.id);
+    } catch (error) {
+      // The last-opened marker is a convenience only; ignore storage failures.
+    }
+    currentDeckQuestions = Array.isArray(deck.questions) ? deck.questions : [];
+    deck.count = currentDeckQuestions.length;
+
+    sessionOrder = currentDeckQuestions.map((_, index) => index);
+    const shuffleOnOpen = options.shuffle || readSettingFlag(SHUFFLE_ON_OPEN_KEY, false);
+    if (shuffleOnOpen) sessionOrder = shuffleArray(sessionOrder);
+
+    sessionPosition = 0;
+    let resumedFromSaved = false;
+    const resumeOnOpen = readSettingFlag(RESUME_ON_OPEN_KEY, true);
+    if (options.startQuestionId) {
+      const sourceIndex = currentDeckQuestions.findIndex(
+        (question) => question && question.id === options.startQuestionId,
+      );
+      if (sourceIndex >= 0) {
+        const orderIndex = sessionOrder.indexOf(sourceIndex);
+        if (orderIndex >= 0) sessionPosition = orderIndex;
+      }
+    } else if (!options.fresh && resumeOnOpen && deck.id && !deck.isMix) {
+      const saved = readSessionProgressMap()[deck.id];
+      if (saved) {
+        const byQuestionId = saved.questionId
+          ? currentDeckQuestions.findIndex((question) => question && question.id === saved.questionId)
+          : -1;
+        const savedPosition = Number(saved.position);
+        let target = byQuestionId >= 0
+          ? sessionOrder.indexOf(byQuestionId)
+          : (Number.isInteger(savedPosition) ? savedPosition : 0);
+        if (!Number.isInteger(target) || target < 0 || target >= currentDeckQuestions.length) target = 0;
+        if (target > 0) {
+          sessionPosition = target;
+          resumedFromSaved = true;
+        }
       }
     }
-  }
-  isFlipped = false;
-  isAnimating = false;
-  isShuffling = false;
-  isComplete = false;
+    isFlipped = false;
+    isAnimating = false;
+    isShuffling = false;
+    isComplete = false;
 
-  hideCompletion(true);
-  showPlayScreen();
-  applyDeckTheme(deck);
+    hideCompletion(true);
 
-  // A mixed deck has no collection record behind it, so Info would offer
-  // editing actions that cannot be saved.
-  const infoBtn = document.getElementById('infoBtn');
-  if (infoBtn) infoBtn.classList.toggle('hidden', Boolean(deck.isMix));
+    setupDone = true;
 
-  renderCardContent();
-  updateDeckProgress();
-  updateStack();
-  updatePlayControls();
-  playStageEntrance();
-  runDeckExpand(deckExpandOrigin);
+    // The toast is raised after the session state is settled so it is not
+    // competing with the session setup for main-thread time.
+    if (resumedFromSaved) {
+      showToast(`Resumed at card ${sessionPosition + 1} of ${currentDeckQuestions.length}.`, 'info', 2500);
+    }
 
-  if (resumedFromSaved) {
-    showToast(`Resumed at card ${sessionPosition + 1} of ${currentDeckQuestions.length}.`, 'info', 2500);
+    if (covered) mountAndFinish();
+  };
+
+  beginDeckExpand(deckExpandOrigin, (done) => {
+    // The plane has covered the screen. Session setup has normally finished by
+    // now (it ran while the plane was growing); if not, mounting waits for it.
+    covered = true;
+    coverDone = done;
+    if (setupDone) mountAndFinish();
+  });
+
+  if (animating) {
+    // Two frames: the first commits the plane's opening frame so the compositor
+    // owns the animation, then the setup can block the main thread without
+    // stalling it.
+    requestAnimationFrame(() => requestAnimationFrame(runSetup));
+  } else {
+    runSetup();
   }
 }
 
@@ -3759,6 +3902,8 @@ function goBack() {
   resetCardMotion();
   hideCompletion(true);
   isComplete = false;
+  // Cancel any expand that has not mounted its surface yet.
+  deckSessionSerial += 1;
   runDeckCollapse();
   deckExpandOrigin = null;
   document.getElementById('playScreen').classList.remove('active');
