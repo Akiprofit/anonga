@@ -1113,7 +1113,10 @@ body {
   perspective: 1400px;
   --card-w: min(86vw, 43vh, 400px);
   --card-h: calc(var(--card-w) * 4 / 3);
-  --card-radius: 26px;
+  /* A flashcard, not a pill. The radius stays small so the card reads as a
+     physical rectangle of paper; the same value is shared by the front card
+     and the card sitting underneath it. */
+  --card-radius: 12px;
   touch-action: pan-y;
 }
 
@@ -1136,34 +1139,28 @@ body {
     var(--c-pattern);
   background-size: auto, var(--c-pattern-size);
   border: 1px solid var(--c-line);
-  box-shadow: 0 22px 44px -24px var(--c-shadow);
+  box-shadow: 0 14px 28px -22px var(--c-shadow);
   transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1), opacity 320ms ease;
   will-change: transform, opacity;
 }
 
-.stack-card:nth-child(1) {
-  transform: translate3d(-2px, 18px, 0) scale(0.94) rotate(2.6deg);
-  opacity: 0.5;
-}
-
-.stack-card:nth-child(2) {
-  transform: translate3d(2px, 12px, 0) scale(0.96) rotate(-2.2deg);
-  opacity: 0.68;
-}
-
-.stack-card:nth-child(3) {
-  transform: translate3d(-1px, 6px, 0) scale(0.98) rotate(1.2deg);
-  opacity: 0.85;
+/* One physical card underneath the front card: same rectangle, same radius,
+   pushed down a hair and turned a touch so its edge peeks out. The remaining
+   layers stay in the DOM for the draw/shuffle bookkeeping but are not painted,
+   which also keeps the stage cheap to composite. */
+.stack-card:nth-child(-n + 3) {
+  display: none;
 }
 
 .stack-card:nth-child(4) {
-  transform: translate3d(0, 2px, 0) scale(1) rotate(-0.4deg);
+  transform: translate3d(3px, 10px, 0) rotate(1.1deg);
   opacity: 1;
+  box-shadow: 0 12px 24px -18px var(--c-shadow);
 }
 
 .stack-card.is-gone {
   opacity: 0;
-  transform: translate3d(0, -14px, 0) scale(0.9) rotate(0deg);
+  transform: translate3d(3px, -4px, 0) rotate(0.4deg);
 }
 
 /* ----------------------------------------------------------------------------
@@ -1235,12 +1232,12 @@ body {
   justify-content: space-between;
   gap: 8px;
   padding: clamp(16px, calc(var(--card-w) * 0.07), 26px);
-  border-radius: inherit;
+  border-radius: var(--card-radius);
   overflow: hidden;
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
   border: 1px solid var(--c-line);
-  box-shadow: 0 26px 50px -26px var(--c-shadow);
+  box-shadow: 0 18px 36px -26px var(--c-shadow);
   background-color: var(--c-bg1);
   color: var(--c-ink);
   transform: rotateY(0deg) translateZ(0);
@@ -1278,10 +1275,10 @@ body {
 .card-face::after {
   content: '';
   position: absolute;
-  inset: 9px;
+  inset: 8px;
   border: 1px solid var(--c-line);
-  border-radius: calc(var(--card-radius) - 10px);
-  opacity: 0.75;
+  border-radius: calc(var(--card-radius) - 8px);
+  opacity: 0.65;
   pointer-events: none;
 }
 
@@ -1720,10 +1717,10 @@ body {
 }
 
 @keyframes shuffleD {
-  0% { transform: translate3d(0, 2px, 0) scale(1) rotate(-0.4deg); }
-  40% { transform: translate3d(26%, -6px, 0) scale(0.98) rotate(6deg); }
-  75% { transform: translate3d(-20%, 12px, 0) scale(0.97) rotate(-7deg); }
-  100% { transform: translate3d(0, 2px, 0) scale(1) rotate(-0.4deg); }
+  0% { transform: translate3d(3px, 10px, 0) rotate(1.1deg); }
+  40% { transform: translate3d(26%, -6px, 0) scale(0.98) rotate(6.5deg); }
+  75% { transform: translate3d(-20%, 12px, 0) scale(0.97) rotate(-6.5deg); }
+  100% { transform: translate3d(3px, 10px, 0) rotate(1.1deg); }
 }
 
 .play-stage.is-shuffling .card-float {
@@ -2690,7 +2687,7 @@ body {
 
   .play-stage {
     --card-w: min(82vw, 48vh, 360px);
-    --card-radius: 21px;
+    --card-radius: 10px;
   }
 
   .card-flip-hint {
