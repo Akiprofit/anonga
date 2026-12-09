@@ -3783,6 +3783,15 @@ function startDeckSession(deck, options = {}) {
     updateDeckProgress();
     updateStack();
     updatePlayControls();
+
+    // The resume notice belongs to the surface that is now on screen: raising
+    // it during setup would leave it stranded on the home screen if the user
+    // backed out before the plane got there.
+    if (resumeNotice) {
+      resumeNotice = false;
+      showToast(`Resumed at card ${sessionPosition + 1} of ${currentDeckQuestions.length}.`, 'info', 2500);
+    }
+
     // With the plane still covering the screen, its dissolve is the entrance.
     // Running the stage animation underneath it would repaint the whole card
     // for nothing.
@@ -3792,6 +3801,7 @@ function startDeckSession(deck, options = {}) {
   let setupDone = false;
   let covered = false;
   let coverDone = null;
+  let resumeNotice = false;
 
   const finishCover = () => {
     if (!coverDone) return;
@@ -3862,12 +3872,7 @@ function startDeckSession(deck, options = {}) {
     hideCompletion(true);
 
     setupDone = true;
-
-    // The toast is raised after the session state is settled so it is not
-    // competing with the session setup for main-thread time.
-    if (resumedFromSaved) {
-      showToast(`Resumed at card ${sessionPosition + 1} of ${currentDeckQuestions.length}.`, 'info', 2500);
-    }
+    resumeNotice = resumedFromSaved;
 
     if (covered) mountAndFinish();
   };
