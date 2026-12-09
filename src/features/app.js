@@ -769,6 +769,7 @@ export async function initApp() {
 
     // The moving bubble measures the five slots once the icons exist.
     initBottomNav();
+    setupPageScrollMemory();
 
     // Render home screen
     renderHomeScreen();
@@ -1330,6 +1331,29 @@ function resolvePageDirection(activePage, targetPage, options) {
   return toIndex > fromIndex ? 'forward' : 'back';
 }
 
+// The play surface hides the page beneath it, and a hidden pane loses its
+// scroll offset. Capture the offset while the page is still on screen.
+function rememberActivePageScroll() {
+  const active = document.querySelector('#homeScreen .app-page.active');
+  if (active) pageScrollPositions.set(active.id, active.scrollTop);
+}
+
+// Keep every page's offset current while it is genuinely on screen, so a deck
+// opened from the middle of a long list returns to that list's spot.
+function setupPageScrollMemory() {
+  document.querySelectorAll('#homeScreen .app-page').forEach((page) => {
+    page.addEventListener(
+      'scroll',
+      () => {
+        const homeScreen = document.getElementById('homeScreen');
+        if (!homeScreen || !homeScreen.classList.contains('active')) return;
+        pageScrollPositions.set(page.id, page.scrollTop);
+      },
+      { passive: true },
+    );
+  });
+}
+
 function clearLeavingPage() {
   if (!leavingPage) return;
   leavingPage.classList.remove('is-leaving', 'is-back');
@@ -1362,9 +1386,9 @@ function showPage(pageId, options = {}) {
     page.style.removeProperty('--page-exit-to');
   });
 
-  if (activePage) {
-    pageScrollPositions.set(activePage.id, activePage.scrollTop);
-  }
+  // Scroll offsets are tracked by setupPageScrollMemory while a page is on
+  // screen. Reading them here would record 0 for a pane hidden behind the play
+  // surface, which is exactly the offset we are trying to preserve.
 
   const direction = resolvePageDirection(activePage, target, options);
   const wantsAnimation = options.animate !== false && !prefersReducedMotion();
@@ -3830,6 +3854,10 @@ function startDeckSession(deck, options = {}) {
 
   // Remember the destination that launched the session so Back returns there.
   playOrigin = currentDestination;
+
+  // And how far down that list was scrolled, so Back lands on the same spot and
+  // the neighbouring decks stay within reach.
+  rememberActivePageScroll();
 
   // The plane grows on its own first, so the tap responds immediately even
   // though everything below is expensive.
