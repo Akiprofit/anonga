@@ -374,6 +374,16 @@ function clearSessionProgress(deckId) {
   writeSessionProgressMap(map);
 }
 
+// Toggling "Resume where you stopped" is a clean slate: every deck starts at
+// its first card again instead of resuming a bookmark the user no longer wants.
+function clearAllSessionProgress() {
+  try {
+    localStorage.removeItem(SESSION_PROGRESS_KEY);
+  } catch (error) {
+    console.warn('Could not clear session progress:', error);
+  }
+}
+
 // Re-sync the live play session after questions are added, edited or removed.
 // Rebuilds sessionOrder so new cards are reachable and removed cards do not
 // leave stale indexes behind, then keeps the user on the same card when it
@@ -891,7 +901,11 @@ function setupEventListeners() {
       if (!writeSetting(RESUME_ON_OPEN_KEY, resumePromptToggle.checked)) {
         resumePromptToggle.checked = !resumePromptToggle.checked;
         notifySaveFailure();
+        return;
       }
+      // Off and back on again means "start over": drop the bookmarks so the
+      // next deck opens on card 1 rather than an old position.
+      clearAllSessionProgress();
     });
   }
 
