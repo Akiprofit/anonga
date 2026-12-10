@@ -12,9 +12,11 @@ npx remotion render src/index.ts AnoNgaPromo out/AnoNga-promo.mp4
 ## Structure
 
 ```
+thumbnail.jpg           cover art embedded in the MP4, and the README image
 src/
 ├─ index.ts            registerRoot
-├─ Root.tsx            composition: 1080×1920, 1728 frames, 30 fps
+├─ Root.tsx            compositions: the film, plus the cover still
+├─ Thumbnail.tsx       the cover image (AnoNgaThumb, 1 frame)
 ├─ Promo.tsx           scene stack, music bed with voice ducking, SFX cues
 ├─ timeline.ts         scene boundaries + voiceover cue frames
 ├─ voFiles.ts          generated: which audio file each line uses
@@ -45,6 +47,24 @@ npx remotion render src/index.ts AnoNgaPromo out/AnoNga-promo.mp4
 
 `retime_vo.py` trims and levels each take into `public/audio/vo/mastered/`
 (git-ignored), keeps every cue inside its scene, and never time-stretches audio.
+
+## Cover
+
+The cover is its own composition, not a frame of the film — a gallery tile has
+to survive at 200 px wide, where only the copy and the mark read.
+
+```powershell
+npx remotion still src/index.ts AnoNgaThumb thumbnail.jpg
+```
+
+Then attach it to the render. The image is mapped in as a second video stream
+and flagged `attached_pic`, which is the MP4 cover-art convention:
+
+```powershell
+ffmpeg -i out/AnoNga-promo.mp4 -i thumbnail.jpg `
+  -map 0 -map 1 -c copy -c:v:1 mjpeg -disposition:v:1 attached_pic `
+  -movflags +faststart out/AnoNga-promo-cover.mp4
+```
 
 ## Music
 
