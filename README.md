@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.21.6" src="https://img.shields.io/badge/version-1.21.6-C9846F?style=for-the-badge" />
+  <img alt="Version 1.21.16" src="https://img.shields.io/badge/version-1.21.16-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.21.6.apk` from the latest release.
+1. Download `AnoNga-1.21.16.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -94,6 +94,8 @@ Everything runs on the device: no account, no API key, no network call.
 - Swipe left or right to move through questions
 - Progress counter and completion screen
 - Favorites for questions worth coming back to
+- Every deck remembers its own last card, even after a restart; the bookmark
+  follows the question, so an edited or reshuffled deck still finds it
 
 ### Settings
 
@@ -107,10 +109,12 @@ Tap the gear in the header.
 - **Icon-only Navigation:** show the navigation as icons only, without the text
   labels; the names stay available to screen readers
 - **Shuffle when a deck opens:** start every session in a random order
-- **Resume where you stopped:** reopen a deck at the last card you saw
+- **Resume where you stopped:** decks reopen at the last card you saw;
+  toggling this switch clears every saved bookmark, so all decks start at
+  card 1 again
 
 Settings are stored on the device and are not part of the backup. Backup,
-restore, and reset stay in the Collections tab.
+restore, and reset live in **Settings → Your data**.
 
 ### Search decks and questions
 
@@ -137,11 +141,12 @@ to open that collection at the matching card.
 - Colours adapt to light and dark mode, with text and icons that stay readable
 - Custom confirmation modal before deleting a collection
 - Resume a collection at the card where you stopped
+- The deck list returns to the same scroll position after you close a deck
 - Collections and their questions persist after restarting the app
 
 ### Mix decks
 
-Choose **Mix Decks** in the Collections tab, tick two or more collections,
+Choose **Mix decks** on the My Decks tab, tick two or more collections,
 and play their questions as one shuffled session. A mixed session is not saved
 as progress, so your normal resume points stay untouched. Questions keep their
 own favorites.
@@ -175,7 +180,7 @@ opens correctly in Excel and Google Sheets.
 
 ### Backup, restore, and reset
 
-The **YOUR DATA** section in the Collections tab keeps your data portable:
+The **Your data** section in Settings keeps your data portable:
 
 - **Back Up Data** saves a JSON backup of your language, favorites, custom and
   imported collections, handmade questions, edited questions, and deck themes.
@@ -250,6 +255,16 @@ npm run build
 
 The output is written to `dist/`.
 
+Run the test suite:
+
+```bash
+npm test
+```
+
+Vitest covers storage, the question pool, deck generation, CSV and backup
+round-trips, card and folder themes, the settings shell, the navigation skins,
+and the data controls.
+
 ---
 
 ## Build the Android app
@@ -312,6 +327,7 @@ android/app/build/outputs/apk/release/app-release.apk
 ├── src/
 │   ├── features/
 │   │   ├── app.js              # Sessions, collections, import, themes, dialogs
+│   │   ├── bottomNav.js        # Moving-bubble bottom navigation
 │   │   ├── cardThemes.js       # Card theme definitions and persistence
 │   │   ├── dataTransfer.js     # Backup, restore, and CSV export helpers
 │   │   ├── deckGenerator.js    # Generate-deck form, preview, and save
@@ -322,6 +338,7 @@ android/app/build/outputs/apk/release/app-release.apk
 │   ├── style.css               # Layout, themes, modals, responsive styles
 │   └── main.js                 # App entry point
 ├── scripts/build-pool.mjs      # Rebuilds the offline question pools
+├── tests/                      # Vitest unit tests for the shipped features
 ├── samples/                    # Example CSV files
 ├── android/                    # Capacitor Android project
 └── docs/icon.png               # App icon used by this README
@@ -330,6 +347,60 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.21.16** - Reset App Data now sits on the same centred row as its
+neighbours: the trash icon is level with the label and the button matches the
+height of Back Up and Restore. No data, colours, or saved decks change.
+
+**v1.21.15** - Icon-only Navigation joins Liquid Glass in Settings →
+Navigation. The labels fade out, the bar keeps its exact size and icon
+positions, and every destination keeps its name for screen readers. Off by
+default, and with it off the original bar is untouched.
+
+**v1.21.14** - Liquid Glass Navigation. An opt-in skin for the bottom bar, its
+travelling bubble and the sub-page Back links: translucent frosted panels,
+hairline edges, a soft top reflection and a short crossfade when switching, in
+light and dark. Deck, card, folder and page colours are untouched, and turning
+it off restores the original bar exactly.
+
+**v1.21.13** - The deck list returns to where you left it. After scrolling My
+Decks or Home, opening a deck and pressing BACK - or the bottom nav, or the
+hardware back button - lands on the same scroll position, so the decks around
+the one you played stay under your finger.
+
+**v1.21.12** - Every deck remembers its own card. Friends reopens at card 15
+and Fun & Games at card 8, even after a restart. The bookmark is anchored to
+the card rather than the shuffled slot, so an edited or reshuffled deck still
+finds it and a removed card settles on the nearest one that exists. It saves
+on every card change and on BACK, backgrounding and closing the app, and
+reopening a deck never resets it.
+
+**v1.21.11** - "Resume where you stopped" now does something when you toggle
+it. Turning it off and back on clears every deck's bookmark, so each deck opens
+on card 1 instead of staying on the old card.
+
+**v1.21.10** - The app chrome moved to a sage, cream and maroon palette: deep
+green primary, warm cream surfaces, hairline warm borders and a maroon danger
+accent, with the missing dark-mode overrides filled in and tertiary text kept
+at AA contrast in both appearances. Deck, folder and card-theme colours are
+untouched.
+
+**v1.21.9** - Opening a deck no longer stalls the display. The folder plane is
+now only as large as the folder and is scaled by the compositor, so it keeps
+moving while session setup runs; the play surface mounts once the plane covers
+the screen. The "Resumed at card N" notice now rises with the surface, so
+backing out early cannot leave it floating on Home.
+
+**v1.21.8** - The play card is a physical stacked flashcard: a square-ish case
+with one offset card underneath, a single painted stack layer and softer
+shadows.
+
+**v1.21.7** - A coherent motion pass. Screen changes slide and fade in 320ms,
+folders expand into their collection and collapse back, next cards always
+travel the same direction, and the theme sheet, wizard steps, favourites,
+counters, create/delete and appearance switch animate with transform and
+opacity only. Entrance motion is limited to the first paint, and reduced
+motion disables every new effect.
 
 **v1.21.6** - AnoNga now lays out properly beyond the phone it was designed on.
 On tablets and desktop windows the content keeps a comfortable measure and the
