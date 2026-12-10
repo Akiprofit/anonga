@@ -356,9 +356,9 @@ for barkada nights and 21 about the two of you, enough to fill a 20-card deck fr
 either theme. The built-in Getting to Know and In a Relationship decks gain a card
 each - three things you love about yourself, and cheat or be cheated on. A grammar
 and copyedit pass covers the built-in decks and the generated pool, fixing 27
-built-in wordings and 61 pool seeds and frames - stray articles, clipped Tagalog
-linkers, and calque phrasing like *Ano ang hitsura ng* - and the pool grows from
-4,586 to **4,637 original questions**.
+built-in wordings and 69 pool seeds, frames, and slot values - stray articles,
+clipped Tagalog linkers, and calque phrasing like *Ano ang hitsura ng* - and the
+pool grows from 4,586 to **4,637 original questions**.
 
 **v1.21.16** - Reset App Data now sits on the same centred row as its
 neighbours: the trash icon is level with the label and the button matches the

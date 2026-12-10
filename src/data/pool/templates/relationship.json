@@ -90,8 +90,8 @@
     },
     {
       "tag": "love",
-      "en": "How do you like to receive {loveLang}?",
-      "tl": "Paano mo gustong matanggap ang {loveLang}?"
+      "en": "How do you show love through {loveLang}?",
+      "tl": "Paano mo ipinapakita ang pagmamahal sa pamamagitan ng {loveLang}?"
     },
     {
       "tag": "trust",
@@ -130,7 +130,7 @@
     },
     {
       "tag": "love",
-      "en": "What is a {gesture} that always works on you?",
+      "en": "What is a {gesture} that always wins you over?",
       "tl": "Anong {gesture} ang laging epektibo sa iyo?"
     },
     {

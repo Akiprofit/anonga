@@ -116,8 +116,8 @@
     {
       "tag": "love",
       "tagBy": "person",
-      "en": "What would you say to your {person} if you had one {unit}?",
-      "tl": "Ano ang sasabihin mo sa {person} kung may isang {unit} ka?"
+      "en": "What would you say to your {person} if you had one more {unit}?",
+      "tl": "Ano ang sasabihin mo sa {person} kung may isa pang {unit} ka?"
     },
     {
       "tag": "family",

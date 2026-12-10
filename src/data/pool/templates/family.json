@@ -8,7 +8,7 @@
     },
     "homePlace": {
       "en": ["your childhood home", "lola's house", "the province", "your hometown", "the kitchen"],
-      "tl": ["lumang bahay", "bahay ng lola", "probinsya", "bayan mo", "kusina"]
+      "tl": ["bahay ng pagkabata mo", "bahay ng lola", "probinsya", "bayan mo", "kusina"]
     },
     "trad": {
       "en": ["Sunday lunch", "Noche Buena", "fiesta", "family reunion", "summer outing"],
@@ -45,7 +45,7 @@
     },
     {
       "tag": "tradition",
-      "en": "How does your family make {occasion} special?",
+      "en": "How does your family make a {occasion} special?",
       "tl": "Paano ginagawang espesyal ng pamilya mo ang {occasion}?"
     },
     {
@@ -136,7 +136,7 @@
     {
       "tag": "home",
       "en": "Who makes {homePlace} feel like home?",
-      "tl": "Sino ang nagpaparamdam sa iyo na parang bahay ang {homePlace}?"
+      "tl": "Sino ang nagpaparamdam sa iyo na parang tahanan ang {homePlace}?"
     },
     {
       "tag": "conflict",
