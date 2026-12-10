@@ -71,7 +71,7 @@ export const Decks: React.FC = () => {
             302
           </div>
         </Reveal>
-        <Reveal delay={11}>
+        <Reveal delay={11} bleed={22}>
           <div
             style={{
               fontFamily: font.display,

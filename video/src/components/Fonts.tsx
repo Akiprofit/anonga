@@ -6,7 +6,6 @@ const FACES = [
   ["Fraunces", "fraunces-600.woff2", "600", "normal"],
   ["Fraunces", "fraunces-700.woff2", "700", "normal"],
   ["Fraunces", "fraunces-400-italic.woff2", "400", "italic"],
-  ["Fraunces Wordmark", "fraunces-wordmark.woff2", "600", "normal"],
   ["Manrope", "manrope-400.woff2", "400", "normal"],
   ["Manrope", "manrope-600.woff2", "600", "normal"],
   ["Manrope", "manrope-700.woff2", "700", "normal"],

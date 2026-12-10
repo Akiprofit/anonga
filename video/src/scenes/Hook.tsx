@@ -60,13 +60,13 @@ export const Hook: React.FC = () => {
           transformOrigin: "left center",
         }}
       >
-        <Reveal delay={6}>
+        <Reveal delay={6} bleed={30}>
           <div style={line}>Some questions</div>
         </Reveal>
-        <Reveal delay={15}>
+        <Reveal delay={15} bleed={30}>
           <div style={line}>are hard to</div>
         </Reveal>
-        <Reveal delay={24}>
+        <Reveal delay={24} bleed={30}>
           <div style={{ ...line, fontStyle: "italic", color: colors.goldSoft }}>
             ask out loud.
           </div>

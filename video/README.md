@@ -30,7 +30,6 @@ public/
 scripts/
 ├─ make_music.py       renders the score
 ├─ make_sfx.py         renders the sound effects
-├─ make_wordmark_font.py  builds the wordmark cut of Fraunces (joined `g`)
 └─ retime_vo.py        masters the takes, refits the cues, writes the manifests
 ```
 

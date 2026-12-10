@@ -93,7 +93,7 @@ export const Brand: React.FC = () => {
         </div>
 
         <div style={{ position: "absolute", top: 580, left: 0, right: 0 }}>
-          <Reveal delay={9}>
+          <Reveal delay={9} bleed={56}>
             <Wordmark size={194} ink={colors.ink} mark={colors.rose} />
           </Reveal>
         </div>

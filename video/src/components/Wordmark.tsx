@@ -1,5 +1,5 @@
 import React from "react";
-import { colors } from "../theme";
+import { font } from "../theme";
 
 type Props = {
   size: number;
@@ -10,14 +10,15 @@ type Props = {
 /**
  * The AnoNga wordmark.
  *
- * Uses the wordmark cut of Fraunces (scripts/make_wordmark_font.py), where the
- * `g` descender is joined to the bowl — the stock roman `g` draws it as a
- * separate swash that reads as a broken glyph at display sizes.
+ * Fraunces, set tight. The question mark is the italic cut in a second colour,
+ * which is the move the app itself makes on its title screen. Reveal() masks
+ * this at lineHeight 1, so any caller must give it enough bleed for the `g`
+ * descender — see the `bleed` prop on Reveal.
  */
 export const Wordmark: React.FC<Props> = ({ size, ink, mark }) => (
   <div
     style={{
-      fontFamily: "Fraunces Wordmark",
+      fontFamily: font.display,
       fontWeight: 600,
       fontSize: size,
       lineHeight: 1,
@@ -26,15 +27,6 @@ export const Wordmark: React.FC<Props> = ({ size, ink, mark }) => (
     }}
   >
     AnoNga
-    <span
-      style={{
-        fontFamily: "Fraunces",
-        fontStyle: "italic",
-        fontWeight: 400,
-        color: mark,
-      }}
-    >
-      ?
-    </span>
+    <span style={{ fontStyle: "italic", fontWeight: 400, color: mark }}>?</span>
   </div>
 );

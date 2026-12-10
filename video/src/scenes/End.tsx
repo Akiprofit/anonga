@@ -78,7 +78,7 @@ export const End: React.FC = () => {
       </div>
 
       <div style={{ position: "absolute", left: 0, right: 0, top: 500, textAlign: "center" }}>
-        <Reveal delay={8}>
+        <Reveal delay={8} bleed={50}>
           <Wordmark size={172} ink={colors.paper} mark={colors.goldSoft} />
         </Reveal>
         <Fade delay={20} duration={20}>
@@ -88,7 +88,7 @@ export const End: React.FC = () => {
               fontStyle: "italic",
               fontSize: 49,
               color: "rgba(228,235,221,0.8)",
-              marginTop: 22,
+              marginTop: 34,
             }}
           >
             A deck for every conversation.
