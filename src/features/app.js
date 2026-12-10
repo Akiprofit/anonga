@@ -191,7 +191,7 @@ const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
 const GLASS_NAV_KEY = 'anonga_glass_nav';
 const ICON_ONLY_NAV_KEY = 'anonga_icon_only_nav';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.21.15';
+const APP_VERSION = '1.21.16';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 

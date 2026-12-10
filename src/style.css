@@ -7301,6 +7301,18 @@ html[data-appearance="dark"] .plate--library .plate-icon {
   margin-top: 14px;
 }
 
+/* Reset App Data is the only data control outside .data-actions, so it never
+   picked up that row's flex centring: as inline-block its trash glyph rode the
+   text baseline and sat high. Give it the same centred row and the same height
+   rhythm as the Back Up / Restore pair above. */
+#settingsModal .data-reset-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: var(--spacing-sm) var(--spacing-md);
+}
+
 @media (max-width: 360px) {
   .app-page,
   #homeTab.app-page.active,
