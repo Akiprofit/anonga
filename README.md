@@ -104,6 +104,8 @@ Tap the gear in the header.
 - **Liquid Glass Navigation:** give the navigation bar and its Back links a
   translucent frosted-glass surface; the deck, card and folder colours are not
   touched, and turning it off restores the original bar exactly
+- **Icon-only Navigation:** show the navigation as icons only, without the text
+  labels; the names stay available to screen readers
 - **Shuffle when a deck opens:** start every session in a random order
 - **Resume where you stopped:** reopen a deck at the last card you saw
 

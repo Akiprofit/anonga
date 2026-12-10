@@ -8272,3 +8272,26 @@ html.is-nav-theme-changing .page-back-link::before {
     box-shadow 340ms ease,
     opacity 340ms ease;
 }
+
+/* ----------------------------------------------------------------------------
+   Icon-only navigation (opt-in)
+   ----------------------------------------------------------------------------
+   The labels are faded out rather than removed: they keep their reserved space
+   and their place in the accessibility tree, so the bar, the bubble and every
+   icon stay exactly where they were. With the option off no rule below applies.
+   A small downward nudge centres the icons in the now-empty label row. */
+
+html.is-icon-only-nav .bottom-nav-btn .nav-icon {
+  transform: translateY(5px);
+}
+
+html.is-icon-only-nav .bottom-nav-btn.is-active .nav-icon {
+  /* Same lift as the classic bar, stated here because the rule above outranks
+     the shared active selector. */
+  transform: translateY(-37px) scale(0.62);
+}
+
+html.is-icon-only-nav .bottom-nav-btn.is-active .nav-label {
+  opacity: 0;
+  transform: translateY(5px);
+}

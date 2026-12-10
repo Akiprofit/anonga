@@ -10,8 +10,9 @@ const app = readFileSync(join(process.cwd(), 'src/features/app.js'), 'utf8');
 // The Liquid Glass block is the appended tail of the stylesheet, so everything
 // after its banner is the opt-in skin and nothing else.
 const MARKER = 'Liquid Glass navigation (opt-in)';
+const NEXT_MARKER = 'Icon-only navigation (opt-in)';
 const GLASS_TAIL = (() => {
-  const fromMarker = css.slice(css.indexOf(MARKER));
+  const fromMarker = css.slice(css.indexOf(MARKER), css.indexOf(NEXT_MARKER));
   // Drop the banner comment the marker sits in, then any later comments.
   return fromMarker.slice(fromMarker.indexOf('*/') + 2).replace(/\/\*[\s\S]*?\*\//g, '');
 })();
@@ -117,7 +118,10 @@ describe('liquid glass navigation setting', () => {
 
   it('animates only a live switch', () => {
     expect(app).toContain("root.classList.add('is-nav-theme-changing')");
-    expect(app).toContain("root.classList.toggle('is-glass-nav', enabled)");
+    expect(app).toContain("classList.toggle('is-glass-nav', enabled)");
+    // The helper is only raised from an explicit animated switch, never at launch.
+    expect(app).toContain('function markNavThemeChange(');
+    expect(app).toMatch(/applyGlassNav\(\{ animate = false \} = \{\}\) \{\s*if \(animate\) markNavThemeChange\(\);/);
     expect(GLASS_TAIL).toMatch(/html\.is-nav-theme-changing \.bottom-nav::before/);
   });
 });

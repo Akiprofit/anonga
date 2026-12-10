@@ -194,6 +194,7 @@ describe('home shell', () => {
     for (const id of [
       'appearanceGroup',
       'glassNavToggle',
+      'iconOnlyNavToggle',
       'shuffleOnOpenToggle',
       'resumePromptToggle',
       'backupDataBtn',

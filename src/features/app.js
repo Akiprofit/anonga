@@ -139,7 +139,7 @@ let highlightDeckId = null;
 let highlightDeckKind = '';
 let appearanceSwitchTimer = null;
 let appearanceSwitched = false;
-let glassNavSwitchTimer = null;
+let navThemeSwitchTimer = null;
 let homeSettledTimer = null;
 let decksSettledTimer = null;
 let homeEntrancePlayed = false;
@@ -189,8 +189,9 @@ const APPEARANCE_KEY = 'anonga_appearance';
 const SHUFFLE_ON_OPEN_KEY = 'anonga_shuffle_on_open';
 const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
 const GLASS_NAV_KEY = 'anonga_glass_nav';
+const ICON_ONLY_NAV_KEY = 'anonga_icon_only_nav';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.21.14';
+const APP_VERSION = '1.21.15';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -725,6 +726,7 @@ export async function initApp() {
     currentLanguage = getLanguage() || 'en';
     applyAppearance();
     applyGlassNav();
+    applyIconOnlyNav();
     if (appearanceMedia && typeof appearanceMedia.addEventListener === 'function') {
       appearanceMedia.addEventListener('change', () => {
         if (readAppearancePreference() === 'system') applyAppearance();
@@ -962,6 +964,18 @@ function setupEventListeners() {
         return;
       }
       applyGlassNav({ animate: true });
+    });
+  }
+
+  const iconOnlyNavToggle = document.getElementById('iconOnlyNavToggle');
+  if (iconOnlyNavToggle) {
+    iconOnlyNavToggle.addEventListener('change', () => {
+      if (!writeSetting(ICON_ONLY_NAV_KEY, iconOnlyNavToggle.checked)) {
+        iconOnlyNavToggle.checked = !iconOnlyNavToggle.checked;
+        notifySaveFailure();
+        return;
+      }
+      applyIconOnlyNav();
     });
   }
 
@@ -2765,24 +2779,34 @@ function applyAppearance() {
   if (folderColorTargetId) syncFolderColorControls();
 }
 
-// Liquid Glass is a navigation-only skin layered over the current appearance.
-// It is a class on the root so the bottom bar and the Back keys can read one
-// switch, while the deck, card and folder palettes stay exactly as they are.
-function applyGlassNav({ animate = false } = {}) {
+// Navigation skins are classes on the root so the bottom bar and the Back keys
+// can read one switch, while the deck, card and folder palettes stay exactly as
+// they are.
+function markNavThemeChange() {
+  if (prefersReducedMotion()) return;
+  // The transition lives on this helper class, so a launch paints the chosen
+  // style straight away and only a live switch crossfades.
   const root = document.documentElement;
+  root.classList.add('is-nav-theme-changing');
+  window.clearTimeout(navThemeSwitchTimer);
+  navThemeSwitchTimer = window.setTimeout(() => {
+    root.classList.remove('is-nav-theme-changing');
+  }, 380);
+}
+
+function applyGlassNav({ animate = false } = {}) {
+  if (animate) markNavThemeChange();
   const enabled = readSettingFlag(GLASS_NAV_KEY, false);
+  document.documentElement.classList.toggle('is-glass-nav', enabled);
+}
 
-  if (animate && !prefersReducedMotion()) {
-    // The transition lives on this helper class, so a launch paints the chosen
-    // style straight away and only a live switch crossfades.
-    root.classList.add('is-nav-theme-changing');
-    window.clearTimeout(glassNavSwitchTimer);
-    glassNavSwitchTimer = window.setTimeout(() => {
-      root.classList.remove('is-nav-theme-changing');
-    }, 380);
-  }
-
-  root.classList.toggle('is-glass-nav', enabled);
+// Icon-only navigation drops the text labels. They stay in the markup and in
+// the accessibility tree, so every destination keeps its name; only the painted
+// text goes. The bar keeps its size and the icons keep their places, so nothing
+// on the page shifts when the option is switched.
+function applyIconOnlyNav() {
+  const enabled = readSettingFlag(ICON_ONLY_NAV_KEY, false);
+  document.documentElement.classList.toggle('is-icon-only-nav', enabled);
 }
 
 function updateSettingsControls() {
@@ -2801,6 +2825,9 @@ function updateSettingsControls() {
 
   const glassToggle = document.getElementById('glassNavToggle');
   if (glassToggle) glassToggle.checked = readSettingFlag(GLASS_NAV_KEY, false);
+
+  const iconOnlyToggle = document.getElementById('iconOnlyNavToggle');
+  if (iconOnlyToggle) iconOnlyToggle.checked = readSettingFlag(ICON_ONLY_NAV_KEY, false);
 
   const versionEl = document.getElementById('settingsVersion');
   if (versionEl) versionEl.textContent = APP_VERSION;
