@@ -7233,6 +7233,28 @@ html[data-appearance="dark"] .plate--library .plate-icon {
   max-height: none;
 }
 
+/* Leave room under the last card so the floating bar never covers it. */
+#generateDeckModal.app-page #generatorPreview {
+  padding-bottom: 88px;
+}
+
+/* The review actions stay in thumb reach: the bar floats just above the
+   navigation while the card list scrolls underneath it. */
+.generator-actions--float {
+  position: fixed;
+  left: max(18px, calc((100vw - 720px) / 2));
+  right: max(18px, calc((100vw - 720px) / 2));
+  bottom: calc(94px + env(safe-area-inset-bottom, 0px));
+  z-index: 20;
+  padding: 8px;
+  border: 1px solid var(--hairline-strong);
+  border-radius: 20px;
+  background: var(--paper-raised);
+  box-shadow:
+    0 24px 38px -22px rgba(15, 26, 20, 0.62),
+    0 6px 14px -8px rgba(15, 26, 20, 0.28);
+}
+
 .page-back-link {
   display: inline-flex;
   align-items: center;

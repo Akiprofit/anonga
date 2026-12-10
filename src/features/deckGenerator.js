@@ -212,6 +212,10 @@ function showStep(name) {
   if (preview) preview.classList.toggle('hidden', name !== 'preview');
   const title = document.getElementById('generateDeckTitle');
   if (title) title.textContent = name === 'preview' ? 'Review deck' : 'Generate a deck';
+  // Both steps share one scroll container, so a step switch has to start at
+  // the top or the new step opens halfway down.
+  const page = document.getElementById('generateDeckModal');
+  if (page) page.scrollTop = 0;
 }
 
 function close(reason = 'cancel') {

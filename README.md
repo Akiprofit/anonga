@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.21.17" src="https://img.shields.io/badge/version-1.21.17-C9846F?style=for-the-badge" />
+  <img alt="Version 1.21.18" src="https://img.shields.io/badge/version-1.21.18-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -20,7 +20,7 @@
 moments with yourself. It comes with **302 built-in questions** in **English and
 Taglish**, arranged into five decks and three conversation moods: **Solo**,
 **Together**, and **Friends**. You can also generate a new deck from an offline
-pool of **4,637 original questions**.
+pool of **4,697 original questions**.
 
 No account. No ads. No tracking. Your decks, favorites, and custom questions stay
 on your device.
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.21.17.apk` from the latest release.
+1. Download `AnoNga-1.21.18.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -56,7 +56,7 @@ The latest signed Android APK is on the
 
 ## Features
 
-### 300 questions across five decks
+### 302 questions across five decks
 
 | Deck | Mood | Questions |
 | --- | --- | --- |
@@ -76,8 +76,8 @@ focus, a size (20, 50, 100, or 200), a language, and a category.
 
 - **Deep talk**, **Pinaka-ayaw**, **Getting to know**, **Relationship**,
   **Friends**, **Faith & life**, **Fun & games**, **Family & home**, and **Work &
-  money** themes, with 4,637 original questions between them
-- A **Would you rather** focus in Fun & games and Relationship: 51 either-or
+  money** themes, with 4,697 original questions between them
+- A **Would you rather** focus in Fun & games and Relationship: 111 either-or
   dilemmas, enough to fill a 20-card deck from either theme
 - Preview the whole deck before saving and remove any card you don't want
 - **Regenerate** draws a fresh set and avoids cards you just used
@@ -349,6 +349,15 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.21.18** - The review step floats its actions. Back, Regenerate and Save deck
+now travel with you in a bar above the navigation while the card list scrolls
+underneath, so a 200-card preview never strands the buttons at the bottom of the
+page; the bar keeps clear of the last card and follows the same light and dark
+surfaces as the rest of the app. The **Would you rather** focus grows to 111
+either-or dilemmas - 60 playful ones in Fun & games and 51 in Relationship -
+with a fresh read of all 60 new Taglish sides, and the pool grows from 4,637 to
+**4,697 original questions**. No saved decks, colors, or settings change.
 
 **v1.21.17** - Would You Rather. The generator gains a **Would you rather** focus
 in Fun & games and Relationship, with 51 new either-or dilemmas: 30 playful ones
