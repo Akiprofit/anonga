@@ -54,6 +54,18 @@ The latest signed Android APK is on the
 
 ---
 
+## Watch the promo
+
+[![AnoNga promo film](video/poster.jpg)](https://github.com/Akiprofit/anonga/releases/download/v1.21.18/AnoNga-promo.mp4)
+
+A 57-second vertical film, sound on — 1080×1920, an original score, and a
+voiceover walking through the decks, the generator, the flip, and the privacy
+promise. If the preview will not play, download
+[`AnoNga-promo.mp4`](https://github.com/Akiprofit/anonga/releases/download/v1.21.18/AnoNga-promo.mp4)
+directly. The source lives in [`video/`](video) (Remotion).
+
+---
+
 ## Features
 
 ### 302 questions across five decks
