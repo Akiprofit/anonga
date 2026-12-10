@@ -20,7 +20,7 @@
     {
       "tag": "success",
       "en": "What does success look like to you?",
-      "tl": "Ano ang hitsura ng tagumpay para sa iyo?"
+      "tl": "Para sa iyo, ano ang tagumpay?"
     },
     {
       "tag": "failure",
@@ -370,7 +370,7 @@
     {
       "tag": "money",
       "en": "How did you actually learn to budget your money?",
-      "tl": "Paano ka ba natutong mag-budget ng pera mo?"
+      "tl": "Paano ka ba natutong mag-badyet ng pera mo?"
     },
     {
       "tag": "money",
@@ -395,7 +395,7 @@
     {
       "tag": "success",
       "en": "What did success look like in your family growing up?",
-      "tl": "Ano ang itsura ng tagumpay sa pamilya mo noong bata ka?"
+      "tl": "Ano ang tagumpay para sa pamilya mo noong bata ka?"
     },
     {
       "tag": "success",
@@ -440,7 +440,7 @@
     {
       "tag": "success",
       "en": "What does a good day at work look like?",
-      "tl": "Anong itsura ng magandang araw sa trabaho?"
+      "tl": "Ano ang magandang araw sa trabaho para sa iyo?"
     },
     {
       "tag": "failure",
@@ -750,7 +750,7 @@
     {
       "tag": "work",
       "en": "What makes you trust a person at work?",
-      "tl": "Ano ang nagpapatiwala sa iyo sa isang tao sa trabaho?"
+      "tl": "Ano ang dahilan mo para magtiwala sa isang tao sa trabaho?"
     },
     {
       "tag": "work",
@@ -925,7 +925,7 @@
     {
       "tag": "failure",
       "en": "What is something you were bad at until you kept doing it?",
-      "tl": "Anong bagay ang hindi mo magaling gawin noon pero gumaling ka nang paulit-ulit mong gawin?"
+      "tl": "Anong bagay ang hindi ka magaling gumawa noon pero gumaling ka dahil paulit-ulit mong ginawa?"
     },
     {
       "tag": "failure",
@@ -1100,7 +1100,7 @@
     {
       "tag": "balance",
       "en": "What would a slower week look like for you?",
-      "tl": "Ano ang itsura ng mas mabagal na linggo para sa iyo?"
+      "tl": "Paano mo gustong maging mas mabagal ang linggo mo?"
     },
     {
       "tag": "balance",

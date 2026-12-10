@@ -83,6 +83,7 @@ const TAG_LABELS = {
   failure: 'Failure',
   balance: 'Balance',
   dream: 'Dreams',
+  'would-you-rather': 'Would you rather',
 };
 
 const THEME_COLLECTION = {

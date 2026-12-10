@@ -12,7 +12,7 @@
     },
     "moneyThing": {
       "en": ["salary", "income", "savings", "budget"],
-      "tl": ["sweldo", "kita", "ipon", "budget"]
+      "tl": ["sweldo", "kita", "ipon", "badyet"]
     },
     "goal": {
       "en": ["business", "travel", "retirement", "family", "education"],
@@ -24,14 +24,14 @@
     },
     "feeling": {
       "en": ["tired", "stuck", "nervous", "happy", "worried", "calm"],
-      "tl": ["pagod", "pagkastuck", "kaba", "saya", "pag-aalala", "katahimikan"]
+      "tl": ["pagod", "stuck", "kinakabahan", "masaya", "nag-aalala", "kalmado"]
     }
   },
   "templates": [
     {
       "tag": "work",
       "en": "What does a good day at work look like?",
-      "tl": "Ano ang hitsura ng isang magandang araw sa trabaho?"
+      "tl": "Ano ang isang magandang araw sa trabaho?"
     },
     {
       "tag": "ambition",
@@ -46,7 +46,7 @@
     {
       "tag": "success",
       "en": "What does success look like at your age?",
-      "tl": "Ano ang hitsura ng tagumpay sa edad mo?"
+      "tl": "Paano mo inilalarawan ang tagumpay sa edad mo?"
     },
     {
       "tag": "failure",
@@ -96,7 +96,7 @@
     {
       "tag": "balance",
       "en": "What makes you feel {feeling}?",
-      "tl": "Ano ang nagpaparamdam ng {feeling} sa iyo?"
+      "tl": "Ano ang nagpaparamdam sa iyo na {feeling} ka?"
     },
     {
       "tag": "growth",

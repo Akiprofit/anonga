@@ -75,7 +75,7 @@
     {
       "tag": "practice",
       "en": "What is a habit that keeps you steady?",
-      "tl": "Anong ugali ang nagpapanatili sa iyo na kalmado?"
+      "tl": "Anong gawi ang tumutulong para manatili kang kalmado?"
     },
     {
       "tag": "values",
@@ -365,7 +365,7 @@
     {
       "tag": "doubt",
       "en": "How do you hold your beliefs loosely enough to keep learning?",
-      "tl": "Paano mo hinahawakan ang mga paniniwala mo nang bukas ka pa ring matuto?"
+      "tl": "Paano mo hinahawakan ang mga paniniwala mo para bukas ka pa ring matuto?"
     },
     {
       "tag": "doubt",
@@ -410,7 +410,7 @@
     {
       "tag": "hope",
       "en": "What do you imagine your life looking like in ten years?",
-      "tl": "Ano ang nakikita mong itsura ng buhay mo sampung taon mula ngayon?"
+      "tl": "Paano mo nakikita ang buhay mo sampung taon mula ngayon?"
     },
     {
       "tag": "hope",
@@ -455,12 +455,12 @@
     {
       "tag": "meaning",
       "en": "What does a good life look like in your own words?",
-      "tl": "Ano ang itsura ng magandang buhay sa sarili mong mga salita?"
+      "tl": "Ano ang magandang buhay para sa iyo, sa sarili mong mga salita?"
     },
     {
       "tag": "meaning",
       "en": "Which small choice this year changed something inside you?",
-      "tl": "Aling maliit na desisyon ngayong taon ang may nabago sa loob mo?"
+      "tl": "Aling maliit na desisyon ngayong taon ang may binago sa loob mo?"
     },
     {
       "tag": "practice",
@@ -810,7 +810,7 @@
     {
       "tag": "meaning",
       "en": "What makes a place feel like home?",
-      "tl": "Ano ang nagpaparamdam na tahanan ang isang lugar?"
+      "tl": "Ano ang nagpaparamdam na parang tahanan ang isang lugar?"
     },
     {
       "tag": "meaning",
@@ -920,7 +920,7 @@
     {
       "tag": "purpose",
       "en": "Which skill do you want to use for others someday?",
-      "tl": "Aling skill ang gusto mong gamitin para sa iba balang araw?"
+      "tl": "Aling kasanayan ang gusto mong gamitin para sa iba balang araw?"
     },
     {
       "tag": "purpose",
@@ -1145,7 +1145,7 @@
     {
       "tag": "gratitude",
       "en": "How has someone's patience helped you grow?",
-      "tl": "Paano ka natulungan ng pasensya ng isang tao na lumago?"
+      "tl": "Paano ka natulungan ng pasensya ng isang tao para lumago ka?"
     },
     {
       "tag": "gratitude",
@@ -1190,7 +1190,7 @@
     {
       "tag": "values",
       "en": "Where did you learn what fairness looks like?",
-      "tl": "Saan mo natutunan ang itsura ng pagiging patas?"
+      "tl": "Saan mo natutunan kung ano ang pagiging patas?"
     },
     {
       "tag": "values",
@@ -1240,7 +1240,7 @@
     {
       "tag": "values",
       "en": "What does loyalty look like in ordinary actions?",
-      "tl": "Ano ang itsura ng katapatan sa pang-araw-araw na gawa?"
+      "tl": "Paano lumalabas ang katapatan sa pang-araw-araw na gawa?"
     }
   ]
 }

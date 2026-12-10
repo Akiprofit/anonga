@@ -335,7 +335,7 @@
     {
       "tag": "challenge",
       "en": "Can you name five fruits in five seconds without pausing?",
-      "tl": "Kaya mo bang magpangalan ng limang prutas sa limang segundo nang walang hinto?"
+      "tl": "Kaya mo bang pangalanan ang limang prutas sa limang segundo nang walang hinto?"
     },
     {
       "tag": "silly",
@@ -930,7 +930,7 @@
     {
       "tag": "silly",
       "en": "Which two animals would make the worst dance duo?",
-      "tl": "Anong dalawang hayop ang pinakamalabong dance duo?"
+      "tl": "Anong dalawang hayop ang pinakamalabong maging dance duo?"
     },
     {
       "tag": "silly",
@@ -1025,7 +1025,7 @@
     {
       "tag": "imagination",
       "en": "What would your group's secret handshake look like?",
-      "tl": "Ano ang magiging itsura ng secret handshake ng grupo ninyo?"
+      "tl": "Ano kaya ang magiging secret handshake ng grupo ninyo?"
     },
     {
       "tag": "imagination",
@@ -1116,6 +1116,156 @@
       "tag": "challenge",
       "en": "Which weird trick can you do with your eyebrows?",
       "tl": "Ano ang pinakakakaibang bagay na kaya mong gawin gamit ang kilay mo?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather always be 10 minutes early or always 20 minutes late?",
+      "tl": "Mas gusto mo bang laging 10 minuto nang maaga o laging 20 minuto nang huli?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather lose your phone for a week or your sense of taste for a month?",
+      "tl": "Mas gusto mo bang mawala ang phone mo nang isang linggo o mawala ang panlasa mo nang isang buwan?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather sing karaoke in front of your crush or your boss?",
+      "tl": "Mas gusto mo bang kumanta ng karaoke sa harap ng crush mo o sa harap ng boss mo?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather have free food forever or free rides forever?",
+      "tl": "Mas gusto mo bang libre ang pagkain mo habambuhay o libre ang sakay mo habambuhay?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather know every secret your friends keep or have them know every secret of yours?",
+      "tl": "Mas gusto mo bang malaman ang lahat ng sikreto ng mga kaibigan mo o malaman nila ang lahat ng sikreto mo?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather be the funniest person in the room or the smartest?",
+      "tl": "Mas gusto mo bang ikaw ang pinakanakakatawang tao sa kwarto o ang pinakamatalino?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather go viral for something embarrassing or never be noticed online?",
+      "tl": "Mas gusto mo bang maging viral dahil sa isang nakakahiyang bagay o hindi na mapansin online?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather eat only your favorite food for a year or never eat it again?",
+      "tl": "Mas gusto mo bang puro paborito mong pagkain ang kainin sa loob ng isang taon o hindi na ito kainin kahit kailan?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather live without music or without movies?",
+      "tl": "Mas gusto mo bang mabuhay nang walang musika o walang pelikula?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather have a rewind button or a pause button for your life?",
+      "tl": "Mas gusto mo bang magkaroon ng rewind button o pause button para sa buhay mo?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather swap lives with your best friend for a day or with a stranger for a week?",
+      "tl": "Mas gusto mo bang makipagpalit ng buhay sa best friend mo nang isang araw o sa isang estranghero nang isang linggo?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather be rich and unknown or famous and broke?",
+      "tl": "Mas gusto mo bang mayaman pero hindi kilala o sikat pero walang pera?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather oversleep every weekday or wake up before your alarm every day?",
+      "tl": "Mas gusto mo bang laging huli ang gising tuwing weekday o laging gumising bago tumunog ang alarm?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather face one giant cockroach or a hundred small ones?",
+      "tl": "Mas gusto mo bang harapin ang isang higanteng ipis o isang daang maliliit na ipis?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather have no Wi-Fi for a month or no aircon for a week?",
+      "tl": "Mas gusto mo bang walang Wi-Fi nang isang buwan o walang aircon nang isang linggo?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather tell your crush how you feel or wait for them to say it first?",
+      "tl": "Mas gusto mo bang sabihin sa crush mo ang nararamdaman mo o hintayin na siya ang magsabi?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather laugh at the wrong time or cry at the wrong time?",
+      "tl": "Mas gusto mo bang matawa sa maling oras o umiyak sa maling oras?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather reply to every message within 10 seconds or wait a day for every reply?",
+      "tl": "Mas gusto mo bang sagutin ang bawat message sa loob ng 10 segundo o maghintay ng isang araw para sa bawat reply?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather take a trip with no plans or a trip planned hour by hour?",
+      "tl": "Mas gusto mo bang magbakasyon nang walang plano o magbakasyon na nakaplano kada oras?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather give up coffee for a year or give up shopping for a year?",
+      "tl": "Mas gusto mo bang walang kape sa loob ng isang taon o walang shopping sa loob ng isang taon?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather have a job you love with low pay or a job you hate with high pay?",
+      "tl": "Mas gusto mo bang trabahong mahal mo pero maliit ang sahod o trabahong ayaw mo pero malaki ang sahod?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather know when you will die or how you will die?",
+      "tl": "Mas gusto mo bang malaman kung kailan ka mamamatay o kung paano ka mamamatay?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather read minds for a day or be invisible for a day?",
+      "tl": "Mas gusto mo bang makabasa ng isip nang isang araw o maging invisible nang isang araw?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather live by the sea or in the mountains?",
+      "tl": "Mas gusto mo bang tumira malapit sa dagat o sa bundok?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather get a surprise gift or pick your own gift?",
+      "tl": "Mas gusto mo bang mabigyan ng sorpresang regalo o ikaw mismo ang pipili ng regalo mo?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather give a speech to a thousand people or sing in front of ten?",
+      "tl": "Mas gusto mo bang magtalumpati sa harap ng isang libong tao o kumanta sa harap ng sampung tao?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather speak in rhymes all day or dance instead of walking?",
+      "tl": "Mas gusto mo bang magsalita nang may tugma buong araw o sumayaw tuwing lalakad ka?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather sit in traffic for two hours or in a boring meeting for two hours?",
+      "tl": "Mas gusto mo bang maipit sa traffic nang dalawang oras o sa isang boring na meeting nang dalawang oras?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather have your search history read aloud or your camera roll shown to your family?",
+      "tl": "Mas gusto mo bang basahin nang malakas ang search history mo o ipakita sa pamilya mo ang camera roll mo?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather never be angry again or never be nervous again?",
+      "tl": "Mas gusto mo bang hindi na magalit kahit kailan o hindi na kabahan kahit kailan?"
     }
   ]
 }

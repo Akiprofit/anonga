@@ -12,15 +12,15 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.21.16" src="https://img.shields.io/badge/version-1.21.16-C9846F?style=for-the-badge" />
+  <img alt="Version 1.21.17" src="https://img.shields.io/badge/version-1.21.17-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
 **AnoNga?** is an offline conversation-card app for couples, friends, and quiet
-moments with yourself. It comes with **300 built-in questions** in **English and
+moments with yourself. It comes with **302 built-in questions** in **English and
 Taglish**, arranged into five decks and three conversation moods: **Solo**,
 **Together**, and **Friends**. You can also generate a new deck from an offline
-pool of **4,586 original questions**.
+pool of **4,637 original questions**.
 
 No account. No ads. No tracking. Your decks, favorites, and custom questions stay
 on your device.
@@ -38,7 +38,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.21.16.apk` from the latest release.
+1. Download `AnoNga-1.21.17.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -60,8 +60,8 @@ The latest signed Android APK is on the
 
 | Deck | Mood | Questions |
 | --- | --- | --- |
-| Getting to Know | Deep talks | 60 |
-| In a Relationship | Couples | 60 |
+| Getting to Know | Deep talks | 61 |
+| In a Relationship | Couples | 61 |
 | Friends | Friendship | 60 |
 | Faith & Life | Reflection | 60 |
 | Fun & Games | Playful | 60 |
@@ -76,7 +76,9 @@ focus, a size (20, 50, 100, or 200), a language, and a category.
 
 - **Deep talk**, **Pinaka-ayaw**, **Getting to know**, **Relationship**,
   **Friends**, **Faith & life**, **Fun & games**, **Family & home**, and **Work &
-  money** themes, with 4,586 original questions between them
+  money** themes, with 4,637 original questions between them
+- A **Would you rather** focus in Fun & games and Relationship: 51 either-or
+  dilemmas, enough to fill a 20-card deck from either theme
 - Preview the whole deck before saving and remove any card you don't want
 - **Regenerate** draws a fresh set and avoids cards you just used
 - The same question may appear in different decks, but two decks can never hold
@@ -333,7 +335,7 @@ android/app/build/outputs/apk/release/app-release.apk
 │   │   ├── deckGenerator.js    # Generate-deck form, preview, and save
 │   │   ├── questionPool.js     # Lazy pool loader, sampler, duplicate checks
 │   │   └── storage.js          # Local storage helpers
-│   ├── data/questions.js       # 300 built-in English/Taglish questions
+│   ├── data/questions.js       # 302 built-in English/Taglish questions
 │   ├── data/pool/              # Generated pools, seeds, and templates
 │   ├── style.css               # Layout, themes, modals, responsive styles
 │   └── main.js                 # App entry point
@@ -347,6 +349,16 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.21.17** - Would You Rather. The generator gains a **Would you rather** focus
+in Fun & games and Relationship, with 51 new either-or dilemmas: 30 playful ones
+for barkada nights and 21 about the two of you, enough to fill a 20-card deck from
+either theme. The built-in Getting to Know and In a Relationship decks gain a card
+each - three things you love about yourself, and cheat or be cheated on. A grammar
+and copyedit pass covers the built-in decks and the generated pool, fixing 27
+built-in wordings and 61 pool seeds and frames - stray articles, clipped Tagalog
+linkers, and calque phrasing like *Ano ang hitsura ng* - and the pool grows from
+4,586 to **4,637 original questions**.
 
 **v1.21.16** - Reset App Data now sits on the same centred row as its
 neighbours: the trash icon is level with the label and the button matches the

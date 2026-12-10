@@ -10,7 +10,7 @@
     {
       "tag": "trust",
       "en": "What does trust look like on a normal day?",
-      "tl": "Ano ang hitsura ng tiwala sa isang ordinaryong araw?"
+      "tl": "Paano lumalabas ang tiwala sa isang ordinaryong araw?"
     },
     {
       "tag": "communication",
@@ -25,7 +25,7 @@
     {
       "tag": "future",
       "en": "What does a good life look like in ten years?",
-      "tl": "Ano ang hitsura ng magandang buhay pagkalipas ng sampung taon?"
+      "tl": "Paano mo nakikita ang magandang buhay sampung taon mula ngayon?"
     },
     {
       "tag": "intimacy",
@@ -40,7 +40,7 @@
     {
       "tag": "fun",
       "en": "What is a date you would plan with no budget limit?",
-      "tl": "Anong date ang plano mo kung walang limit sa budget?"
+      "tl": "Anong date ang plano mo kung walang limit sa badyet?"
     },
     {
       "tag": "love",
@@ -155,7 +155,7 @@
     {
       "tag": "boundaries",
       "en": "What does respect look like to you?",
-      "tl": "Ano ang hitsura ng respeto para sa iyo?"
+      "tl": "Para sa iyo, ano ang respeto?"
     },
     {
       "tag": "fun",
@@ -555,7 +555,7 @@
     {
       "tag": "fun",
       "en": "What would your perfect lazy afternoon together look like?",
-      "tl": "Ano ang itsura ng perpektong tamad na hapon ninyong dalawa?"
+      "tl": "Ano ang perpektong tamad na hapon para sa inyong dalawa?"
     },
     {
       "tag": "fun",
@@ -870,7 +870,7 @@
     {
       "tag": "conflict",
       "en": "What does a real truce look like between two stubborn people?",
-      "tl": "Ano ang hitsura ng tunay na pagkakasundo ng dalawang matigas ang ulo?"
+      "tl": "Paano lumalabas ang tunay na pagkakasundo ng dalawang matigas ang ulo?"
     },
     {
       "tag": "future",
@@ -890,7 +890,7 @@
     {
       "tag": "future",
       "en": "What is a skill you want to learn with someone important to you someday?",
-      "tl": "Anong skill ang gusto mong matutunan kasama ng isang taong mahalaga sa iyo balang araw?"
+      "tl": "Anong kasanayan ang gusto mong matutunan kasama ng isang taong mahalaga sa iyo balang araw?"
     },
     {
       "tag": "future",
@@ -900,7 +900,7 @@
     {
       "tag": "future",
       "en": "What would a shared Sunday look like in five years?",
-      "tl": "Ano ang hitsura ng Linggo ninyong dalawa sa loob ng limang taon?"
+      "tl": "Paano mo nakikita ang Linggo ninyong dalawa sa loob ng limang taon?"
     },
     {
       "tag": "future",
@@ -1141,6 +1141,111 @@
       "tag": "fun",
       "en": "Which harmless bet would you make with a partner?",
       "tl": "Anong biruang taya ang gagawin mo sa partner mo?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather cheat or be cheated on?",
+      "tl": "Mas gugustuhin mo bang manloko o maloko?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather meet all your partner's exes or have them meet all of yours?",
+      "tl": "Mas gusto mo bang makilala ang lahat ng ex ng partner mo o makilala niya ang lahat ng ex mo?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather never argue again or argue and always make up?",
+      "tl": "Mas gusto mo bang hindi na kayo mag-away kahit kailan o mag-away pero laging bati sa huli?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather have a partner who is always honest but blunt or one who is gentle but hides things?",
+      "tl": "Mas gusto mo bang partner na laging tapat pero prangka o partner na malumanay pero may tinatago?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather spend a month apart without calls or a week together without phones?",
+      "tl": "Mas gusto mo bang isang buwang magkalayo na walang tawag o isang linggong magkasama na walang phone?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather plan your future together in detail or take it one day at a time?",
+      "tl": "Mas gusto mo bang planuhin nang detalyado ang hinaharap ninyo o isa-isang araw lang ang pag-usapan?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather be loved loudly in public or quietly in private?",
+      "tl": "Mas gusto mo bang mahalin ka nang hayagan sa harap ng iba o tahimik kapag kayo lang?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather fight about money or about time?",
+      "tl": "Mas gusto mo bang mag-away tungkol sa pera o tungkol sa oras?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather let your partner read your messages or your diary?",
+      "tl": "Mas gusto mo bang basahin ng partner mo ang mga message mo o ang diary mo?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather relive your first date or skip ahead to your wedding day?",
+      "tl": "Mas gusto mo bang balikan ang first date ninyo o lumaktaw na sa araw ng kasal ninyo?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather know what your partner really thinks of your family or never find out?",
+      "tl": "Mas gusto mo bang malaman ang totoong tingin ng partner mo sa pamilya mo o hindi na ito malaman?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather say sorry first or wait for them to say it?",
+      "tl": "Mas gusto mo bang ikaw ang laging unang mag-sorry o hintayin na siya ang mag-sorry?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather have a partner who remembers everything or one who forgives everything?",
+      "tl": "Mas gusto mo bang partner na naaalala ang lahat o partner na pinapatawad ang lahat?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather travel the world together on a small budget or stay home in a big house?",
+      "tl": "Mas gusto mo bang maglibot sa mundo nang magkasama kahit maliit ang badyet o manatili sa bahay na malaki?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather have one deep conversation a week or one fun date a week?",
+      "tl": "Mas gusto mo bang isang malalim na usapan kada linggo o isang masayang date kada linggo?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather share your password or share your bank account?",
+      "tl": "Mas gusto mo bang maghati sa password o maghati sa bank account?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather grow old in the city or in the province?",
+      "tl": "Mas gusto mo bang tumanda sa city o sa probinsya?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather your partner be your best friend or your biggest fan?",
+      "tl": "Mas gusto mo bang maging best friend mo ang partner mo o ang pinakamalaking tagahanga mo?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather talk about the hard thing now or sleep on it first?",
+      "tl": "Mas gusto mo bang pag-usapan agad ang mahirap na bagay o matulog muna bago ito pag-usapan?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather have a partner who surprises you often or one who is steady and predictable?",
+      "tl": "Mas gusto mo bang partner na laging may sorpresa o partner na matatag at predictable?"
+    },
+    {
+      "tag": "would-you-rather",
+      "en": "Would you rather be the one who loves more or the one who is loved more?",
+      "tl": "Mas gusto mo bang ikaw ang mas nagmamahal o ikaw ang mas minamahal?"
     }
   ]
 }

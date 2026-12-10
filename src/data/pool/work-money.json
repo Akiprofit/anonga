@@ -115,7 +115,7 @@
     },
     {
       "en": "What makes you feel tired?",
-      "tl": "Ano ang nagpaparamdam ng pagod sa iyo?",
+      "tl": "Ano ang nagpaparamdam sa iyo na pagod ka?",
       "tag": "balance"
     },
     {
@@ -205,7 +205,7 @@
     },
     {
       "en": "What makes you feel stuck?",
-      "tl": "Ano ang nagpaparamdam ng pagkastuck sa iyo?",
+      "tl": "Ano ang nagpaparamdam sa iyo na stuck ka?",
       "tag": "balance"
     },
     {
@@ -285,7 +285,7 @@
     },
     {
       "en": "What is a goal for your budget?",
-      "tl": "Anong layunin mo para sa iyong budget?",
+      "tl": "Anong layunin mo para sa iyong badyet?",
       "tag": "money"
     },
     {
@@ -375,12 +375,12 @@
     },
     {
       "en": "How did you actually learn to budget your money?",
-      "tl": "Paano ka ba natutong mag-budget ng pera mo?",
+      "tl": "Paano ka ba natutong mag-badyet ng pera mo?",
       "tag": "money"
     },
     {
       "en": "What would you do with more budget?",
-      "tl": "Ano ang gagawin mo kung mas malaki ang budget mo?",
+      "tl": "Ano ang gagawin mo kung mas malaki ang badyet mo?",
       "tag": "dream"
     },
     {
@@ -415,12 +415,12 @@
     },
     {
       "en": "What makes you feel calm?",
-      "tl": "Ano ang nagpaparamdam ng katahimikan sa iyo?",
+      "tl": "Ano ang nagpaparamdam sa iyo na kalmado ka?",
       "tag": "balance"
     },
     {
       "en": "What does success look like at your age?",
-      "tl": "Ano ang hitsura ng tagumpay sa edad mo?",
+      "tl": "Paano mo inilalarawan ang tagumpay sa edad mo?",
       "tag": "success"
     },
     {
@@ -445,7 +445,7 @@
     },
     {
       "en": "What did your family teach you about budget?",
-      "tl": "Ano ang itinuro ng pamilya mo tungkol sa budget?",
+      "tl": "Ano ang itinuro ng pamilya mo tungkol sa badyet?",
       "tag": "money"
     },
     {
@@ -510,7 +510,7 @@
     },
     {
       "en": "What does success look like to you?",
-      "tl": "Ano ang hitsura ng tagumpay para sa iyo?",
+      "tl": "Para sa iyo, ano ang tagumpay?",
       "tag": "success"
     },
     {
@@ -600,7 +600,7 @@
     },
     {
       "en": "What makes you trust a person at work?",
-      "tl": "Ano ang nagpapatiwala sa iyo sa isang tao sa trabaho?",
+      "tl": "Ano ang dahilan mo para magtiwala sa isang tao sa trabaho?",
       "tag": "work"
     },
     {
@@ -815,7 +815,7 @@
     },
     {
       "en": "What makes you feel happy?",
-      "tl": "Ano ang nagpaparamdam ng saya sa iyo?",
+      "tl": "Ano ang nagpaparamdam sa iyo na masaya ka?",
       "tag": "balance"
     },
     {
@@ -865,7 +865,7 @@
     },
     {
       "en": "What is something you were bad at until you kept doing it?",
-      "tl": "Anong bagay ang hindi mo magaling gawin noon pero gumaling ka nang paulit-ulit mong gawin?",
+      "tl": "Anong bagay ang hindi ka magaling gumawa noon pero gumaling ka dahil paulit-ulit mong ginawa?",
       "tag": "failure"
     },
     {
@@ -925,7 +925,7 @@
     },
     {
       "en": "What does a good day at work look like?",
-      "tl": "Anong itsura ng magandang araw sa trabaho?",
+      "tl": "Ano ang magandang araw sa trabaho para sa iyo?",
       "tag": "success"
     },
     {
@@ -995,7 +995,7 @@
     },
     {
       "en": "What makes you feel worried?",
-      "tl": "Ano ang nagpaparamdam ng pag-aalala sa iyo?",
+      "tl": "Ano ang nagpaparamdam sa iyo na nag-aalala ka?",
       "tag": "balance"
     },
     {
@@ -1075,7 +1075,7 @@
     },
     {
       "en": "What makes you feel nervous?",
-      "tl": "Ano ang nagpaparamdam ng kaba sa iyo?",
+      "tl": "Ano ang nagpaparamdam sa iyo na kinakabahan ka?",
       "tag": "balance"
     },
     {
@@ -1340,7 +1340,7 @@
     },
     {
       "en": "What would a slower week look like for you?",
-      "tl": "Ano ang itsura ng mas mabagal na linggo para sa iyo?",
+      "tl": "Paano mo gustong maging mas mabagal ang linggo mo?",
       "tag": "balance"
     },
     {
@@ -1395,7 +1395,7 @@
     },
     {
       "en": "What did success look like in your family growing up?",
-      "tl": "Ano ang itsura ng tagumpay sa pamilya mo noong bata ka?",
+      "tl": "Ano ang tagumpay para sa pamilya mo noong bata ka?",
       "tag": "success"
     },
     {
@@ -1535,7 +1535,7 @@
     },
     {
       "en": "What does a good day at work look like?",
-      "tl": "Ano ang hitsura ng isang magandang araw sa trabaho?",
+      "tl": "Ano ang isang magandang araw sa trabaho?",
       "tag": "work"
     },
     {
