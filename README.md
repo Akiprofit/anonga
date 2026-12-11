@@ -27,6 +27,38 @@ on your device.
 
 ---
 
+## Preview
+
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="docs/preview/home.jpg" width="200" /><br /><sub><b>Home</b><br />picks up where you left off</sub></td>
+    <td align="center" width="25%"><img src="docs/preview/decks.jpg" width="200" /><br /><sub><b>My Decks</b><br />a folder and colour per deck</sub></td>
+    <td align="center" width="25%"><img src="docs/preview/card.jpg" width="200" /><br /><sub><b>Playing</b><br />tap to flip EN / TL</sub></td>
+    <td align="center" width="25%"><img src="docs/preview/generate.jpg" width="200" /><br /><sub><b>Generate</b><br />a fresh deck, offline</sub></td>
+  </tr>
+</table>
+
+### One card, two languages
+
+<table>
+  <tr>
+    <td align="center" width="44%"><img src="docs/preview/card-flip.gif" width="285" /></td>
+    <td width="56%" valign="middle">
+      <b>English on one side, Taglish on the other.</b><br /><br />
+      Tap the card — or the <code>EN / TL</code> pill in the corner — and the question
+      turns over in place, so nobody loses their spot or has to re-read it aloud.<br /><br />
+      Every one of the 302 built-in questions is written in both languages, and so is
+      every question the generator deals you.
+    </td>
+  </tr>
+</table>
+
+Everything you see is real: 302 built-in questions, five decks, seventeen card
+themes, twelve folder colours, and a generator that draws from 4,697 more — all
+running on the phone, with no network call.
+
+---
+
 ## Download
 
 The latest signed Android APK is on the
@@ -56,13 +88,23 @@ The latest signed Android APK is on the
 
 ## Watch the promo
 
-[![AnoNga promo film](video/thumbnail.jpg)](https://github.com/Akiprofit/anonga/releases/download/v1.21.18/AnoNga-promo.mp4)
-
-A 57-second vertical film, sound on — 1080×1920, an original score, and a
-voiceover walking through the decks, the generator, the flip, and the privacy
-promise. If the preview will not play, download
-[`AnoNga-promo.mp4`](https://github.com/Akiprofit/anonga/releases/download/v1.21.18/AnoNga-promo.mp4)
-directly. The source lives in [`video/`](video) (Remotion).
+<table>
+  <tr>
+    <td width="38%" align="center">
+      <a href="https://github.com/Akiprofit/anonga/releases/download/v1.21.18/AnoNga-promo.mp4">
+        <img src="video/thumbnail.jpg" width="300" alt="AnoNga promo film — play" />
+      </a>
+      <br />
+      <sub>▶ 57 s · sound on</sub>
+    </td>
+    <td width="62%" valign="middle">
+      A 57-second vertical film — 1080×1920, an original score, and a voiceover
+      walking through the decks, the generator, the flip, and the privacy promise.<br /><br />
+      <a href="https://github.com/Akiprofit/anonga/releases/download/v1.21.18/AnoNga-promo.mp4"><b>Watch or download the MP4</b></a> <sub>(14 MB)</sub><br />
+      <sub>The source lives in <a href="video">video/</a> (Remotion).</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -239,6 +281,92 @@ Themes are applied per deck and remembered between sessions.
 
 ---
 
+## FAQ
+
+### Is AnoNga free?
+
+Yes. It is free, with **no account, no ads, no subscription, and no analytics**.
+Everything you unlock by installing it is already in the APK.
+
+### Does it need the internet?
+
+No. Questions, decks, the generator, and CSV import all run on the device.
+AnoNga never calls a server for your content — you can install it, turn on
+airplane mode, and use every feature.
+
+### Which phones does it run on?
+
+Android **5.1 and newer** (`minSdk 22`). It is a signed APK installed outside the
+Play Store, so Android will ask you to allow **Install unknown apps** once. The
+same code also builds as a plain web app (`npm run dev`) if you would rather run
+it in a browser.
+
+### Is there an iPhone version?
+
+Not yet. There is no iOS build in this repository. The web bundle runs in Safari
+as a web page, but it is not packaged or signed for iOS.
+
+### How many questions are there?
+
+- **302 built-in questions** across five decks — Getting to Know, In a
+  Relationship, Friends, Faith & Life, and Fun & Games.
+- **4,697 more original questions** in the offline pool behind **Generate deck**,
+  across nine themes, including **111 Would you rather** dilemmas.
+
+Every question exists in **English and Taglish**, and you can flip to the other
+side on any card.
+
+### Does the generator use AI or the internet?
+
+No. It samples from a hand-written pool that ships inside the app, on the phone.
+There is no model, no API key, and no network call. Ask it the same thing twice
+and you get a different deck because of local sampling, not a server.
+
+### Will updating the app erase my decks?
+
+No. Install the new APK over the old one — same package, same signing key — and
+your collections, favorites, themes, and settings stay exactly as they were. If
+you uninstall and reinstall, AnoNga restores them from the automatic backup
+described below.
+
+### Where is my data, and how do I move it to a new phone?
+
+Your decks live in local storage on the device. For a move, use **Settings →
+Your data → Back Up Data**, which writes a JSON file you can save to Drive or
+Files. **Restore Backup** on the new phone puts everything back.
+
+AnoNga also keeps an automatic backup at
+`Documents/AnoNga/anonga-autosave.json`, so collections, favorites, themes, and
+handmade questions return by themselves after a reinstall. See
+[Backup, restore, and reset](#backup-restore-and-reset).
+
+### Why does it ask for "All files access"?
+
+To write that automatic backup into `Documents/AnoNga/`. On Android 11 and newer,
+reading and writing a shared folder requires that permission. Refuse it and the
+app still works — you just lose the silent autosave and have to back up by hand.
+
+### Can I add my own questions?
+
+Yes, three ways: create a blank collection and type them in, edit any question's
+English and Taglish text in place, or import a two-column CSV of your own —
+including appending to an existing collection. See
+[CSV import and export](#csv-import-and-export).
+
+### Can I use it for a class, a party, or team building?
+
+Yes. Pick a mood (Solo, Together, or Friends), generate a 20 to 200 card deck for
+the theme you need, or **Mix decks** to shuffle several collections into one
+session. Card themes let you match the room.
+
+### Something is broken, or I have an idea.
+
+Open an issue on [GitHub](https://github.com/Akiprofit/anonga/issues) and say
+which phone you are on and what you were doing. Bug reports with a screenshot
+get fixed fastest.
+
+---
+
 ## Tech stack
 
 - **HTML, CSS, and vanilla JavaScript**
@@ -355,7 +483,9 @@ android/app/build/outputs/apk/release/app-release.apk
 ├── tests/                      # Vitest unit tests for the shipped features
 ├── samples/                    # Example CSV files
 ├── android/                    # Capacitor Android project
-└── docs/icon.png               # App icon used by this README
+└── docs/                       # README assets
+    ├── icon.png                # App icon
+    └── preview/                # Screenshots used by the Preview section
 ```
 
 ---
