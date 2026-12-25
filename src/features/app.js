@@ -193,7 +193,7 @@ const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
 const GLASS_NAV_KEY = 'anonga_glass_nav';
 const ICON_ONLY_NAV_KEY = 'anonga_icon_only_nav';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.21.21';
+const APP_VERSION = '1.21.22';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -5625,12 +5625,14 @@ function renderQuestionsPreview() {
         <div class="question-text">${escapeHtml(q.en)}</div>
         <div class="question-text-tl">${escapeHtml(q.tl)}</div>
       </div>
-      <div class="question-order-btns">
-        <button class="question-order-btn" data-question-id="${escapeHtml(q.id)}" data-direction="up" type="button" aria-label="Move question ${idx + 1} up" ${idx === 0 ? 'disabled' : ''}><span class="icon-wrapper" data-icon="chevron-up"></span></button>
-        <button class="question-order-btn" data-question-id="${escapeHtml(q.id)}" data-direction="down" type="button" aria-label="Move question ${idx + 1} down" ${idx === lastIndex ? 'disabled' : ''}><span class="icon-wrapper" data-icon="chevron-down"></span></button>
+      <div class="question-item-actions">
+        <div class="question-order-btns">
+          <button class="question-order-btn" data-question-id="${escapeHtml(q.id)}" data-direction="up" type="button" aria-label="Move question ${idx + 1} up" ${idx === 0 ? 'disabled' : ''}><span class="icon-wrapper" data-icon="chevron-up"></span></button>
+          <button class="question-order-btn" data-question-id="${escapeHtml(q.id)}" data-direction="down" type="button" aria-label="Move question ${idx + 1} down" ${idx === lastIndex ? 'disabled' : ''}><span class="icon-wrapper" data-icon="chevron-down"></span></button>
+        </div>
+        <button class="question-edit-btn" data-question-id="${escapeHtml(q.id)}" type="button" aria-label="Edit question"><span class="icon-wrapper" data-icon="pencil"></span></button>
+        <button class="question-remove-btn" data-question-id="${escapeHtml(q.id)}" type="button" aria-label="Remove question">&times;</button>
       </div>
-      <button class="question-edit-btn" data-question-id="${escapeHtml(q.id)}" type="button" aria-label="Edit question"><span class="icon-wrapper" data-icon="pencil"></span></button>
-      <button class="question-remove-btn" data-question-id="${escapeHtml(q.id)}" type="button" aria-label="Remove question">&times;</button>
     </div>
   `).join('');
 

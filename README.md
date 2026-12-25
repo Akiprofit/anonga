@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.21.21" src="https://img.shields.io/badge/version-1.21.21-C9846F?style=for-the-badge" />
+  <img alt="Version 1.21.22" src="https://img.shields.io/badge/version-1.21.22-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -70,7 +70,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.21.21.apk` from the latest release.
+1. Download `AnoNga-1.21.22.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -494,6 +494,15 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.21.22** - Firmer buttons and calmer sheets on every screen size. Small
+controls such as links, folder actions, search clear and favorite remove now
+have larger tap areas without looking heavier. Folder colour, card theme, mix
+decks and add-questions lists scroll inside the sheet while their actions stay
+put, and question row controls sit in a tidy 2x2 cluster. Landscape phones get
+tighter play controls, wrapping collection tabs and a side-by-side theme
+picker, and the dark add-questions list is readable again. No saved decks,
+colors, or settings change.
 
 **v1.21.21** - A calmer update notice. The **Update available** sheet now waits
 until you are on Home with nothing else open, so it never lands mid-quiz or

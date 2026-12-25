@@ -8352,6 +8352,628 @@ html.is-appearance-switching .bottom-nav-btn {
   }
 }
 
+/* ============================================================================
+   RESPONSIVE CONTROL HARDENING
+   ----------------------------------------------------------------------------
+   Every button stays easy to tap and every sheet stays inside the viewport,
+   from a 320px phone through short landscape to a tablet. These rules only
+   adjust sizing, scrolling and alignment; the palettes and motion are shared
+   with the rest of the app.
+   ============================================================================ */
+
+/* Sheets are bottom-anchored on phones; once a viewport is wider than the
+   sheet itself, it sits centred instead of hugging the left edge. */
+.modal {
+  justify-content: center;
+}
+
+/* Generic sheets with no max-width of their own get a readable measure. */
+#addQuestionsModal .modal-content,
+#mixDecksModal .modal-content,
+#moveQuestionsModal .modal-content,
+#resetDataModal .modal-content {
+  max-width: 560px;
+}
+
+/* ---- Tap targets ----------------------------------------------------------
+   Small text and icon controls keep their visual weight but claim a thumb-
+   sized hit area. */
+.section-link {
+  position: relative;
+  min-height: 40px;
+  padding: 12px 6px;
+  margin: -12px -6px -12px auto;
+}
+
+.folder-more {
+  position: relative;
+  flex: 0 0 auto;
+  width: 34px;
+  height: 34px;
+  margin: -12px -11px -12px 0;
+}
+
+.folder-more::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+}
+
+.search-clear {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+}
+
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+}
+
+.header-icon-btn {
+  width: 40px;
+  height: 40px;
+}
+
+.library-add-btn {
+  min-height: 36px;
+  padding: 10px 14px;
+}
+
+.collection-tabs .tab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 10px 12px;
+}
+
+.toast-action {
+  min-height: 36px;
+  padding: 8px 12px;
+}
+
+/* ---- Question rows --------------------------------------------------------
+   Selection box and the four row controls become real touch targets: the
+   controls sit in a tidy 2x2 cluster on the right so the text keeps room. */
+.questions-preview .question-item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 8px;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+.question-select-checkbox {
+  width: 24px;
+  height: 24px;
+  margin: 2px 0 0;
+}
+
+.questions-preview .question-item-content {
+  min-width: 0;
+}
+
+.questions-preview .question-text,
+.questions-preview .question-text-tl {
+  overflow-wrap: anywhere;
+}
+
+/* The preview list is not a play card, so it must not inherit the play card's
+   --c-ink; in dark appearance that ink is dark green on a dark card. */
+.questions-preview .question-text {
+  color: var(--text-dark);
+}
+
+.question-item-actions {
+  display: grid;
+  grid-template-columns: repeat(2, 36px);
+  gap: 4px;
+  justify-content: end;
+  align-content: start;
+}
+
+.questions-preview .question-order-btns {
+  display: contents;
+}
+
+.questions-preview .question-order-btn,
+.questions-preview .question-edit-btn,
+.questions-preview .question-remove-btn {
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border-radius: 50%;
+  font-size: 17px;
+  line-height: 1;
+}
+
+.questions-preview .question-order-btn .icon-wrapper,
+.questions-preview .question-order-btn svg,
+.questions-preview .question-edit-btn .icon-wrapper,
+.questions-preview .question-edit-btn svg {
+  width: 15px;
+  height: 15px;
+}
+
+.questions-preview .question-order-btn:disabled {
+  opacity: 0.32;
+}
+
+.questions-select-all {
+  min-height: 36px;
+  padding: 4px 2px;
+}
+
+.questions-select-all input {
+  width: 20px;
+  height: 20px;
+}
+
+.questions-toolbar {
+  gap: 8px;
+}
+
+.bulk-delete-btn {
+  min-height: 36px;
+}
+
+.picker-option {
+  min-height: 48px;
+}
+
+.picker-option input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+}
+
+.picker-option-text {
+  overflow-wrap: anywhere;
+}
+
+/* ---- Theme sheet ----------------------------------------------------------
+   The sheet is a column: header, preview and actions keep their place while
+   only the theme grid scrolls, so Cancel and Apply are always reachable. */
+.theme-modal-content {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  max-height: 92vh;
+  max-height: 92dvh;
+}
+
+.theme-modal-content .modal-header,
+.theme-intro,
+.theme-preview-sticky,
+.theme-actions {
+  flex: 0 0 auto;
+}
+
+.theme-preview-sticky {
+  position: static;
+  margin: 0 0 8px;
+  padding: 6px 0 10px;
+  background: transparent;
+  border-bottom: 0;
+}
+
+.theme-preview-wrap {
+  margin: 0;
+}
+
+/* The preview is a sample, so it scales with the viewport height instead of
+   pushing the actual choices off screen. */
+.theme-preview-card {
+  max-width: min(100%, 280px, 26dvh);
+}
+
+.theme-preview-front,
+.theme-preview-back {
+  padding: clamp(9px, 1.9dvh, 16px);
+}
+
+.theme-preview-kicker {
+  font-size: clamp(7px, 1.25dvh, 10px);
+}
+
+.theme-preview-question {
+  font-size: clamp(9px, 1.85dvh, 15px);
+  line-height: 1.35;
+}
+
+.theme-preview-answer {
+  font-size: clamp(8px, 1.6dvh, 13px);
+  line-height: 1.35;
+}
+
+.theme-preview-hint {
+  font-size: clamp(6.5px, 1.05dvh, 9px);
+}
+
+.theme-options-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: none;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+  padding: 2px 4px 4px 0;
+}
+
+.theme-actions {
+  margin-top: 8px;
+  padding-top: 12px;
+  gap: 8px;
+}
+
+.theme-actions .btn {
+  min-width: 0;
+  padding-left: 10px;
+  padding-right: 10px;
+  white-space: normal;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+/* Short portrait phones: drop the explainer and shrink the sample card so
+   the grid still gets a usable window. */
+@media (max-height: 640px) {
+  .theme-intro {
+    display: none;
+  }
+
+  .theme-preview-sticky {
+    margin-bottom: 6px;
+    padding: 4px 0 8px;
+  }
+
+  .theme-preview-card {
+    max-width: min(100%, 22dvh);
+  }
+}
+
+/* Short landscape: preview and actions sit beside the scrolling grid. */
+@media (orientation: landscape) and (max-height: 560px) {
+  .theme-modal-content {
+    display: grid;
+    width: calc(100% - 24px);
+    max-width: 560px;
+    max-height: 92vh;
+    max-height: 92dvh;
+    grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+    grid-template-rows: auto auto auto;
+    grid-template-areas:
+      "head head"
+      "preview options"
+      "actions options";
+    align-items: start;
+    column-gap: clamp(14px, 3.5vw, 32px);
+    row-gap: 10px;
+  }
+
+  .theme-modal-content .modal-header {
+    grid-area: head;
+    margin-bottom: 0;
+    padding-bottom: 10px;
+  }
+
+  .theme-intro {
+    display: none;
+  }
+
+  .theme-preview-sticky {
+    grid-area: preview;
+    align-self: center;
+    margin: 0;
+    padding: 0;
+  }
+
+  .theme-preview-card {
+    max-width: min(100%, 30dvh);
+  }
+
+  .theme-options-scroll {
+    grid-area: options;
+    align-self: stretch;
+    max-height: calc(92dvh - 112px);
+    padding: 2px 4px 2px 0;
+  }
+
+  .theme-actions {
+    grid-area: actions;
+    margin-top: 0;
+    padding-top: 10px;
+    gap: 8px;
+  }
+
+  .theme-actions .btn {
+    padding: 10px 8px;
+    font-size: 12px;
+  }
+}
+
+/* ---- Mix decks ------------------------------------------------------------
+   The list scrolls between a fixed header and a fixed Start action. */
+#mixDecksModal .modal-content {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  max-height: 92vh;
+  max-height: 92dvh;
+}
+
+#mixDecksModal .modal-header,
+#mixDecksModal .modal-description,
+#mixDecksModal .picker-actions {
+  flex: 0 0 auto;
+}
+
+#mixDecksModal .picker-list {
+  flex: 1 1 auto;
+  min-height: 0;
+  margin-bottom: 12px;
+  padding: 2px 4px 2px 0;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+}
+
+/* ---- Folder colour sheet --------------------------------------------------
+   Preview, swatches and custom colour scroll as one body; Save, Cancel and
+   Reset stay on screen and the preview scales down to leave room for them. */
+.folder-color-content {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  max-height: 92vh;
+  max-height: 92dvh;
+}
+
+.folder-color-content .modal-header,
+.folder-color-intro,
+.folder-color-actions {
+  flex: 0 0 auto;
+}
+
+.folder-color-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+  padding-right: 2px;
+}
+
+.folder-color-preview {
+  padding: 6px 0;
+  margin-bottom: 8px;
+}
+
+.folder-color-preview .folder-card--preview {
+  max-width: min(190px, 28dvh);
+}
+
+.folder-color-actions {
+  padding-top: 12px;
+  border-top: 1px solid var(--hairline);
+}
+
+/* Small phones: the explainer steps aside so the swatches and the saved
+   colour stay in view together; the sample card collapses to its content. */
+@media (max-height: 640px) {
+  .folder-color-intro {
+    display: none;
+  }
+
+  .folder-color-preview {
+    padding: 2px 0 4px;
+    margin-bottom: 6px;
+  }
+
+  .folder-color-preview .folder-card--preview {
+    max-width: min(190px, 24dvh);
+  }
+
+  .folder-color-preview .folder-card--preview .folder-body {
+    min-height: 0;
+  }
+
+  .folder-color-swatches {
+    margin-bottom: 8px;
+  }
+
+  .folder-color-custom {
+    margin-bottom: 8px;
+    padding: 6px 10px;
+  }
+
+  .folder-color-actions {
+    padding-top: 8px;
+  }
+
+  .folder-color-actions .btn {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+}
+
+/* Landscape phones: the preview is replaced by the live swatch colours and
+   the three actions share one row. */
+@media (orientation: landscape) and (max-height: 560px) {
+  .folder-color-preview {
+    display: none;
+  }
+
+  .folder-color-body {
+    padding-top: 2px;
+  }
+}
+
+/* Short screens (landscape phones and very small phones): tighten every
+   sheet header and the add-questions form so primary actions sit higher. */
+@media (max-height: 560px) {
+  #addQuestionsModal .modal-content,
+  #mixDecksModal .modal-content,
+  #folderColorModal .modal-content,
+  #folderMenuModal .modal-content,
+  #moveQuestionsModal .modal-content,
+  #resetDataModal .modal-content {
+    padding-top: 14px;
+    padding-bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+  }
+
+  #addQuestionsModal .modal-header,
+  #mixDecksModal .modal-header,
+  #folderMenuModal .modal-header,
+  #moveQuestionsModal .modal-header,
+  #resetDataModal .modal-header {
+    margin-bottom: 10px;
+    padding-bottom: 9px;
+  }
+
+  #addQuestionsModal .modal-header h2,
+  #mixDecksModal .modal-header h2,
+  #folderMenuModal .modal-header h2,
+  #moveQuestionsModal .modal-header h2,
+  #resetDataModal .modal-header h2 {
+    font-size: 19px;
+  }
+
+  #addQuestionsModal .modal-form {
+    gap: 8px;
+  }
+
+  #addQuestionsModal textarea.form-input {
+    height: 48px;
+    min-height: 48px;
+  }
+
+  #addQuestionsModal .question-form-actions .btn {
+    padding-top: 9px;
+    padding-bottom: 9px;
+  }
+
+  .folder-color-actions {
+    padding-top: 8px;
+  }
+
+  .folder-color-actions #folderColorResetBtn {
+    flex-basis: auto;
+  }
+
+  .folder-color-actions .btn {
+    padding-top: 9px;
+    padding-bottom: 9px;
+    font-size: 12px;
+  }
+}
+
+/* ---- Collection tabs on narrow phones ------------------------------------
+   Four short filters wrap onto a second row instead of hiding half of one at
+   the right edge. */
+.collection-tabs {
+  flex-wrap: wrap;
+  overflow-x: visible;
+  row-gap: 6px;
+}
+
+/* ---- Saved list ----------------------------------------------------------
+   The remove control keeps its quiet look but claims a thumb-sized target. */
+.favorite-remove-btn::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+}
+
+/* ---- Sub-page back links and inline links -------------------------------- */
+.page-back-link {
+  min-height: 38px;
+  padding: 10px 6px 10px 0;
+  margin: -10px 0 8px;
+}
+
+.color-reset-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 8px 4px;
+  margin-top: 2px;
+}
+
+/* ---- Play screen controls ------------------------------------------------
+   Back, favourite, shuffle, draw and the footer tools all reach a comfortable
+   height without changing the deck-coloured layout. */
+.back-btn {
+  min-height: 38px;
+  padding: 9px 6px;
+  margin: -4px 0 -4px -6px;
+}
+
+.action-btn {
+  min-height: 38px;
+  padding: 9px 8px;
+}
+
+.control-btn {
+  min-height: 36px;
+}
+
+/* Short landscape phones: three control pills and the footer affordances have
+   to fit the narrow controls column without clipping the right edge. */
+@media (orientation: landscape) and (max-height: 560px) and (min-width: 560px) {
+  .play-controls {
+    gap: 2px;
+  }
+
+  .control-btn {
+    min-width: 0;
+    gap: 4px;
+    padding: 9px 5px;
+  }
+
+  .control-label {
+    font-size: 9px;
+    letter-spacing: 0.05em;
+  }
+
+  .control-primary {
+    padding: 10px 8px;
+  }
+
+  .control-primary .control-label {
+    font-size: 10px;
+    letter-spacing: 0.08em;
+  }
+
+  .action-btn {
+    padding-left: 4px;
+    padding-right: 4px;
+    font-size: 8.5px;
+    letter-spacing: 0.08em;
+  }
+}
+
+/* Very short landscape: the generator review bar sits a little tighter above
+   the bottom nav so the actions never slide under the glass. */
+@media (max-height: 560px) {
+  .generator-actions--float {
+    padding: 6px;
+  }
+
+  .generator-actions--float .btn {
+    padding-top: 9px;
+    padding-bottom: 9px;
+  }
+}
+
 /* ----------------------------------------------------------------------------
    Liquid Glass navigation (opt-in)
    ----------------------------------------------------------------------------

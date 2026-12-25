@@ -897,12 +897,14 @@
           <button class="modal-close" aria-label="Close"><span class="icon-wrapper" data-icon="x"></span></button>
         </div>
         <p class="folder-color-intro">Pick a colour. Text and icons adjust automatically so the folder stays readable in light and dark mode.</p>
-        <div class="folder-color-preview" id="folderColorPreviewWrap"></div>
-        <div class="folder-color-swatches" id="folderColorSwatches" role="radiogroup" aria-label="Folder colour palette"></div>
-        <label class="folder-color-custom" for="folderColorCustomInput">
-          <span>Custom colour</span>
-          <input type="color" id="folderColorCustomInput" value="#c9846f" aria-label="Choose a custom folder colour">
-        </label>
+        <div class="folder-color-body">
+          <div class="folder-color-preview" id="folderColorPreviewWrap"></div>
+          <div class="folder-color-swatches" id="folderColorSwatches" role="radiogroup" aria-label="Folder colour palette"></div>
+          <label class="folder-color-custom" for="folderColorCustomInput">
+            <span>Custom colour</span>
+            <input type="color" id="folderColorCustomInput" value="#c9846f" aria-label="Choose a custom folder colour">
+          </label>
+        </div>
         <div class="folder-color-actions">
           <button id="folderColorResetBtn" class="btn btn-ghost" type="button">Reset to default</button>
           <button id="folderColorCancelBtn" class="btn btn-secondary" type="button">Cancel</button>
