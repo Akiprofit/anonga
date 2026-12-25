@@ -193,7 +193,7 @@ const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
 const GLASS_NAV_KEY = 'anonga_glass_nav';
 const ICON_ONLY_NAV_KEY = 'anonga_icon_only_nav';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.21.20';
+const APP_VERSION = '1.21.21';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -1531,6 +1531,10 @@ function handleAndroidBackButton() {
   }
   if (isModalOpen('confirmModal')) {
     document.getElementById('confirmCancelBtn')?.click();
+    return;
+  }
+  if (isModalOpen('updateModal')) {
+    document.getElementById('updateLaterBtn')?.click();
     return;
   }
 

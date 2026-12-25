@@ -2297,7 +2297,101 @@ body {
 }
 
 .update-modal-content .alert-message {
-  margin-bottom: 22px;
+  margin-bottom: 14px;
+}
+
+.update-notes {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  background: var(--paper-raised);
+  text-align: left;
+}
+
+.update-notes[hidden] {
+  display: none;
+}
+
+.update-notes-label {
+  margin: 0 0 3px;
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+}
+
+.update-notes-text {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--text-dark);
+  overflow-wrap: anywhere;
+}
+
+.update-hint {
+  margin: 0 0 20px;
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--muted-ink);
+}
+
+/* Short landscape screens: tighten the sheet so the actions stay on screen. */
+@media (max-height: 520px) {
+  .update-modal-content {
+    max-height: calc(100vh - 20px);
+    padding: 14px 18px 12px;
+  }
+
+  .update-modal-content::before {
+    display: none;
+  }
+
+  .update-modal-content .update-icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 6px;
+  }
+
+  .update-modal-content .alert-title {
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+
+  .update-modal-content .alert-message {
+    font-size: 12.5px;
+    line-height: 1.5;
+    margin-bottom: 9px;
+  }
+
+  .update-notes {
+    padding: 7px 10px;
+    margin-bottom: 8px;
+  }
+
+  .update-notes-label {
+    font-size: 10px;
+    margin-bottom: 2px;
+  }
+
+  .update-notes-text {
+    font-size: 11px;
+    line-height: 1.45;
+  }
+
+  .update-hint {
+    font-size: 10.5px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+  }
+
+  .update-actions .btn {
+    padding: 9px 20px;
+  }
 }
 
 .confirm-modal-content {

@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.21.20" src="https://img.shields.io/badge/version-1.21.20-C9846F?style=for-the-badge" />
+  <img alt="Version 1.21.21" src="https://img.shields.io/badge/version-1.21.21-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -70,7 +70,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.21.20.apk` from the latest release.
+1. Download `AnoNga-1.21.21.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -494,6 +494,14 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.21.21** - A calmer update notice. The **Update available** sheet now waits
+until you are on Home with nothing else open, so it never lands mid-quiz or
+over another dialog. It shows a short **What's new** excerpt from the release
+notes and a line about the browser APK download. Tapping Later, Update, Escape,
+or the backdrop snoozes that version for three days; a newer release still
+shows right away. Android's system Back button now dismisses the sheet too. No
+saved decks, colors, or settings change.
 
 **v1.21.20** - Automatic update notices. When the Android app opens, it now
 checks GitHub's public release feed once and, if a newer APK exists, shows a
