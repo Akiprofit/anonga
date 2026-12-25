@@ -26,6 +26,7 @@ import {
 import { initDeckGenerator, openDeckGenerator } from './deckGenerator.js';
 import { initBottomNav, setBottomNavActive } from './bottomNav.js';
 import { orderHomeDecks } from './homeDecks.js';
+import { markAppReady } from './bootSplash.js';
 import {
   DEFAULT_FOLDER_COLOR,
   FOLDER_COLOR_PRESETS,
@@ -191,7 +192,7 @@ const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
 const GLASS_NAV_KEY = 'anonga_glass_nav';
 const ICON_ONLY_NAV_KEY = 'anonga_icon_only_nav';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.21.18';
+const APP_VERSION = '1.21.19';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -779,6 +780,9 @@ export async function initApp() {
     // Render home screen
     renderHomeScreen();
 
+    // The launch curtain can now dock its wordmark into the header.
+    markAppReady();
+
     // Automatic backup: keep the shared-storage copy current, and tell the
     // user when a fresh install restored it.
     await setupAutoBackupListeners();
@@ -790,6 +794,8 @@ export async function initApp() {
     console.log('App initialized successfully');
   } catch (error) {
     console.error('App initialization error:', error);
+    // Never leave the launch curtain up over a failed start.
+    markAppReady();
   }
 }
 

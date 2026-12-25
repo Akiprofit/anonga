@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Launch splash + WebView underlay: matches the web launch curtain's paper. -->
+    <color name="splash_background">#F3EFE5</color>
+</resources>

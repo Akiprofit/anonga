@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Night-mode paper, matching the web launch curtain's dark tokens. -->
+    <color name="splash_background">#17231F</color>
+</resources>

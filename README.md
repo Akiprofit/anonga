@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.21.18" src="https://img.shields.io/badge/version-1.21.18-C9846F?style=for-the-badge" />
+  <img alt="Version 1.21.19" src="https://img.shields.io/badge/version-1.21.19-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -70,7 +70,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.21.18.apk` from the latest release.
+1. Download `AnoNga-1.21.19.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -491,6 +491,13 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.21.19** - A new launch animation, **The Dock**. The app icon springs onto
+cream paper with the wordmark, then the wordmark glides into its place in the
+Home header while the launch sheet dissolves into the first screen, in light or
+dark. The Android splash now matches the same paper and icon, so the app is
+branded from the very first frame and finishes the handoff in under two
+seconds. No saved decks, colors, or settings change.
 
 **v1.21.18** - The review step floats its actions. Back, Regenerate and Save deck
 now travel with you in a bar above the navigation while the card list scrolls

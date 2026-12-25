@@ -7,10 +7,37 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="theme-color" content="#263d32">
   <title>AnoNga?</title>
+  <script>
+    // Paint the launch curtain in the saved appearance from the very first
+    // frame, matching the native splash instead of flashing light paper.
+    (function () {
+      try {
+        var stored = localStorage.getItem('anonga_appearance');
+        var pref = stored === 'light' || stored === 'dark' || stored === 'system' ? stored : 'system';
+        var dark = pref === 'dark' ||
+          (pref === 'system' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.appearance = dark ? 'dark' : 'light';
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', dark ? '#17231f' : '#263d32');
+      } catch (error) {
+        // Storage can be unavailable in hardened browsers; the curtain still paints.
+      }
+    })();
+  </script>
   <!-- Fonts are bundled locally via @fontsource so the app works fully offline. -->
   <link rel="stylesheet" href="/src/style.css">
 </head>
 <body>
+  <!-- Launch curtain - "The Dock". Painted before any script runs so the very
+       first frame is already branded; src/features/bootSplash.js plays it and
+       docks the wordmark into the header, then removes it from the page. -->
+  <div id="bootCurtain" class="boot-curtain" aria-hidden="true">
+    <div class="boot-bg"></div>
+    <div class="boot-lock">
+      <img class="boot-icon" src="/anonga-icon.png" alt="" draggable="false">
+      <span class="boot-word app-title">AnoNga<span class="app-title-mark">?</span></span>
+    </div>
+  </div>
   <div id="app" class="app">
     <!-- App shell: every destination is a full-screen page in one persistent nav frame. -->
     <div id="homeScreen" class="screen active">
