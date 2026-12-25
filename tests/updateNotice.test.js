@@ -119,6 +119,38 @@ describe('release parsing', () => {
     expect(parseRelease(null)).toBeNull();
   });
 
+  it('prefers AnoNga-<version>.apk when a release carries several APKs', () => {
+    const parsed = parseRelease({
+      tag_name: 'v1.22.0',
+      assets: [
+        {
+          name: 'AnoNga-debug.apk',
+          browser_download_url:
+            'https://github.com/Akiprofit/anonga/releases/download/v1.22.0/AnoNga-debug.apk',
+        },
+        {
+          name: 'anonga-1.22.0.apk',
+          browser_download_url: APK_URL,
+        },
+      ],
+    });
+    expect(parsed.apkUrl).toBe(APK_URL);
+
+    const firstTrusted = parseRelease({
+      tag_name: 'v1.22.0',
+      assets: [
+        {
+          name: 'other.apk',
+          browser_download_url:
+            'https://github.com/Akiprofit/anonga/releases/download/v1.22.0/other.apk',
+        },
+      ],
+    });
+    expect(firstTrusted.apkUrl).toBe(
+      'https://github.com/Akiprofit/anonga/releases/download/v1.22.0/other.apk',
+    );
+  });
+
   it('formats a short plain-text excerpt from release notes', () => {
     const notes = formatReleaseNotes(
       '<!-- comment -->\n## Title\n\n- One **bold** item\n- See [docs](https://example.com)\n---\n![img](x.png)\n- Two `code` lines\n',
@@ -263,6 +295,84 @@ describe('update notice', () => {
     expect(appSource).toContain("import { initUpdateNotice } from './updateChecker.js'");
     expect(appSource).toContain('initUpdateNotice({ currentVersion: APP_VERSION })');
     expect(appSource).toMatch(/isModalOpen\('updateModal'\)[^}]*updateLaterBtn/);
+  });
+
+  it('keeps the message and notes in a scrollable body with pinned actions', () => {
+    const modal = document.getElementById('updateModal');
+    const bodyEl = modal.querySelector('.update-body');
+    expect(bodyEl).not.toBeNull();
+    expect(bodyEl.contains(document.getElementById('updateTitle'))).toBe(true);
+    expect(bodyEl.contains(document.getElementById('updateMessage'))).toBe(true);
+    expect(bodyEl.contains(document.getElementById('updateNotesBlock'))).toBe(true);
+    expect(bodyEl.contains(document.querySelector('.update-hint'))).toBe(true);
+
+    const actions = modal.querySelector('.update-actions');
+    expect(actions).not.toBeNull();
+    expect(bodyEl.contains(actions)).toBe(false);
+    expect(actions.contains(document.getElementById('updateLaterBtn'))).toBe(true);
+    expect(actions.contains(document.getElementById('updateDownloadLink'))).toBe(true);
+
+    const panel = css.match(/#updateModal \.update-modal-content\s*\{([^}]*)\}/);
+    expect(panel).not.toBeNull();
+    expect(panel[1]).toMatch(/display:\s*flex/);
+    expect(panel[1]).toMatch(/flex-direction:\s*column/);
+    expect(panel[1]).toMatch(/overflow:\s*hidden/);
+    expect(panel[1]).toMatch(/max-height:\s*90dvh/);
+
+    const bodyRule = css.match(/\n\.update-body\s*\{([^}]*)\}/);
+    expect(bodyRule).not.toBeNull();
+    expect(bodyRule[1]).toMatch(/flex:\s*1 1 auto/);
+    expect(bodyRule[1]).toMatch(/min-height:\s*0/);
+    expect(bodyRule[1]).toMatch(/overflow-y:\s*auto/);
+
+    const actionsRule = css.match(/\n\.update-actions\s*\{([^}]*)\}/);
+    expect(actionsRule).not.toBeNull();
+    expect(actionsRule[1]).toMatch(/flex:\s*0 0 auto/);
+
+    const buttons = css.match(/\.update-actions \.btn\s*\{([^}]*)\}/);
+    expect(buttons).not.toBeNull();
+    expect(buttons[1]).toMatch(/min-height:\s*44px/);
+    expect(buttons[1]).toMatch(/display:\s*inline-flex/);
+
+    // The short-landscape overrides carry the sheet ID so they beat the later
+    // generic `.modal-content` rules for padding and max-height.
+    expect(css).toMatch(
+      /@media \(max-height: 520px\)\s*\{[\s\S]*?#updateModal \.update-modal-content\s*\{[^}]*max-height:\s*calc\(100dvh - 20px\)/,
+    );
+  });
+
+  it('refuses to show while a game or another sheet is open', () => {
+    const modal = document.getElementById('updateModal');
+    const playScreen = document.getElementById('playScreen');
+
+    playScreen.classList.add('active');
+    expect(
+      showUpdateNotice(
+        { version: '1.22.0', apkUrl: APK_URL },
+        { currentVersion: '1.21.20', storage: memoryStorage() },
+      ),
+    ).toBeNull();
+    expect(modal.classList.contains('hidden')).toBe(true);
+    playScreen.classList.remove('active');
+
+    document.getElementById('themeModal').classList.remove('hidden');
+    expect(
+      showUpdateNotice(
+        { version: '1.22.0', apkUrl: APK_URL },
+        { currentVersion: '1.21.20', storage: memoryStorage() },
+      ),
+    ).toBeNull();
+    expect(modal.classList.contains('hidden')).toBe(true);
+    document.getElementById('themeModal').classList.add('hidden');
+
+    expect(isSafeToShowUpdate(document)).toBe(true);
+    expect(
+      showUpdateNotice(
+        { version: '1.22.0', apkUrl: APK_URL },
+        { currentVersion: '1.21.20', storage: memoryStorage() },
+      ),
+    ).not.toBeNull();
+    expect(modal.classList.contains('hidden')).toBe(false);
   });
 
   it('shows the version, notes, and closes from Later, Escape and the backdrop', () => {

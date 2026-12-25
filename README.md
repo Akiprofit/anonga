@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.21.22" src="https://img.shields.io/badge/version-1.21.22-C9846F?style=for-the-badge" />
+  <img alt="Version 1.21.23" src="https://img.shields.io/badge/version-1.21.23-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -70,7 +70,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.21.22.apk` from the latest release.
+1. Download `AnoNga-1.21.23.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -494,6 +494,13 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.21.23** - A sturdier update notice. The **Update available** sheet now
+scrolls its notes and browser hint inside the sheet while Later and Update stay
+pinned, fits short landscape screens, and keeps both buttons at 44 px. Releases
+that attach more than one APK prefer the named `AnoNga-<version>.apk`, and the
+notice refuses to appear away from Home or over another dialog. No saved decks,
+colors, or settings change.
 
 **v1.21.22** - Firmer buttons and calmer sheets on every screen size. Small
 controls such as links, folder actions, search clear and favorite remove now

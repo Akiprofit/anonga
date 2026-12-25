@@ -77,7 +77,7 @@ export function parseRelease(payload) {
   if (!version) return null;
 
   const assets = Array.isArray(payload.assets) ? payload.assets : [];
-  const apkAsset = assets.find((asset) => {
+  const apkAssets = assets.filter((asset) => {
     if (!asset || typeof asset !== 'object') return false;
     const url = typeof asset.browser_download_url === 'string' ? asset.browser_download_url : '';
     const name = typeof asset.name === 'string' ? asset.name : '';
@@ -86,6 +86,14 @@ export function parseRelease(payload) {
       /\.apk$/i.test(name || url)
     );
   });
+  // Prefer the conventional AnoNga-<version>.apk when a release carries more
+  // than one APK, and otherwise take the first trusted asset.
+  const preferredName = `anonga-${version}.apk`;
+  const preferredAsset = apkAssets.find(
+    (asset) =>
+      typeof asset.name === 'string' && asset.name.trim().toLowerCase() === preferredName,
+  );
+  const apkAsset = preferredAsset || apkAssets[0];
 
   const apkUrl = apkAsset
     ? apkAsset.browser_download_url
@@ -205,6 +213,8 @@ export function showUpdateNotice(
   { currentVersion, doc = document, win = window, storage, clock = () => Date.now() } = {},
 ) {
   if (!update || !update.version || !update.apkUrl) return null;
+  // Only ever over Home with nothing else open or mid-game.
+  if (!isSafeToShowUpdate(doc)) return null;
   const modal = doc.getElementById('updateModal');
   const title = doc.getElementById('updateTitle');
   const message = doc.getElementById('updateMessage');

@@ -973,14 +973,16 @@
     <!-- Update notice (automatic check; native builds only) -->
     <div id="updateModal" class="modal hidden">
       <div class="modal-content alert-modal-content update-modal-content" role="dialog" aria-modal="true" aria-labelledby="updateTitle" aria-describedby="updateMessage">
-        <div class="alert-icon update-icon" aria-hidden="true"><span class="icon-wrapper" data-icon="download"></span></div>
-        <h2 id="updateTitle" class="alert-title">Update available</h2>
-        <p id="updateMessage" class="alert-message"></p>
-        <div id="updateNotesBlock" class="update-notes" hidden>
-          <p class="update-notes-label">What's new</p>
-          <p id="updateNotes" class="update-notes-text"></p>
+        <div class="update-body">
+          <div class="alert-icon update-icon" aria-hidden="true"><span class="icon-wrapper" data-icon="download"></span></div>
+          <h2 id="updateTitle" class="alert-title">Update available</h2>
+          <p id="updateMessage" class="alert-message"></p>
+          <div id="updateNotesBlock" class="update-notes" hidden>
+            <p class="update-notes-label">What's new</p>
+            <p id="updateNotes" class="update-notes-text"></p>
+          </div>
+          <p class="update-hint">The APK downloads in your browser. If Android asks, allow installs from your browser.</p>
         </div>
-        <p class="update-hint">The APK downloads in your browser. If Android asks, allow installs from your browser.</p>
         <div class="alert-actions update-actions">
           <button id="updateLaterBtn" class="btn btn-ghost" type="button">Later</button>
           <a id="updateDownloadLink" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">Update</a>
