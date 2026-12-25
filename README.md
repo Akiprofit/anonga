@@ -12,7 +12,7 @@
   <a href="https://github.com/Akiprofit/anonga/releases/latest">
     <img alt="Download the Android APK" src="https://img.shields.io/badge/Download-Android%20APK-163D3A?style=for-the-badge&logo=android&logoColor=white" />
   </a>
-  <img alt="Version 1.21.19" src="https://img.shields.io/badge/version-1.21.19-C9846F?style=for-the-badge" />
+  <img alt="Version 1.21.20" src="https://img.shields.io/badge/version-1.21.20-C9846F?style=for-the-badge" />
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-5A7A5C?style=for-the-badge" />
 </p>
 
@@ -70,7 +70,7 @@ The latest signed Android APK is on the
 
 ### Install on Android
 
-1. Download `AnoNga-1.21.19.apk` from the latest release.
+1. Download `AnoNga-1.21.20.apk` from the latest release.
 2. Open the downloaded APK.
 3. Allow **Install unknown apps** for the browser or file manager you used.
 4. Tap **Install**.
@@ -276,6 +276,7 @@ Themes are applied per deck and remembered between sessions.
 - No account or sign-in
 - No ads or analytics
 - No server calls for your content
+- One launch-time check of GitHub's public release feed for a newer APK; no deck data or identifiers are sent, and it fails silently offline
 - Questions, favorites, and collections are stored in local storage on the device
 - CSV files are read locally through the in-app file picker
 
@@ -292,7 +293,9 @@ Everything you unlock by installing it is already in the APK.
 
 No. Questions, decks, the generator, and CSV import all run on the device.
 AnoNga never calls a server for your content — you can install it, turn on
-airplane mode, and use every feature.
+airplane mode, and use every feature. The only network call is an automatic
+launch-time check of GitHub's public release feed for a newer APK; it fails
+silently offline and sends nothing about you or your decks.
 
 ### Which phones does it run on?
 
@@ -491,6 +494,13 @@ android/app/build/outputs/apk/release/app-release.apk
 ---
 
 ## Status
+
+**v1.21.20** - Automatic update notices. When the Android app opens, it now
+checks GitHub's public release feed once and, if a newer APK exists, shows a
+small **Update available** sheet with a one-tap Update button. The check sends
+nothing about you or your decks, fails silently offline, and web previews skip
+it entirely. Settings now reads Offline-first. No saved decks, colors, or
+settings change.
 
 **v1.21.19** - A new launch animation, **The Dock**. The app icon springs onto
 cream paper with the wordmark, then the wordmark glides into its place in the

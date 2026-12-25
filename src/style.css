@@ -2281,6 +2281,25 @@ body {
   min-width: 100px;
   padding: 12px 24px;
 }
+
+/* Update available */
+.update-modal-content {
+  width: calc(100% - 36px);
+  max-width: 400px;
+  margin: auto;
+}
+
+.update-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.update-modal-content .alert-message {
+  margin-bottom: 22px;
+}
+
 .confirm-modal-content {
   max-width: 400px;
   margin: 0 auto;

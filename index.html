@@ -544,7 +544,7 @@
             </a>
           </section>
 
-          <p class="settings-version">AnoNga <span id="settingsVersion">1.21.16</span> <span class="settings-version-dot">·</span> Offline by design</p>
+          <p class="settings-version">AnoNga <span id="settingsVersion">1.21.20</span> <span class="settings-version-dot">·</span> Offline-first</p>
         </section>
 
         <!-- ADD WORKFLOW: GENERATOR (full-screen) -->
@@ -964,6 +964,19 @@
         <div class="confirm-actions">
           <button id="resetCancelBtn" class="btn btn-ghost" type="button">Cancel</button>
           <button id="resetConfirmBtn" class="btn btn-danger" type="button" disabled>Delete everything</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Update notice (automatic check; native builds only) -->
+    <div id="updateModal" class="modal hidden">
+      <div class="modal-content alert-modal-content update-modal-content" role="dialog" aria-modal="true" aria-labelledby="updateTitle" aria-describedby="updateMessage">
+        <div class="alert-icon update-icon" aria-hidden="true"><span class="icon-wrapper" data-icon="download"></span></div>
+        <h2 id="updateTitle" class="alert-title">Update available</h2>
+        <p id="updateMessage" class="alert-message"></p>
+        <div class="alert-actions update-actions">
+          <button id="updateLaterBtn" class="btn btn-ghost" type="button">Later</button>
+          <a id="updateDownloadLink" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">Update</a>
         </div>
       </div>
     </div>

@@ -27,6 +27,7 @@ import { initDeckGenerator, openDeckGenerator } from './deckGenerator.js';
 import { initBottomNav, setBottomNavActive } from './bottomNav.js';
 import { orderHomeDecks } from './homeDecks.js';
 import { markAppReady } from './bootSplash.js';
+import { initUpdateNotice } from './updateChecker.js';
 import {
   DEFAULT_FOLDER_COLOR,
   FOLDER_COLOR_PRESETS,
@@ -192,7 +193,7 @@ const RESUME_ON_OPEN_KEY = 'anonga_resume_on_open';
 const GLASS_NAV_KEY = 'anonga_glass_nav';
 const ICON_ONLY_NAV_KEY = 'anonga_icon_only_nav';
 const LAST_DECK_KEY = 'anonga_last_deck';
-const APP_VERSION = '1.21.19';
+const APP_VERSION = '1.21.20';
 const AUTO_BACKUP_PATH = 'AnoNga/anonga-autosave.json';
 const AUTO_RESTORE_MARKER = 'anonga_autorestore_checked';
 
@@ -782,6 +783,10 @@ export async function initApp() {
 
     // The launch curtain can now dock its wordmark into the header.
     markAppReady();
+
+    // Native builds check GitHub's public release feed after the launch
+    // settles; a newer APK offers a one-tap update, offline fails silently.
+    initUpdateNotice({ currentVersion: APP_VERSION });
 
     // Automatic backup: keep the shared-storage copy current, and tell the
     // user when a fresh install restored it.
